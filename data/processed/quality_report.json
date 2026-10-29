@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "environment": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0"
+  },
+  "source": {
+    "repository": "https://github.com/JeffSackmann/tennis_MatchChartingProject",
+    "commit": "1813a1309b7ed7ebf1c7e884b32bf675d00e4edf",
+    "files": [
+      {
+        "file": "charting-m-matches.csv",
+        "rows": 7566,
+        "encoding": "utf-8-sig",
+        "bytes": 1141817,
+        "sha256": "d8dce1ad8d12c04efa01da587441b54ece8e8100530660528312244f632efe80"
+      },
+      {
+        "file": "charting-m-points-2010s.csv",
+        "rows": 357229,
+        "encoding": "utf-8-sig",
+        "bytes": 36475702,
+        "sha256": "2719cdc136b64698f24b360cf4f60302e11add24971c2fdd585e1b729178db8c"
+      },
+      {
+        "file": "charting-m-points-2020s.csv",
+        "rows": 547478,
+        "encoding": "utf-8-sig",
+        "bytes": 56590483,
+        "sha256": "2cd43f73e0530a47ea4c02b99dae40177ca6d58a8ccf9189358eb05dffb4be9a"
+      },
+      {
+        "file": "charting-m-points-to-2009.csv",
+        "rows": 379569,
+        "encoding": "utf-8-sig",
+        "bytes": 38025307,
+        "sha256": "12613c7fc4d7acc6d4577ec33554a4308497a5e18669560688f1a2e00704fc72"
+      },
+      {
+        "file": "charting-m-stats-Overview.csv",
+        "rows": 56850,
+        "encoding": "utf-8-sig",
+        "bytes": 6651805,
+        "sha256": "9b08d763e1209dec276206998b96823731f0351ab9b86d25415a7e3dd313290c"
+      },
+      {
+        "file": "charting-m-stats-ServeBasics.csv",
+        "rows": 45341,
+        "encoding": "utf-8-sig",
+        "bytes": 4482664,
+        "sha256": "5336ad5a021b482c50529ccc78043518b3ce75ca011ef1562a27683c45fffb0d"
+      }
+    ]
+  },
+  "counts": {
+    "matches": 7420,
+    "points": 1245472,
+    "serve_rows": 14804,
+    "aggregate_rows": 14782,
+    "evaluation_matches": 5915,
+    "evaluation_points": 972260,
+    "serve_matches_from_points": 7346,
+    "serve_matches_from_aggregates": 56
+  },
+  "point_status": {
+    "complete": 7233,
+    "partial": 113,
+    "invalid": 63,
+    "invalid_totals_conflict": 10,
+    "missing": 1
+  },
+  "date_range": {
+    "start": "1960-05-29",
+    "end": "2026-05-21"
+  },
+  "policy": {
+    "unsupported_final_tb_codes": "excluded; only 0, 1, A supported",
+    "indoor": "Emma's tournament-name heuristic, not observed metadata",
+    "partial_matches": "no outcome labels; valid totals may train serve ratings",
+    "outcome_only_and_penalty_points": "retain for score replay; exclude from serve training and exclude their whole matches from in-play evaluation",
+    "duplicates": "identical modeled rows collapse; conflicting keys quarantine the match",
+    "missing_values": "never imputed as zero or as a winner",
+    "future_information": "match totals/outcomes are historical labels, never live features"
+  },
+  "outputs": {
+    "matches": {
+      "file": "matches.csv",
+      "rows": 7420
+    },
+    "points": {
+      "file": "points.csv.gz",
+      "rows": 1245472
+    },
+    "serve": {
+      "file": "serve.csv",
+      "rows": 14804
+    },
+    "match_totals": {
+      "file": "match_totals.csv",
+      "rows": 14782
+    },
+    "audit": {
+      "file": "audit.csv",
+      "rows": 2129
+    },
+    "evaluation_points": {
+      "file": "evaluation_points.csv.gz",
+      "rows": 972260
+    }
+  },
+  "audit_summary": [
+    {
+      "stage": "aggregates",
+      "reason": "Overview_metadata_unavailable_or_rejected",
+      "records": 128,
+      "affected_rows": 258
+    },
+    {
+      "stage": "aggregates",
+      "reason": "Overview_subtotals_not_used",
+      "records": 1,
+      "affected_rows": 41734
+    },
+    {
+      "stage": "aggregates",
+      "reason": "ServeBasics_metadata_unavailable_or_rejected",
+      "records": 128,
+      "affected_rows": 258
+    },
+    {
+      "stage": "aggregates",
+      "reason": "ServeBasics_subtotals_not_used",
+      "records": 1,
+      "affected_rows": 30227
+    },
+    {
+      "stage": "aggregates",
+      "reason": "overview_servebasics_disagree",
+      "records": 8,
+      "affected_rows": 8
+    },
+    {
+      "stage": "aggregates_Overview",
+      "reason": "conflicting_duplicate",
+      "records": 8,
+      "affected_rows": 32
+    },
+    {
+      "stage": "aggregates_Overview",
+      "reason": "exact_duplicate",
+      "records": 4,
+      "affected_rows": 8
+    },
+    {
+      "stage": "aggregates_ServeBasics",
+      "reason": "conflicting_duplicate",
+      "records": 8,
+      "affected_rows": 24
+    },
+    {
+      "stage": "aggregates_ServeBasics",
+      "reason": "exact_duplicate",
+      "records": 8,
+      "affected_rows": 12
+    },
+    {
+      "stage": "matches",
+      "reason": "conflicting_duplicate",
+      "records": 1,
+      "affected_rows": 2
+    },
+    {
+      "stage": "matches",
+      "reason": "missing_tournament_or_round",
+      "records": 1,
+      "affected_rows": 1
+    },
+    {
+      "stage": "matches",
+      "reason": "unknown_or_unsupported_final_rule",
+      "records": 144,
+      "affected_rows": 144
+    },
+    {
+      "stage": "matches",
+      "reason": "unsupported_best_of",
+      "records": 33,
+      "affected_rows": 33
+    },
+    {
+      "stage": "matches",
+      "reason": "unsupported_surface",
+      "records": 1,
+      "affected_rows": 1
+    },
+    {
+      "stage": "points",
+      "reason": "conflicting_duplicate",
+      "records": 8,
+      "affected_rows": 576
+    },
+    {
+      "stage": "points",
+      "reason": "exact_duplicate",
+      "records": 11,
+      "affected_rows": 1823
+    },
+    {
+      "stage": "points",
+      "reason": "incomplete_match_no_outcome",
+      "records": 113,
+      "affected_rows": 13022
+    },
+    {
+      "stage": "points",
+      "reason": "invalid_integer_server_or_winner",
+      "records": 3,
+      "affected_rows": 3
+    },
+    {
+      "stage": "points",
+      "reason": "metadata_unavailable_or_rejected",
+      "records": 113,
+      "affected_rows": 21858
+    },
+    {
+      "stage": "points",
+      "reason": "no_point_records",
+      "records": 1,
+      "affected_rows": 1
+    },
+    {
+      "stage": "points",
+      "reason": "outcome_only_excluded_from_serve_and_evaluation",
+      "records": 1270,
+      "affected_rows": 13027
+    },
+    {
+      "stage": "points",
+      "reason": "penalty_excluded_from_serve_and_evaluation",
+      "records": 74,
+      "affected_rows": 101
+    },
+    {
+      "stage": "points",
+      "reason": "points_after_match_end",
+      "records": 35,
+      "affected_rows": 6898
+    },
+    {
+      "stage": "points",
+      "reason": "score_or_server_transition",
+      "records": 11,
+      "affected_rows": 2362
+    },
+    {
+      "stage": "points",
+      "reason": "unparseable_score_or_tiebreak_rule",
+      "records": 6,
+      "affected_rows": 211
+    },
+    {
+      "stage": "reconciliation",
+      "reason": "point_and_aggregate_totals_disagree",
+      "records": 10,
+      "affected_rows": 13
+    }
+  ]
+}

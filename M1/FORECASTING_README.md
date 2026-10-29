@@ -36,11 +36,16 @@ paris_forecast/
   ratings.py   serve/return rating model
   markov.py    exact score-state -> match win probability
   model.py     ParisForecaster: fit(), prematch(), quote(), inplay_path()
+evaluation/    baselines + metrics (official comparison)
+  schema.py    data contracts; from_paris_tables() converts load_all() output
+  baselines.py ConstantBaseline, EloBaseline, PointShareBaseline, LogisticBaseline
+  metrics/     forecast.py (Brier, log loss, calibration, bootstrap), market.py (PnL, risk)
 scripts/
   backtest_sanity.py  tuning on 2024 + walk-forward test on 2025-26 (monthly refits)
   predict_paris.py    price Paris match-ups once the draw is out
 tests/test_markov.py
 results/              outputs of backtest_sanity.py (tuning tables, metrics, predictions)
+../data/              MCP clone (git-ignored)
 ```
 
 ## Quick start
@@ -72,6 +77,38 @@ The model only needs these columns, so any cleaned source can be swapped in:
 - in-play `points` (ordered, player 1 = player A): `sets1, sets2, games1, games2, pts1, pts2,
   p1_serving, in_tiebreak, p1_won` — the score **before** the point, points as 0,1,2,3,4
   (0/15/30/40/AD) or raw tiebreak counts.
+
+## Baselines and evaluation metrics (`evaluation/`, Lucy)
+
+Baselines and metrics for comparing against the domain model in Milestones 2–3.
+
+**Data.** `from_paris_tables(matches, points)` converts `load_all()` output to one row per
+point (score before the point, `pt` from 0, so `pt = 0` is pre-match). Every model outputs
+`match_id, pt, p1_win`; `check_predictions()` validates this.
+
+```python
+pts = from_paris_tables(matches, points)
+train, test = pts[pts.date < "2025-01-01"], pts[pts.date >= "2025-01-01"]
+preds = {name: cls().fit(train).predict(test) for name, cls in BASELINES.items()}
+compare_models(preds, test)
+```
+
+**Baselines.** None of them know tennis scoring, so beating them shows the structure helps.
+
+| baseline | model |
+|---|---|
+| constant | always 0.5 |
+| elo | pre-match Elo (surface-blended), fixed for the whole match; updated online, no leakage |
+| point_share | Elo + β · point diff / √(points played + 20) |
+| logistic | logistic regression on set, game and point diffs, server, Elo log-odds |
+
+**Forecast metrics** (`metrics/forecast.py`), each match weighted equally:
+Brier (headline), log loss, accuracy, calibration / ECE, pre-match scores, scores by match
+phase, and a paired bootstrap CI that resamples whole matches.
+
+**Market-making metrics** (`metrics/market.py`), from simulator quotes and trades:
+settlement PnL, mark-to-market, spread and uptime, markouts (adverse selection), and
+per-match risk: Sharpe, hit rate, VaR / CVaR (5%), worst match, max drawdown.
 
 ## Sanity backtest (not the official evaluation)
 

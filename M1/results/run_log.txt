@@ -1,0 +1,76 @@
+loaded 7531 matches, 1281781 points in 8s
+validation matches: 415  test matches: 463 (indoor 104)
+  hl=  60 C=0.005 indoor=False -> k=0.75 logloss=0.5714
+  hl=  60 C=0.005 indoor=True  -> k=0.75 logloss=0.5717
+  hl=  60 C=0.01  indoor=False -> k=0.70 logloss=0.5701
+  hl=  60 C=0.01  indoor=True  -> k=0.70 logloss=0.5708
+  hl=  60 C=0.03  indoor=False -> k=0.65 logloss=0.5740
+  hl=  60 C=0.03  indoor=True  -> k=0.65 logloss=0.5753
+  hl=  60 C=0.1   indoor=False -> k=0.55 logloss=0.5831
+  hl=  60 C=0.1   indoor=True  -> k=0.55 logloss=0.5847
+  hl=  90 C=0.005 indoor=False -> k=0.70 logloss=0.5696
+  hl=  90 C=0.005 indoor=True  -> k=0.70 logloss=0.5701
+  hl=  90 C=0.01  indoor=False -> k=0.70 logloss=0.5702
+  hl=  90 C=0.01  indoor=True  -> k=0.70 logloss=0.5711
+  hl=  90 C=0.03  indoor=False -> k=0.65 logloss=0.5760
+  hl=  90 C=0.03  indoor=True  -> k=0.65 logloss=0.5772
+  hl=  90 C=0.1   indoor=False -> k=0.55 logloss=0.5848
+  hl=  90 C=0.1   indoor=True  -> k=0.55 logloss=0.5864
+  hl= 180 C=0.005 indoor=False -> k=0.70 logloss=0.5737
+  hl= 180 C=0.005 indoor=True  -> k=0.70 logloss=0.5747
+  hl= 180 C=0.01  indoor=False -> k=0.65 logloss=0.5764
+  hl= 180 C=0.01  indoor=True  -> k=0.65 logloss=0.5778
+  hl= 180 C=0.03  indoor=False -> k=0.60 logloss=0.5824
+  hl= 180 C=0.03  indoor=True  -> k=0.60 logloss=0.5851
+  hl= 180 C=0.1   indoor=False -> k=0.60 logloss=0.5885
+  hl= 180 C=0.1   indoor=True  -> k=0.55 logloss=0.5941
+  hl= 365 C=0.005 indoor=False -> k=0.65 logloss=0.5834
+  hl= 365 C=0.005 indoor=True  -> k=0.65 logloss=0.5858
+  hl= 365 C=0.01  indoor=False -> k=0.65 logloss=0.5857
+  hl= 365 C=0.01  indoor=True  -> k=0.65 logloss=0.5897
+  hl= 365 C=0.03  indoor=False -> k=0.60 logloss=0.5898
+  hl= 365 C=0.03  indoor=True  -> k=0.60 logloss=0.5972
+  hl= 365 C=0.1   indoor=False -> k=0.55 logloss=0.5951
+  hl= 365 C=0.1   indoor=True  -> k=0.50 logloss=0.6069
+  w_outdoor_hard=0.6 w_clay=0.2 -> k=0.75 logloss=0.5714
+  w_outdoor_hard=0.6 w_clay=0.4 -> k=0.70 logloss=0.5741
+  w_outdoor_hard=0.6 w_clay=0.7 -> k=0.70 logloss=0.5760
+  w_outdoor_hard=0.8 w_clay=0.2 -> k=0.70 logloss=0.5696
+  w_outdoor_hard=0.8 w_clay=0.4 -> k=0.70 logloss=0.5721
+  w_outdoor_hard=0.8 w_clay=0.7 -> k=0.70 logloss=0.5742
+  w_outdoor_hard=1.0 w_clay=0.2 -> k=0.75 logloss=0.5690
+  w_outdoor_hard=1.0 w_clay=0.4 -> k=0.75 logloss=0.5711
+  w_outdoor_hard=1.0 w_clay=0.7 -> k=0.70 logloss=0.5741
+chosen rating config: RatingConfig(half_life_days=90, w_outdoor_hard=1.0, w_clay=0.2, w_grass=0.5, C=0.005, indoor_effects=False, indoor_scale=0.5, lookback_years=8.0, min_weight=0.001)  k=0.7
+  n0=None: in-play logloss=0.3840 brier=0.1225
+  n0=25: in-play logloss=0.4077 brier=0.1296
+  n0=50: in-play logloss=0.3838 brier=0.1233
+  n0=100: in-play logloss=0.3754 brier=0.1205
+  n0=200: in-play logloss=0.3754 brier=0.1202
+  n0=400: in-play logloss=0.3780 brier=0.1208
+  n0=800: in-play logloss=0.3804 brier=0.1214
+            subset                               model   n    brier  log_loss  accuracy
+          all hard           domain model (calibrated) 463 0.196565  0.574103  0.721382
+          all hard    domain model (k=1, uncalibrated) 463 0.203741  0.606910  0.721382
+          all hard Elo on charted outcomes (reference) 463 0.200275  0.584436  0.691145
+          all hard                           coin flip 463 0.250000  0.693147  0.496760
+       indoor hard           domain model (calibrated) 104 0.187360  0.559109  0.750000
+       indoor hard    domain model (k=1, uncalibrated) 104 0.186852  0.567215  0.750000
+       indoor hard Elo on charted outcomes (reference) 104 0.188523  0.549658  0.721154
+       indoor hard                           coin flip 104 0.250000  0.693147  0.557692
+Paris Masters 2025           domain model (calibrated)  10 0.195089  0.615126  0.700000
+Paris Masters 2025    domain model (k=1, uncalibrated)  10 0.200525  0.712791  0.700000
+Paris Masters 2025 Elo on charted outcomes (reference)  10 0.227347  0.658370  0.600000
+Paris Masters 2025                           coin flip  10 0.250000  0.693147  0.500000
+  phase  points  brier_inplay_updated  brier_inplay_static_p  brier_prematch_only
+  0-25%   18748              0.197974               0.198777             0.209649
+ 25-50%   18519              0.172108               0.176901             0.209824
+ 50-75%   18406              0.131161               0.138869             0.209973
+75-100%   18153              0.080061               0.085450             0.210115
+         bin   n  mean_pred  win_rate
+(0.499, 0.6] 107   0.545854  0.644860
+  (0.6, 0.7] 114   0.652856  0.649123
+  (0.7, 0.8]  99   0.749611  0.686869
+  (0.8, 0.9]  90   0.843949  0.822222
+  (0.9, 1.0]  53   0.943685  0.924528
+done in 593s

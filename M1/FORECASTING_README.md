@@ -32,7 +32,9 @@ market-making simulation needs.
 
 ```
 paris_forecast/
-  data.py      thin MCP loader -> matches / points (pre-point score) / serve tables
+  data.py      compatible entry points -> Josh's validated tables
+  mcp_pipeline.py  metadata/point/aggregate cleaning, reconciliation and audit
+  score_validation.py  deterministic pre-point score replay
   ratings.py   serve/return rating model
   markov.py    exact score-state -> match win probability
   model.py     ParisForecaster: fit(), prematch(), quote(), inplay_path()
@@ -70,6 +72,17 @@ probs = f.inplay_path("Jannik Sinner", "Carlos Alcaraz", match_points_df)  # one
 ```
 
 ## Interface for Josh's pipeline
+
+**Implemented:** see [DATA_PIPELINE_README.md](DATA_PIPELINE_README.md).
+`load_all()` now cleans the raw MCP directory or loads `../data/processed`.
+It preserves the three-table return contract. `evaluation_eligible` identifies
+complete, fully charted paths; Lucy's adapter and this project's sanity backtest
+respect it. `serve` excludes outcome-only and penalty points and may use validated
+aggregate fallback, with one source per match.
+
+The results below describe the original thin-loader run. They have not been
+recomputed with the stricter cleaner; rerun the backtest before reporting updated
+performance.
 
 The model only needs these columns, so any cleaned source can be swapped in:
 

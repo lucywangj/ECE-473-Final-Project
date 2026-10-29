@@ -65,6 +65,8 @@ def eval_matches(matches, start, end, surface="Hard"):
     e = matches[(matches["date"] >= start) & (matches["date"] < end)
                 & matches["tour_level"] & matches["p1_wins"].notna()
                 & (matches["surface"] == surface)].copy()
+    if "evaluation_eligible" in e:
+        e = e[e["evaluation_eligible"]].copy()
     e["month"] = e["date"].dt.to_period("M").dt.to_timestamp()
     return e
 

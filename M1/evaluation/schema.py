@@ -36,9 +36,21 @@ def check_predictions(preds: pd.DataFrame, points: pd.DataFrame) -> None:
 
 
 def from_paris_tables(matches: pd.DataFrame, points: pd.DataFrame) -> pd.DataFrame:
-    m = matches[matches["p1_wins"].notna()].rename(columns={"p1": "player1", "p2": "player2"})
+    eligible = matches["p1_wins"].notna()
+    if "evaluation_eligible" in matches:
+        eligible &= matches["evaluation_eligible"]
+    if "point_kind" in points:
+        coarse_ids = points.loc[~points["point_kind"].eq("charted"), "match_id"]
+        eligible &= ~matches["match_id"].isin(coarse_ids)
+    m = matches[eligible].rename(columns={"p1": "player1", "p2": "player2"})
     m["match_winner"] = np.where(m["p1_wins"] == 1, 1, 2)
-    out = points[points["state_ok"]].merge(m[MATCH_COLS], on="match_id")
+    candidate = points[points["match_id"].isin(m["match_id"])].sort_values(KEY)
+    if candidate.duplicated(KEY).any() or not candidate["state_ok"].all():
+        raise ValueError("Evaluation requires unique points with valid pre-point states")
+    expected = candidate.groupby("match_id").cumcount() + 1
+    if not candidate["pt"].eq(expected).all():
+        raise ValueError("Evaluation requires complete 1-based point sequences; rebuild the cleaned data")
+    out = candidate.merge(m[MATCH_COLS], on="match_id", validate="many_to_one")
     out = out.rename(columns={"sets1": "set1", "sets2": "set2"}).sort_values(KEY)
     out["pt"] = out.groupby("match_id").cumcount()
     out["server"] = np.where(out["p1_serving"], 1, 2)

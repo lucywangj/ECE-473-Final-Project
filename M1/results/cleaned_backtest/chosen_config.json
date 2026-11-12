@@ -1,0 +1,16 @@
+{
+  "rating": {
+    "half_life_days": 90,
+    "w_outdoor_hard": 1.0,
+    "w_clay": 0.2,
+    "w_grass": 0.5,
+    "C": 0.005,
+    "indoor_effects": false,
+    "indoor_scale": 0.5,
+    "lookback_years": 8.0,
+    "min_weight": 0.001
+  },
+  "k_gap": 0.7,
+  "n0": 100,
+  "data_through": "2026-10-31"
+}

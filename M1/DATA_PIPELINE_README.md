@@ -86,6 +86,15 @@ flags, serve rows and outcomes. The 2026 run (2026-11-12) gave 13 complete,
 evaluation-eligible matches (1,951 points); the final was not yet charted.
 When these matches reach the GitHub repository, prefer that build.
 
+Backfill of the GitHub gap (2026-05-22 → 10-31, run 2026-11-12):
+`--pattern "^2026(052[2-9]|053|0[6-9]|10)" --out data/web2026` gave 250 matches;
+243 replay completely (210 evaluation-eligible, 33 contain `Unknown.` points) and 7
+have one point whose winner cannot be inferred (most likely retirements, where the
+last point does not end the match). Those 7 still train the ratings through the page's
+serve totals (`source = aggregates`). `--best-of auto` (default) uses best of 5 with a
+10-point final-set tiebreak for Slams and best of 3 otherwise. Combine directories with
+`load_all("data/processed", "data/web2026")` or `--mcp data/processed data/web2026`.
+
 ## How the outputs connect
 
 | Output | Key and purpose | Consumer |

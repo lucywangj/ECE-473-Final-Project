@@ -1,0 +1,82 @@
+{
+  "rating": {
+    "half_life_days": 90,
+    "w_outdoor_hard": 1.0,
+    "w_clay": 0.2,
+    "w_grass": 0.5,
+    "C": 0.005,
+    "indoor_effects": false,
+    "indoor_scale": 0.5,
+    "lookback_years": 8.0,
+    "min_weight": 0.001
+  },
+  "k_gap": 0.7,
+  "n0": 100,
+  "data_through": "2026-10-31"
+}tee: M1/results/official/run_log.txt: No such file or directory
+Elo blend weight on domain log-odds (2024 validation): 0.8  0.0:0.6046 0.1:0.5974 0.2:0.5910 0.3:0.5855 0.4:0.5809 0.5:0.5772 0.6:0.5745 0.7:0.5728 0.8:0.5720 0.9:0.5722 1.0:0.5734
+
+=== walkforward: 559 matches, 88137 points (train 5222 matches, 349s)
+             brier  log_loss    ece  accuracy  prematch_brier  prematch_log_loss
+constant    0.2500    0.6931 0.0045    0.4955          0.2500             0.6931
+elo         0.2037    0.5919 0.0625    0.6852          0.2037             0.5919
+point_share 0.1507    0.4598 0.0278    0.7809          0.2037             0.5919
+logistic    0.1337    0.4142 0.0356    0.8026          0.2039             0.5931
+domain      0.1274    0.3915 0.0168    0.8171          0.1995             0.5822
+domain_elo  0.1266    0.3893 0.0166    0.8174          0.1973             0.5770
+domain minus baseline (negative = domain better), 95% CI over matches:
+   baseline   metric    diff   ci_lo   ci_hi  frac_boot_a_not_better
+   constant    brier -0.1226 -0.1338 -0.1112                  0.0000
+   constant log_loss -0.3017 -0.3308 -0.2717                  0.0000
+        elo    brier -0.0763 -0.0898 -0.0630                  0.0000
+        elo log_loss -0.2004 -0.2345 -0.1664                  0.0000
+point_share    brier -0.0233 -0.0323 -0.0145                  0.0000
+point_share log_loss -0.0683 -0.0938 -0.0440                  0.0000
+   logistic    brier -0.0063 -0.0116 -0.0008                  0.0140
+   logistic log_loss -0.0227 -0.0366 -0.0088                  0.0015
+ domain_elo    brier  0.0009  0.0000  0.0018                  0.9765
+ domain_elo log_loss  0.0022  0.0000  0.0045                  0.9755
+
+=== walkforward_indoor: 113 matches, 16230 points (train 5222 matches, 62s)
+             brier  log_loss    ece  accuracy  prematch_brier  prematch_log_loss
+constant    0.2500    0.6931 0.0664    0.5664          0.2500             0.6931
+elo         0.1869    0.5450 0.0933    0.6814          0.1869             0.5450
+point_share 0.1388    0.4179 0.0752    0.7894          0.1869             0.5450
+logistic    0.1207    0.3822 0.0831    0.8204          0.1920             0.5655
+domain      0.1145    0.3605 0.0502    0.8442          0.1823             0.5469
+domain_elo  0.1126    0.3548 0.0510    0.8452          0.1777             0.5347
+domain minus baseline (negative = domain better), 95% CI over matches:
+   baseline   metric    diff   ci_lo   ci_hi  frac_boot_a_not_better
+   constant    brier -0.1355 -0.1574 -0.1117                  0.0000
+   constant log_loss -0.3327 -0.3887 -0.2708                  0.0000
+        elo    brier -0.0724 -0.0992 -0.0454                  0.0000
+        elo log_loss -0.1845 -0.2462 -0.1201                  0.0000
+point_share    brier -0.0244 -0.0437 -0.0060                  0.0045
+point_share log_loss -0.0574 -0.1042 -0.0127                  0.0060
+   logistic    brier -0.0062 -0.0177  0.0063                  0.1675
+   logistic log_loss -0.0218 -0.0506  0.0102                  0.0950
+ domain_elo    brier  0.0019  0.0001  0.0038                  0.9825
+ domain_elo log_loss  0.0057  0.0013  0.0107                  0.9930
+
+=== paris2026: 13 matches, 1951 points (train 6125 matches, 15s)
+             brier  log_loss    ece  accuracy  prematch_brier  prematch_log_loss
+constant    0.2500    0.6931 0.0385    0.5385          0.2500             0.6931
+elo         0.1939    0.5785 0.2371    0.6923          0.1939             0.5785
+point_share 0.1931    0.6204 0.1314    0.7281          0.1939             0.5785
+logistic    0.1660    0.5127 0.1052    0.7586          0.1976             0.5852
+domain      0.1803    0.5497 0.1310    0.7493          0.1689             0.5120
+domain_elo  0.1797    0.5528 0.1181    0.7578          0.1707             0.5180
+domain minus baseline (negative = domain better), 95% CI over matches:
+   baseline   metric    diff   ci_lo  ci_hi  frac_boot_a_not_better
+   constant    brier -0.0697 -0.1521 0.0373                  0.0895
+   constant log_loss -0.1434 -0.3653 0.1505                  0.1450
+        elo    brier -0.0136 -0.1057 0.0805                  0.3785
+        elo log_loss -0.0288 -0.2562 0.2155                  0.3975
+point_share    brier -0.0128 -0.0923 0.0668                  0.3740
+point_share log_loss -0.0707 -0.3617 0.1845                  0.3210
+   logistic    brier  0.0143 -0.0271 0.0626                  0.7500
+   logistic log_loss  0.0370 -0.0784 0.1859                  0.7165
+ domain_elo    brier  0.0006 -0.0063 0.0068                  0.5845
+ domain_elo log_loss -0.0031 -0.0313 0.0188                  0.4480
+
+[exited with code 0]

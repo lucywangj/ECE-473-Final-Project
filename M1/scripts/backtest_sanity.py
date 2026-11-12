@@ -137,7 +137,8 @@ def summarize(name, p, y):
 # --------------------------------------------------------------------- main
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--mcp", default="../data/tennis_MatchChartingProject")
+    ap.add_argument("--mcp", nargs="+", default=["../data/tennis_MatchChartingProject"],
+                    help="one or more data directories, e.g. data/processed data/web2026")
     ap.add_argument("--out", default="results")
     ap.add_argument("--quick", action="store_true", help="smaller tuning grid")
     args = ap.parse_args()
@@ -145,7 +146,7 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
 
     t0 = time.time()
-    matches, points, serve = load_all(args.mcp)
+    matches, points, serve = load_all(*args.mcp)
     print(f"loaded {len(matches)} matches, {len(points)} points in {time.time()-t0:.0f}s")
 
     val = eval_matches(matches, "2024-01-01", "2025-01-01")

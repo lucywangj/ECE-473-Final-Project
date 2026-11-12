@@ -110,3 +110,20 @@ def write(root, parsed):
     for name, frame in zip(names, to_raw_frames(parsed)):
         frame.to_csv(root / name, index=False)
     return root
+
+
+def test_load_all_appends_directories_and_keeps_first_copy(tmp_path):
+    from paris_forecast.data import load_all
+    from paris_forecast.mcp_pipeline import save_dataset
+    other = "20261108-M-Paris_Masters-F-Alpha_Player-Beta_Player"
+    dirs = []
+    for name, mids in [("a", [MID]), ("b", [MID, other])]:
+        raw = tmp_path / f"raw_{name}"
+        raw.mkdir()
+        save_dataset(build_dataset(write(raw, [parse_page(m, render(simulate(i))) for i, m in enumerate(mids)])),
+                     tmp_path / name)
+        dirs.append(tmp_path / name)
+    m, p, s = load_all(*dirs)
+    assert m.match_id.tolist() == [MID, other]
+    assert not p.duplicated(["match_id", "pt"]).any() and not s.duplicated(["match_id", "server"]).any()
+    assert len(p[p.match_id == MID]) == len(load_all(dirs[0])[1])

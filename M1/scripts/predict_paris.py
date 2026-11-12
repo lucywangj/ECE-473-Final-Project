@@ -37,13 +37,14 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("players", nargs="*")
     ap.add_argument("--pairs")
-    ap.add_argument("--mcp", default="../data/tennis_MatchChartingProject")
+    ap.add_argument("--mcp", nargs="+", default=["../data/tennis_MatchChartingProject"],
+                    help="one or more data directories, e.g. data/processed data/web2026")
     ap.add_argument("--asof", default="2026-10-31")
     ap.add_argument("--config", default="results/chosen_config.json")
     ap.add_argument("--list-players", action="store_true")
     args = ap.parse_args()
 
-    _, _, serve = load_all(args.mcp)
+    _, _, serve = load_all(*args.mcp)
     f = load_forecaster(serve, args.asof, args.config)
     if args.list_players:
         print(f.ratings.player_table().to_string(index=False))

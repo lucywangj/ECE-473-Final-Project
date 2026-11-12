@@ -120,3 +120,11 @@ def test_against_simulation(fmt, st):
 
 def test_tiebreak_symmetry():
     assert tiebreak_win(0.6, 0.6) == pytest.approx(0.5)
+
+
+def test_anchor_serve_probs_hits_target_and_keeps_mean():
+    from paris_forecast.model import anchor_serve_probs
+    for target in (0.1, 0.5, 0.83):
+        pA, pB = anchor_serve_probs(0.66, 0.62, target, PARIS_FORMAT)
+        assert abs(match_win_prob(pA, pB, PARIS_FORMAT, True) - target) < 1e-6
+        assert abs((pA + pB) - (0.66 + 0.62)) < 1e-9

@@ -88,6 +88,24 @@ class ParisForecaster:
                 "pB_serve": pB, "known_players": known}
 
 
+def anchor_serve_probs(pA: float, pB: float, target: float, fmt: MatchFormat,
+                       A_serves_first: bool = True) -> tuple[float, float]:
+    """Shift pA up and pB down by the same d so the pre-match price equals `target`.
+
+    Lets another pre-match forecast (e.g. an Elo blend) set the level while the
+    point-based Markov chain still drives the in-play dynamics.
+    """
+    lo, hi = -min(pA, 1 - pB) + EPS, min(1 - pA, pB) - EPS
+    for _ in range(60):  # match_win_prob increases in d
+        d = 0.5 * (lo + hi)
+        if match_win_prob(pA + d, pB - d, fmt, A_serves_first) < target:
+            lo = d
+        else:
+            hi = d
+    d = 0.5 * (lo + hi)
+    return float(pA + d), float(pB - d)
+
+
 def inplay_probs(pA0, pB0, points: pd.DataFrame, fmt: MatchFormat, n0) -> np.ndarray:
     """Vector of P(player1 wins) before each point; n0=None disables updating."""
     out = np.empty(len(points))

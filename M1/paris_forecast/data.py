@@ -30,7 +30,7 @@ INDOOR_EVENTS = {
     "Stuttgart Masters", "Essen Masters", "Tokyo Indoor", "Stuttgart Indoor", "Lyon", "Milan",
     "Brussels", "Belgrade", "Zagreb", "Laver Cup", "Philadelphia", "Cologne", "Wembley",
     "Sydney Indoor", "Dallas WCT", "Gijon", "Florence", "San Jose", "Six Kings Slam",
-    "Stuttgart Classic", "Chicago", "Suntory Cup",
+    "Stuttgart Classic", "Chicago", "Suntory Cup", "Almaty",
 }
 
 NON_TOUR_PATTERNS = re.compile(r"(?: CH$|^ITF|Juniors|EXH|NCAA|^USA F|Six Kings|Laver Cup|"
@@ -74,7 +74,9 @@ def match_winners(points: pd.DataFrame, matches: pd.DataFrame) -> pd.DataFrame:
     return clean_winners(points, matches)
 
 
-def load_all(mcp_dir: str | Path):
-    """Josh's cleaned matches, points, serve; accepts raw or processed data."""
+def load_all(mcp_dir: str | Path, *extra_dirs: str | Path):
+    """Josh's cleaned matches, points, serve; accepts raw or processed data.
+
+    Extra directories are appended (earlier directories win on duplicate match ids)."""
     from .mcp_pipeline import load_all as load_clean
-    return load_clean(mcp_dir)
+    return load_clean(mcp_dir, *extra_dirs)

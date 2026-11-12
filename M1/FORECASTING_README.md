@@ -45,6 +45,10 @@ evaluation/    baselines + metrics (official comparison)
 scripts/
   backtest_sanity.py  tuning on 2024 + walk-forward test on 2025-26 (monthly refits)
   predict_paris.py    price Paris match-ups once the draw is out
+  fetch_tennisabstract.py  charted matches from tennisabstract.com -> cleaned tables
+  evaluate_models.py  official comparison vs Lucy's baselines (walk-forward + Paris 2026)
+  simulate_market.py  market-making simulation driven by each model's prices
+simulation/market_maker.py  quoting rule + Glosten-Milgrom order flow
 tests/test_markov.py
 results/              outputs of backtest_sanity.py (tuning tables, metrics, predictions)
 ../data/              MCP clone (git-ignored)
@@ -123,7 +127,67 @@ phase, and a paired bootstrap CI that resamples whole matches.
 settlement PnL, mark-to-market, spread and uptime, markouts (adverse selection), and
 per-match risk: Sharpe, hit rate, VaR / CVaR (5%), worst match, max drawdown.
 
-## Sanity backtest (not the official evaluation)
+## Official evaluation and market simulation (cleaned data + 2026 backfill)
+
+Data: `data/processed` (GitHub MCP, through 2026-05-21) + `data/web2026` (250 matches
+charted on tennisabstract.com, 2026-05-22 → 10-31) + `data/paris2026` (13 Paris 2026
+matches); see [DATA_PIPELINE_README.md](DATA_PIPELINE_README.md) for the scraper.
+
+```bash
+python M1/scripts/fetch_tennisabstract.py --pattern "^2026(052[2-9]|053|0[6-9]|10)" --out data/web2026
+python M1/scripts/fetch_tennisabstract.py                                     # -> data/paris2026
+python M1/scripts/backtest_sanity.py --mcp data/processed data/web2026 --out M1/results/cleaned_backtest  # ~75 min
+python M1/scripts/evaluate_models.py      # -> M1/results/official   (~20 min)
+python M1/scripts/simulate_market.py --set paris2026 --seeds 50          # -> M1/results/market
+python M1/scripts/simulate_market.py --set walkforward --seeds 5
+```
+
+**Retuning** on the cleaned data (2024 validation, unchanged protocol) chose the same
+rating config and `k_gap` = 0.7; the in-play prior moved from `n0` = 200 to 100
+(`results/cleaned_backtest/chosen_config.json`).
+
+**Models.** Lucy's four baselines; `domain` (this model); `domain_elo`, the step-5
+improvement: the pre-match price is `sigmoid(0.8·logit(domain) + 0.2·logit(Elo))`
+(weight 0.8 picked on 2024 only), and both serve probabilities are shifted by the same
+amount to hit that price (`model.anchor_serve_probs`), so the in-play dynamics are unchanged.
+Baselines are fit on all eligible matches before the test period; domain ratings refit monthly.
+
+**Forecasts** (`results/official/`; Brier of the live price, every match weighted equally)
+
+| test set | matches / points | constant | elo | point_share | logistic | domain | domain_elo |
+|---|---|---|---|---|---|---|---|
+| walk-forward hard, 2025-01 → 2026-10 | 559 / 88,137 | 0.250 | 0.204 | 0.151 | 0.134 | 0.127 | **0.127** |
+| ↳ indoor only | 113 / 16,230 | 0.250 | 0.187 | 0.139 | 0.121 | 0.115 | **0.113** |
+| Paris Masters 2026 | 13 / 1,951 | 0.250 | 0.194 | 0.193 | **0.166** | 0.180 | 0.180 |
+
+- Walk-forward: the domain model beats **every** baseline with 95% bootstrap CIs (whole
+  matches resampled) excluding zero, including logistic: Brier −0.0063 [−0.0116, −0.0008],
+  log loss −0.023 [−0.037, −0.009]. The gap grows through the match (phase 4 Brier 0.057
+  vs 0.068). `domain_elo` is better again (pre-match Brier 0.197 vs 0.200; overall
+  +0.0009 [0.0000, 0.0018] in its favour).
+- Indoor: same ordering; vs logistic the CI now includes zero (−0.0062 [−0.0177, +0.0063]).
+- Paris 2026: the domain model has the best **pre-match** Brier (0.169 vs 0.194 Elo), but
+  logistic is best in-play. With 13 matches no difference is significant (all CIs span 0).
+
+**Market making** (`results/market/`, `simulation/market_maker.py`). Each model drives a
+market maker quoting a "player 1 wins" contract before every point: fair price ± half
+spread, skewed against inventory (limit 20). Noise traders (prob. 0.5 per point) buy/sell
+at random; informed traders (prob. 2/5/10%) know the winner. All models face the **same**
+order flow, so PnL differences are paired. Walk-forward, 5 seeds, total PnL in contract
+units (`pnl_minus_domain` ± s.e. in the CSV):
+
+| informed / half-spread | domain_elo | domain | logistic | point_share | elo | constant |
+|---|---|---|---|---|---|---|
+| 2% / 0.02 | **409** | 407 | 368 | 369 | 235 | 85 |
+| 5% / 0.04 | **674** | 669 | 591 | 585 | 271 | −127 |
+| 10% / 0.04 | **−143** | −150 | −273 | −279 | −815 | −1540 |
+
+The domain models earn the most in all 9 scenarios, beating logistic by 36–140 units
+(≥ 5 paired s.e.). On Paris 2026 (50 seeds) the ranking is mixed and differences are
+within ~2 s.e. of zero. The informed traders are a stylised, deliberately harsh adversary;
+absolute PnL depends on that assumption, the ranking much less.
+
+## Sanity backtest (Milestone 1, original loader; superseded by the section above)
 
 Protocol: hyper-parameters tuned on 2024 hard-court, tour-level charted matches (n=415);
 then a walk-forward test on 2025-01-01 → 2026-03-29 hard-court matches (n=463, of which
@@ -167,20 +231,18 @@ is slightly over-confident (pred 0.75 vs 0.69 realised).
 
 ## Known limitations / next steps
 
-- **Data lag (biggest issue).** The Match Charting Project is volunteer-charted and lags:
-  the latest charted men's match is 2026-05-21. Fitted for Paris on 2026-10-31, the
-  ratings miss Wimbledon, the US Open and the whole indoor/Asian swing. Fix: add a
-  match-results source for June–October 2026 (outcomes + serve/return totals) and feed it
-  into the same `serve` table.
-- **Paris 2026 point-by-point will probably not be in the MCP by 11/16.** Only ~10 Paris
-  Masters matches per year get charted, and with a months-long lag. Milestone 2 needs a
-  different live point-by-point source for the 2026 event.
+- **Data lag (partly fixed).** The GitHub MCP ends 2026-05-21; `data/web2026` adds the
+  250 matches charted on tennisabstract.com through October. Matches nobody charted are
+  still missing; a match-results source (outcomes + serve totals) would fill the rest.
+- **Paris 2026 point-by-point (fixed, small).** 13 of the event's matches are charted
+  (`data/paris2026`); the final was not as of 2026-11-12. Rerun `fetch_tennisabstract.py`
+  before the deadline. 13 matches cannot separate the models statistically.
 - **Selection bias.** Only charted matches are trained on and evaluated; these over-sample
   top players and big matches. The experience term partly corrects for this, but qualifiers
   and lower-ranked players are thinly covered (`predict_paris.py` flags unknown names).
 - **Name matching.** Names follow MCP spelling (e.g. "Felix Auger Aliassime", "Alex De
   Minaur"); `predict_paris.py --list-players` shows them.
-- **v2 ideas.** Blend with a match-level Elo (they use different information); tune on
+- **v2 ideas.** The Elo blend is done (`domain_elo`); still open: tune on
   2023+2024 rather than one year (validation differences between configs were small);
   add fatigue/previous-round length and indoor-specific effects once more indoor data
   is in.

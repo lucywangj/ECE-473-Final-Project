@@ -7,6 +7,7 @@ Use this for matches charted on the website but not yet in the GitHub repository
 Examples (from the project root)
   python M1/scripts/fetch_tennisabstract.py                      # Paris Masters 2026
   python M1/scripts/fetch_tennisabstract.py --pattern "^2025\\d{4}-M-Basel-" --out data/basel2025
+  python M1/scripts/fetch_tennisabstract.py --pattern "^2026(052[2-9]|053|0[6-9]|10)" --out data/web2026
   python M1/scripts/fetch_tennisabstract.py --ids 20261107-M-Paris_Masters-SF-Casper_Ruud-Carlos_Alcaraz
 """
 from __future__ import annotations
@@ -26,6 +27,14 @@ from paris_forecast.tennisabstract import (INDEX_URL, PAGE_URL, match_ids, parse
                                            to_raw_frames)
 
 USER_AGENT = "ECE-473 course project (tennis forecasting; cached, rate-limited)"
+# Men's Slams since 2022: best of 5, 10-point tiebreak at 6-6 in the fifth set.
+SLAMS = {"Australian_Open", "Roland_Garros", "Wimbledon", "US_Open"}
+
+
+def match_format(mid: str, best_of: str, final_tb: str) -> tuple[int, str]:
+    if best_of != "auto":
+        return int(best_of), final_tb
+    return (5, "A") if mid.split("-")[2] in SLAMS else (3, "1")
 
 
 def fetch(url: str, path: Path, refresh: bool, delay: float) -> str:
@@ -50,8 +59,9 @@ def main():
     ap.add_argument("--raw-out", type=Path, default=project / "data/tennisabstract_raw",
                     help="raw MCP-shaped CSVs, kept for inspection")
     ap.add_argument("--out", type=Path, default=project / "data/paris2026")
-    ap.add_argument("--best-of", type=int, default=3)
-    ap.add_argument("--final-tb", default="1", help="MCP 'Final TB?' code: 1, A or 0")
+    ap.add_argument("--best-of", default="auto",
+                    help="3 or 5; 'auto' = Slams best of 5 with final 10-pt tiebreak, else best of 3")
+    ap.add_argument("--final-tb", default="1", help="MCP 'Final TB?' code (1, A or 0) when --best-of is set")
     ap.add_argument("--surface", default="Hard", help="fallback when the page does not state it")
     ap.add_argument("--delay", type=float, default=2.0, help="seconds between uncached requests")
     ap.add_argument("--refresh", action="store_true", help="re-download cached pages")
@@ -69,7 +79,8 @@ def main():
     for mid in ids:
         page = fetch(PAGE_URL.format(mid), args.cache / f"{mid}.html", args.refresh, args.delay)
         try:
-            parsed.append(parse_page(mid, page, best_of=args.best_of, final_tb=args.final_tb,
+            best_of, final_tb = match_format(mid, args.best_of, args.final_tb)
+            parsed.append(parse_page(mid, page, best_of=best_of, final_tb=final_tb,
                                      surface=args.surface))
         except (ValueError, KeyError) as e:
             print(f"skipped {mid}: {e}")

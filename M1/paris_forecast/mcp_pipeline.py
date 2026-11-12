@@ -451,8 +451,24 @@ def save_dataset(data, out_dir, *, overwrite=False):
     return report
 
 
-def load_all(mcp_dir):
-    """Accept either the raw clone or the processed directory, returning 3 tables."""
+def load_all(mcp_dir, *extra_dirs):
+    """Accept either the raw clone or the processed directory, returning 3 tables.
+
+    Extra directories (e.g. data/web2026 from fetch_tennisabstract.py) are appended;
+    a match id already loaded from an earlier directory is kept from that one.
+    """
+    if extra_dirs:
+        seen, parts = set(), ([], [], [])
+        for d in (mcp_dir, *extra_dirs):
+            m, p, s = load_all(d)
+            ids = set(m.match_id) - seen
+            seen |= ids
+            for part, df in zip(parts, (m, p, s)):
+                part.append(df[df.match_id.isin(ids)])
+        m, p, s = (pd.concat(part, ignore_index=True) for part in parts)
+        return (m.sort_values(["date", "match_id"]).reset_index(drop=True),
+                p.sort_values(["match_id", "pt"]).reset_index(drop=True),
+                s.sort_values(["date", "match_id", "server"]).reset_index(drop=True))
     root = Path(mcp_dir)
     manifest = root / "quality_report.json"
     if manifest.exists():

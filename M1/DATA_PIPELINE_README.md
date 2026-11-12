@@ -59,6 +59,33 @@ git -C data/tennis_MatchChartingProject checkout 1813a1309b7ed7ebf1c7e884b32bf67
 Then rerun `prepare_data.py`. All paths also work on Windows in PowerShell from
 the project root. No new Python dependencies were added to the original project.
 
+## Matches not yet in the repository (Paris Masters 2026)
+
+The GitHub CSVs lag the website by months. `fetch_tennisabstract.py` reads the
+charting pages on tennisabstract.com, writes them in the raw MCP layout
+(`data/tennisabstract_raw/`), and cleans them with the same pipeline:
+
+```bash
+python M1/scripts/fetch_tennisabstract.py                 # all charted Paris 2026 matches -> data/paris2026
+python M1/scripts/fetch_tennisabstract.py --pattern "^2026\d{4}-M-Basel-" --out data/basel2026
+```
+
+Differences from the CSVs, handled in `paris_forecast/tennisabstract.py`:
+the page scores are all server-first; there is no point-winner column, so each
+winner is the only outcome that reaches the next pre-point state (the last point
+must end the match; an unresolvable gap leaves it blank and the match is rejected);
+there are no shot codes, so `Unknown.` points become outcome-only `S`/`R` and other
+points are treated as charted. Best-of and final-set rule are not on the page and
+default to Paris (`--best-of 3 --final-tb 1`). The page's serve Total table
+becomes `charting-m-stats-ServeBasics.csv`, so the usual point/aggregate
+reconciliation still runs. Pages are cached in `data/tennisabstract_cache/`.
+
+Checked against the GitHub build: the 2025 Paris final and a 2026 Buenos Aires
+match with six `Unknown.` points rebuild with identical points, outcome-only
+flags, serve rows and outcomes. The 2026 run (2026-11-12) gave 13 complete,
+evaluation-eligible matches (1,951 points); the final was not yet charted.
+When these matches reach the GitHub repository, prefer that build.
+
 ## How the outputs connect
 
 | Output | Key and purpose | Consumer |

@@ -1,0 +1,501 @@
+match_id,player,row,pts,pts_won,aces,unret,forced_err,pts_won_lte_3_shots,wide,body,t
+20260522-M-Hamburg-SF-Aleksandar_Kovacevic-Ignacio_Buse,Aleksandar Kovacevic,Total,52,28,0,9,0,17,24,2,26
+20260522-M-Hamburg-SF-Aleksandar_Kovacevic-Ignacio_Buse,Ignacio Buse,Total,36,32,1,5,0,17,22,4,10
+20260523-M-Geneva-F-Learner_Tien-Mariano_Navone,Learner Tien,Total,99,61,2,0,12,22,43,19,37
+20260523-M-Geneva-F-Learner_Tien-Mariano_Navone,Mariano Navone,Total,99,57,0,0,17,21,52,25,22
+20260523-M-Hamburg-F-Tommy_Paul-Ignacio_Buse,Tommy Paul,Total,108,64,1,0,17,24,56,20,32
+20260523-M-Hamburg-F-Tommy_Paul-Ignacio_Buse,Ignacio Buse,Total,125,75,3,0,28,40,67,26,32
+20260523-M-Istanbul_CH-F-Andrej_Nedic-David_Jorda_Sanchis,Andrej Nedic,Total,65,39,0,1,4,10,37,5,23
+20260523-M-Istanbul_CH-F-Andrej_Nedic-David_Jorda_Sanchis,David Jorda Sanchis,Total,66,46,3,0,10,22,42,4,20
+20260524-M-Roland_Garros-R128-Alexander_Blockx-Coleman_Wong,Alexander Blockx,Total,72,57,13,0,7,33,28,8,36
+20260524-M-Roland_Garros-R128-Alexander_Blockx-Coleman_Wong,Coleman Wong,Total,94,51,3,0,15,27,61,8,25
+20260524-M-Roland_Garros-R128-Alexander_Zverev-Benjamin_Bonzi,Alexander Zverev,Total,85,60,5,0,8,38,37,16,32
+20260524-M-Roland_Garros-R128-Alexander_Zverev-Benjamin_Bonzi,Benjamin Bonzi,Total,84,46,5,1,7,24,39,15,30
+20260524-M-Roland_Garros-R128-Damir_Dzumhur-Alejandro_Davidovich_Fokina,Damir Dzumhur,Total,153,93,4,0,24,48,90,16,47
+20260524-M-Roland_Garros-R128-Damir_Dzumhur-Alejandro_Davidovich_Fokina,Alejandro Davidovich Fokina,Total,167,99,4,4,16,54,90,27,50
+20260525-M-Roland_Garros-R128-Hubert_Hurkacz-Jaume_Munar,Hubert Hurkacz,Total,111,74,16,0,13,47,52,12,47
+20260525-M-Roland_Garros-R128-Hubert_Hurkacz-Jaume_Munar,Jaume Munar,Total,124,72,5,0,24,38,62,16,46
+20260525-M-Roland_Garros-R128-Hugo_Gaston-Gael_Monfils,Hugo Gaston,Total,136,81,1,0,11,29,46,40,50
+20260525-M-Roland_Garros-R128-Hugo_Gaston-Gael_Monfils,Gael Monfils,Total,140,74,12,3,13,45,48,43,49
+20260525-M-Roland_Garros-R128-Jesper_De_Jong-Stan_Wawrinka,Jesper De Jong,Total,116,80,10,0,16,42,58,4,54
+20260525-M-Roland_Garros-R128-Jesper_De_Jong-Stan_Wawrinka,Stan Wawrinka,Total,102,62,10,0,17,35,57,3,42
+20260525-M-Roland_Garros-R128-Rafael_Jodar-Aleksandar_Kovacevic,Rafael Jodar,Total,64,50,4,0,19,35,32,11,21
+20260525-M-Roland_Garros-R128-Rafael_Jodar-Aleksandar_Kovacevic,Aleksandar Kovacevic,Total,68,34,3,0,11,20,24,4,40
+20260526-M-Roland_Garros-R128-Clement_Tabur-Jannik_Sinner,Clement Tabur,Total,89,48,2,0,10,19,42,20,27
+20260526-M-Roland_Garros-R128-Clement_Tabur-Jannik_Sinner,Jannik Sinner,Total,76,59,8,0,12,35,39,7,30
+20260526-M-Roland_Garros-R128-Daniil_Medvedev-Adam_Walton,Daniil Medvedev,Total,116,70,9,0,15,37,51,13,52
+20260526-M-Roland_Garros-R128-Daniil_Medvedev-Adam_Walton,Adam Walton,Total,166,94,3,1,15,32,64,40,62
+20260526-M-Roland_Garros-R128-Martin_Landaluce-Juan_Carlos_Prado_Angelo,Martin Landaluce,Total,161,96,7,1,14,38,76,30,55
+20260526-M-Roland_Garros-R128-Martin_Landaluce-Juan_Carlos_Prado_Angelo,Juan Carlos Prado Angelo,Total,165,91,1,2,13,48,78,32,55
+20260527-M-Roland_Garros-R64-Jesper_De_Jong-Federico_Cina,Jesper De Jong,Total,74,53,12,1,8,34,30,15,29
+20260527-M-Roland_Garros-R64-Jesper_De_Jong-Federico_Cina,Federico Cina,Total,66,34,3,0,9,18,21,21,24
+20260528-M-Roland_Garros-R64-Hubert_Hurkacz-Frances_Tiafoe,Hubert Hurkacz,Total,190,130,43,0,34,103,99,21,70
+20260528-M-Roland_Garros-R64-Hubert_Hurkacz-Frances_Tiafoe,Frances Tiafoe,Total,171,121,14,0,20,59,87,26,58
+20260528-M-Roland_Garros-R64-Jannik_Sinner-Juan_Manuel_Cerundolo,Jannik Sinner,Total,133,73,6,0,15,40,58,12,63
+20260528-M-Roland_Garros-R64-Jannik_Sinner-Juan_Manuel_Cerundolo,Juan Manuel Cerundolo,Total,125,79,14,0,10,44,45,26,54
+20260529-M-Roland_Garros-R32-Casper_Ruud-Tommy_Paul,Casper Ruud,Total,193,128,17,6,33,78,93,12,88
+20260529-M-Roland_Garros-R32-Casper_Ruud-Tommy_Paul,Tommy Paul,Total,160,112,14,2,16,65,84,12,64
+20260529-M-Roland_Garros-R32-Jesper_De_Jong-Karen_Khachanov,Jesper De Jong,Total,165,111,17,1,25,59,56,31,78
+20260529-M-Roland_Garros-R32-Jesper_De_Jong-Karen_Khachanov,Karen Khachanov,Total,149,95,15,2,19,54,63,28,58
+20260529-M-Roland_Garros-R32-Joao_Fonseca-Novak_Djokovic,Joao Fonseca,Total,170,106,12,1,32,66,82,43,45
+20260529-M-Roland_Garros-R32-Joao_Fonseca-Novak_Djokovic,Novak Djokovic,Total,161,103,8,2,15,53,60,27,74
+20260529-M-Roland_Garros-R32-Rafael_Jodar-Alex_Michelsen,Rafael Jodar,Total,161,101,13,2,22,56,88,22,51
+20260529-M-Roland_Garros-R32-Rafael_Jodar-Alex_Michelsen,Alex Michelsen,Total,187,107,7,1,28,52,92,30,65
+20260530-M-Roland_Garros-R32-Felix_Auger_Aliassime-Brandon_Nakashima,Felix Auger Aliassime,Total,145,100,15,2,22,63,57,23,65
+20260530-M-Roland_Garros-R32-Felix_Auger_Aliassime-Brandon_Nakashima,Brandon Nakashima,Total,123,81,8,3,22,42,72,5,46
+20260530-M-Roland_Garros-R32-Francisco_Comesana-Matteo_Berrettini,Francisco Comesana,Total,198,136,20,1,34,67,89,28,81
+20260530-M-Roland_Garros-R32-Francisco_Comesana-Matteo_Berrettini,Matteo Berrettini,Total,191,137,21,0,50,89,94,39,58
+20260531-M-Roland_Garros-R16-Joao_Fonseca-Casper_Ruud,Joao Fonseca,Total,136,95,2,0,22,34,74,20,42
+20260531-M-Roland_Garros-R16-Joao_Fonseca-Casper_Ruud,Casper Ruud,Total,159,100,7,1,19,37,75,13,71
+20260602-M-Roland_Garros-QF-Joao_Fonseca-Jakub_Mensik,Joao Fonseca,Total,127,76,6,0,13,38,56,22,49
+20260602-M-Roland_Garros-QF-Joao_Fonseca-Jakub_Mensik,Jakub Mensik,Total,101,66,11,1,9,37,49,3,49
+20260602-M-Roland_Garros-QF-Rafael_Jodar-Alexander_Zverev,Rafael Jodar,Total,102,57,1,1,10,20,50,18,34
+20260602-M-Roland_Garros-QF-Rafael_Jodar-Alexander_Zverev,Alexander Zverev,Total,90,62,8,5,12,39,37,5,48
+20260603-M-Roland_Garros-QF-Felix_Auger_Aliassime-Flavio_Cobolli,Felix Auger Aliassime,Total,120,77,7,0,21,43,48,13,59
+20260603-M-Roland_Garros-QF-Felix_Auger_Aliassime-Flavio_Cobolli,Flavio Cobolli,Total,131,84,8,2,14,42,75,8,48
+20260603-M-Roland_Garros-QF-Matteo_Arnaldi-Matteo_Berrettini,Matteo Arnaldi,Total,56,35,1,0,9,16,31,9,16
+20260603-M-Roland_Garros-QF-Matteo_Arnaldi-Matteo_Berrettini,Matteo Berrettini,Total,87,44,4,0,10,23,35,13,39
+20260604-M-Monte_Carlo_Masters-R64-Nuno_Borges-Andrey_Rublev,Nuno Borges,Total,66,42,5,13,0,24,33,4,29
+20260604-M-Monte_Carlo_Masters-R64-Nuno_Borges-Andrey_Rublev,Andrey Rublev,Total,71,47,4,11,0,22,32,5,34
+20260605-M-Roland_Garros-SF-Jakub_Mensik-Alexander_Zverev,Jakub Mensik,Total,122,77,4,0,18,40,74,8,40
+20260605-M-Roland_Garros-SF-Jakub_Mensik-Alexander_Zverev,Alexander Zverev,Total,104,78,8,0,25,38,44,12,48
+20260607-M-Roland_Garros-F-Flavio_Cobolli-Alexander_Zverev,Flavio Cobolli,Total,155,87,6,0,12,40,90,25,40
+20260607-M-Roland_Garros-F-Flavio_Cobolli-Alexander_Zverev,Alexander Zverev,Total,143,94,6,0,21,39,51,20,72
+20260608-M-s_Hertogenbosch-R32-Ugo_Humbert-Elias_Ymer,Ugo Humbert,Total,46,40,6,3,9,30,11,27,8
+20260608-M-s_Hertogenbosch-R32-Ugo_Humbert-Elias_Ymer,Elias Ymer,Total,50,32,4,1,13,21,23,12,15
+20260609-M-s_Hertogenbosch-R32-Gabriel_Diallo-Adrian_Mannarino,Gabriel Diallo,Total,100,57,8,5,12,27,40,17,43
+20260609-M-s_Hertogenbosch-R32-Gabriel_Diallo-Adrian_Mannarino,Adrian Mannarino,Total,89,56,5,1,8,30,47,18,24
+20260610-M-s_Hertogenbosch-R32-Tallon_Griekspoor-Botic_Van_De_Zandschulp,Tallon Griekspoor,Total,104,66,8,0,28,49,39,29,36
+20260610-M-s_Hertogenbosch-R32-Tallon_Griekspoor-Botic_Van_De_Zandschulp,Botic Van De Zandschulp,Total,100,56,12,0,17,33,26,42,32
+20260611-M-s_Hertogenbosch-R16-Thijs_Boogaard-Daniil_Medvedev,Thijs Boogaard,Total,126,76,4,1,29,50,45,43,38
+20260611-M-s_Hertogenbosch-R16-Thijs_Boogaard-Daniil_Medvedev,Daniil Medvedev,Total,92,64,15,0,19,42,34,14,44
+20260612-M-s_Hertogenbosch-QF-Benjamin_Bonzi-Alex_De_Minaur,Benjamin Bonzi,Total,54,31,2,1,5,20,23,12,19
+20260612-M-s_Hertogenbosch-QF-Benjamin_Bonzi-Alex_De_Minaur,Alex De Minaur,Total,52,37,5,1,4,18,14,16,22
+20260612-M-s_Hertogenbosch-QF-Kamil_Majchrzak-Felix_Auger_Aliassime,Kamil Majchrzak,Total,47,40,2,0,15,25,27,3,17
+20260612-M-s_Hertogenbosch-QF-Kamil_Majchrzak-Felix_Auger_Aliassime,Felix Auger Aliassime,Total,51,34,6,0,10,23,22,8,21
+20260612-M-s_Hertogenbosch-QF-Zhizhen_Zhang-Adrian_Mannarino,Zhizhen Zhang,Total,62,41,7,2,7,28,29,10,23
+20260612-M-s_Hertogenbosch-QF-Zhizhen_Zhang-Adrian_Mannarino,Adrian Mannarino,Total,69,51,12,0,10,28,39,6,24
+20260613-M-Stuttgart-SF-Ben_Shelton-Jiri_Lehecka,Ben Shelton,Total,123,93,21,2,43,74,49,39,35
+20260613-M-Stuttgart-SF-Ben_Shelton-Jiri_Lehecka,Jiri Lehecka,Total,137,96,19,4,39,64,62,34,41
+20260613-M-s_Hertogenbosch-SF-Adrian_Mannarino-Alex_De_Minaur,Adrian Mannarino,Total,59,24,0,2,2,5,30,15,14
+20260613-M-s_Hertogenbosch-SF-Adrian_Mannarino-Alex_De_Minaur,Alex De Minaur,Total,51,31,5,2,11,20,10,24,17
+20260613-M-s_Hertogenbosch-SF-Kamil_Majchrzak-Daniil_Medvedev,Kamil Majchrzak,Total,61,42,1,0,12,20,27,13,21
+20260613-M-s_Hertogenbosch-SF-Kamil_Majchrzak-Daniil_Medvedev,Daniil Medvedev,Total,76,42,8,0,8,24,37,6,33
+20260614-M-Stuttgart-F-Taylor_Fritz-Ben_Shelton,Taylor Fritz,Total,68,53,14,2,10,37,32,10,26
+20260614-M-Stuttgart-F-Taylor_Fritz-Ben_Shelton,Ben Shelton,Total,89,57,11,3,20,42,34,24,31
+20260614-M-s_Hertogenbosch-F-Kamil_Majchrzak-Alex_De_Minaur,Kamil Majchrzak,Total,100,57,4,0,9,22,32,30,38
+20260614-M-s_Hertogenbosch-F-Kamil_Majchrzak-Alex_De_Minaur,Alex De Minaur,Total,100,62,3,0,9,28,15,53,32
+20260616-M-Halle-R32-Alexander_Zverev-Vit_Kopriva,Alexander Zverev,Total,76,57,19,8,11,47,31,7,38
+20260616-M-Halle-R32-Alexander_Zverev-Vit_Kopriva,Vit Kopriva,Total,103,60,12,2,8,33,48,27,28
+20260616-M-Halle-R32-Hubert_Hurkacz-Andrey_Rublev,Hubert Hurkacz,Total,43,36,11,0,10,28,21,7,15
+20260616-M-Halle-R32-Hubert_Hurkacz-Andrey_Rublev,Andrey Rublev,Total,63,34,6,0,4,16,30,10,23
+20260617-M-Halle-R16-Hubert_Hurkacz-Daniel_Altmaier,Hubert Hurkacz,Total,78,57,16,0,12,38,32,12,34
+20260617-M-Halle-R16-Hubert_Hurkacz-Daniel_Altmaier,Daniel Altmaier,Total,96,65,6,0,25,42,39,17,40
+20260618-M-Halle-R16-Raphael_Collignon-Mattia_Bellucci,Raphael Collignon,Total,86,61,4,4,20,32,38,15,33
+20260618-M-Halle-R16-Raphael_Collignon-Mattia_Bellucci,Mattia Bellucci,Total,81,54,7,1,21,36,41,16,24
+20260618-M-Halle-R32-Joao_Fonseca-Yannick_Hanfmann,Joao Fonseca,Total,57,30,2,13,0,19,31,3,23
+20260618-M-Halle-R32-Joao_Fonseca-Yannick_Hanfmann,Yannick Hanfmann,Total,44,33,4,12,0,24,26,2,16
+20260619-M-Queens_Club-QF-Francisco_Cerundolo-Arthur_Fery,Francisco Cerundolo,Total,117,67,2,2,30,42,53,24,40
+20260619-M-Queens_Club-QF-Francisco_Cerundolo-Arthur_Fery,Arthur Fery,Total,100,57,1,0,23,28,48,26,26
+20260620-M-Halle-SF-Taylor_Fritz-Alexander_Zverev,Taylor Fritz,Total,98,74,19,6,20,56,53,16,29
+20260620-M-Halle-SF-Taylor_Fritz-Alexander_Zverev,Alexander Zverev,Total,95,66,10,4,17,45,49,4,42
+20260621-M-Halle-F-Taylor_Fritz-Frances_Tiafoe,Taylor Fritz,Total,58,40,12,1,15,31,32,5,21
+20260621-M-Halle-F-Taylor_Fritz-Frances_Tiafoe,Frances Tiafoe,Total,47,40,8,1,12,26,16,11,20
+20260621-M-Queens_Club-F-Tommy_Paul-Francisco_Cerundolo,Tommy Paul,Total,105,64,5,0,22,32,46,32,27
+20260621-M-Queens_Club-F-Tommy_Paul-Francisco_Cerundolo,Francisco Cerundolo,Total,126,75,2,0,23,33,57,30,39
+20260623-M-Eastbourne-R32-Arthur_Fery-Roman_Andres_Burruchaga,Arthur Fery,Total,85,58,6,0,15,30,39,18,28
+20260623-M-Eastbourne-R32-Arthur_Fery-Roman_Andres_Burruchaga,Roman Andres Burruchaga,Total,100,60,2,3,22,31,42,35,23
+20260623-M-Eastbourne-R32-Matteo_Arnaldi-Giles_Hussey,Matteo Arnaldi,Total,72,38,4,0,14,21,33,17,21
+20260623-M-Eastbourne-R32-Matteo_Arnaldi-Giles_Hussey,Giles Hussey,Total,48,35,0,1,12,16,23,15,10
+20260623-M-Mallorca-R32-Grigor_Dimitrov-Marc_Polmans,Grigor Dimitrov,Total,53,44,5,0,13,29,25,10,18
+20260623-M-Mallorca-R32-Grigor_Dimitrov-Marc_Polmans,Marc Polmans,Total,65,38,4,0,17,30,20,23,22
+20260627-M-Eastbourne-F-Ugo_Humbert-Zizou_Bergs,Ugo Humbert,Total,84,48,4,3,14,21,33,25,26
+20260627-M-Eastbourne-F-Ugo_Humbert-Zizou_Bergs,Zizou Bergs,Total,84,55,0,1,30,39,38,8,38
+20260627-M-Mallorca-F-Ethan_Quinn-Alejandro_Davidovich_Fokina,Ethan Quinn,Total,69,42,7,2,13,33,19,20,30
+20260627-M-Mallorca-F-Ethan_Quinn-Alejandro_Davidovich_Fokina,Alejandro Davidovich Fokina,Total,70,48,6,0,7,18,24,23,23
+20260629-M-Wimbledon-R128-Casper_Ruud-Hubert_Hurkacz,Casper Ruud,Total,101,61,10,0,24,41,37,11,53
+20260629-M-Wimbledon-R128-Casper_Ruud-Hubert_Hurkacz,Hubert Hurkacz,Total,90,65,15,0,14,39,41,11,38
+20260629-M-Wimbledon-R128-Jannik_Sinner-Miomir_Kecmanovic,Jannik Sinner,Total,138,107,31,0,21,78,58,20,59
+20260629-M-Wimbledon-R128-Jannik_Sinner-Miomir_Kecmanovic,Miomir Kecmanovic,Total,147,97,1,0,29,42,49,57,41
+20260629-M-Wimbledon-R128-Learner_Tien-Dalibor_Svrcina,Learner Tien,Total,163,96,11,1,17,46,90,23,50
+20260629-M-Wimbledon-R128-Learner_Tien-Dalibor_Svrcina,Dalibor Svrcina,Total,123,66,5,2,11,28,53,19,51
+20260629-M-Wimbledon-R128-Marin_Cilic-Daniil_Medvedev,Marin Cilic,Total,80,40,2,0,12,21,32,21,27
+20260629-M-Wimbledon-R128-Marin_Cilic-Daniil_Medvedev,Daniil Medvedev,Total,78,51,16,0,12,34,41,5,32
+20260629-M-Wimbledon-R128-Rafael_Jodar-Felix_Gill,Rafael Jodar,Total,72,57,7,0,11,29,43,3,26
+20260629-M-Wimbledon-R128-Rafael_Jodar-Felix_Gill,Felix Gill,Total,104,58,8,0,21,37,40,17,47
+20260629-M-Wimbledon-R128-Roberto_Bautista_Agut-Joao_Fonseca,Roberto Bautista Agut,Total,100,62,8,0,14,28,44,12,44
+20260629-M-Wimbledon-R128-Roberto_Bautista_Agut-Joao_Fonseca,Joao Fonseca,Total,112,75,14,0,17,48,52,13,47
+20260629-M-Wimbledon-R128-Stefanos_Tsitsipas-Hugo_Gaston,Stefanos Tsitsipas,Total,66,52,9,0,12,27,20,21,25
+20260629-M-Wimbledon-R128-Stefanos_Tsitsipas-Hugo_Gaston,Hugo Gaston,Total,88,49,5,1,9,25,40,9,39
+20260630-M-Wimbledon-R128-Stan_Wawrinka-Matteo_Berrettini,Stan Wawrinka,Total,180,131,18,0,30,62,90,33,57
+20260630-M-Wimbledon-R128-Stan_Wawrinka-Matteo_Berrettini,Matteo Berrettini,Total,166,129,29,1,39,89,53,48,65
+20260630-M-Wimbledon-R128-Taylor_Fritz-Dusan_Lajovic,Taylor Fritz,Total,73,58,14,0,8,33,27,7,39
+20260630-M-Wimbledon-R128-Taylor_Fritz-Dusan_Lajovic,Dusan Lajovic,Total,86,55,5,0,11,28,29,26,31
+20260701-M-Wimbledon-R64-Hubert_Hurkacz-Sebastian_Ofner,Hubert Hurkacz,Total,101,75,16,0,35,60,43,6,52
+20260701-M-Wimbledon-R64-Hubert_Hurkacz-Sebastian_Ofner,Sebastian Ofner,Total,103,70,11,0,23,46,44,16,43
+20260701-M-Wimbledon-R64-Joao_Fonseca-Jesper_De_Jong,Joao Fonseca,Total,91,64,12,0,15,37,28,30,33
+20260701-M-Wimbledon-R64-Joao_Fonseca-Jesper_De_Jong,Jesper De Jong,Total,100,56,8,1,13,35,30,22,48
+20260701-M-Wimbledon-R64-Novak_Djokovic-Stefanos_Tsitsipas,Novak Djokovic,Total,66,54,12,0,18,36,33,6,27
+20260701-M-Wimbledon-R64-Novak_Djokovic-Stefanos_Tsitsipas,Stefanos Tsitsipas,Total,70,42,16,0,12,32,26,23,21
+20260702-M-Wimbledon-R64-Alex_De_Minaur-Adrian_Mannarino,Alex De Minaur,Total,99,61,7,5,17,35,22,58,19
+20260702-M-Wimbledon-R64-Alex_De_Minaur-Adrian_Mannarino,Adrian Mannarino,Total,64,30,0,2,6,13,29,17,18
+20260702-M-Wimbledon-R64-Nuno_Borges-Jannik_Sinner,Nuno Borges,Total,119,76,6,0,28,44,47,29,43
+20260702-M-Wimbledon-R64-Nuno_Borges-Jannik_Sinner,Jannik Sinner,Total,101,75,22,0,16,48,48,8,45
+20260703-M-Wimbledon-R32-Hubert_Hurkacz-Tommy_Paul,Hubert Hurkacz,Total,136,94,21,0,31,64,69,9,58
+20260703-M-Wimbledon-R32-Hubert_Hurkacz-Tommy_Paul,Tommy Paul,Total,138,91,6,0,15,41,51,34,53
+20260703-M-Wimbledon-R32-Jenson_Brooksby-Jannik_Sinner,Jenson Brooksby,Total,91,50,3,14,0,23,38,12,41
+20260703-M-Wimbledon-R32-Jenson_Brooksby-Jannik_Sinner,Jannik Sinner,Total,80,56,13,23,0,42,40,5,35
+20260703-M-Wimbledon-R32-Rafael_Jodar-Shintaro_Mochizuki,Rafael Jodar,Total,139,77,13,4,25,49,63,22,54
+20260703-M-Wimbledon-R32-Rafael_Jodar-Shintaro_Mochizuki,Shintaro Mochizuki,Total,124,72,1,2,30,39,62,32,30
+20260703-M-Wimbledon-R32-Roman_Safiullin-Joao_Fonseca,Roman Safiullin,Total,82,58,2,12,0,24,28,20,34
+20260703-M-Wimbledon-R32-Roman_Safiullin-Joao_Fonseca,Joao Fonseca,Total,98,56,4,21,0,35,41,17,40
+20260704-M-Wimbledon-R32-Arthur_Fery-Zizou_Bergs,Arthur Fery,Total,190,111,5,6,29,53,89,36,65
+20260704-M-Wimbledon-R32-Arthur_Fery-Zizou_Bergs,Zizou Bergs,Total,169,104,14,8,20,69,75,42,52
+20260704-M-Wimbledon-R32-Grigor_Dimitrov-Matteo_Berrettini,Grigor Dimitrov,Total,131,96,16,5,15,50,68,29,34
+20260704-M-Wimbledon-R32-Grigor_Dimitrov-Matteo_Berrettini,Matteo Berrettini,Total,144,96,26,5,26,67,40,42,62
+20260705-M-Wimbledon-R16-Hubert_Hurkacz-Jan_Lennard_Struff,Hubert Hurkacz,Total,183,115,35,0,37,85,87,31,65
+20260705-M-Wimbledon-R16-Hubert_Hurkacz-Jan_Lennard_Struff,Jan Lennard Struff,Total,151,104,24,0,30,78,52,39,60
+20260706-M-Wimbledon-R16-Grigor_Dimitrov-Arthur_Fery,Grigor Dimitrov,Total,153,106,20,4,28,60,79,26,48
+20260706-M-Wimbledon-R16-Grigor_Dimitrov-Arthur_Fery,Arthur Fery,Total,174,111,7,0,32,50,79,36,59
+20260706-M-Wimbledon-R16-Shintaro_Mochizuki-Jannik_Sinner,Shintaro Mochizuki,Total,113,68,4,0,13,26,47,32,34
+20260706-M-Wimbledon-R16-Shintaro_Mochizuki-Jannik_Sinner,Jannik Sinner,Total,84,63,14,0,13,37,47,4,33
+20260706-M-Wimbledon-R16-Taylor_Fritz-Alexander_Bublik,Taylor Fritz,Total,93,71,23,0,16,53,34,15,44
+20260706-M-Wimbledon-R16-Taylor_Fritz-Alexander_Bublik,Alexander Bublik,Total,85,56,13,0,24,44,30,5,50
+20260707-M-Wimbledon-QF-Jan_Lennard_Struff-Jannik_Sinner,Jan Lennard Struff,Total,101,65,12,0,23,44,34,30,37
+20260707-M-Wimbledon-QF-Jan_Lennard_Struff-Jannik_Sinner,Jannik Sinner,Total,108,78,17,0,20,54,44,9,55
+20260707-M-Wimbledon-QF-Novak_Djokovic-Felix_Auger_Aliassime,Novak Djokovic,Total,173,123,14,8,32,79,79,13,81
+20260707-M-Wimbledon-QF-Novak_Djokovic-Felix_Auger_Aliassime,Felix Auger Aliassime,Total,199,134,29,6,34,90,89,39,71
+20260708-M-Wimbledon-QF-Arthur_Fery-Flavio_Cobolli,Arthur Fery,Total,82,60,8,0,11,27,33,18,31
+20260708-M-Wimbledon-QF-Arthur_Fery-Flavio_Cobolli,Flavio Cobolli,Total,96,54,6,0,15,33,35,17,44
+20260708-M-Wimbledon-QF-Taylor_Fritz-Alexander_Zverev,Taylor Fritz,Total,88,54,17,10,8,44,38,19,31
+20260708-M-Wimbledon-QF-Taylor_Fritz-Alexander_Zverev,Alexander Zverev,Total,77,58,15,2,16,41,29,10,38
+20260710-M-Wimbledon-SF-Alexander_Zverev-Arthur_Fery,Alexander Zverev,Total,79,62,8,0,16,43,37,3,39
+20260710-M-Wimbledon-SF-Alexander_Zverev-Arthur_Fery,Arthur Fery,Total,98,53,5,0,12,24,34,20,44
+20260710-M-Wimbledon-SF-Novak_Djokovic-Jannik_Sinner,Novak Djokovic,Total,105,64,8,0,21,38,48,12,45
+20260710-M-Wimbledon-SF-Novak_Djokovic-Jannik_Sinner,Jannik Sinner,Total,79,62,16,0,15,39,37,11,31
+20260712-M-Wimbledon-F-Jannik_Sinner-Alexander_Zverev,Jannik Sinner,Total,136,102,15,29,0,64,70,5,61
+20260712-M-Wimbledon-F-Jannik_Sinner-Alexander_Zverev,Alexander Zverev,Total,138,96,17,41,0,68,59,5,74
+20260713-M-Umag-R32-Dino_Prizmic-Vit_Kopriva,Dino Prizmic,Total,48,34,2,0,12,20,15,17,16
+20260713-M-Umag-R32-Dino_Prizmic-Vit_Kopriva,Vit Kopriva,Total,44,23,1,0,1,11,21,8,15
+20260714-M-Gstaad-R32-Stefanos_Tsitsipas-Ignacio_Buse,Stefanos Tsitsipas,Total,48,37,6,0,10,25,24,7,17
+20260714-M-Gstaad-R32-Stefanos_Tsitsipas-Ignacio_Buse,Ignacio Buse,Total,88,49,2,0,16,23,49,10,29
+20260716-M-Bastad-R16-Jesper_De_Jong-Sebastian_Baez,Jesper De Jong,Total,48,29,5,0,5,16,24,5,19
+20260716-M-Bastad-R16-Jesper_De_Jong-Sebastian_Baez,Sebastian Baez,Total,46,37,1,0,5,18,17,14,15
+20260717-M-Bastad-QF-Andrey_Rublev-Sebastian_Baez,Andrey Rublev,Total,44,33,6,6,0,20,21,3,20
+20260717-M-Bastad-QF-Andrey_Rublev-Sebastian_Baez,Sebastian Baez,Total,45,22,0,6,0,11,16,5,24
+20260717-M-Gstaad-QF-Casper_Ruud-Juan_Manuel_Cerundolo,Casper Ruud,Total,83,53,4,0,10,27,37,13,33
+20260717-M-Gstaad-QF-Casper_Ruud-Juan_Manuel_Cerundolo,Juan Manuel Cerundolo,Total,85,55,2,0,8,24,35,19,31
+20260717-M-Umag-SF-Daniel_Merida_Aguilar-Roman_Andres_Burruchaga,Daniel Merida Aguilar,Total,49,35,0,0,8,10,29,7,13
+20260717-M-Umag-SF-Daniel_Merida_Aguilar-Roman_Andres_Burruchaga,Roman Andres Burruchaga,Total,62,32,1,0,7,15,37,13,12
+20260718-M-Bastad-SF-Adolfo_Daniel_Vallejo-Luciano_Darderi,Adolfo Daniel Vallejo,Total,100,66,4,0,10,33,48,20,32
+20260718-M-Bastad-SF-Adolfo_Daniel_Vallejo-Luciano_Darderi,Luciano Darderi,Total,134,90,8,0,24,44,66,13,55
+20260718-M-Bastad-SF-Alejandro_Tabilo-Andrey_Rublev,Alejandro Tabilo,Total,96,60,8,21,0,37,62,6,28
+20260718-M-Bastad-SF-Alejandro_Tabilo-Andrey_Rublev,Andrey Rublev,Total,89,61,12,12,0,34,34,12,43
+20260718-M-Gstaad-SF-Alexander_Shevchenko-Stefanos_Tsitsipas,Alexander Shevchenko,Total,85,57,4,0,12,30,50,22,13
+20260718-M-Gstaad-SF-Alexander_Shevchenko-Stefanos_Tsitsipas,Stefanos Tsitsipas,Total,70,55,4,0,16,36,33,24,13
+20260718-M-Umag-F-Damir_Dzumhur-Daniel_Merida_Aguilar,Damir Dzumhur,Total,79,42,0,0,3,11,49,11,19
+20260718-M-Umag-F-Damir_Dzumhur-Daniel_Merida_Aguilar,Daniel Merida Aguilar,Total,84,50,1,0,4,19,36,25,23
+20260719-M-Bastad-F-Andrey_Rublev-Luciano_Darderi,Andrey Rublev,Total,61,46,4,10,0,25,32,2,27
+20260719-M-Bastad-F-Andrey_Rublev-Luciano_Darderi,Luciano Darderi,Total,53,35,3,11,0,23,27,1,25
+20260719-M-Gstaad-F-Stefanos_Tsitsipas-Raphael_Collignon,Stefanos Tsitsipas,Total,83,59,4,0,16,38,35,23,25
+20260719-M-Gstaad-F-Stefanos_Tsitsipas-Raphael_Collignon,Raphael Collignon,Total,110,65,2,0,16,28,56,40,14
+20260720-M-Kitzbuhel-R32-Alexandre_Muller-Mariano_Navone,Alexandre Muller,Total,53,23,0,0,3,7,31,7,15
+20260720-M-Kitzbuhel-R32-Alexandre_Muller-Mariano_Navone,Mariano Navone,Total,50,34,2,0,4,10,23,13,14
+20260722-M-Estoril-R16-Alejandro_Tabilo-Tiago_Torres,Alejandro Tabilo,Total,58,35,4,0,7,19,28,8,22
+20260722-M-Estoril-R16-Alejandro_Tabilo-Tiago_Torres,Tiago Torres,Total,74,47,7,0,14,25,39,9,26
+20260722-M-Kitzbuhel-R16-Quentin_Halys-Valentin_Vacherot,Quentin Halys,Total,55,41,5,12,0,25,26,0,29
+20260722-M-Kitzbuhel-R16-Quentin_Halys-Valentin_Vacherot,Valentin Vacherot,Total,56,37,3,8,0,20,30,6,20
+20260723-M-Estoril-R16-Andrey_Rublev-Timofey_Skatov,Andrey Rublev,Total,39,29,4,2,2,20,16,17,6
+20260723-M-Estoril-R16-Andrey_Rublev-Timofey_Skatov,Timofey Skatov,Total,42,15,1,1,3,7,10,29,3
+20260723-M-Kitzbuhel-QF-Quentin_Halys-Mariano_Navone,Quentin Halys,Total,59,44,7,7,0,19,32,0,27
+20260723-M-Kitzbuhel-QF-Quentin_Halys-Mariano_Navone,Mariano Navone,Total,56,35,2,6,0,13,24,7,25
+20260724-M-Kitzbuhel-SF-Alexander_Bublik-Tomas_Martin_Etcheverry,Alexander Bublik,Total,59,41,7,10,0,26,22,1,36
+20260724-M-Kitzbuhel-SF-Alexander_Bublik-Tomas_Martin_Etcheverry,Tomas Martin Etcheverry,Total,63,39,7,13,0,25,24,2,37
+20260725-M-Kitzbuhel-F-Quentin_Halys-Alexander_Bublik,Quentin Halys,Total,65,51,17,7,0,39,33,2,30
+20260725-M-Kitzbuhel-F-Quentin_Halys-Alexander_Bublik,Alexander Bublik,Total,85,55,7,15,0,34,27,0,58
+20260726-M-Estoril-F-Alexander_Blockx-Luca_Van_Assche,Alexander Blockx,Total,97,49,7,1,14,33,55,27,15
+20260726-M-Estoril-F-Alexander_Blockx-Luca_Van_Assche,Luca Van Assche,Total,93,50,1,0,6,13,24,53,16
+20260727-M-Washington-R32-Lorenzo_Musetti-Matteo_Arnaldi,Lorenzo Musetti,Total,24,20,3,1,5,13,7,5,12
+20260727-M-Washington-R32-Lorenzo_Musetti-Matteo_Arnaldi,Matteo Arnaldi,Total,28,11,3,1,1,7,14,5,9
+20260727-M-Washington-R32-Taylor_Fritz-Zizou_Bergs,Taylor Fritz,Total,63,46,8,9,4,37,23,27,13
+20260727-M-Washington-R32-Taylor_Fritz-Zizou_Bergs,Zizou Bergs,Total,55,33,5,4,9,26,20,23,12
+20260728-M-Washington-R32-Alex_Michelsen-Mackenzie_Mcdonald,Alex Michelsen,Total,69,44,9,2,11,32,32,18,19
+20260728-M-Washington-R32-Alex_Michelsen-Mackenzie_Mcdonald,Mackenzie Mcdonald,Total,65,36,5,3,5,21,28,7,30
+20260728-M-Washington-R32-Cruz_Hewitt-Marcos_Giron,Cruz Hewitt,Total,54,41,5,0,12,19,28,5,21
+20260728-M-Washington-R32-Cruz_Hewitt-Marcos_Giron,Marcos Giron,Total,66,39,4,1,16,25,33,5,28
+20260728-M-Washington-R32-Rafael_Jodar-Arthur_Fils,Rafael Jodar,Total,73,50,4,16,0,31,40,7,26
+20260728-M-Washington-R32-Rafael_Jodar-Arthur_Fils,Arthur Fils,Total,81,51,6,18,0,34,49,1,31
+20260729-M-Washington-R32-Stefanos_Tsitsipas-Alex_De_Minaur,Stefanos Tsitsipas,Total,89,54,7,16,0,33,37,7,45
+20260729-M-Washington-R32-Stefanos_Tsitsipas-Alex_De_Minaur,Alex De Minaur,Total,91,60,4,18,0,34,45,9,37
+20260731-M-Washington-QF-Lorenzo_Musetti-Rafael_Jodar,Lorenzo Musetti,Total,79,47,4,13,0,25,21,5,53
+20260731-M-Washington-QF-Lorenzo_Musetti-Rafael_Jodar,Rafael Jodar,Total,72,49,5,9,0,19,24,8,40
+20260731-M-Washington-R16-Taylor_Fritz-Kamil_Majchrzak,Taylor Fritz,Total,47,40,14,7,0,27,23,2,22
+20260731-M-Washington-R16-Taylor_Fritz-Kamil_Majchrzak,Kamil Majchrzak,Total,74,44,6,12,0,26,28,15,31
+20260801-M-Los_Cabos-F-Arthur_Gea-Denis_Shapovalov,Arthur Gea,Total,67,44,1,0,13,19,32,12,23
+20260801-M-Los_Cabos-F-Arthur_Gea-Denis_Shapovalov,Denis Shapovalov,Total,52,32,2,1,11,20,22,6,24
+20260801-M-Washington-SF-Rafael_Jodar-Alejandro_Tabilo,Rafael Jodar,Total,94,71,6,18,0,35,44,11,39
+20260801-M-Washington-SF-Rafael_Jodar-Alejandro_Tabilo,Alejandro Tabilo,Total,99,69,5,28,0,44,51,10,38
+20260803-M-Washington-F-Taylor_Fritz-Rafael_Jodar,Taylor Fritz,Total,78,55,6,23,0,33,31,5,42
+20260803-M-Washington-F-Taylor_Fritz-Rafael_Jodar,Rafael Jodar,Total,73,45,5,19,0,28,27,5,41
+20260804-M-Canada_Masters-R128-Adrian_Mannarino-Jacob_Fearnley,Adrian Mannarino,Total,77,44,2,0,9,16,33,20,24
+20260804-M-Canada_Masters-R128-Adrian_Mannarino-Jacob_Fearnley,Jacob Fearnley,Total,64,41,7,4,6,26,22,11,31
+20260804-M-Canada_Masters-R128-Hubert_Hurkacz-Marcos_Giron,Hubert Hurkacz,Total,73,59,16,0,12,44,33,9,31
+20260804-M-Canada_Masters-R128-Hubert_Hurkacz-Marcos_Giron,Marcos Giron,Total,88,55,2,0,10,22,34,14,40
+20260804-M-Canada_Masters-R64-Brandon_Nakashima-Daniel_Altmaier,Brandon Nakashima,Total,41,33,6,1,8,21,22,6,13
+20260804-M-Canada_Masters-R64-Brandon_Nakashima-Daniel_Altmaier,Daniel Altmaier,Total,52,25,2,1,8,14,22,12,18
+20260805-M-Canada_Masters-R128-Martin_Damm-Stefanos_Tsitsipas,Martin Damm,Total,68,37,6,2,7,22,34,8,26
+20260805-M-Canada_Masters-R128-Martin_Damm-Stefanos_Tsitsipas,Stefanos Tsitsipas,Total,62,39,9,1,8,25,23,8,31
+20260805-M-Canada_Masters-R64-Daniil_Medvedev-Botic_Van_De_Zandschulp,Daniil Medvedev,Total,68,31,3,1,11,20,27,14,27
+20260805-M-Canada_Masters-R64-Daniil_Medvedev-Botic_Van_De_Zandschulp,Botic Van De Zandschulp,Total,68,36,0,0,7,15,22,16,30
+20260805-M-Canada_Masters-R64-Hubert_Hurkacz-Alejandro_Tabilo,Hubert Hurkacz,Total,71,48,14,0,10,34,31,10,30
+20260805-M-Canada_Masters-R64-Hubert_Hurkacz-Alejandro_Tabilo,Alejandro Tabilo,Total,70,43,4,0,10,26,37,7,26
+20260805-M-Canada_Masters-R64-Joao_Fonseca-Stefanos_Tsitsipas,Joao Fonseca,Total,71,50,9,10,0,33,35,8,28
+20260805-M-Canada_Masters-R64-Joao_Fonseca-Stefanos_Tsitsipas,Stefanos Tsitsipas,Total,79,48,7,11,0,18,27,11,41
+20260805-M-Canada_Masters-R64-Tallon_Griekspoor-Alexander_Zverev,Tallon Griekspoor,Total,78,58,8,0,18,39,44,24,10
+20260805-M-Canada_Masters-R64-Tallon_Griekspoor-Alexander_Zverev,Alexander Zverev,Total,94,58,10,2,15,33,33,33,28
+20260805-M-Canada_Masters-R64-Taylor_Fritz-Thiago_Agustin_Tirante,Taylor Fritz,Total,73,43,4,1,11,20,38,8,27
+20260805-M-Canada_Masters-R64-Taylor_Fritz-Thiago_Agustin_Tirante,Thiago Agustin Tirante,Total,53,43,9,2,11,29,27,10,16
+20260805-M-Canada_Masters-R64-Ugo_Humbert-Daniel_Merida_Aguilar,Ugo Humbert,Total,79,43,4,0,17,29,40,6,33
+20260805-M-Canada_Masters-R64-Ugo_Humbert-Daniel_Merida_Aguilar,Daniel Merida Aguilar,Total,55,36,4,1,9,15,20,9,25
+20260806-M-Canada_Masters-R32-Arthur_Fils-Mariano_Navone,Arthur Fils,Total,49,38,4,16,0,27,27,2,20
+20260806-M-Canada_Masters-R32-Arthur_Fils-Mariano_Navone,Mariano Navone,Total,63,35,2,8,0,12,31,7,25
+20260806-M-Canada_Masters-R32-Lorenzo_Musetti-Rafael_Jodar,Lorenzo Musetti,Total,66,30,1,1,8,11,19,10,37
+20260806-M-Canada_Masters-R32-Lorenzo_Musetti-Rafael_Jodar,Rafael Jodar,Total,52,31,0,2,5,12,19,19,14
+20260807-M-Canada_Masters-R32-Alex_Michelsen-Daniel_Merida_Aguilar,Alex Michelsen,Total,97,55,3,0,15,30,53,19,25
+20260807-M-Canada_Masters-R32-Alex_Michelsen-Daniel_Merida_Aguilar,Daniel Merida Aguilar,Total,93,60,7,0,21,37,44,18,31
+20260807-M-Canada_Masters-R32-Ben_Shelton-Zizou_Bergs,Ben Shelton,Total,43,36,9,15,0,29,28,2,13
+20260807-M-Canada_Masters-R32-Ben_Shelton-Zizou_Bergs,Zizou Bergs,Total,44,28,5,9,0,21,21,4,19
+20260807-M-Canada_Masters-R32-Casper_Ruud-Joao_Fonseca,Casper Ruud,Total,65,41,3,7,0,21,30,3,32
+20260807-M-Canada_Masters-R32-Casper_Ruud-Joao_Fonseca,Joao Fonseca,Total,78,51,5,8,0,31,35,7,36
+20260807-M-Canada_Masters-R32-Hubert_Hurkacz-Botic_Van_De_Zandschulp,Hubert Hurkacz,Total,114,72,10,0,20,43,44,40,30
+20260807-M-Canada_Masters-R32-Hubert_Hurkacz-Botic_Van_De_Zandschulp,Botic Van De Zandschulp,Total,98,61,4,0,13,28,27,46,25
+20260808-M-Canada_Masters-R16-Rafael_Jodar-Jiri_Lehecka,Rafael Jodar,Total,52,37,2,8,0,19,27,6,19
+20260808-M-Canada_Masters-R16-Rafael_Jodar-Jiri_Lehecka,Jiri Lehecka,Total,57,30,3,14,0,19,26,2,29
+20260809-M-Canada_Masters-R16-Ben_Shelton-Joao_Fonseca,Ben Shelton,Total,63,47,5,15,0,31,29,8,26
+20260809-M-Canada_Masters-R16-Ben_Shelton-Joao_Fonseca,Joao Fonseca,Total,83,47,0,12,1,23,46,10,27
+20260809-M-Canada_Masters-R16-Learner_Tien-Thiago_Agustin_Tirante,Learner Tien,Total,80,46,2,0,11,17,41,8,31
+20260809-M-Canada_Masters-R16-Learner_Tien-Thiago_Agustin_Tirante,Thiago Agustin Tirante,Total,67,36,7,0,6,21,39,15,13
+20260809-M-Canada_Masters-R16-Tallon_Griekspoor-Daniel_Merida_Aguilar,Tallon Griekspoor,Total,53,27,3,0,5,11,33,5,15
+20260809-M-Canada_Masters-R16-Tallon_Griekspoor-Daniel_Merida_Aguilar,Daniel Merida Aguilar,Total,45,35,3,0,13,20,22,10,13
+20260811-M-Canada_Masters-QF-Learner_Tien-Daniel_Merida_Aguilar,Learner Tien,Total,52,36,0,0,7,8,27,6,19
+20260811-M-Canada_Masters-QF-Learner_Tien-Daniel_Merida_Aguilar,Daniel Merida Aguilar,Total,55,27,0,0,6,10,28,11,16
+20260811-M-Canada_Masters-QF-Rafael_Jodar-Arthur_Fils,Rafael Jodar,Total,76,48,3,16,0,27,30,16,30
+20260811-M-Canada_Masters-QF-Rafael_Jodar-Arthur_Fils,Arthur Fils,Total,76,45,7,17,0,34,35,5,36
+20260812-M-Canada_Masters-QF-Jakub_Mensik-Ben_Shelton,Jakub Mensik,Total,53,26,3,10,0,16,32,0,21
+20260812-M-Canada_Masters-QF-Jakub_Mensik-Ben_Shelton,Ben Shelton,Total,44,33,1,15,0,23,22,4,18
+20260812-M-Canada_Masters-SF-Ben_Shelton-Learner_Tien,Ben Shelton,Total,58,41,6,0,18,32,34,12,12
+20260812-M-Canada_Masters-SF-Ben_Shelton-Learner_Tien,Learner Tien,Total,50,27,1,0,7,10,24,12,14
+20260812-M-Canada_Masters-SF-Brandon_Nakashima-Rafael_Jodar,Brandon Nakashima,Total,77,57,7,6,17,37,42,9,26
+20260812-M-Canada_Masters-SF-Brandon_Nakashima-Rafael_Jodar,Rafael Jodar,Total,96,59,5,2,14,31,41,19,36
+20260813-M-Canada_Masters-F-Brandon_Nakashima-Ben_Shelton,Brandon Nakashima,Total,64,44,8,11,0,22,30,2,32
+20260813-M-Canada_Masters-F-Brandon_Nakashima-Ben_Shelton,Ben Shelton,Total,54,45,8,10,0,28,25,10,19
+20260813-M-Cincinnati_Masters-R128-Gael_Monfils-Rinky_Hijikata,Gael Monfils,Total,123,73,16,8,13,49,63,28,32
+20260813-M-Cincinnati_Masters-R128-Gael_Monfils-Rinky_Hijikata,Rinky Hijikata,Total,101,65,3,0,14,28,50,19,32
+20260814-M-Cincinnati_Masters-R128-Sho_Shimabukuro-Hubert_Hurkacz,Sho Shimabukuro,Total,62,35,2,0,8,19,27,16,19
+20260814-M-Cincinnati_Masters-R128-Sho_Shimabukuro-Hubert_Hurkacz,Hubert Hurkacz,Total,48,38,13,0,8,29,27,1,20
+20260815-M-Cincinnati_Masters-R64-Hubert_Hurkacz-Tommy_Paul,Hubert Hurkacz,Total,95,62,19,0,15,46,44,16,35
+20260815-M-Cincinnati_Masters-R64-Hubert_Hurkacz-Tommy_Paul,Tommy Paul,Total,110,74,1,0,18,32,50,28,32
+20260815-M-Cincinnati_Masters-R64-Rafael_Jodar-Denis_Shapovalov,Rafael Jodar,Total,115,70,1,5,21,35,43,20,52
+20260815-M-Cincinnati_Masters-R64-Rafael_Jodar-Denis_Shapovalov,Denis Shapovalov,Total,110,65,4,6,24,45,39,15,56
+20260816-M-Cincinnati_Masters-R64-Felix_Auger_Aliassime-Stefanos_Tsitsipas,Felix Auger Aliassime,Total,58,40,7,9,0,20,22,5,31
+20260816-M-Cincinnati_Masters-R64-Felix_Auger_Aliassime-Stefanos_Tsitsipas,Stefanos Tsitsipas,Total,53,27,6,11,0,20,25,3,25
+20260816-M-Cincinnati_Masters-R64-Joao_Fonseca-Botic_Van_De_Zandschulp,Joao Fonseca,Total,72,46,3,16,0,31,33,8,31
+20260816-M-Cincinnati_Masters-R64-Joao_Fonseca-Botic_Van_De_Zandschulp,Botic Van De Zandschulp,Total,68,38,4,9,0,21,24,9,35
+20260817-M-Cincinnati_Masters-R64-Frances_Tiafoe-Lorenzo_Sonego,Frances Tiafoe,Total,55,43,4,10,0,24,23,5,27
+20260817-M-Cincinnati_Masters-R64-Frances_Tiafoe-Lorenzo_Sonego,Lorenzo Sonego,Total,47,32,7,12,0,23,26,7,14
+20260818-M-Cincinnati_Masters-R32-Alejandro_Tabilo-Rafael_Jodar,Alejandro Tabilo,Total,72,34,6,9,0,19,34,6,32
+20260818-M-Cincinnati_Masters-R32-Alejandro_Tabilo-Rafael_Jodar,Rafael Jodar,Total,43,32,10,8,0,25,22,2,19
+20260819-M-Cincinnati_Masters-R16-Arthur_Fils-Alex_De_Minaur,Arthur Fils,Total,57,43,2,14,0,25,30,4,23
+20260819-M-Cincinnati_Masters-R16-Arthur_Fils-Alex_De_Minaur,Alex De Minaur,Total,64,38,4,13,0,23,25,16,23
+20260820-M-Cancun_CH-R16-Hubert_Hurkacz-Henrique_Rocha,Hubert Hurkacz,Total,75,51,12,0,15,39,35,4,36
+20260820-M-Cancun_CH-R16-Hubert_Hurkacz-Henrique_Rocha,Henrique Rocha,Total,93,56,4,0,11,27,46,11,36
+20260820-M-Cincinnati_Masters-QF-Arthur_Fils-Thiago_Agustin_Tirante,Arthur Fils,Total,47,37,4,10,0,23,25,3,19
+20260820-M-Cincinnati_Masters-QF-Arthur_Fils-Thiago_Agustin_Tirante,Thiago Agustin Tirante,Total,48,26,5,8,0,19,22,2,24
+20260821-M-Cancun_CH-QF-Hubert_Hurkacz-Roman_Safiullin,Hubert Hurkacz,Total,75,49,7,0,14,34,31,14,30
+20260821-M-Cancun_CH-QF-Hubert_Hurkacz-Roman_Safiullin,Roman Safiullin,Total,54,35,4,0,10,18,19,19,16
+20260822-M-Cancun_CH-SF-Hubert_Hurkacz-Moez_Echargui,Hubert Hurkacz,Total,63,44,13,0,12,29,31,9,23
+20260822-M-Cancun_CH-SF-Hubert_Hurkacz-Moez_Echargui,Moez Echargui,Total,65,38,1,0,12,16,20,11,34
+20260822-M-Cincinnati_Masters-SF-Arthur_Fils-Flavio_Cobolli,Arthur Fils,Total,58,40,6,7,0,28,30,4,24
+20260822-M-Cincinnati_Masters-SF-Arthur_Fils-Flavio_Cobolli,Flavio Cobolli,Total,43,27,2,14,0,19,25,3,15
+20260822-M-Cincinnati_Masters-SF-Brandon_Nakashima-Frances_Tiafoe,Brandon Nakashima,Total,68,37,9,1,14,25,37,20,11
+20260822-M-Cincinnati_Masters-SF-Brandon_Nakashima-Frances_Tiafoe,Frances Tiafoe,Total,75,46,7,1,10,22,32,21,22
+20260823-M-Cancun_CH-F-Hubert_Hurkacz-Sebastian_Baez,Hubert Hurkacz,Total,67,48,13,0,18,37,27,9,31
+20260823-M-Cancun_CH-F-Hubert_Hurkacz-Sebastian_Baez,Sebastian Baez,Total,74,40,0,0,8,14,29,10,35
+20260823-M-Cincinnati_Masters-F-Arthur_Fils-Frances_Tiafoe,Arthur Fils,Total,59,41,11,13,0,29,35,0,24
+20260823-M-Cincinnati_Masters-F-Arthur_Fils-Frances_Tiafoe,Frances Tiafoe,Total,69,41,4,6,0,20,31,9,29
+20260823-M-Winston_Salem-R64-Giovanni_Mpetshi_Perricard-Jenson_Brooksby,Giovanni Mpetshi Perricard,Total,56,30,6,2,11,22,18,13,25
+20260823-M-Winston_Salem-R64-Giovanni_Mpetshi_Perricard-Jenson_Brooksby,Jenson Brooksby,Total,41,32,5,0,7,18,24,7,10
+20260824-M-US_Open-Q1-Spencer_Johnson-Cristian_Garin,Spencer Johnson,Total,124,77,10,6,23,59,55,16,53
+20260824-M-US_Open-Q1-Spencer_Johnson-Cristian_Garin,Cristian Garin,Total,133,79,10,4,14,40,67,26,40
+20260829-M-Winston_Salem-F-Ignacio_Buse-Arthur_Fery,Ignacio Buse,Total,54,37,2,0,17,22,33,7,14
+20260829-M-Winston_Salem-F-Ignacio_Buse-Arthur_Fery,Arthur Fery,Total,39,19,0,0,5,9,20,4,15
+20260830-M-US_Open-R128-Aleksandar_Vukic-Rei_Sakamoto,Aleksandar Vukic,Total,142,97,20,5,22,66,53,25,64
+20260830-M-US_Open-R128-Aleksandar_Vukic-Rei_Sakamoto,Rei Sakamoto,Total,144,103,36,8,18,81,55,21,68
+20260830-M-US_Open-R128-Arthur_Rinderknech-Sho_Shimabukuro,Arthur Rinderknech,Total,115,87,15,5,17,53,66,22,27
+20260830-M-US_Open-R128-Arthur_Rinderknech-Sho_Shimabukuro,Sho Shimabukuro,Total,138,84,12,1,15,46,57,26,55
+20260830-M-US_Open-R128-Coleman_Wong-Tommy_Paul,Coleman Wong,Total,127,75,15,8,15,52,57,14,56
+20260830-M-US_Open-R128-Coleman_Wong-Tommy_Paul,Tommy Paul,Total,98,75,9,4,15,42,42,20,36
+20260830-M-US_Open-R128-J_J_Wolf-Alexander_Bublik,J J Wolf,Total,93,51,5,2,9,25,31,26,36
+20260830-M-US_Open-R128-J_J_Wolf-Alexander_Bublik,Alexander Bublik,Total,90,63,19,0,18,49,26,16,48
+20260830-M-US_Open-R128-Novak_Djokovic-Mariano_Navone,Novak Djokovic,Total,155,94,10,0,39,57,71,33,51
+20260830-M-US_Open-R128-Novak_Djokovic-Mariano_Navone,Mariano Navone,Total,156,104,9,0,25,39,39,72,45
+20260831-M-US_Open-R128-Hubert_Hurkacz-Damir_Dzumhur,Hubert Hurkacz,Total,111,67,15,0,14,41,54,7,50
+20260831-M-US_Open-R128-Hubert_Hurkacz-Damir_Dzumhur,Damir Dzumhur,Total,105,48,0,0,13,20,60,17,28
+20260831-M-US_Open-R128-Roman_Safiullin-Carlos_Alcaraz,Roman Safiullin,Total,90,55,9,17,0,36,44,9,37
+20260831-M-US_Open-R128-Roman_Safiullin-Carlos_Alcaraz,Carlos Alcaraz,Total,100,64,2,15,0,33,52,15,33
+20260831-M-US_Open-R128-Stan_Wawrinka-Matteo_Berrettini,Stan Wawrinka,Total,103,58,7,1,10,30,40,21,42
+20260831-M-US_Open-R128-Stan_Wawrinka-Matteo_Berrettini,Matteo Berrettini,Total,106,72,13,0,14,50,42,37,27
+20260901-M-US_Open-R128-Taylor_Fritz-Darwin_Blanch,Taylor Fritz,Total,73,57,14,0,18,40,22,8,43
+20260901-M-US_Open-R128-Taylor_Fritz-Darwin_Blanch,Darwin Blanch,Total,90,52,1,0,17,34,34,27,29
+20260902-M-US_Open-R128-Lorenzo_Sonego-Alexander_Zverev,Lorenzo Sonego,Total,189,122,17,0,27,62,101,31,57
+20260902-M-US_Open-R128-Lorenzo_Sonego-Alexander_Zverev,Alexander Zverev,Total,155,108,12,0,28,60,54,36,65
+20260902-M-US_Open-R64-Ben_Shelton-Hubert_Hurkacz,Ben Shelton,Total,138,98,6,0,32,53,66,21,51
+20260902-M-US_Open-R64-Ben_Shelton-Hubert_Hurkacz,Hubert Hurkacz,Total,138,92,14,0,20,55,73,20,45
+20260902-M-US_Open-R64-Carlos_Alcaraz-Jaime_Faria,Carlos Alcaraz,Total,104,74,3,17,0,39,46,15,43
+20260902-M-US_Open-R64-Carlos_Alcaraz-Jaime_Faria,Jaime Faria,Total,107,56,5,16,0,32,47,11,49
+20260903-M-US_Open-R64-Alex_De_Minaur-Botic_Van_De_Zandschulp,Alex De Minaur,Total,96,56,4,1,8,28,25,46,25
+20260903-M-US_Open-R64-Alex_De_Minaur-Botic_Van_De_Zandschulp,Botic Van De Zandschulp,Total,104,68,9,2,15,39,27,28,49
+20260904-M-US_Open-R64-Learner_Tien-Gael_Monfils,Learner Tien,Total,95,66,3,2,11,26,38,11,45
+20260904-M-US_Open-R64-Learner_Tien-Gael_Monfils,Gael Monfils,Total,100,56,8,0,13,30,45,18,37
+20260905-M-US_Open-R32-Alexander_Blockx-Flavio_Cobolli,Alexander Blockx,Total,98,74,17,0,15,48,43,21,34
+20260905-M-US_Open-R32-Alexander_Blockx-Flavio_Cobolli,Flavio Cobolli,Total,128,67,5,0,14,29,82,16,30
+20260905-M-US_Open-R32-Zizou_Bergs-Botic_Van_De_Zandschulp,Zizou Bergs,Total,185,112,11,3,34,69,56,73,56
+20260905-M-US_Open-R32-Zizou_Bergs-Botic_Van_De_Zandschulp,Botic Van De Zandschulp,Total,161,98,15,0,26,58,44,60,57
+20260907-M-US_Open-R16-Arthur_Gea-Botic_Van_De_Zandschulp,Arthur Gea,Total,210,124,11,1,23,49,34,99,77
+20260907-M-US_Open-R16-Arthur_Gea-Botic_Van_De_Zandschulp,Botic Van De Zandschulp,Total,199,115,16,2,29,72,49,75,75
+20260907-M-US_Open-R16-Karen_Khachanov-Learner_Tien,Karen Khachanov,Total,168,105,9,6,22,53,74,29,65
+20260907-M-US_Open-R16-Karen_Khachanov-Learner_Tien,Learner Tien,Total,155,94,9,4,11,41,65,17,73
+20260908-M-US_Open-QF-Alex_Michelsen-Frances_Tiafoe,Alex Michelsen,Total,158,96,21,5,18,55,56,59,43
+20260908-M-US_Open-QF-Alex_Michelsen-Frances_Tiafoe,Frances Tiafoe,Total,181,108,10,4,19,58,64,67,50
+20260908-M-US_Open-QF-Ben_Shelton-Carlos_Alcaraz,Ben Shelton,Total,158,103,7,4,43,57,62,41,55
+20260908-M-US_Open-QF-Ben_Shelton-Carlos_Alcaraz,Carlos Alcaraz,Total,175,109,3,2,34,50,90,38,47
+20260908-M-US_Open-R16-Luciano_Darderi-Alexander_Zverev,Luciano Darderi,Total,104,60,10,0,14,36,47,30,27
+20260908-M-US_Open-R16-Luciano_Darderi-Alexander_Zverev,Alexander Zverev,Total,82,64,13,0,18,46,30,15,37
+20260909-M-US_Open-R16-Carlos_Alcaraz-Tommy_Paul,Carlos Alcaraz,Total,84,60,3,12,0,29,43,9,32
+20260909-M-US_Open-R16-Carlos_Alcaraz-Tommy_Paul,Tommy Paul,Total,89,50,6,13,0,26,34,19,36
+20260911-M-US_Open-SF-Alexander_Zverev-Karen_Khachanov,Alexander Zverev,Total,110,78,16,5,10,44,37,20,53
+20260911-M-US_Open-SF-Alexander_Zverev-Karen_Khachanov,Karen Khachanov,Total,97,68,6,2,18,35,49,17,31
+20260911-M-US_Open-SF-Ben_Shelton-Frances_Tiafoe,Ben Shelton,Total,114,81,20,2,26,55,46,26,42
+20260911-M-US_Open-SF-Ben_Shelton-Frances_Tiafoe,Frances Tiafoe,Total,121,74,3,1,22,34,51,30,40
+20260913-M-US_Open-F-Ben_Shelton-Alexander_Zverev,Ben Shelton,Total,122,82,11,3,18,47,69,16,37
+20260913-M-US_Open-F-Ben_Shelton-Alexander_Zverev,Alexander Zverev,Total,116,85,9,1,27,49,45,5,66
+20260918-M-Davis_Cup_WG1-RR-Johan_Alexander_Rodriguez-Botic_Van_De_Zandschulp,Johan Alexander Rodriguez,Total,105,56,3,1,14,29,29,34,42
+20260918-M-Davis_Cup_WG1-RR-Johan_Alexander_Rodriguez-Botic_Van_De_Zandschulp,Botic Van De Zandschulp,Total,86,57,12,1,21,42,28,22,36
+20260918-M-Davis_Cup_WG1-RR-Nicolas_Mejia-Tallon_Griekspoor,Nicolas Mejia,Total,53,28,2,0,11,17,26,9,18
+20260918-M-Davis_Cup_WG1-RR-Nicolas_Mejia-Tallon_Griekspoor,Tallon Griekspoor,Total,53,39,14,0,10,29,26,6,21
+20260919-M-Davis_Cup_WG1-RR-Samuel_Heredia-Jesper_De_Jong,Samuel Heredia,Total,59,33,6,1,7,21,23,11,25
+20260919-M-Davis_Cup_WG1-RR-Samuel_Heredia-Jesper_De_Jong,Jesper De Jong,Total,43,36,8,0,11,24,14,8,21
+20260924-M-Chengdu-R32-Alexander_Shevchenko-Hubert_Hurkacz,Alexander Shevchenko,Total,66,45,12,0,8,27,30,13,23
+20260924-M-Chengdu-R32-Alexander_Shevchenko-Hubert_Hurkacz,Hubert Hurkacz,Total,62,48,15,0,9,35,29,3,30
+20260925-M-Hangzhou-R16-Rinky_Hijikata-Andrey_Rublev,Rinky Hijikata,Total,68,38,3,2,9,24,21,37,10
+20260925-M-Hangzhou-R16-Rinky_Hijikata-Andrey_Rublev,Andrey Rublev,Total,44,36,12,2,7,27,21,11,12
+20260926-M-Chengdu-R16-Hubert_Hurkacz-Martin_Damm,Hubert Hurkacz,Total,81,59,13,0,13,42,37,9,35
+20260926-M-Chengdu-R16-Hubert_Hurkacz-Martin_Damm,Martin Damm,Total,78,51,18,0,15,44,32,14,32
+20260927-M-Chengdu-QF-Hubert_Hurkacz-Lloyd_Harris,Hubert Hurkacz,Total,84,57,15,0,12,35,37,12,35
+20260927-M-Chengdu-QF-Hubert_Hurkacz-Lloyd_Harris,Lloyd Harris,Total,82,52,12,0,11,33,38,9,35
+20260928-M-Chengdu-SF-Hubert_Hurkacz-Denis_Shapovalov,Hubert Hurkacz,Total,97,72,8,0,24,49,50,9,38
+20260928-M-Chengdu-SF-Hubert_Hurkacz-Denis_Shapovalov,Denis Shapovalov,Total,109,71,14,0,18,48,46,8,55
+20260929-M-Chengdu-F-Hubert_Hurkacz-Alejandro_Davidovich_Fokina,Hubert Hurkacz,Total,92,58,17,2,16,42,30,22,40
+20260929-M-Chengdu-F-Hubert_Hurkacz-Alejandro_Davidovich_Fokina,Alejandro Davidovich Fokina,Total,69,54,8,0,12,32,24,25,20
+20260929-M-Hangzhou-F-Andrey_Rublev-Daniil_Medvedev,Andrey Rublev,Total,63,42,4,1,15,23,32,13,18
+20260929-M-Hangzhou-F-Andrey_Rublev-Daniil_Medvedev,Daniil Medvedev,Total,67,48,23,0,11,36,34,6,27
+20260930-M-Beijing-R32-Karen_Khachanov-Felix_Auger_Aliassime,Karen Khachanov,Total,45,36,4,12,0,21,20,5,20
+20260930-M-Beijing-R32-Karen_Khachanov-Felix_Auger_Aliassime,Felix Auger Aliassime,Total,47,28,9,9,0,21,24,3,20
+20260930-M-Tokyo-R32-Alejandro_Tabilo-Tommy_Paul,Alejandro Tabilo,Total,47,33,0,1,6,11,25,3,19
+20260930-M-Tokyo-R32-Alejandro_Tabilo-Tommy_Paul,Tommy Paul,Total,51,22,5,1,2,11,23,11,17
+20261001-M-Beijing-R32-Hubert_Hurkacz-Learner_Tien,Hubert Hurkacz,Total,91,64,12,0,15,44,46,4,41
+20261001-M-Beijing-R32-Hubert_Hurkacz-Learner_Tien,Learner Tien,Total,86,57,5,0,11,28,36,6,44
+20261001-M-Tokyo-R32-Kei_Nishikori-Frances_Tiafoe,Kei Nishikori,Total,52,34,6,8,0,20,26,6,20
+20261001-M-Tokyo-R32-Kei_Nishikori-Frances_Tiafoe,Frances Tiafoe,Total,54,38,2,16,0,28,24,6,24
+20261001-M-Tokyo-R32-Rafael_Jodar-Adolfo_Daniel_Vallejo,Rafael Jodar,Total,45,17,0,4,0,8,16,3,26
+20261001-M-Tokyo-R32-Rafael_Jodar-Adolfo_Daniel_Vallejo,Adolfo Daniel Vallejo,Total,38,26,1,5,0,9,21,3,14
+20261002-M-Beijing-R16-Arthur_Gea-Hubert_Hurkacz,Arthur Gea,Total,97,67,8,0,20,36,37,22,38
+20261002-M-Beijing-R16-Arthur_Gea-Hubert_Hurkacz,Hubert Hurkacz,Total,108,76,13,0,17,43,45,6,57
+20261002-M-Beijing-R32-Pablo_Carreno_Busta-Daniil_Medvedev,Pablo Carreno Busta,Total,61,33,1,7,0,10,29,10,22
+20261002-M-Beijing-R32-Pablo_Carreno_Busta-Daniil_Medvedev,Daniil Medvedev,Total,51,39,12,10,0,26,30,2,19
+20261002-M-Tokyo-R16-Arthur_Fils-Frances_Tiafoe,Arthur Fils,Total,62,46,10,17,0,33,34,7,21
+20261002-M-Tokyo-R16-Arthur_Fils-Frances_Tiafoe,Frances Tiafoe,Total,64,41,4,9,0,17,29,8,27
+20261003-M-Beijing-R16-Alexander_Zverev-Juncheng_Shang,Alexander Zverev,Total,37,32,9,19,0,29,21,2,14
+20261003-M-Beijing-R16-Alexander_Zverev-Juncheng_Shang,Juncheng Shang,Total,40,19,1,2,0,9,12,5,23
+20261003-M-Beijing-R16-Jan_Lennard_Struff-Daniil_Medvedev,Jan Lennard Struff,Total,76,44,6,8,0,21,36,9,31
+20261003-M-Beijing-R16-Jan_Lennard_Struff-Daniil_Medvedev,Daniil Medvedev,Total,50,37,11,11,0,27,26,3,21
+20261004-M-Beijing-QF-Francisco_Cerundolo-Daniil_Medvedev,Francisco Cerundolo,Total,74,44,0,9,0,17,39,7,28
+20261004-M-Beijing-QF-Francisco_Cerundolo-Daniil_Medvedev,Daniil Medvedev,Total,58,44,10,11,0,24,31,3,24
+20261004-M-Beijing-QF-Hubert_Hurkacz-Karen_Khachanov,Hubert Hurkacz,Total,65,49,8,0,14,32,25,12,28
+20261004-M-Beijing-QF-Hubert_Hurkacz-Karen_Khachanov,Karen Khachanov,Total,61,40,7,1,9,23,26,11,24
+20261004-M-Beijing-QF-Novak_Djokovic-Alexander_Zverev,Novak Djokovic,Total,90,66,6,24,0,41,42,8,40
+20261004-M-Beijing-QF-Novak_Djokovic-Alexander_Zverev,Alexander Zverev,Total,90,61,20,12,0,40,39,0,51
+20261005-M-Beijing-SF-Hubert_Hurkacz-Alex_De_Minaur,Hubert Hurkacz,Total,61,33,8,0,11,23,29,11,21
+20261005-M-Beijing-SF-Hubert_Hurkacz-Alex_De_Minaur,Alex De Minaur,Total,45,33,3,0,7,18,21,9,15
+20261006-M-Beijing-F-Novak_Djokovic-Alex_De_Minaur,Novak Djokovic,Total,38,31,0,0,5,12,14,12,12
+20261006-M-Beijing-F-Novak_Djokovic-Alex_De_Minaur,Alex De Minaur,Total,50,34,5,0,5,19,23,13,14
+20261006-M-Tokyo-F-Carlos_Alcaraz-Jiri_Lehecka,Carlos Alcaraz,Total,58,46,4,0,13,21,26,14,18
+20261006-M-Tokyo-F-Carlos_Alcaraz-Jiri_Lehecka,Jiri Lehecka,Total,71,48,7,1,14,27,37,17,17
+20261007-M-Shanghai_Masters-R128-Arthur_Gea-Jaime_Faria,Arthur Gea,Total,74,58,7,0,19,30,26,24,24
+20261007-M-Shanghai_Masters-R128-Arthur_Gea-Jaime_Faria,Jaime Faria,Total,94,56,7,1,16,32,45,11,38
+20261008-M-Shanghai_Masters-R128-Hubert_Hurkacz-James_Duckworth,Hubert Hurkacz,Total,72,56,19,0,10,33,29,10,33
+20261008-M-Shanghai_Masters-R128-Hubert_Hurkacz-James_Duckworth,James Duckworth,Total,59,43,7,0,12,27,36,6,17
+20261008-M-Shanghai_Masters-R128-Jaume_Munar-Jenson_Brooksby,Jaume Munar,Total,77,42,3,1,14,22,29,15,33
+20261008-M-Shanghai_Masters-R128-Jaume_Munar-Jenson_Brooksby,Jenson Brooksby,Total,65,45,3,1,10,20,41,5,19
+20261010-M-Shanghai_Masters-R64-Hubert_Hurkacz-Novak_Djokovic,Hubert Hurkacz,Total,63,46,13,0,9,30,22,11,30
+20261010-M-Shanghai_Masters-R64-Hubert_Hurkacz-Novak_Djokovic,Novak Djokovic,Total,56,35,2,0,11,19,27,9,20
+20261010-M-Shanghai_Masters-R64-Rafael_Jodar-Thiago_Agustin_Tirante,Rafael Jodar,Total,96,63,4,0,13,32,39,11,46
+20261010-M-Shanghai_Masters-R64-Rafael_Jodar-Thiago_Agustin_Tirante,Thiago Agustin Tirante,Total,65,45,6,0,15,31,24,9,32
+20261010-M-Shanghai_Masters-R64-Stefanos_Tsitsipas-Luciano_Darderi,Stefanos Tsitsipas,Total,57,44,16,10,0,35,20,5,32
+20261010-M-Shanghai_Masters-R64-Stefanos_Tsitsipas-Luciano_Darderi,Luciano Darderi,Total,55,36,4,9,0,19,30,2,23
+20261011-M-Shanghai_Masters-R32-Ben_Shelton-Arthur_Gea,Ben Shelton,Total,86,51,7,1,12,30,42,17,27
+20261011-M-Shanghai_Masters-R32-Ben_Shelton-Arthur_Gea,Arthur Gea,Total,83,55,4,2,17,28,35,18,30
+20261011-M-Shanghai_Masters-R32-Yi_Zhou-Hubert_Hurkacz,Yi Zhou,Total,80,51,3,0,18,35,26,18,36
+20261011-M-Shanghai_Masters-R32-Yi_Zhou-Hubert_Hurkacz,Hubert Hurkacz,Total,70,52,18,0,17,43,32,8,30
+20261012-M-Shanghai_Masters-R32-Carlos_Alcaraz-Zizou_Bergs,Carlos Alcaraz,Total,79,49,5,0,13,22,23,34,22
+20261012-M-Shanghai_Masters-R32-Carlos_Alcaraz-Zizou_Bergs,Zizou Bergs,Total,74,51,8,0,16,33,28,24,22
+20261012-M-Shanghai_Masters-R32-Dalibor_Svrcina-Daniil_Medvedev,Dalibor Svrcina,Total,62,31,2,6,0,15,21,9,32
+20261012-M-Shanghai_Masters-R32-Dalibor_Svrcina-Daniil_Medvedev,Daniil Medvedev,Total,55,35,6,6,0,21,25,4,26
+20261012-M-Shanghai_Masters-R32-Rafael_Jodar-Jiri_Lehecka,Rafael Jodar,Total,113,76,3,0,21,39,57,10,46
+20261012-M-Shanghai_Masters-R32-Rafael_Jodar-Jiri_Lehecka,Jiri Lehecka,Total,100,68,11,0,22,44,37,20,43
+20261013-M-Shanghai_Masters-R16-Arthur_Gea-Jakub_Mensik,Arthur Gea,Total,75,54,11,0,16,29,25,22,28
+20261013-M-Shanghai_Masters-R16-Arthur_Gea-Jakub_Mensik,Jakub Mensik,Total,69,48,6,2,11,29,34,4,31
+20261013-M-Shanghai_Masters-R16-Hubert_Hurkacz-Alejandro_Davidovich_Fokina,Hubert Hurkacz,Total,80,57,21,0,13,42,33,7,40
+20261013-M-Shanghai_Masters-R16-Hubert_Hurkacz-Alejandro_Davidovich_Fokina,Alejandro Davidovich Fokina,Total,107,65,3,0,15,30,47,19,41
+20261014-M-Shanghai_Masters-R16-Rafael_Jodar-Botic_Van_De_Zandschulp,Rafael Jodar,Total,95,65,4,0,15,32,39,13,43
+20261014-M-Shanghai_Masters-R16-Rafael_Jodar-Botic_Van_De_Zandschulp,Botic Van De Zandschulp,Total,102,60,6,0,16,30,36,27,39
+20261014-M-Shanghai_Masters-R16-Stefanos_Tsitsipas-Daniil_Medvedev,Stefanos Tsitsipas,Total,63,40,4,13,0,26,26,3,34
+20261014-M-Shanghai_Masters-R16-Stefanos_Tsitsipas-Daniil_Medvedev,Daniil Medvedev,Total,62,45,7,15,0,26,25,3,34
+20261016-M-Shanghai_Masters-QF-Casper_Ruud-Rafael_Jodar,Casper Ruud,Total,106,59,10,0,16,36,45,12,49
+20261016-M-Shanghai_Masters-QF-Casper_Ruud-Rafael_Jodar,Rafael Jodar,Total,85,56,6,0,14,31,37,19,29
+20261016-M-Shanghai_Masters-QF-Tommy_Paul-Daniil_Medvedev,Tommy Paul,Total,91,52,7,11,0,31,47,13,31
+20261016-M-Shanghai_Masters-QF-Tommy_Paul-Daniil_Medvedev,Daniil Medvedev,Total,91,55,16,15,0,37,50,2,39
+20261017-M-Shanghai_Masters-SF-Alejandro_Davidovich_Fokina-Alexander_Zverev,Alejandro Davidovich Fokina,Total,83,64,5,3,21,41,54,11,18
+20261017-M-Shanghai_Masters-SF-Alejandro_Davidovich_Fokina-Alexander_Zverev,Alexander Zverev,Total,95,63,18,1,18,42,38,11,46
+20261017-M-Shanghai_Masters-SF-Rafael_Jodar-Daniil_Medvedev,Rafael Jodar,Total,84,50,6,15,0,27,41,5,38
+20261017-M-Shanghai_Masters-SF-Rafael_Jodar-Daniil_Medvedev,Daniil Medvedev,Total,50,27,3,11,0,16,25,5,20
+20261018-M-Shanghai_Masters-F-Rafael_Jodar-Alejandro_Davidovich_Fokina,Rafael Jodar,Total,103,65,12,1,19,44,53,16,34
+20261018-M-Shanghai_Masters-F-Rafael_Jodar-Alejandro_Davidovich_Fokina,Alejandro Davidovich Fokina,Total,110,67,6,1,25,33,39,47,24
+20261020-M-Brussels-R32-Tallon_Griekspoor-Max_Schoenhaus,Tallon Griekspoor,Total,110,86,34,1,14,63,51,14,45
+20261020-M-Brussels-R32-Tallon_Griekspoor-Max_Schoenhaus,Max Schoenhaus,Total,112,80,12,1,20,50,40,23,49
+20261022-M-Almaty-R16-Sho_Shimabukuro-Daniil_Medvedev,Sho Shimabukuro,Total,46,21,1,6,0,9,24,4,18
+20261022-M-Almaty-R16-Sho_Shimabukuro-Daniil_Medvedev,Daniil Medvedev,Total,39,31,7,8,0,20,18,0,21
+20261023-M-Almaty-QF-Stefanos_Tsitsipas-James_Duckworth,Stefanos Tsitsipas,Total,46,40,16,1,10,34,19,2,25
+20261023-M-Almaty-QF-Stefanos_Tsitsipas-James_Duckworth,James Duckworth,Total,74,43,5,1,10,27,31,10,33
+20261024-M-Almaty-QF-Terence_Atmane-Daniil_Medvedev,Terence Atmane,Total,67,40,4,14,0,22,25,2,40
+20261024-M-Almaty-QF-Terence_Atmane-Daniil_Medvedev,Daniil Medvedev,Total,50,41,5,14,0,25,23,2,25
+20261024-M-Almaty-SF-Daniil_Medvedev-Alexander_Bublik,Daniil Medvedev,Total,23,20,9,7,0,17,12,2,9
+20261024-M-Almaty-SF-Daniil_Medvedev-Alexander_Bublik,Alexander Bublik,Total,21,14,3,5,0,12,12,0,9
+20261024-M-Almaty-SF-Stefanos_Tsitsipas-Nikoloz_Basilashvili,Stefanos Tsitsipas,Total,99,66,11,1,24,44,46,10,43
+20261024-M-Almaty-SF-Stefanos_Tsitsipas-Nikoloz_Basilashvili,Nikoloz Basilashvili,Total,93,70,7,4,20,40,46,6,41
+20261025-M-Almaty-F-Nikoloz_Basilashvili-Daniil_Medvedev,Nikoloz Basilashvili,Total,87,56,3,19,0,32,49,4,34
+20261025-M-Almaty-F-Nikoloz_Basilashvili-Daniil_Medvedev,Daniil Medvedev,Total,86,65,21,23,0,46,44,3,39
+20261025-M-Lyon-F-Lorenzo_Musetti-Taylor_Fritz,Lorenzo Musetti,Total,62,45,4,4,12,21,20,9,33
+20261025-M-Lyon-F-Lorenzo_Musetti-Taylor_Fritz,Taylor Fritz,Total,49,31,6,0,10,20,27,2,20
+20261027-M-Vienna-R32-Andrey_Rublev-Tommy_Paul,Andrey Rublev,Total,74,39,3,11,0,16,32,8,34
+20261027-M-Vienna-R32-Andrey_Rublev-Tommy_Paul,Tommy Paul,Total,63,43,4,10,0,23,28,8,27
+20261027-M-Vienna-R32-Carlos_Alcaraz-Karen_Khachanov,Carlos Alcaraz,Total,65,43,3,10,0,24,31,8,26
+20261027-M-Vienna-R32-Carlos_Alcaraz-Karen_Khachanov,Karen Khachanov,Total,90,49,4,15,0,24,55,5,30
+20261029-M-Vienna-R16-Carlos_Alcaraz-Nikoloz_Basilashvili,Carlos Alcaraz,Total,71,47,9,13,0,25,28,9,34
+20261029-M-Vienna-R16-Carlos_Alcaraz-Nikoloz_Basilashvili,Nikoloz Basilashvili,Total,69,40,3,10,0,20,41,4,24
+20261029-M-Vienna-R16-Tommy_Paul-Luciano_Darderi,Tommy Paul,Total,32,28,11,4,0,24,13,2,17
+20261029-M-Vienna-R16-Tommy_Paul-Luciano_Darderi,Luciano Darderi,Total,42,17,3,8,0,12,19,1,22
+20261030-M-Vienna-QF-Tommy_Paul-Carlos_Alcaraz,Tommy Paul,Total,67,46,3,13,0,24,35,9,23
+20261030-M-Vienna-QF-Tommy_Paul-Carlos_Alcaraz,Carlos Alcaraz,Total,84,57,5,17,0,35,39,8,37
+20261031-M-Vienna-SF-Carlos_Alcaraz-Daniil_Medvedev,Carlos Alcaraz,Total,66,43,6,13,0,26,29,5,32
+20261031-M-Vienna-SF-Carlos_Alcaraz-Daniil_Medvedev,Daniil Medvedev,Total,68,39,7,10,0,18,34,4,30

@@ -1,0 +1,14 @@
+match_id,date,tournament,round,surface,indoor,best_of,final_set_rule,final_tb,p1,p2,tour_level,indoor_source,point_status,p1_wins,has_noncharted_points,evaluation_eligible,has_aggregate_totals
+20261102-M-Paris_Masters-R64-Hubert_Hurkacz-Lorenzo_Musetti,2026-11-02,Paris Masters,R64,Hard,True,3,tb7,1,Hubert Hurkacz,Lorenzo Musetti,True,tournament_heuristic,complete,0,False,True,True
+20261102-M-Paris_Masters-R64-Rafael_Jodar-Alejandro_Tabilo,2026-11-02,Paris Masters,R64,Hard,True,3,tb7,1,Rafael Jodar,Alejandro Tabilo,True,tournament_heuristic,complete,1,False,True,True
+20261103-M-Paris_Masters-R64-Valentin_Vacherot-Novak_Djokovic,2026-11-03,Paris Masters,R64,Hard,True,3,tb7,1,Valentin Vacherot,Novak Djokovic,True,tournament_heuristic,complete,0,False,True,True
+20261104-M-Paris_Masters-R32-Alex_Michelsen-Carlos_Alcaraz,2026-11-04,Paris Masters,R32,Hard,True,3,tb7,1,Alex Michelsen,Carlos Alcaraz,True,tournament_heuristic,complete,0,False,True,True
+20261104-M-Paris_Masters-R32-Daniel_Merida_Aguilar-Tommy_Paul,2026-11-04,Paris Masters,R32,Hard,True,3,tb7,1,Daniel Merida Aguilar,Tommy Paul,True,tournament_heuristic,complete,0,False,True,True
+20261104-M-Paris_Masters-R32-Lorenzo_Musetti-Alexander_Zverev,2026-11-04,Paris Masters,R32,Hard,True,3,tb7,1,Lorenzo Musetti,Alexander Zverev,True,tournament_heuristic,complete,1,False,True,True
+20261104-M-Paris_Masters-R32-Rinky_Hijikata-Novak_Djokovic,2026-11-04,Paris Masters,R32,Hard,True,3,tb7,1,Rinky Hijikata,Novak Djokovic,True,tournament_heuristic,complete,1,False,True,True
+20261105-M-Paris_Masters-R16-Casper_Ruud-Jan_Lennard_Struff,2026-11-05,Paris Masters,R16,Hard,True,3,tb7,1,Casper Ruud,Jan Lennard Struff,True,tournament_heuristic,complete,1,False,True,True
+20261105-M-Paris_Masters-R16-Quentin_Halys-Tommy_Paul,2026-11-05,Paris Masters,R16,Hard,True,3,tb7,1,Quentin Halys,Tommy Paul,True,tournament_heuristic,complete,0,False,True,True
+20261106-M-Paris_Masters-QF-Ben_Shelton-Tommy_Paul,2026-11-06,Paris Masters,QF,Hard,True,3,tb7,1,Ben Shelton,Tommy Paul,True,tournament_heuristic,complete,1,False,True,True
+20261106-M-Paris_Masters-QF-Taylor_Fritz-Carlos_Alcaraz,2026-11-06,Paris Masters,QF,Hard,True,3,tb7,1,Taylor Fritz,Carlos Alcaraz,True,tournament_heuristic,complete,0,False,True,True
+20261107-M-Paris_Masters-SF-Ben_Shelton-Luca_Van_Assche,2026-11-07,Paris Masters,SF,Hard,True,3,tb7,1,Ben Shelton,Luca Van Assche,True,tournament_heuristic,complete,1,False,True,True
+20261107-M-Paris_Masters-SF-Casper_Ruud-Carlos_Alcaraz,2026-11-07,Paris Masters,SF,Hard,True,3,tb7,1,Casper Ruud,Carlos Alcaraz,True,tournament_heuristic,complete,0,False,True,True

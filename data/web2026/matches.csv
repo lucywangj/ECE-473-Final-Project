@@ -1,0 +1,251 @@
+match_id,date,tournament,round,surface,indoor,best_of,final_set_rule,final_tb,p1,p2,tour_level,indoor_source,point_status,p1_wins,has_noncharted_points,evaluation_eligible,has_aggregate_totals
+20260522-M-Hamburg-SF-Aleksandar_Kovacevic-Ignacio_Buse,2026-05-22,Hamburg,SF,Clay,False,3,tb7,1,Aleksandar Kovacevic,Ignacio Buse,True,tournament_heuristic,complete,0,False,True,True
+20260523-M-Geneva-F-Learner_Tien-Mariano_Navone,2026-05-23,Geneva,F,Clay,False,3,tb7,1,Learner Tien,Mariano Navone,True,tournament_heuristic,complete,1,False,True,True
+20260523-M-Hamburg-F-Tommy_Paul-Ignacio_Buse,2026-05-23,Hamburg,F,Clay,False,3,tb7,1,Tommy Paul,Ignacio Buse,True,tournament_heuristic,complete,0,False,True,True
+20260523-M-Istanbul_CH-F-Andrej_Nedic-David_Jorda_Sanchis,2026-05-23,Istanbul CH,F,Clay,False,3,tb7,1,Andrej Nedic,David Jorda Sanchis,False,tournament_heuristic,complete,0,False,True,True
+20260524-M-Roland_Garros-R128-Alexander_Blockx-Coleman_Wong,2026-05-24,Roland Garros,R128,Clay,False,5,tb10,A,Alexander Blockx,Coleman Wong,True,tournament_heuristic,complete,1,True,False,True
+20260524-M-Roland_Garros-R128-Alexander_Zverev-Benjamin_Bonzi,2026-05-24,Roland Garros,R128,Clay,False,5,tb10,A,Alexander Zverev,Benjamin Bonzi,True,tournament_heuristic,complete,1,False,True,True
+20260524-M-Roland_Garros-R128-Damir_Dzumhur-Alejandro_Davidovich_Fokina,2026-05-24,Roland Garros,R128,Clay,False,5,tb10,A,Damir Dzumhur,Alejandro Davidovich Fokina,True,tournament_heuristic,complete,0,False,True,True
+20260525-M-Roland_Garros-R128-Hubert_Hurkacz-Jaume_Munar,2026-05-25,Roland Garros,R128,Clay,False,5,tb10,A,Hubert Hurkacz,Jaume Munar,True,tournament_heuristic,complete,1,False,True,True
+20260525-M-Roland_Garros-R128-Hugo_Gaston-Gael_Monfils,2026-05-25,Roland Garros,R128,Clay,False,5,tb10,A,Hugo Gaston,Gael Monfils,True,tournament_heuristic,complete,1,True,False,True
+20260525-M-Roland_Garros-R128-Jesper_De_Jong-Stan_Wawrinka,2026-05-25,Roland Garros,R128,Clay,False,5,tb10,A,Jesper De Jong,Stan Wawrinka,True,tournament_heuristic,complete,1,False,True,True
+20260525-M-Roland_Garros-R128-Rafael_Jodar-Aleksandar_Kovacevic,2026-05-25,Roland Garros,R128,Clay,False,5,tb10,A,Rafael Jodar,Aleksandar Kovacevic,True,tournament_heuristic,complete,1,False,True,True
+20260526-M-Roland_Garros-R128-Clement_Tabur-Jannik_Sinner,2026-05-26,Roland Garros,R128,Clay,False,5,tb10,A,Clement Tabur,Jannik Sinner,True,tournament_heuristic,complete,0,False,True,True
+20260526-M-Roland_Garros-R128-Daniil_Medvedev-Adam_Walton,2026-05-26,Roland Garros,R128,Clay,False,5,tb10,A,Daniil Medvedev,Adam Walton,True,tournament_heuristic,complete,0,True,False,True
+20260526-M-Roland_Garros-R128-Martin_Landaluce-Juan_Carlos_Prado_Angelo,2026-05-26,Roland Garros,R128,Clay,False,5,tb10,A,Martin Landaluce,Juan Carlos Prado Angelo,True,tournament_heuristic,complete,1,False,True,True
+20260527-M-Roland_Garros-R64-Jesper_De_Jong-Federico_Cina,2026-05-27,Roland Garros,R64,Clay,False,5,tb10,A,Jesper De Jong,Federico Cina,True,tournament_heuristic,complete,1,False,True,True
+20260528-M-Roland_Garros-R64-Hubert_Hurkacz-Frances_Tiafoe,2026-05-28,Roland Garros,R64,Clay,False,5,tb10,A,Hubert Hurkacz,Frances Tiafoe,True,tournament_heuristic,complete,0,False,True,True
+20260528-M-Roland_Garros-R64-Jannik_Sinner-Juan_Manuel_Cerundolo,2026-05-28,Roland Garros,R64,Clay,False,5,tb10,A,Jannik Sinner,Juan Manuel Cerundolo,True,tournament_heuristic,complete,0,False,True,True
+20260529-M-Roland_Garros-R32-Casper_Ruud-Tommy_Paul,2026-05-29,Roland Garros,R32,Clay,False,5,tb10,A,Casper Ruud,Tommy Paul,True,tournament_heuristic,complete,1,True,False,True
+20260529-M-Roland_Garros-R32-Jesper_De_Jong-Karen_Khachanov,2026-05-29,Roland Garros,R32,Hard,False,5,tb10,A,Jesper De Jong,Karen Khachanov,True,tournament_heuristic,complete,1,False,True,True
+20260529-M-Roland_Garros-R32-Joao_Fonseca-Novak_Djokovic,2026-05-29,Roland Garros,R32,Clay,False,5,tb10,A,Joao Fonseca,Novak Djokovic,True,tournament_heuristic,complete,1,False,True,True
+20260529-M-Roland_Garros-R32-Rafael_Jodar-Alex_Michelsen,2026-05-29,Roland Garros,R32,Clay,False,5,tb10,A,Rafael Jodar,Alex Michelsen,True,tournament_heuristic,complete,1,False,True,True
+20260530-M-Roland_Garros-R32-Felix_Auger_Aliassime-Brandon_Nakashima,2026-05-30,Roland Garros,R32,Clay,False,5,tb10,A,Felix Auger Aliassime,Brandon Nakashima,True,tournament_heuristic,complete,1,False,True,True
+20260530-M-Roland_Garros-R32-Francisco_Comesana-Matteo_Berrettini,2026-05-30,Roland Garros,R32,Clay,False,5,tb10,A,Francisco Comesana,Matteo Berrettini,True,tournament_heuristic,complete,0,False,True,True
+20260531-M-Roland_Garros-R16-Joao_Fonseca-Casper_Ruud,2026-05-31,Roland Garros,R16,Clay,False,5,tb10,A,Joao Fonseca,Casper Ruud,True,tournament_heuristic,complete,1,True,False,True
+20260602-M-Roland_Garros-QF-Joao_Fonseca-Jakub_Mensik,2026-06-02,Roland Garros,QF,Clay,False,5,tb10,A,Joao Fonseca,Jakub Mensik,True,tournament_heuristic,complete,0,False,True,True
+20260602-M-Roland_Garros-QF-Rafael_Jodar-Alexander_Zverev,2026-06-02,Roland Garros,QF,Clay,False,5,tb10,A,Rafael Jodar,Alexander Zverev,True,tournament_heuristic,complete,0,False,True,True
+20260603-M-Roland_Garros-QF-Felix_Auger_Aliassime-Flavio_Cobolli,2026-06-03,Roland Garros,QF,Clay,False,5,tb10,A,Felix Auger Aliassime,Flavio Cobolli,True,tournament_heuristic,complete,0,True,False,True
+20260603-M-Roland_Garros-QF-Matteo_Arnaldi-Matteo_Berrettini,2026-06-03,Roland Garros,QF,Clay,False,5,tb10,A,Matteo Arnaldi,Matteo Berrettini,True,tournament_heuristic,invalid,,False,False,True
+20260604-M-Monte_Carlo_Masters-R64-Nuno_Borges-Andrey_Rublev,2026-06-04,Monte Carlo Masters,R64,Clay,False,3,tb7,1,Nuno Borges,Andrey Rublev,True,tournament_heuristic,complete,0,False,True,True
+20260605-M-Roland_Garros-SF-Jakub_Mensik-Alexander_Zverev,2026-06-05,Roland Garros,SF,Clay,False,5,tb10,A,Jakub Mensik,Alexander Zverev,True,tournament_heuristic,complete,0,False,True,True
+20260607-M-Roland_Garros-F-Flavio_Cobolli-Alexander_Zverev,2026-06-07,Roland Garros,F,Clay,False,5,tb10,A,Flavio Cobolli,Alexander Zverev,True,tournament_heuristic,complete,0,False,True,True
+20260608-M-s_Hertogenbosch-R32-Ugo_Humbert-Elias_Ymer,2026-06-08,s Hertogenbosch,R32,Grass,False,3,tb7,1,Ugo Humbert,Elias Ymer,True,tournament_heuristic,complete,1,False,True,True
+20260609-M-s_Hertogenbosch-R32-Gabriel_Diallo-Adrian_Mannarino,2026-06-09,s Hertogenbosch,R32,Grass,False,3,tb7,1,Gabriel Diallo,Adrian Mannarino,True,tournament_heuristic,complete,0,False,True,True
+20260610-M-s_Hertogenbosch-R32-Tallon_Griekspoor-Botic_Van_De_Zandschulp,2026-06-10,s Hertogenbosch,R32,Grass,False,3,tb7,1,Tallon Griekspoor,Botic Van De Zandschulp,True,tournament_heuristic,complete,1,False,True,True
+20260611-M-s_Hertogenbosch-R16-Thijs_Boogaard-Daniil_Medvedev,2026-06-11,s Hertogenbosch,R16,Grass,False,3,tb7,1,Thijs Boogaard,Daniil Medvedev,True,tournament_heuristic,complete,0,False,True,True
+20260612-M-s_Hertogenbosch-QF-Benjamin_Bonzi-Alex_De_Minaur,2026-06-12,s Hertogenbosch,QF,Grass,False,3,tb7,1,Benjamin Bonzi,Alex De Minaur,True,tournament_heuristic,complete,0,False,True,True
+20260612-M-s_Hertogenbosch-QF-Kamil_Majchrzak-Felix_Auger_Aliassime,2026-06-12,s Hertogenbosch,QF,Grass,False,3,tb7,1,Kamil Majchrzak,Felix Auger Aliassime,True,tournament_heuristic,complete,1,False,True,True
+20260612-M-s_Hertogenbosch-QF-Zhizhen_Zhang-Adrian_Mannarino,2026-06-12,s Hertogenbosch,QF,Grass,False,3,tb7,1,Zhizhen Zhang,Adrian Mannarino,True,tournament_heuristic,complete,0,False,True,True
+20260613-M-Stuttgart-SF-Ben_Shelton-Jiri_Lehecka,2026-06-13,Stuttgart,SF,Grass,False,3,tb7,1,Ben Shelton,Jiri Lehecka,True,tournament_heuristic,complete,1,False,True,True
+20260613-M-s_Hertogenbosch-SF-Adrian_Mannarino-Alex_De_Minaur,2026-06-13,s Hertogenbosch,SF,Grass,False,3,tb7,1,Adrian Mannarino,Alex De Minaur,True,tournament_heuristic,complete,0,False,True,True
+20260613-M-s_Hertogenbosch-SF-Kamil_Majchrzak-Daniil_Medvedev,2026-06-13,s Hertogenbosch,SF,Grass,False,3,tb7,1,Kamil Majchrzak,Daniil Medvedev,True,tournament_heuristic,complete,1,True,False,True
+20260614-M-Stuttgart-F-Taylor_Fritz-Ben_Shelton,2026-06-14,Stuttgart,F,Grass,False,3,tb7,1,Taylor Fritz,Ben Shelton,True,tournament_heuristic,complete,0,False,True,True
+20260614-M-s_Hertogenbosch-F-Kamil_Majchrzak-Alex_De_Minaur,2026-06-14,s Hertogenbosch,F,Grass,False,3,tb7,1,Kamil Majchrzak,Alex De Minaur,True,tournament_heuristic,complete,1,True,False,True
+20260616-M-Halle-R32-Alexander_Zverev-Vit_Kopriva,2026-06-16,Halle,R32,Grass,False,3,tb7,1,Alexander Zverev,Vit Kopriva,True,tournament_heuristic,complete,1,False,True,True
+20260616-M-Halle-R32-Hubert_Hurkacz-Andrey_Rublev,2026-06-16,Halle,R32,Grass,False,3,tb7,1,Hubert Hurkacz,Andrey Rublev,True,tournament_heuristic,complete,1,True,False,True
+20260617-M-Halle-R16-Hubert_Hurkacz-Daniel_Altmaier,2026-06-17,Halle,R16,Grass,False,3,tb7,1,Hubert Hurkacz,Daniel Altmaier,True,tournament_heuristic,complete,0,True,False,True
+20260618-M-Halle-R16-Raphael_Collignon-Mattia_Bellucci,2026-06-18,Halle,R16,Grass,False,3,tb7,1,Raphael Collignon,Mattia Bellucci,True,tournament_heuristic,complete,1,False,True,True
+20260618-M-Halle-R32-Joao_Fonseca-Yannick_Hanfmann,2026-06-18,Halle,R32,Grass,False,3,tb7,1,Joao Fonseca,Yannick Hanfmann,True,tournament_heuristic,complete,0,False,True,True
+20260619-M-Queens_Club-QF-Francisco_Cerundolo-Arthur_Fery,2026-06-19,Queens Club,QF,Grass,False,3,tb7,1,Francisco Cerundolo,Arthur Fery,True,tournament_heuristic,complete,1,False,True,True
+20260620-M-Halle-SF-Taylor_Fritz-Alexander_Zverev,2026-06-20,Halle,SF,Grass,False,3,tb7,1,Taylor Fritz,Alexander Zverev,True,tournament_heuristic,complete,1,False,True,True
+20260621-M-Halle-F-Taylor_Fritz-Frances_Tiafoe,2026-06-21,Halle,F,Grass,False,3,tb7,1,Taylor Fritz,Frances Tiafoe,True,tournament_heuristic,complete,0,False,True,True
+20260621-M-Queens_Club-F-Tommy_Paul-Francisco_Cerundolo,2026-06-21,Queens Club,F,Grass,False,3,tb7,1,Tommy Paul,Francisco Cerundolo,True,tournament_heuristic,complete,0,False,True,True
+20260623-M-Eastbourne-R32-Arthur_Fery-Roman_Andres_Burruchaga,2026-06-23,Eastbourne,R32,Grass,False,3,tb7,1,Arthur Fery,Roman Andres Burruchaga,True,tournament_heuristic,complete,1,False,True,True
+20260623-M-Eastbourne-R32-Matteo_Arnaldi-Giles_Hussey,2026-06-23,Eastbourne,R32,Grass,False,3,tb7,1,Matteo Arnaldi,Giles Hussey,True,tournament_heuristic,complete,0,False,True,True
+20260623-M-Mallorca-R32-Grigor_Dimitrov-Marc_Polmans,2026-06-23,Mallorca,R32,Grass,False,3,tb7,1,Grigor Dimitrov,Marc Polmans,True,tournament_heuristic,complete,1,False,True,True
+20260627-M-Eastbourne-F-Ugo_Humbert-Zizou_Bergs,2026-06-27,Eastbourne,F,Grass,False,3,tb7,1,Ugo Humbert,Zizou Bergs,True,tournament_heuristic,complete,0,True,False,True
+20260627-M-Mallorca-F-Ethan_Quinn-Alejandro_Davidovich_Fokina,2026-06-27,Mallorca,F,Grass,False,3,tb7,1,Ethan Quinn,Alejandro Davidovich Fokina,True,tournament_heuristic,complete,0,False,True,True
+20260629-M-Wimbledon-R128-Casper_Ruud-Hubert_Hurkacz,2026-06-29,Wimbledon,R128,Grass,False,5,tb10,A,Casper Ruud,Hubert Hurkacz,True,tournament_heuristic,complete,0,False,True,True
+20260629-M-Wimbledon-R128-Jannik_Sinner-Miomir_Kecmanovic,2026-06-29,Wimbledon,R128,Grass,False,5,tb10,A,Jannik Sinner,Miomir Kecmanovic,True,tournament_heuristic,complete,1,False,True,True
+20260629-M-Wimbledon-R128-Learner_Tien-Dalibor_Svrcina,2026-06-29,Wimbledon,R128,Grass,False,5,tb10,A,Learner Tien,Dalibor Svrcina,True,tournament_heuristic,complete,1,False,True,True
+20260629-M-Wimbledon-R128-Marin_Cilic-Daniil_Medvedev,2026-06-29,Wimbledon,R128,Grass,False,5,tb10,A,Marin Cilic,Daniil Medvedev,True,tournament_heuristic,complete,0,False,True,True
+20260629-M-Wimbledon-R128-Rafael_Jodar-Felix_Gill,2026-06-29,Wimbledon,R128,Grass,False,5,tb10,A,Rafael Jodar,Felix Gill,True,tournament_heuristic,complete,1,False,True,True
+20260629-M-Wimbledon-R128-Roberto_Bautista_Agut-Joao_Fonseca,2026-06-29,Wimbledon,R128,Grass,False,5,tb10,A,Roberto Bautista Agut,Joao Fonseca,True,tournament_heuristic,complete,0,True,False,True
+20260629-M-Wimbledon-R128-Stefanos_Tsitsipas-Hugo_Gaston,2026-06-29,Wimbledon,R128,Grass,False,5,tb10,A,Stefanos Tsitsipas,Hugo Gaston,True,tournament_heuristic,complete,1,False,True,True
+20260630-M-Wimbledon-R128-Stan_Wawrinka-Matteo_Berrettini,2026-06-30,Wimbledon,R128,Grass,False,5,tb10,A,Stan Wawrinka,Matteo Berrettini,True,tournament_heuristic,complete,0,False,True,True
+20260630-M-Wimbledon-R128-Taylor_Fritz-Dusan_Lajovic,2026-06-30,Wimbledon,R128,Grass,False,5,tb10,A,Taylor Fritz,Dusan Lajovic,True,tournament_heuristic,complete,1,True,False,True
+20260701-M-Wimbledon-R64-Hubert_Hurkacz-Sebastian_Ofner,2026-07-01,Wimbledon,R64,Grass,False,5,tb10,A,Hubert Hurkacz,Sebastian Ofner,True,tournament_heuristic,complete,1,False,True,True
+20260701-M-Wimbledon-R64-Joao_Fonseca-Jesper_De_Jong,2026-07-01,Wimbledon,R64,Grass,False,5,tb10,A,Joao Fonseca,Jesper De Jong,True,tournament_heuristic,complete,1,True,False,True
+20260701-M-Wimbledon-R64-Novak_Djokovic-Stefanos_Tsitsipas,2026-07-01,Wimbledon,R64,Grass,False,5,tb10,A,Novak Djokovic,Stefanos Tsitsipas,True,tournament_heuristic,complete,1,True,False,True
+20260702-M-Wimbledon-R64-Alex_De_Minaur-Adrian_Mannarino,2026-07-02,Wimbledon,R64,Grass,False,5,tb10,A,Alex De Minaur,Adrian Mannarino,True,tournament_heuristic,complete,1,False,True,True
+20260702-M-Wimbledon-R64-Nuno_Borges-Jannik_Sinner,2026-07-02,Wimbledon,R64,Grass,False,5,tb10,A,Nuno Borges,Jannik Sinner,True,tournament_heuristic,complete,0,False,True,True
+20260703-M-Wimbledon-R32-Hubert_Hurkacz-Tommy_Paul,2026-07-03,Wimbledon,R32,Grass,False,5,tb10,A,Hubert Hurkacz,Tommy Paul,True,tournament_heuristic,complete,1,False,True,True
+20260703-M-Wimbledon-R32-Jenson_Brooksby-Jannik_Sinner,2026-07-03,Wimbledon,R32,Grass,False,5,tb10,A,Jenson Brooksby,Jannik Sinner,True,tournament_heuristic,complete,0,False,True,True
+20260703-M-Wimbledon-R32-Rafael_Jodar-Shintaro_Mochizuki,2026-07-03,Wimbledon,R32,Grass,False,5,tb10,A,Rafael Jodar,Shintaro Mochizuki,True,tournament_heuristic,complete,0,False,True,True
+20260703-M-Wimbledon-R32-Roman_Safiullin-Joao_Fonseca,2026-07-03,Wimbledon,R32,Grass,False,5,tb10,A,Roman Safiullin,Joao Fonseca,True,tournament_heuristic,complete,1,True,False,True
+20260704-M-Wimbledon-R32-Arthur_Fery-Zizou_Bergs,2026-07-04,Wimbledon,R32,Grass,False,5,tb10,A,Arthur Fery,Zizou Bergs,True,tournament_heuristic,complete,1,False,True,True
+20260704-M-Wimbledon-R32-Grigor_Dimitrov-Matteo_Berrettini,2026-07-04,Wimbledon,R32,Grass,False,5,tb10,A,Grigor Dimitrov,Matteo Berrettini,True,tournament_heuristic,complete,1,False,True,True
+20260705-M-Wimbledon-R16-Hubert_Hurkacz-Jan_Lennard_Struff,2026-07-05,Wimbledon,R16,Grass,False,5,tb10,A,Hubert Hurkacz,Jan Lennard Struff,True,tournament_heuristic,invalid,,False,False,True
+20260706-M-Wimbledon-R16-Grigor_Dimitrov-Arthur_Fery,2026-07-06,Wimbledon,R16,Grass,False,5,tb10,A,Grigor Dimitrov,Arthur Fery,True,tournament_heuristic,complete,0,False,True,True
+20260706-M-Wimbledon-R16-Shintaro_Mochizuki-Jannik_Sinner,2026-07-06,Wimbledon,R16,Grass,False,5,tb10,A,Shintaro Mochizuki,Jannik Sinner,True,tournament_heuristic,complete,0,True,False,True
+20260706-M-Wimbledon-R16-Taylor_Fritz-Alexander_Bublik,2026-07-06,Wimbledon,R16,Grass,False,5,tb10,A,Taylor Fritz,Alexander Bublik,True,tournament_heuristic,complete,1,False,True,True
+20260707-M-Wimbledon-QF-Jan_Lennard_Struff-Jannik_Sinner,2026-07-07,Wimbledon,QF,Grass,False,5,tb10,A,Jan Lennard Struff,Jannik Sinner,True,tournament_heuristic,complete,0,False,True,True
+20260707-M-Wimbledon-QF-Novak_Djokovic-Felix_Auger_Aliassime,2026-07-07,Wimbledon,QF,Grass,False,5,tb10,A,Novak Djokovic,Felix Auger Aliassime,True,tournament_heuristic,complete,1,True,False,True
+20260708-M-Wimbledon-QF-Arthur_Fery-Flavio_Cobolli,2026-07-08,Wimbledon,QF,Grass,False,5,tb10,A,Arthur Fery,Flavio Cobolli,True,tournament_heuristic,complete,1,False,True,True
+20260708-M-Wimbledon-QF-Taylor_Fritz-Alexander_Zverev,2026-07-08,Wimbledon,QF,Grass,False,5,tb10,A,Taylor Fritz,Alexander Zverev,True,tournament_heuristic,complete,0,True,False,True
+20260710-M-Wimbledon-SF-Alexander_Zverev-Arthur_Fery,2026-07-10,Wimbledon,SF,Grass,False,5,tb10,A,Alexander Zverev,Arthur Fery,True,tournament_heuristic,complete,1,False,True,True
+20260710-M-Wimbledon-SF-Novak_Djokovic-Jannik_Sinner,2026-07-10,Wimbledon,SF,Grass,False,5,tb10,A,Novak Djokovic,Jannik Sinner,True,tournament_heuristic,complete,0,False,True,True
+20260712-M-Wimbledon-F-Jannik_Sinner-Alexander_Zverev,2026-07-12,Wimbledon,F,Grass,False,5,tb10,A,Jannik Sinner,Alexander Zverev,True,tournament_heuristic,complete,1,True,False,True
+20260713-M-Umag-R32-Dino_Prizmic-Vit_Kopriva,2026-07-13,Umag,R32,Clay,False,3,tb7,1,Dino Prizmic,Vit Kopriva,True,tournament_heuristic,complete,1,False,True,True
+20260714-M-Gstaad-R32-Stefanos_Tsitsipas-Ignacio_Buse,2026-07-14,Gstaad,R32,Clay,False,3,tb7,1,Stefanos Tsitsipas,Ignacio Buse,True,tournament_heuristic,complete,1,False,True,True
+20260716-M-Bastad-R16-Jesper_De_Jong-Sebastian_Baez,2026-07-16,Bastad,R16,Clay,False,3,tb7,1,Jesper De Jong,Sebastian Baez,True,tournament_heuristic,complete,0,False,True,True
+20260717-M-Bastad-QF-Andrey_Rublev-Sebastian_Baez,2026-07-17,Bastad,QF,Clay,False,3,tb7,1,Andrey Rublev,Sebastian Baez,True,tournament_heuristic,complete,1,False,True,True
+20260717-M-Gstaad-QF-Casper_Ruud-Juan_Manuel_Cerundolo,2026-07-17,Gstaad,QF,Clay,False,3,tb7,1,Casper Ruud,Juan Manuel Cerundolo,True,tournament_heuristic,complete,0,False,True,True
+20260717-M-Umag-SF-Daniel_Merida_Aguilar-Roman_Andres_Burruchaga,2026-07-17,Umag,SF,Clay,False,3,tb7,1,Daniel Merida Aguilar,Roman Andres Burruchaga,True,tournament_heuristic,complete,1,False,True,True
+20260718-M-Bastad-SF-Adolfo_Daniel_Vallejo-Luciano_Darderi,2026-07-18,Bastad,SF,Clay,False,3,tb7,1,Adolfo Daniel Vallejo,Luciano Darderi,True,tournament_heuristic,complete,0,False,True,True
+20260718-M-Bastad-SF-Alejandro_Tabilo-Andrey_Rublev,2026-07-18,Bastad,SF,Clay,False,3,tb7,1,Alejandro Tabilo,Andrey Rublev,True,tournament_heuristic,complete,0,True,False,True
+20260718-M-Gstaad-SF-Alexander_Shevchenko-Stefanos_Tsitsipas,2026-07-18,Gstaad,SF,Clay,False,3,tb7,1,Alexander Shevchenko,Stefanos Tsitsipas,True,tournament_heuristic,complete,0,False,True,True
+20260718-M-Umag-F-Damir_Dzumhur-Daniel_Merida_Aguilar,2026-07-18,Umag,F,Clay,False,3,tb7,1,Damir Dzumhur,Daniel Merida Aguilar,True,tournament_heuristic,complete,0,False,True,True
+20260719-M-Bastad-F-Andrey_Rublev-Luciano_Darderi,2026-07-19,Bastad,F,Clay,False,3,tb7,1,Andrey Rublev,Luciano Darderi,True,tournament_heuristic,complete,1,False,True,True
+20260719-M-Gstaad-F-Stefanos_Tsitsipas-Raphael_Collignon,2026-07-19,Gstaad,F,Clay,False,3,tb7,1,Stefanos Tsitsipas,Raphael Collignon,True,tournament_heuristic,complete,1,False,True,True
+20260720-M-Kitzbuhel-R32-Alexandre_Muller-Mariano_Navone,2026-07-20,Kitzbuhel,R32,Clay,False,3,tb7,1,Alexandre Muller,Mariano Navone,True,tournament_heuristic,complete,0,False,True,True
+20260722-M-Estoril-R16-Alejandro_Tabilo-Tiago_Torres,2026-07-22,Estoril,R16,Clay,False,3,tb7,1,Alejandro Tabilo,Tiago Torres,True,tournament_heuristic,complete,0,False,True,True
+20260722-M-Kitzbuhel-R16-Quentin_Halys-Valentin_Vacherot,2026-07-22,Kitzbuhel,R16,Clay,False,3,tb7,1,Quentin Halys,Valentin Vacherot,True,tournament_heuristic,complete,1,False,True,True
+20260723-M-Estoril-R16-Andrey_Rublev-Timofey_Skatov,2026-07-23,Estoril,R16,Clay,False,3,tb7,1,Andrey Rublev,Timofey Skatov,True,tournament_heuristic,complete,1,False,True,True
+20260723-M-Kitzbuhel-QF-Quentin_Halys-Mariano_Navone,2026-07-23,Kitzbuhel,QF,Clay,False,3,tb7,1,Quentin Halys,Mariano Navone,True,tournament_heuristic,complete,1,False,True,True
+20260724-M-Kitzbuhel-SF-Alexander_Bublik-Tomas_Martin_Etcheverry,2026-07-24,Kitzbuhel,SF,Clay,False,3,tb7,1,Alexander Bublik,Tomas Martin Etcheverry,True,tournament_heuristic,complete,1,True,False,True
+20260725-M-Kitzbuhel-F-Quentin_Halys-Alexander_Bublik,2026-07-25,Kitzbuhel,F,Clay,False,3,tb7,1,Quentin Halys,Alexander Bublik,True,tournament_heuristic,complete,1,False,True,True
+20260726-M-Estoril-F-Alexander_Blockx-Luca_Van_Assche,2026-07-26,Estoril,F,Clay,False,3,tb7,1,Alexander Blockx,Luca Van Assche,True,tournament_heuristic,complete,0,False,True,True
+20260727-M-Washington-R32-Lorenzo_Musetti-Matteo_Arnaldi,2026-07-27,Washington,R32,Hard,False,3,tb7,1,Lorenzo Musetti,Matteo Arnaldi,True,tournament_heuristic,invalid,,False,False,True
+20260727-M-Washington-R32-Taylor_Fritz-Zizou_Bergs,2026-07-27,Washington,R32,Hard,False,3,tb7,1,Taylor Fritz,Zizou Bergs,True,tournament_heuristic,complete,1,False,True,True
+20260728-M-Washington-R32-Alex_Michelsen-Mackenzie_Mcdonald,2026-07-28,Washington,R32,Hard,False,3,tb7,1,Alex Michelsen,Mackenzie Mcdonald,True,tournament_heuristic,complete,1,False,True,True
+20260728-M-Washington-R32-Cruz_Hewitt-Marcos_Giron,2026-07-28,Washington,R32,Hard,False,3,tb7,1,Cruz Hewitt,Marcos Giron,True,tournament_heuristic,complete,1,False,True,True
+20260728-M-Washington-R32-Rafael_Jodar-Arthur_Fils,2026-07-28,Washington,R32,Hard,False,3,tb7,1,Rafael Jodar,Arthur Fils,True,tournament_heuristic,complete,1,False,True,True
+20260729-M-Washington-R32-Stefanos_Tsitsipas-Alex_De_Minaur,2026-07-29,Washington,R32,Hard,False,3,tb7,1,Stefanos Tsitsipas,Alex De Minaur,True,tournament_heuristic,complete,0,False,True,True
+20260731-M-Washington-QF-Lorenzo_Musetti-Rafael_Jodar,2026-07-31,Washington,QF,Hard,False,3,tb7,1,Lorenzo Musetti,Rafael Jodar,True,tournament_heuristic,complete,0,False,True,True
+20260731-M-Washington-R16-Taylor_Fritz-Kamil_Majchrzak,2026-07-31,Washington,R16,Hard,False,3,tb7,1,Taylor Fritz,Kamil Majchrzak,True,tournament_heuristic,complete,1,False,True,True
+20260801-M-Los_Cabos-F-Arthur_Gea-Denis_Shapovalov,2026-08-01,Los Cabos,F,Hard,False,3,tb7,1,Arthur Gea,Denis Shapovalov,True,tournament_heuristic,complete,1,False,True,True
+20260801-M-Washington-SF-Rafael_Jodar-Alejandro_Tabilo,2026-08-01,Washington,SF,Hard,False,3,tb7,1,Rafael Jodar,Alejandro Tabilo,True,tournament_heuristic,complete,1,False,True,True
+20260803-M-Washington-F-Taylor_Fritz-Rafael_Jodar,2026-08-03,Washington,F,Hard,False,3,tb7,1,Taylor Fritz,Rafael Jodar,True,tournament_heuristic,complete,1,False,True,True
+20260804-M-Canada_Masters-R128-Adrian_Mannarino-Jacob_Fearnley,2026-08-04,Canada Masters,R128,Hard,False,3,tb7,1,Adrian Mannarino,Jacob Fearnley,True,tournament_heuristic,complete,0,False,True,True
+20260804-M-Canada_Masters-R128-Hubert_Hurkacz-Marcos_Giron,2026-08-04,Canada Masters,R128,Hard,False,3,tb7,1,Hubert Hurkacz,Marcos Giron,True,tournament_heuristic,complete,1,False,True,True
+20260804-M-Canada_Masters-R64-Brandon_Nakashima-Daniel_Altmaier,2026-08-04,Canada Masters,R64,Hard,False,3,tb7,1,Brandon Nakashima,Daniel Altmaier,True,tournament_heuristic,complete,1,False,True,True
+20260805-M-Canada_Masters-R128-Martin_Damm-Stefanos_Tsitsipas,2026-08-05,Canada Masters,R128,Hard,False,3,tb7,1,Martin Damm,Stefanos Tsitsipas,True,tournament_heuristic,complete,0,False,True,True
+20260805-M-Canada_Masters-R64-Daniil_Medvedev-Botic_Van_De_Zandschulp,2026-08-05,Canada Masters,R64,Hard,False,3,tb7,1,Daniil Medvedev,Botic Van De Zandschulp,True,tournament_heuristic,complete,0,False,True,True
+20260805-M-Canada_Masters-R64-Hubert_Hurkacz-Alejandro_Tabilo,2026-08-05,Canada Masters,R64,Hard,False,3,tb7,1,Hubert Hurkacz,Alejandro Tabilo,True,tournament_heuristic,complete,1,False,True,True
+20260805-M-Canada_Masters-R64-Joao_Fonseca-Stefanos_Tsitsipas,2026-08-05,Canada Masters,R64,Hard,False,3,tb7,1,Joao Fonseca,Stefanos Tsitsipas,True,tournament_heuristic,complete,1,False,True,True
+20260805-M-Canada_Masters-R64-Tallon_Griekspoor-Alexander_Zverev,2026-08-05,Canada Masters,R64,Hard,False,3,tb7,1,Tallon Griekspoor,Alexander Zverev,True,tournament_heuristic,complete,1,True,False,True
+20260805-M-Canada_Masters-R64-Taylor_Fritz-Thiago_Agustin_Tirante,2026-08-05,Canada Masters,R64,Hard,False,3,tb7,1,Taylor Fritz,Thiago Agustin Tirante,True,tournament_heuristic,complete,0,False,True,True
+20260805-M-Canada_Masters-R64-Ugo_Humbert-Daniel_Merida_Aguilar,2026-08-05,Canada Masters,R64,Hard,False,3,tb7,1,Ugo Humbert,Daniel Merida Aguilar,True,tournament_heuristic,complete,0,False,True,True
+20260806-M-Canada_Masters-R32-Arthur_Fils-Mariano_Navone,2026-08-06,Canada Masters,R32,Hard,False,3,tb7,1,Arthur Fils,Mariano Navone,True,tournament_heuristic,complete,1,False,True,True
+20260806-M-Canada_Masters-R32-Lorenzo_Musetti-Rafael_Jodar,2026-08-06,Canada Masters,R32,Hard,False,3,tb7,1,Lorenzo Musetti,Rafael Jodar,True,tournament_heuristic,complete,0,True,False,True
+20260807-M-Canada_Masters-R32-Alex_Michelsen-Daniel_Merida_Aguilar,2026-08-07,Canada Masters,R32,Hard,False,3,tb7,1,Alex Michelsen,Daniel Merida Aguilar,True,tournament_heuristic,complete,0,False,True,True
+20260807-M-Canada_Masters-R32-Ben_Shelton-Zizou_Bergs,2026-08-07,Canada Masters,R32,Hard,False,3,tb7,1,Ben Shelton,Zizou Bergs,True,tournament_heuristic,complete,1,False,True,True
+20260807-M-Canada_Masters-R32-Casper_Ruud-Joao_Fonseca,2026-08-07,Canada Masters,R32,Hard,False,3,tb7,1,Casper Ruud,Joao Fonseca,True,tournament_heuristic,complete,0,False,True,True
+20260807-M-Canada_Masters-R32-Hubert_Hurkacz-Botic_Van_De_Zandschulp,2026-08-07,Canada Masters,R32,Hard,False,3,tb7,1,Hubert Hurkacz,Botic Van De Zandschulp,True,tournament_heuristic,complete,0,False,True,True
+20260808-M-Canada_Masters-R16-Rafael_Jodar-Jiri_Lehecka,2026-08-08,Canada Masters,R16,Hard,False,3,tb7,1,Rafael Jodar,Jiri Lehecka,True,tournament_heuristic,complete,1,False,True,True
+20260809-M-Canada_Masters-R16-Ben_Shelton-Joao_Fonseca,2026-08-09,Canada Masters,R16,Hard,False,3,tb7,1,Ben Shelton,Joao Fonseca,True,tournament_heuristic,complete,1,False,True,True
+20260809-M-Canada_Masters-R16-Learner_Tien-Thiago_Agustin_Tirante,2026-08-09,Canada Masters,R16,Hard,False,3,tb7,1,Learner Tien,Thiago Agustin Tirante,True,tournament_heuristic,complete,1,False,True,True
+20260809-M-Canada_Masters-R16-Tallon_Griekspoor-Daniel_Merida_Aguilar,2026-08-09,Canada Masters,R16,Hard,False,3,tb7,1,Tallon Griekspoor,Daniel Merida Aguilar,True,tournament_heuristic,complete,0,False,True,True
+20260811-M-Canada_Masters-QF-Learner_Tien-Daniel_Merida_Aguilar,2026-08-11,Canada Masters,QF,Hard,False,3,tb7,1,Learner Tien,Daniel Merida Aguilar,True,tournament_heuristic,complete,1,False,True,True
+20260811-M-Canada_Masters-QF-Rafael_Jodar-Arthur_Fils,2026-08-11,Canada Masters,QF,Hard,False,3,tb7,1,Rafael Jodar,Arthur Fils,True,tournament_heuristic,complete,1,False,True,True
+20260812-M-Canada_Masters-QF-Jakub_Mensik-Ben_Shelton,2026-08-12,Canada Masters,QF,Hard,False,3,tb7,1,Jakub Mensik,Ben Shelton,True,tournament_heuristic,complete,0,False,True,True
+20260812-M-Canada_Masters-SF-Ben_Shelton-Learner_Tien,2026-08-12,Canada Masters,SF,Hard,False,3,tb7,1,Ben Shelton,Learner Tien,True,tournament_heuristic,complete,1,False,True,True
+20260812-M-Canada_Masters-SF-Brandon_Nakashima-Rafael_Jodar,2026-08-12,Canada Masters,SF,Hard,False,3,tb7,1,Brandon Nakashima,Rafael Jodar,True,tournament_heuristic,complete,1,False,True,True
+20260813-M-Canada_Masters-F-Brandon_Nakashima-Ben_Shelton,2026-08-13,Canada Masters,F,Hard,False,3,tb7,1,Brandon Nakashima,Ben Shelton,True,tournament_heuristic,complete,0,False,True,True
+20260813-M-Cincinnati_Masters-R128-Gael_Monfils-Rinky_Hijikata,2026-08-13,Cincinnati Masters,R128,Hard,False,3,tb7,1,Gael Monfils,Rinky Hijikata,True,tournament_heuristic,complete,0,False,True,True
+20260814-M-Cincinnati_Masters-R128-Sho_Shimabukuro-Hubert_Hurkacz,2026-08-14,Cincinnati Masters,R128,Hard,False,3,tb7,1,Sho Shimabukuro,Hubert Hurkacz,True,tournament_heuristic,complete,0,False,True,True
+20260815-M-Cincinnati_Masters-R64-Hubert_Hurkacz-Tommy_Paul,2026-08-15,Cincinnati Masters,R64,Hard,False,3,tb7,1,Hubert Hurkacz,Tommy Paul,True,tournament_heuristic,complete,0,False,True,True
+20260815-M-Cincinnati_Masters-R64-Rafael_Jodar-Denis_Shapovalov,2026-08-15,Cincinnati Masters,R64,Hard,False,3,tb7,1,Rafael Jodar,Denis Shapovalov,True,tournament_heuristic,complete,1,False,True,True
+20260816-M-Cincinnati_Masters-R64-Felix_Auger_Aliassime-Stefanos_Tsitsipas,2026-08-16,Cincinnati Masters,R64,Hard,False,3,tb7,1,Felix Auger Aliassime,Stefanos Tsitsipas,True,tournament_heuristic,complete,1,False,True,True
+20260816-M-Cincinnati_Masters-R64-Joao_Fonseca-Botic_Van_De_Zandschulp,2026-08-16,Cincinnati Masters,R64,Hard,False,3,tb7,1,Joao Fonseca,Botic Van De Zandschulp,True,tournament_heuristic,complete,1,False,True,True
+20260817-M-Cincinnati_Masters-R64-Frances_Tiafoe-Lorenzo_Sonego,2026-08-17,Cincinnati Masters,R64,Hard,False,3,tb7,1,Frances Tiafoe,Lorenzo Sonego,True,tournament_heuristic,complete,1,False,True,True
+20260818-M-Cincinnati_Masters-R32-Alejandro_Tabilo-Rafael_Jodar,2026-08-18,Cincinnati Masters,R32,Hard,False,3,tb7,1,Alejandro Tabilo,Rafael Jodar,True,tournament_heuristic,complete,0,False,True,True
+20260819-M-Cincinnati_Masters-R16-Arthur_Fils-Alex_De_Minaur,2026-08-19,Cincinnati Masters,R16,Hard,False,3,tb7,1,Arthur Fils,Alex De Minaur,True,tournament_heuristic,complete,1,False,True,True
+20260820-M-Cancun_CH-R16-Hubert_Hurkacz-Henrique_Rocha,2026-08-20,Cancun CH,R16,Hard,False,3,tb7,1,Hubert Hurkacz,Henrique Rocha,False,tournament_heuristic,complete,1,False,True,True
+20260820-M-Cincinnati_Masters-QF-Arthur_Fils-Thiago_Agustin_Tirante,2026-08-20,Cincinnati Masters,QF,Hard,False,3,tb7,1,Arthur Fils,Thiago Agustin Tirante,True,tournament_heuristic,complete,1,False,True,True
+20260821-M-Cancun_CH-QF-Hubert_Hurkacz-Roman_Safiullin,2026-08-21,Cancun CH,QF,Hard,False,3,tb7,1,Hubert Hurkacz,Roman Safiullin,False,tournament_heuristic,complete,1,False,True,True
+20260822-M-Cancun_CH-SF-Hubert_Hurkacz-Moez_Echargui,2026-08-22,Cancun CH,SF,Hard,False,3,tb7,1,Hubert Hurkacz,Moez Echargui,False,tournament_heuristic,complete,1,False,True,True
+20260822-M-Cincinnati_Masters-SF-Arthur_Fils-Flavio_Cobolli,2026-08-22,Cincinnati Masters,SF,Hard,False,3,tb7,1,Arthur Fils,Flavio Cobolli,True,tournament_heuristic,complete,1,False,True,True
+20260822-M-Cincinnati_Masters-SF-Brandon_Nakashima-Frances_Tiafoe,2026-08-22,Cincinnati Masters,SF,Hard,False,3,tb7,1,Brandon Nakashima,Frances Tiafoe,True,tournament_heuristic,complete,0,False,True,True
+20260823-M-Cancun_CH-F-Hubert_Hurkacz-Sebastian_Baez,2026-08-23,Cancun CH,F,Hard,False,3,tb7,1,Hubert Hurkacz,Sebastian Baez,False,tournament_heuristic,complete,1,False,True,True
+20260823-M-Cincinnati_Masters-F-Arthur_Fils-Frances_Tiafoe,2026-08-23,Cincinnati Masters,F,Hard,False,3,tb7,1,Arthur Fils,Frances Tiafoe,True,tournament_heuristic,complete,1,False,True,True
+20260823-M-Winston_Salem-R64-Giovanni_Mpetshi_Perricard-Jenson_Brooksby,2026-08-23,Winston Salem,R64,Hard,False,3,tb7,1,Giovanni Mpetshi Perricard,Jenson Brooksby,True,tournament_heuristic,complete,0,False,True,True
+20260824-M-US_Open-Q1-Spencer_Johnson-Cristian_Garin,2026-08-24,US Open,Q1,Hard,False,5,tb10,A,Spencer Johnson,Cristian Garin,True,tournament_heuristic,invalid,,False,False,True
+20260829-M-Winston_Salem-F-Ignacio_Buse-Arthur_Fery,2026-08-29,Winston Salem,F,Hard,False,3,tb7,1,Ignacio Buse,Arthur Fery,True,tournament_heuristic,complete,1,False,True,True
+20260830-M-US_Open-R128-Aleksandar_Vukic-Rei_Sakamoto,2026-08-30,US Open,R128,Hard,False,5,tb10,A,Aleksandar Vukic,Rei Sakamoto,True,tournament_heuristic,complete,0,True,False,True
+20260830-M-US_Open-R128-Arthur_Rinderknech-Sho_Shimabukuro,2026-08-30,US Open,R128,Hard,False,5,tb10,A,Arthur Rinderknech,Sho Shimabukuro,True,tournament_heuristic,complete,1,False,True,True
+20260830-M-US_Open-R128-Coleman_Wong-Tommy_Paul,2026-08-30,US Open,R128,Hard,False,5,tb10,A,Coleman Wong,Tommy Paul,True,tournament_heuristic,complete,0,False,True,True
+20260830-M-US_Open-R128-J_J_Wolf-Alexander_Bublik,2026-08-30,US Open,R128,Hard,False,5,tb10,A,J J Wolf,Alexander Bublik,True,tournament_heuristic,complete,0,False,True,True
+20260830-M-US_Open-R128-Novak_Djokovic-Mariano_Navone,2026-08-30,US Open,R128,Hard,False,5,tb10,A,Novak Djokovic,Mariano Navone,True,tournament_heuristic,complete,0,False,True,True
+20260831-M-US_Open-R128-Hubert_Hurkacz-Damir_Dzumhur,2026-08-31,US Open,R128,Hard,False,5,tb10,A,Hubert Hurkacz,Damir Dzumhur,True,tournament_heuristic,complete,1,False,True,True
+20260831-M-US_Open-R128-Roman_Safiullin-Carlos_Alcaraz,2026-08-31,US Open,R128,Hard,False,5,tb10,A,Roman Safiullin,Carlos Alcaraz,True,tournament_heuristic,complete,0,False,True,True
+20260831-M-US_Open-R128-Stan_Wawrinka-Matteo_Berrettini,2026-08-31,US Open,R128,Hard,False,5,tb10,A,Stan Wawrinka,Matteo Berrettini,True,tournament_heuristic,complete,0,False,True,True
+20260901-M-US_Open-R128-Taylor_Fritz-Darwin_Blanch,2026-09-01,US Open,R128,Hard,False,5,tb10,A,Taylor Fritz,Darwin Blanch,True,tournament_heuristic,complete,1,False,True,True
+20260902-M-US_Open-R128-Lorenzo_Sonego-Alexander_Zverev,2026-09-02,US Open,R128,Hard,False,5,tb10,A,Lorenzo Sonego,Alexander Zverev,True,tournament_heuristic,complete,0,False,True,True
+20260902-M-US_Open-R64-Ben_Shelton-Hubert_Hurkacz,2026-09-02,US Open,R64,Hard,False,5,tb10,A,Ben Shelton,Hubert Hurkacz,True,tournament_heuristic,complete,1,True,False,True
+20260902-M-US_Open-R64-Carlos_Alcaraz-Jaime_Faria,2026-09-02,US Open,R64,Hard,False,5,tb10,A,Carlos Alcaraz,Jaime Faria,True,tournament_heuristic,complete,1,False,True,True
+20260903-M-US_Open-R64-Alex_De_Minaur-Botic_Van_De_Zandschulp,2026-09-03,US Open,R64,Hard,False,5,tb10,A,Alex De Minaur,Botic Van De Zandschulp,True,tournament_heuristic,complete,0,False,True,True
+20260904-M-US_Open-R64-Learner_Tien-Gael_Monfils,2026-09-04,US Open,R64,Hard,False,5,tb10,A,Learner Tien,Gael Monfils,True,tournament_heuristic,complete,1,True,False,True
+20260905-M-US_Open-R32-Alexander_Blockx-Flavio_Cobolli,2026-09-05,US Open,R32,Hard,False,5,tb10,A,Alexander Blockx,Flavio Cobolli,True,tournament_heuristic,complete,1,True,False,True
+20260905-M-US_Open-R32-Zizou_Bergs-Botic_Van_De_Zandschulp,2026-09-05,US Open,R32,Hard,False,5,tb10,A,Zizou Bergs,Botic Van De Zandschulp,True,tournament_heuristic,complete,0,False,True,True
+20260907-M-US_Open-R16-Arthur_Gea-Botic_Van_De_Zandschulp,2026-09-07,US Open,R16,Hard,False,5,tb10,A,Arthur Gea,Botic Van De Zandschulp,True,tournament_heuristic,complete,0,False,True,True
+20260907-M-US_Open-R16-Karen_Khachanov-Learner_Tien,2026-09-07,US Open,R16,Hard,False,5,tb10,A,Karen Khachanov,Learner Tien,True,tournament_heuristic,complete,1,False,True,True
+20260908-M-US_Open-QF-Alex_Michelsen-Frances_Tiafoe,2026-09-08,US Open,QF,Hard,False,5,tb10,A,Alex Michelsen,Frances Tiafoe,True,tournament_heuristic,complete,0,True,False,True
+20260908-M-US_Open-QF-Ben_Shelton-Carlos_Alcaraz,2026-09-08,US Open,QF,Hard,False,5,tb10,A,Ben Shelton,Carlos Alcaraz,True,tournament_heuristic,complete,1,False,True,True
+20260908-M-US_Open-R16-Luciano_Darderi-Alexander_Zverev,2026-09-08,US Open,R16,Hard,False,5,tb10,A,Luciano Darderi,Alexander Zverev,True,tournament_heuristic,complete,0,False,True,True
+20260909-M-US_Open-R16-Carlos_Alcaraz-Tommy_Paul,2026-09-09,US Open,R16,Hard,False,5,tb10,A,Carlos Alcaraz,Tommy Paul,True,tournament_heuristic,complete,1,False,True,True
+20260911-M-US_Open-SF-Alexander_Zverev-Karen_Khachanov,2026-09-11,US Open,SF,Hard,False,5,tb10,A,Alexander Zverev,Karen Khachanov,True,tournament_heuristic,complete,1,True,False,True
+20260911-M-US_Open-SF-Ben_Shelton-Frances_Tiafoe,2026-09-11,US Open,SF,Hard,False,5,tb10,A,Ben Shelton,Frances Tiafoe,True,tournament_heuristic,complete,1,False,True,True
+20260913-M-US_Open-F-Ben_Shelton-Alexander_Zverev,2026-09-13,US Open,F,Hard,False,5,tb10,A,Ben Shelton,Alexander Zverev,True,tournament_heuristic,complete,0,False,True,True
+20260918-M-Davis_Cup_WG1-RR-Johan_Alexander_Rodriguez-Botic_Van_De_Zandschulp,2026-09-18,Davis Cup WG1,RR,Hard,False,3,tb7,1,Johan Alexander Rodriguez,Botic Van De Zandschulp,True,tournament_heuristic,complete,0,False,True,True
+20260918-M-Davis_Cup_WG1-RR-Nicolas_Mejia-Tallon_Griekspoor,2026-09-18,Davis Cup WG1,RR,Hard,False,3,tb7,1,Nicolas Mejia,Tallon Griekspoor,True,tournament_heuristic,complete,0,False,True,True
+20260919-M-Davis_Cup_WG1-RR-Samuel_Heredia-Jesper_De_Jong,2026-09-19,Davis Cup WG1,RR,Hard,False,3,tb7,1,Samuel Heredia,Jesper De Jong,True,tournament_heuristic,complete,0,False,True,True
+20260924-M-Chengdu-R32-Alexander_Shevchenko-Hubert_Hurkacz,2026-09-24,Chengdu,R32,Hard,False,3,tb7,1,Alexander Shevchenko,Hubert Hurkacz,True,tournament_heuristic,complete,0,True,False,True
+20260925-M-Hangzhou-R16-Rinky_Hijikata-Andrey_Rublev,2026-09-25,Hangzhou,R16,Hard,False,3,tb7,1,Rinky Hijikata,Andrey Rublev,True,tournament_heuristic,complete,0,False,True,True
+20260926-M-Chengdu-R16-Hubert_Hurkacz-Martin_Damm,2026-09-26,Chengdu,R16,Hard,False,3,tb7,1,Hubert Hurkacz,Martin Damm,True,tournament_heuristic,complete,1,False,True,True
+20260927-M-Chengdu-QF-Hubert_Hurkacz-Lloyd_Harris,2026-09-27,Chengdu,QF,Hard,False,3,tb7,1,Hubert Hurkacz,Lloyd Harris,True,tournament_heuristic,complete,1,False,True,True
+20260928-M-Chengdu-SF-Hubert_Hurkacz-Denis_Shapovalov,2026-09-28,Chengdu,SF,Hard,False,3,tb7,1,Hubert Hurkacz,Denis Shapovalov,True,tournament_heuristic,complete,1,False,True,True
+20260929-M-Chengdu-F-Hubert_Hurkacz-Alejandro_Davidovich_Fokina,2026-09-29,Chengdu,F,Hard,False,3,tb7,1,Hubert Hurkacz,Alejandro Davidovich Fokina,True,tournament_heuristic,complete,0,False,True,True
+20260929-M-Hangzhou-F-Andrey_Rublev-Daniil_Medvedev,2026-09-29,Hangzhou,F,Hard,False,3,tb7,1,Andrey Rublev,Daniil Medvedev,True,tournament_heuristic,complete,0,False,True,True
+20260930-M-Beijing-R32-Karen_Khachanov-Felix_Auger_Aliassime,2026-09-30,Beijing,R32,Hard,False,3,tb7,1,Karen Khachanov,Felix Auger Aliassime,True,tournament_heuristic,complete,1,False,True,True
+20260930-M-Tokyo-R32-Alejandro_Tabilo-Tommy_Paul,2026-09-30,Tokyo,R32,Hard,False,3,tb7,1,Alejandro Tabilo,Tommy Paul,True,tournament_heuristic,complete,1,False,True,True
+20261001-M-Beijing-R32-Hubert_Hurkacz-Learner_Tien,2026-10-01,Beijing,R32,Hard,False,3,tb7,1,Hubert Hurkacz,Learner Tien,True,tournament_heuristic,complete,1,False,True,True
+20261001-M-Tokyo-R32-Kei_Nishikori-Frances_Tiafoe,2026-10-01,Tokyo,R32,Hard,False,3,tb7,1,Kei Nishikori,Frances Tiafoe,True,tournament_heuristic,complete,0,False,True,True
+20261001-M-Tokyo-R32-Rafael_Jodar-Adolfo_Daniel_Vallejo,2026-10-01,Tokyo,R32,Hard,False,3,tb7,1,Rafael Jodar,Adolfo Daniel Vallejo,True,tournament_heuristic,complete,0,False,True,True
+20261002-M-Beijing-R16-Arthur_Gea-Hubert_Hurkacz,2026-10-02,Beijing,R16,Hard,False,3,tb7,1,Arthur Gea,Hubert Hurkacz,True,tournament_heuristic,complete,0,True,False,True
+20261002-M-Beijing-R32-Pablo_Carreno_Busta-Daniil_Medvedev,2026-10-02,Beijing,R32,Hard,False,3,tb7,1,Pablo Carreno Busta,Daniil Medvedev,True,tournament_heuristic,complete,0,False,True,True
+20261002-M-Tokyo-R16-Arthur_Fils-Frances_Tiafoe,2026-10-02,Tokyo,R16,Hard,False,3,tb7,1,Arthur Fils,Frances Tiafoe,True,tournament_heuristic,complete,1,False,True,True
+20261003-M-Beijing-R16-Alexander_Zverev-Juncheng_Shang,2026-10-03,Beijing,R16,Hard,False,3,tb7,1,Alexander Zverev,Juncheng Shang,True,tournament_heuristic,complete,1,False,True,True
+20261003-M-Beijing-R16-Jan_Lennard_Struff-Daniil_Medvedev,2026-10-03,Beijing,R16,Hard,False,3,tb7,1,Jan Lennard Struff,Daniil Medvedev,True,tournament_heuristic,complete,0,False,True,True
+20261004-M-Beijing-QF-Francisco_Cerundolo-Daniil_Medvedev,2026-10-04,Beijing,QF,Hard,False,3,tb7,1,Francisco Cerundolo,Daniil Medvedev,True,tournament_heuristic,complete,0,False,True,True
+20261004-M-Beijing-QF-Hubert_Hurkacz-Karen_Khachanov,2026-10-04,Beijing,QF,Hard,False,3,tb7,1,Hubert Hurkacz,Karen Khachanov,True,tournament_heuristic,complete,1,False,True,True
+20261004-M-Beijing-QF-Novak_Djokovic-Alexander_Zverev,2026-10-04,Beijing,QF,Hard,False,3,tb7,1,Novak Djokovic,Alexander Zverev,True,tournament_heuristic,complete,1,False,True,True
+20261005-M-Beijing-SF-Hubert_Hurkacz-Alex_De_Minaur,2026-10-05,Beijing,SF,Hard,False,3,tb7,1,Hubert Hurkacz,Alex De Minaur,True,tournament_heuristic,invalid,,False,False,True
+20261006-M-Beijing-F-Novak_Djokovic-Alex_De_Minaur,2026-10-06,Beijing,F,Hard,False,3,tb7,1,Novak Djokovic,Alex De Minaur,True,tournament_heuristic,invalid,,False,False,True
+20261006-M-Tokyo-F-Carlos_Alcaraz-Jiri_Lehecka,2026-10-06,Tokyo,F,Hard,False,3,tb7,1,Carlos Alcaraz,Jiri Lehecka,True,tournament_heuristic,complete,1,False,True,True
+20261007-M-Shanghai_Masters-R128-Arthur_Gea-Jaime_Faria,2026-10-07,Shanghai Masters,R128,Hard,False,3,tb7,1,Arthur Gea,Jaime Faria,True,tournament_heuristic,complete,1,False,True,True
+20261008-M-Shanghai_Masters-R128-Hubert_Hurkacz-James_Duckworth,2026-10-08,Shanghai Masters,R128,Hard,False,3,tb7,1,Hubert Hurkacz,James Duckworth,True,tournament_heuristic,complete,1,False,True,True
+20261008-M-Shanghai_Masters-R128-Jaume_Munar-Jenson_Brooksby,2026-10-08,Shanghai Masters,R128,Hard,False,3,tb7,1,Jaume Munar,Jenson Brooksby,True,tournament_heuristic,complete,0,False,True,True
+20261010-M-Shanghai_Masters-R64-Hubert_Hurkacz-Novak_Djokovic,2026-10-10,Shanghai Masters,R64,Hard,False,3,tb7,1,Hubert Hurkacz,Novak Djokovic,True,tournament_heuristic,complete,1,False,True,True
+20261010-M-Shanghai_Masters-R64-Rafael_Jodar-Thiago_Agustin_Tirante,2026-10-10,Shanghai Masters,R64,Hard,False,3,tb7,1,Rafael Jodar,Thiago Agustin Tirante,True,tournament_heuristic,complete,1,False,True,True
+20261010-M-Shanghai_Masters-R64-Stefanos_Tsitsipas-Luciano_Darderi,2026-10-10,Shanghai Masters,R64,Hard,False,3,tb7,1,Stefanos Tsitsipas,Luciano Darderi,True,tournament_heuristic,complete,1,True,False,True
+20261011-M-Shanghai_Masters-R32-Ben_Shelton-Arthur_Gea,2026-10-11,Shanghai Masters,R32,Hard,False,3,tb7,1,Ben Shelton,Arthur Gea,True,tournament_heuristic,complete,0,False,True,True
+20261011-M-Shanghai_Masters-R32-Yi_Zhou-Hubert_Hurkacz,2026-10-11,Shanghai Masters,R32,Hard,False,3,tb7,1,Yi Zhou,Hubert Hurkacz,True,tournament_heuristic,complete,0,False,True,True
+20261012-M-Shanghai_Masters-R32-Carlos_Alcaraz-Zizou_Bergs,2026-10-12,Shanghai Masters,R32,Hard,False,3,tb7,1,Carlos Alcaraz,Zizou Bergs,True,tournament_heuristic,complete,0,False,True,True
+20261012-M-Shanghai_Masters-R32-Dalibor_Svrcina-Daniil_Medvedev,2026-10-12,Shanghai Masters,R32,Hard,False,3,tb7,1,Dalibor Svrcina,Daniil Medvedev,True,tournament_heuristic,complete,0,False,True,True
+20261012-M-Shanghai_Masters-R32-Rafael_Jodar-Jiri_Lehecka,2026-10-12,Shanghai Masters,R32,Hard,False,3,tb7,1,Rafael Jodar,Jiri Lehecka,True,tournament_heuristic,complete,1,False,True,True
+20261013-M-Shanghai_Masters-R16-Arthur_Gea-Jakub_Mensik,2026-10-13,Shanghai Masters,R16,Hard,False,3,tb7,1,Arthur Gea,Jakub Mensik,True,tournament_heuristic,complete,1,False,True,True
+20261013-M-Shanghai_Masters-R16-Hubert_Hurkacz-Alejandro_Davidovich_Fokina,2026-10-13,Shanghai Masters,R16,Hard,False,3,tb7,1,Hubert Hurkacz,Alejandro Davidovich Fokina,True,tournament_heuristic,complete,0,False,True,True
+20261014-M-Shanghai_Masters-R16-Rafael_Jodar-Botic_Van_De_Zandschulp,2026-10-14,Shanghai Masters,R16,Hard,False,3,tb7,1,Rafael Jodar,Botic Van De Zandschulp,True,tournament_heuristic,complete,1,False,True,True
+20261014-M-Shanghai_Masters-R16-Stefanos_Tsitsipas-Daniil_Medvedev,2026-10-14,Shanghai Masters,R16,Hard,False,3,tb7,1,Stefanos Tsitsipas,Daniil Medvedev,True,tournament_heuristic,complete,0,False,True,True
+20261016-M-Shanghai_Masters-QF-Casper_Ruud-Rafael_Jodar,2026-10-16,Shanghai Masters,QF,Hard,False,3,tb7,1,Casper Ruud,Rafael Jodar,True,tournament_heuristic,complete,0,False,True,True
+20261016-M-Shanghai_Masters-QF-Tommy_Paul-Daniil_Medvedev,2026-10-16,Shanghai Masters,QF,Hard,False,3,tb7,1,Tommy Paul,Daniil Medvedev,True,tournament_heuristic,complete,0,False,True,True
+20261017-M-Shanghai_Masters-SF-Alejandro_Davidovich_Fokina-Alexander_Zverev,2026-10-17,Shanghai Masters,SF,Hard,False,3,tb7,1,Alejandro Davidovich Fokina,Alexander Zverev,True,tournament_heuristic,complete,1,False,True,True
+20261017-M-Shanghai_Masters-SF-Rafael_Jodar-Daniil_Medvedev,2026-10-17,Shanghai Masters,SF,Hard,False,3,tb7,1,Rafael Jodar,Daniil Medvedev,True,tournament_heuristic,complete,1,False,True,True
+20261018-M-Shanghai_Masters-F-Rafael_Jodar-Alejandro_Davidovich_Fokina,2026-10-18,Shanghai Masters,F,Hard,False,3,tb7,1,Rafael Jodar,Alejandro Davidovich Fokina,True,tournament_heuristic,complete,0,False,True,True
+20261020-M-Brussels-R32-Tallon_Griekspoor-Max_Schoenhaus,2026-10-20,Brussels,R32,Hard,True,3,tb7,1,Tallon Griekspoor,Max Schoenhaus,True,tournament_heuristic,complete,1,False,True,True
+20261022-M-Almaty-R16-Sho_Shimabukuro-Daniil_Medvedev,2026-10-22,Almaty,R16,Hard,True,3,tb7,1,Sho Shimabukuro,Daniil Medvedev,True,tournament_heuristic,complete,0,False,True,True
+20261023-M-Almaty-QF-Stefanos_Tsitsipas-James_Duckworth,2026-10-23,Almaty,QF,Hard,True,3,tb7,1,Stefanos Tsitsipas,James Duckworth,True,tournament_heuristic,complete,1,False,True,True
+20261024-M-Almaty-QF-Terence_Atmane-Daniil_Medvedev,2026-10-24,Almaty,QF,Hard,True,3,tb7,1,Terence Atmane,Daniil Medvedev,True,tournament_heuristic,complete,0,False,True,True
+20261024-M-Almaty-SF-Daniil_Medvedev-Alexander_Bublik,2026-10-24,Almaty,SF,Hard,True,3,tb7,1,Daniil Medvedev,Alexander Bublik,True,tournament_heuristic,invalid,,False,False,True
+20261024-M-Almaty-SF-Stefanos_Tsitsipas-Nikoloz_Basilashvili,2026-10-24,Almaty,SF,Hard,True,3,tb7,1,Stefanos Tsitsipas,Nikoloz Basilashvili,True,tournament_heuristic,complete,0,False,True,True
+20261025-M-Almaty-F-Nikoloz_Basilashvili-Daniil_Medvedev,2026-10-25,Almaty,F,Hard,True,3,tb7,1,Nikoloz Basilashvili,Daniil Medvedev,True,tournament_heuristic,complete,0,False,True,True
+20261025-M-Lyon-F-Lorenzo_Musetti-Taylor_Fritz,2026-10-25,Lyon,F,Hard,True,3,tb7,1,Lorenzo Musetti,Taylor Fritz,True,tournament_heuristic,complete,1,False,True,True
+20261027-M-Vienna-R32-Andrey_Rublev-Tommy_Paul,2026-10-27,Vienna,R32,Hard,True,3,tb7,1,Andrey Rublev,Tommy Paul,True,tournament_heuristic,complete,0,False,True,True
+20261027-M-Vienna-R32-Carlos_Alcaraz-Karen_Khachanov,2026-10-27,Vienna,R32,Hard,True,3,tb7,1,Carlos Alcaraz,Karen Khachanov,True,tournament_heuristic,complete,1,False,True,True
+20261029-M-Vienna-R16-Carlos_Alcaraz-Nikoloz_Basilashvili,2026-10-29,Vienna,R16,Hard,True,3,tb7,1,Carlos Alcaraz,Nikoloz Basilashvili,True,tournament_heuristic,complete,1,False,True,True
+20261029-M-Vienna-R16-Tommy_Paul-Luciano_Darderi,2026-10-29,Vienna,R16,Hard,True,3,tb7,1,Tommy Paul,Luciano Darderi,True,tournament_heuristic,complete,1,False,True,True
+20261030-M-Vienna-QF-Tommy_Paul-Carlos_Alcaraz,2026-10-30,Vienna,QF,Hard,True,3,tb7,1,Tommy Paul,Carlos Alcaraz,True,tournament_heuristic,complete,0,False,True,True
+20261031-M-Vienna-SF-Carlos_Alcaraz-Daniil_Medvedev,2026-10-31,Vienna,SF,Hard,True,3,tb7,1,Carlos Alcaraz,Daniil Medvedev,True,tournament_heuristic,complete,1,False,True,True

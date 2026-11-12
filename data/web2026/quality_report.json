@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "environment": {
+    "python": "3.12.10",
+    "numpy": "2.5.3",
+    "pandas": "3.1.0",
+    "scipy": "1.14.0",
+    "scikit-learn": "1.5.0"
+  },
+  "source": {
+    "repository": "https://github.com/JeffSackmann/tennis_MatchChartingProject",
+    "commit": null,
+    "files": [
+      {
+        "file": "charting-m-matches.csv",
+        "rows": 250,
+        "encoding": "utf-8-sig",
+        "bytes": 30719,
+        "sha256": "1a71f43f05e2641edc6caddc7cc3e469ddc0ed014f5ead4552aeb55c26630f61"
+      },
+      {
+        "file": "charting-m-points-tennisabstract.csv",
+        "rows": 43964,
+        "encoding": "utf-8-sig",
+        "bytes": 3644304,
+        "sha256": "791481dfb26d96904f6fbbe8823a63de22dfec49ba9f63845a8f9c2a9745366f"
+      },
+      {
+        "file": "charting-m-stats-ServeBasics.csv",
+        "rows": 500,
+        "encoding": "utf-8-sig",
+        "bytes": 52435,
+        "sha256": "cc7aa1e8731d1f5aa8f2296a9bcd00945d7d8e3f6fdb0543b131860782b56ce3"
+      }
+    ]
+  },
+  "counts": {
+    "matches": 250,
+    "points": 42939,
+    "serve_rows": 500,
+    "aggregate_rows": 500,
+    "evaluation_matches": 210,
+    "evaluation_points": 35996,
+    "serve_matches_from_points": 243,
+    "serve_matches_from_aggregates": 7
+  },
+  "point_status": {
+    "complete": 243,
+    "invalid": 7
+  },
+  "date_range": {
+    "start": "2026-05-22",
+    "end": "2026-10-31"
+  },
+  "policy": {
+    "unsupported_final_tb_codes": "excluded; only 0, 1, A supported",
+    "indoor": "Emma's tournament-name heuristic, not observed metadata",
+    "partial_matches": "no outcome labels; valid totals may train serve ratings",
+    "outcome_only_and_penalty_points": "retain for score replay; exclude from serve training and exclude their whole matches from in-play evaluation",
+    "duplicates": "identical modeled rows collapse; conflicting keys quarantine the match",
+    "missing_values": "never imputed as zero or as a winner",
+    "future_information": "match totals/outcomes are historical labels, never live features"
+  },
+  "outputs": {
+    "matches": {
+      "file": "matches.csv",
+      "rows": 250
+    },
+    "points": {
+      "file": "points.csv.gz",
+      "rows": 42939
+    },
+    "serve": {
+      "file": "serve.csv",
+      "rows": 500
+    },
+    "match_totals": {
+      "file": "match_totals.csv",
+      "rows": 500
+    },
+    "audit": {
+      "file": "audit.csv",
+      "rows": 42
+    },
+    "evaluation_points": {
+      "file": "evaluation_points.csv.gz",
+      "rows": 35996
+    }
+  },
+  "audit_summary": [
+    {
+      "stage": "aggregates",
+      "reason": "ServeBasics_subtotals_not_used",
+      "records": 1,
+      "affected_rows": 0
+    },
+    {
+      "stage": "aggregates",
+      "reason": "missing_optional_source",
+      "records": 1,
+      "affected_rows": 0
+    },
+    {
+      "stage": "points",
+      "reason": "invalid_integer_server_or_winner",
+      "records": 7,
+      "affected_rows": 9
+    },
+    {
+      "stage": "points",
+      "reason": "outcome_only_excluded_from_serve_and_evaluation",
+      "records": 33,
+      "affected_rows": 78
+    }
+  ]
+}

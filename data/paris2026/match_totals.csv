@@ -1,0 +1,27 @@
+match_id,player,serve_pts,aces,dfs,first_in,first_won,second_in,second_won,bk_pts,bp_saved,return_pts,return_pts_won,winners,winners_fh,winners_bh,unforced,unforced_fh,unforced_bh,serve_pts_won,aggregate_source,unret,forced_err,pts_won_lte_3_shots,wide,body,t,opponent
+20261102-M-Paris_Masters-R64-Hubert_Hurkacz-Lorenzo_Musetti,Hubert Hurkacz,71,10,,,,,,,,81,18,,,,,,,58,ServeBasics,1,11,26,29,9,33,Lorenzo Musetti
+20261102-M-Paris_Masters-R64-Hubert_Hurkacz-Lorenzo_Musetti,Lorenzo Musetti,81,5,,,,,,,,71,13,,,,,,,63,ServeBasics,4,18,32,31,10,40,Hubert Hurkacz
+20261102-M-Paris_Masters-R64-Rafael_Jodar-Alejandro_Tabilo,Alejandro Tabilo,57,3,,,,,,,,66,26,,,,,,,24,ServeBasics,10,0,15,30,7,20,Rafael Jodar
+20261102-M-Paris_Masters-R64-Rafael_Jodar-Alejandro_Tabilo,Rafael Jodar,66,10,,,,,,,,57,33,,,,,,,40,ServeBasics,11,0,26,33,1,32,Alejandro Tabilo
+20261103-M-Paris_Masters-R64-Valentin_Vacherot-Novak_Djokovic,Novak Djokovic,103,6,,,,,,,,105,42,,,,,,,70,ServeBasics,0,21,35,52,16,35,Valentin Vacherot
+20261103-M-Paris_Masters-R64-Valentin_Vacherot-Novak_Djokovic,Valentin Vacherot,105,22,,,,,,,,103,33,,,,,,,63,ServeBasics,0,16,42,39,34,32,Novak Djokovic
+20261104-M-Paris_Masters-R32-Alex_Michelsen-Carlos_Alcaraz,Alex Michelsen,72,3,,,,,,,,69,18,,,,,,,44,ServeBasics,13,0,20,31,11,30,Carlos Alcaraz
+20261104-M-Paris_Masters-R32-Alex_Michelsen-Carlos_Alcaraz,Carlos Alcaraz,69,2,,,,,,,,72,28,,,,,,,51,ServeBasics,12,0,24,31,7,31,Alex Michelsen
+20261104-M-Paris_Masters-R32-Daniel_Merida_Aguilar-Tommy_Paul,Daniel Merida Aguilar,51,2,,,,,,,,34,5,,,,,,,22,ServeBasics,6,0,11,20,2,29,Tommy Paul
+20261104-M-Paris_Masters-R32-Daniel_Merida_Aguilar-Tommy_Paul,Tommy Paul,34,4,,,,,,,,51,29,,,,,,,29,ServeBasics,6,0,15,15,5,14,Daniel Merida Aguilar
+20261104-M-Paris_Masters-R32-Lorenzo_Musetti-Alexander_Zverev,Alexander Zverev,67,9,,,,,,,,63,17,,,,,,,42,ServeBasics,2,8,24,26,14,27,Lorenzo Musetti
+20261104-M-Paris_Masters-R32-Lorenzo_Musetti-Alexander_Zverev,Lorenzo Musetti,63,8,,,,,,,,67,25,,,,,,,46,ServeBasics,3,9,26,36,8,19,Alexander Zverev
+20261104-M-Paris_Masters-R32-Rinky_Hijikata-Novak_Djokovic,Novak Djokovic,93,7,,,,,,,,89,33,,,,,,,58,ServeBasics,0,17,31,35,20,38,Rinky Hijikata
+20261104-M-Paris_Masters-R32-Rinky_Hijikata-Novak_Djokovic,Rinky Hijikata,89,4,,,,,,,,93,35,,,,,,,56,ServeBasics,0,16,31,40,21,28,Novak Djokovic
+20261105-M-Paris_Masters-R16-Casper_Ruud-Jan_Lennard_Struff,Casper Ruud,47,8,,,,,,,,48,19,,,,,,,36,ServeBasics,11,0,22,21,5,21,Jan Lennard Struff
+20261105-M-Paris_Masters-R16-Casper_Ruud-Jan_Lennard_Struff,Jan Lennard Struff,48,4,,,,,,,,47,11,,,,,,,29,ServeBasics,5,0,17,20,1,27,Casper Ruud
+20261105-M-Paris_Masters-R16-Quentin_Halys-Tommy_Paul,Quentin Halys,86,16,,,,,,,,64,12,,,,,,,55,ServeBasics,17,0,42,34,6,46,Tommy Paul
+20261105-M-Paris_Masters-R16-Quentin_Halys-Tommy_Paul,Tommy Paul,64,14,,,,,,,,86,31,,,,,,,52,ServeBasics,14,0,37,28,5,31,Quentin Halys
+20261106-M-Paris_Masters-QF-Ben_Shelton-Tommy_Paul,Ben Shelton,77,19,,,,,,,,77,23,,,,,,,58,ServeBasics,15,0,40,43,3,31,Tommy Paul
+20261106-M-Paris_Masters-QF-Ben_Shelton-Tommy_Paul,Tommy Paul,77,7,,,,,,,,77,19,,,,,,,54,ServeBasics,16,0,33,36,3,38,Ben Shelton
+20261106-M-Paris_Masters-QF-Taylor_Fritz-Carlos_Alcaraz,Carlos Alcaraz,125,8,,,,,,,,109,39,,,,,,,79,ServeBasics,22,0,42,53,18,54,Taylor Fritz
+20261106-M-Paris_Masters-QF-Taylor_Fritz-Carlos_Alcaraz,Taylor Fritz,109,12,,,,,,,,125,46,,,,,,,70,ServeBasics,23,0,42,49,13,47,Carlos Alcaraz
+20261107-M-Paris_Masters-SF-Ben_Shelton-Luca_Van_Assche,Ben Shelton,85,19,,,,,,,,92,33,,,,,,,63,ServeBasics,0,14,43,55,7,23,Luca Van Assche
+20261107-M-Paris_Masters-SF-Ben_Shelton-Luca_Van_Assche,Luca Van Assche,92,9,,,,,,,,85,22,,,,,,,59,ServeBasics,2,18,35,42,17,33,Ben Shelton
+20261107-M-Paris_Masters-SF-Casper_Ruud-Carlos_Alcaraz,Carlos Alcaraz,49,7,,,,,,,,71,29,,,,,,,40,ServeBasics,9,0,27,22,3,24,Casper Ruud
+20261107-M-Paris_Masters-SF-Casper_Ruud-Carlos_Alcaraz,Casper Ruud,71,7,,,,,,,,49,9,,,,,,,42,ServeBasics,14,0,26,34,2,35,Carlos Alcaraz

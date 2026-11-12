@@ -1,0 +1,501 @@
+match_id,date,surface,indoor,tour_level,server,returner,n,won,source
+20260522-M-Hamburg-SF-Aleksandar_Kovacevic-Ignacio_Buse,2026-05-22,Clay,False,True,Aleksandar Kovacevic,Ignacio Buse,52,28,points
+20260522-M-Hamburg-SF-Aleksandar_Kovacevic-Ignacio_Buse,2026-05-22,Clay,False,True,Ignacio Buse,Aleksandar Kovacevic,36,32,points
+20260523-M-Geneva-F-Learner_Tien-Mariano_Navone,2026-05-23,Clay,False,True,Learner Tien,Mariano Navone,99,61,points
+20260523-M-Geneva-F-Learner_Tien-Mariano_Navone,2026-05-23,Clay,False,True,Mariano Navone,Learner Tien,99,57,points
+20260523-M-Hamburg-F-Tommy_Paul-Ignacio_Buse,2026-05-23,Clay,False,True,Ignacio Buse,Tommy Paul,125,75,points
+20260523-M-Hamburg-F-Tommy_Paul-Ignacio_Buse,2026-05-23,Clay,False,True,Tommy Paul,Ignacio Buse,108,64,points
+20260523-M-Istanbul_CH-F-Andrej_Nedic-David_Jorda_Sanchis,2026-05-23,Clay,False,False,Andrej Nedic,David Jorda Sanchis,65,39,points
+20260523-M-Istanbul_CH-F-Andrej_Nedic-David_Jorda_Sanchis,2026-05-23,Clay,False,False,David Jorda Sanchis,Andrej Nedic,66,46,points
+20260524-M-Roland_Garros-R128-Alexander_Blockx-Coleman_Wong,2026-05-24,Clay,False,True,Alexander Blockx,Coleman Wong,72,57,points
+20260524-M-Roland_Garros-R128-Alexander_Blockx-Coleman_Wong,2026-05-24,Clay,False,True,Coleman Wong,Alexander Blockx,94,51,points
+20260524-M-Roland_Garros-R128-Alexander_Zverev-Benjamin_Bonzi,2026-05-24,Clay,False,True,Alexander Zverev,Benjamin Bonzi,85,60,points
+20260524-M-Roland_Garros-R128-Alexander_Zverev-Benjamin_Bonzi,2026-05-24,Clay,False,True,Benjamin Bonzi,Alexander Zverev,84,46,points
+20260524-M-Roland_Garros-R128-Damir_Dzumhur-Alejandro_Davidovich_Fokina,2026-05-24,Clay,False,True,Alejandro Davidovich Fokina,Damir Dzumhur,167,99,points
+20260524-M-Roland_Garros-R128-Damir_Dzumhur-Alejandro_Davidovich_Fokina,2026-05-24,Clay,False,True,Damir Dzumhur,Alejandro Davidovich Fokina,153,93,points
+20260525-M-Roland_Garros-R128-Hubert_Hurkacz-Jaume_Munar,2026-05-25,Clay,False,True,Hubert Hurkacz,Jaume Munar,111,74,points
+20260525-M-Roland_Garros-R128-Hubert_Hurkacz-Jaume_Munar,2026-05-25,Clay,False,True,Jaume Munar,Hubert Hurkacz,124,72,points
+20260525-M-Roland_Garros-R128-Hugo_Gaston-Gael_Monfils,2026-05-25,Clay,False,True,Gael Monfils,Hugo Gaston,140,74,points
+20260525-M-Roland_Garros-R128-Hugo_Gaston-Gael_Monfils,2026-05-25,Clay,False,True,Hugo Gaston,Gael Monfils,136,81,points
+20260525-M-Roland_Garros-R128-Jesper_De_Jong-Stan_Wawrinka,2026-05-25,Clay,False,True,Jesper De Jong,Stan Wawrinka,116,80,points
+20260525-M-Roland_Garros-R128-Jesper_De_Jong-Stan_Wawrinka,2026-05-25,Clay,False,True,Stan Wawrinka,Jesper De Jong,102,62,points
+20260525-M-Roland_Garros-R128-Rafael_Jodar-Aleksandar_Kovacevic,2026-05-25,Clay,False,True,Aleksandar Kovacevic,Rafael Jodar,68,34,points
+20260525-M-Roland_Garros-R128-Rafael_Jodar-Aleksandar_Kovacevic,2026-05-25,Clay,False,True,Rafael Jodar,Aleksandar Kovacevic,64,50,points
+20260526-M-Roland_Garros-R128-Clement_Tabur-Jannik_Sinner,2026-05-26,Clay,False,True,Clement Tabur,Jannik Sinner,89,48,points
+20260526-M-Roland_Garros-R128-Clement_Tabur-Jannik_Sinner,2026-05-26,Clay,False,True,Jannik Sinner,Clement Tabur,76,59,points
+20260526-M-Roland_Garros-R128-Daniil_Medvedev-Adam_Walton,2026-05-26,Clay,False,True,Adam Walton,Daniil Medvedev,166,94,points
+20260526-M-Roland_Garros-R128-Daniil_Medvedev-Adam_Walton,2026-05-26,Clay,False,True,Daniil Medvedev,Adam Walton,116,70,points
+20260526-M-Roland_Garros-R128-Martin_Landaluce-Juan_Carlos_Prado_Angelo,2026-05-26,Clay,False,True,Juan Carlos Prado Angelo,Martin Landaluce,165,91,points
+20260526-M-Roland_Garros-R128-Martin_Landaluce-Juan_Carlos_Prado_Angelo,2026-05-26,Clay,False,True,Martin Landaluce,Juan Carlos Prado Angelo,161,96,points
+20260527-M-Roland_Garros-R64-Jesper_De_Jong-Federico_Cina,2026-05-27,Clay,False,True,Federico Cina,Jesper De Jong,66,34,points
+20260527-M-Roland_Garros-R64-Jesper_De_Jong-Federico_Cina,2026-05-27,Clay,False,True,Jesper De Jong,Federico Cina,74,53,points
+20260528-M-Roland_Garros-R64-Hubert_Hurkacz-Frances_Tiafoe,2026-05-28,Clay,False,True,Frances Tiafoe,Hubert Hurkacz,171,121,points
+20260528-M-Roland_Garros-R64-Hubert_Hurkacz-Frances_Tiafoe,2026-05-28,Clay,False,True,Hubert Hurkacz,Frances Tiafoe,190,130,points
+20260528-M-Roland_Garros-R64-Jannik_Sinner-Juan_Manuel_Cerundolo,2026-05-28,Clay,False,True,Jannik Sinner,Juan Manuel Cerundolo,133,73,points
+20260528-M-Roland_Garros-R64-Jannik_Sinner-Juan_Manuel_Cerundolo,2026-05-28,Clay,False,True,Juan Manuel Cerundolo,Jannik Sinner,125,79,points
+20260529-M-Roland_Garros-R32-Casper_Ruud-Tommy_Paul,2026-05-29,Clay,False,True,Casper Ruud,Tommy Paul,193,128,points
+20260529-M-Roland_Garros-R32-Casper_Ruud-Tommy_Paul,2026-05-29,Clay,False,True,Tommy Paul,Casper Ruud,160,112,points
+20260529-M-Roland_Garros-R32-Jesper_De_Jong-Karen_Khachanov,2026-05-29,Hard,False,True,Jesper De Jong,Karen Khachanov,165,111,points
+20260529-M-Roland_Garros-R32-Jesper_De_Jong-Karen_Khachanov,2026-05-29,Hard,False,True,Karen Khachanov,Jesper De Jong,149,95,points
+20260529-M-Roland_Garros-R32-Joao_Fonseca-Novak_Djokovic,2026-05-29,Clay,False,True,Joao Fonseca,Novak Djokovic,170,106,points
+20260529-M-Roland_Garros-R32-Joao_Fonseca-Novak_Djokovic,2026-05-29,Clay,False,True,Novak Djokovic,Joao Fonseca,161,103,points
+20260529-M-Roland_Garros-R32-Rafael_Jodar-Alex_Michelsen,2026-05-29,Clay,False,True,Alex Michelsen,Rafael Jodar,187,107,points
+20260529-M-Roland_Garros-R32-Rafael_Jodar-Alex_Michelsen,2026-05-29,Clay,False,True,Rafael Jodar,Alex Michelsen,161,101,points
+20260530-M-Roland_Garros-R32-Felix_Auger_Aliassime-Brandon_Nakashima,2026-05-30,Clay,False,True,Brandon Nakashima,Felix Auger Aliassime,123,81,points
+20260530-M-Roland_Garros-R32-Felix_Auger_Aliassime-Brandon_Nakashima,2026-05-30,Clay,False,True,Felix Auger Aliassime,Brandon Nakashima,145,100,points
+20260530-M-Roland_Garros-R32-Francisco_Comesana-Matteo_Berrettini,2026-05-30,Clay,False,True,Francisco Comesana,Matteo Berrettini,198,136,points
+20260530-M-Roland_Garros-R32-Francisco_Comesana-Matteo_Berrettini,2026-05-30,Clay,False,True,Matteo Berrettini,Francisco Comesana,191,137,points
+20260531-M-Roland_Garros-R16-Joao_Fonseca-Casper_Ruud,2026-05-31,Clay,False,True,Casper Ruud,Joao Fonseca,159,100,points
+20260531-M-Roland_Garros-R16-Joao_Fonseca-Casper_Ruud,2026-05-31,Clay,False,True,Joao Fonseca,Casper Ruud,136,95,points
+20260602-M-Roland_Garros-QF-Joao_Fonseca-Jakub_Mensik,2026-06-02,Clay,False,True,Jakub Mensik,Joao Fonseca,101,66,points
+20260602-M-Roland_Garros-QF-Joao_Fonseca-Jakub_Mensik,2026-06-02,Clay,False,True,Joao Fonseca,Jakub Mensik,127,76,points
+20260602-M-Roland_Garros-QF-Rafael_Jodar-Alexander_Zverev,2026-06-02,Clay,False,True,Alexander Zverev,Rafael Jodar,90,62,points
+20260602-M-Roland_Garros-QF-Rafael_Jodar-Alexander_Zverev,2026-06-02,Clay,False,True,Rafael Jodar,Alexander Zverev,102,57,points
+20260603-M-Roland_Garros-QF-Felix_Auger_Aliassime-Flavio_Cobolli,2026-06-03,Clay,False,True,Felix Auger Aliassime,Flavio Cobolli,120,77,points
+20260603-M-Roland_Garros-QF-Felix_Auger_Aliassime-Flavio_Cobolli,2026-06-03,Clay,False,True,Flavio Cobolli,Felix Auger Aliassime,131,84,points
+20260603-M-Roland_Garros-QF-Matteo_Arnaldi-Matteo_Berrettini,2026-06-03,Clay,False,True,Matteo Arnaldi,Matteo Berrettini,56,35,aggregates
+20260603-M-Roland_Garros-QF-Matteo_Arnaldi-Matteo_Berrettini,2026-06-03,Clay,False,True,Matteo Berrettini,Matteo Arnaldi,87,44,aggregates
+20260604-M-Monte_Carlo_Masters-R64-Nuno_Borges-Andrey_Rublev,2026-06-04,Clay,False,True,Andrey Rublev,Nuno Borges,71,47,points
+20260604-M-Monte_Carlo_Masters-R64-Nuno_Borges-Andrey_Rublev,2026-06-04,Clay,False,True,Nuno Borges,Andrey Rublev,66,42,points
+20260605-M-Roland_Garros-SF-Jakub_Mensik-Alexander_Zverev,2026-06-05,Clay,False,True,Alexander Zverev,Jakub Mensik,104,78,points
+20260605-M-Roland_Garros-SF-Jakub_Mensik-Alexander_Zverev,2026-06-05,Clay,False,True,Jakub Mensik,Alexander Zverev,122,77,points
+20260607-M-Roland_Garros-F-Flavio_Cobolli-Alexander_Zverev,2026-06-07,Clay,False,True,Alexander Zverev,Flavio Cobolli,143,94,points
+20260607-M-Roland_Garros-F-Flavio_Cobolli-Alexander_Zverev,2026-06-07,Clay,False,True,Flavio Cobolli,Alexander Zverev,155,87,points
+20260608-M-s_Hertogenbosch-R32-Ugo_Humbert-Elias_Ymer,2026-06-08,Grass,False,True,Elias Ymer,Ugo Humbert,50,32,points
+20260608-M-s_Hertogenbosch-R32-Ugo_Humbert-Elias_Ymer,2026-06-08,Grass,False,True,Ugo Humbert,Elias Ymer,46,40,points
+20260609-M-s_Hertogenbosch-R32-Gabriel_Diallo-Adrian_Mannarino,2026-06-09,Grass,False,True,Adrian Mannarino,Gabriel Diallo,89,56,points
+20260609-M-s_Hertogenbosch-R32-Gabriel_Diallo-Adrian_Mannarino,2026-06-09,Grass,False,True,Gabriel Diallo,Adrian Mannarino,100,57,points
+20260610-M-s_Hertogenbosch-R32-Tallon_Griekspoor-Botic_Van_De_Zandschulp,2026-06-10,Grass,False,True,Botic Van De Zandschulp,Tallon Griekspoor,100,56,points
+20260610-M-s_Hertogenbosch-R32-Tallon_Griekspoor-Botic_Van_De_Zandschulp,2026-06-10,Grass,False,True,Tallon Griekspoor,Botic Van De Zandschulp,104,66,points
+20260611-M-s_Hertogenbosch-R16-Thijs_Boogaard-Daniil_Medvedev,2026-06-11,Grass,False,True,Daniil Medvedev,Thijs Boogaard,92,64,points
+20260611-M-s_Hertogenbosch-R16-Thijs_Boogaard-Daniil_Medvedev,2026-06-11,Grass,False,True,Thijs Boogaard,Daniil Medvedev,126,76,points
+20260612-M-s_Hertogenbosch-QF-Benjamin_Bonzi-Alex_De_Minaur,2026-06-12,Grass,False,True,Alex De Minaur,Benjamin Bonzi,52,37,points
+20260612-M-s_Hertogenbosch-QF-Benjamin_Bonzi-Alex_De_Minaur,2026-06-12,Grass,False,True,Benjamin Bonzi,Alex De Minaur,54,31,points
+20260612-M-s_Hertogenbosch-QF-Kamil_Majchrzak-Felix_Auger_Aliassime,2026-06-12,Grass,False,True,Felix Auger Aliassime,Kamil Majchrzak,51,34,points
+20260612-M-s_Hertogenbosch-QF-Kamil_Majchrzak-Felix_Auger_Aliassime,2026-06-12,Grass,False,True,Kamil Majchrzak,Felix Auger Aliassime,47,40,points
+20260612-M-s_Hertogenbosch-QF-Zhizhen_Zhang-Adrian_Mannarino,2026-06-12,Grass,False,True,Adrian Mannarino,Zhizhen Zhang,69,51,points
+20260612-M-s_Hertogenbosch-QF-Zhizhen_Zhang-Adrian_Mannarino,2026-06-12,Grass,False,True,Zhizhen Zhang,Adrian Mannarino,62,41,points
+20260613-M-Stuttgart-SF-Ben_Shelton-Jiri_Lehecka,2026-06-13,Grass,False,True,Ben Shelton,Jiri Lehecka,123,93,points
+20260613-M-Stuttgart-SF-Ben_Shelton-Jiri_Lehecka,2026-06-13,Grass,False,True,Jiri Lehecka,Ben Shelton,137,96,points
+20260613-M-s_Hertogenbosch-SF-Adrian_Mannarino-Alex_De_Minaur,2026-06-13,Grass,False,True,Adrian Mannarino,Alex De Minaur,59,24,points
+20260613-M-s_Hertogenbosch-SF-Adrian_Mannarino-Alex_De_Minaur,2026-06-13,Grass,False,True,Alex De Minaur,Adrian Mannarino,51,31,points
+20260613-M-s_Hertogenbosch-SF-Kamil_Majchrzak-Daniil_Medvedev,2026-06-13,Grass,False,True,Daniil Medvedev,Kamil Majchrzak,76,42,points
+20260613-M-s_Hertogenbosch-SF-Kamil_Majchrzak-Daniil_Medvedev,2026-06-13,Grass,False,True,Kamil Majchrzak,Daniil Medvedev,61,42,points
+20260614-M-Stuttgart-F-Taylor_Fritz-Ben_Shelton,2026-06-14,Grass,False,True,Ben Shelton,Taylor Fritz,89,57,points
+20260614-M-Stuttgart-F-Taylor_Fritz-Ben_Shelton,2026-06-14,Grass,False,True,Taylor Fritz,Ben Shelton,68,53,points
+20260614-M-s_Hertogenbosch-F-Kamil_Majchrzak-Alex_De_Minaur,2026-06-14,Grass,False,True,Alex De Minaur,Kamil Majchrzak,100,62,points
+20260614-M-s_Hertogenbosch-F-Kamil_Majchrzak-Alex_De_Minaur,2026-06-14,Grass,False,True,Kamil Majchrzak,Alex De Minaur,100,57,points
+20260616-M-Halle-R32-Alexander_Zverev-Vit_Kopriva,2026-06-16,Grass,False,True,Alexander Zverev,Vit Kopriva,76,57,points
+20260616-M-Halle-R32-Alexander_Zverev-Vit_Kopriva,2026-06-16,Grass,False,True,Vit Kopriva,Alexander Zverev,103,60,points
+20260616-M-Halle-R32-Hubert_Hurkacz-Andrey_Rublev,2026-06-16,Grass,False,True,Andrey Rublev,Hubert Hurkacz,63,34,points
+20260616-M-Halle-R32-Hubert_Hurkacz-Andrey_Rublev,2026-06-16,Grass,False,True,Hubert Hurkacz,Andrey Rublev,43,36,points
+20260617-M-Halle-R16-Hubert_Hurkacz-Daniel_Altmaier,2026-06-17,Grass,False,True,Daniel Altmaier,Hubert Hurkacz,96,65,points
+20260617-M-Halle-R16-Hubert_Hurkacz-Daniel_Altmaier,2026-06-17,Grass,False,True,Hubert Hurkacz,Daniel Altmaier,78,57,points
+20260618-M-Halle-R16-Raphael_Collignon-Mattia_Bellucci,2026-06-18,Grass,False,True,Mattia Bellucci,Raphael Collignon,81,54,points
+20260618-M-Halle-R16-Raphael_Collignon-Mattia_Bellucci,2026-06-18,Grass,False,True,Raphael Collignon,Mattia Bellucci,86,61,points
+20260618-M-Halle-R32-Joao_Fonseca-Yannick_Hanfmann,2026-06-18,Grass,False,True,Joao Fonseca,Yannick Hanfmann,57,30,points
+20260618-M-Halle-R32-Joao_Fonseca-Yannick_Hanfmann,2026-06-18,Grass,False,True,Yannick Hanfmann,Joao Fonseca,44,33,points
+20260619-M-Queens_Club-QF-Francisco_Cerundolo-Arthur_Fery,2026-06-19,Grass,False,True,Arthur Fery,Francisco Cerundolo,100,57,points
+20260619-M-Queens_Club-QF-Francisco_Cerundolo-Arthur_Fery,2026-06-19,Grass,False,True,Francisco Cerundolo,Arthur Fery,117,67,points
+20260620-M-Halle-SF-Taylor_Fritz-Alexander_Zverev,2026-06-20,Grass,False,True,Alexander Zverev,Taylor Fritz,95,66,points
+20260620-M-Halle-SF-Taylor_Fritz-Alexander_Zverev,2026-06-20,Grass,False,True,Taylor Fritz,Alexander Zverev,98,74,points
+20260621-M-Halle-F-Taylor_Fritz-Frances_Tiafoe,2026-06-21,Grass,False,True,Frances Tiafoe,Taylor Fritz,47,40,points
+20260621-M-Halle-F-Taylor_Fritz-Frances_Tiafoe,2026-06-21,Grass,False,True,Taylor Fritz,Frances Tiafoe,58,40,points
+20260621-M-Queens_Club-F-Tommy_Paul-Francisco_Cerundolo,2026-06-21,Grass,False,True,Francisco Cerundolo,Tommy Paul,126,75,points
+20260621-M-Queens_Club-F-Tommy_Paul-Francisco_Cerundolo,2026-06-21,Grass,False,True,Tommy Paul,Francisco Cerundolo,105,64,points
+20260623-M-Eastbourne-R32-Arthur_Fery-Roman_Andres_Burruchaga,2026-06-23,Grass,False,True,Arthur Fery,Roman Andres Burruchaga,85,58,points
+20260623-M-Eastbourne-R32-Arthur_Fery-Roman_Andres_Burruchaga,2026-06-23,Grass,False,True,Roman Andres Burruchaga,Arthur Fery,100,60,points
+20260623-M-Eastbourne-R32-Matteo_Arnaldi-Giles_Hussey,2026-06-23,Grass,False,True,Giles Hussey,Matteo Arnaldi,48,35,points
+20260623-M-Eastbourne-R32-Matteo_Arnaldi-Giles_Hussey,2026-06-23,Grass,False,True,Matteo Arnaldi,Giles Hussey,72,38,points
+20260623-M-Mallorca-R32-Grigor_Dimitrov-Marc_Polmans,2026-06-23,Grass,False,True,Grigor Dimitrov,Marc Polmans,53,44,points
+20260623-M-Mallorca-R32-Grigor_Dimitrov-Marc_Polmans,2026-06-23,Grass,False,True,Marc Polmans,Grigor Dimitrov,65,38,points
+20260627-M-Eastbourne-F-Ugo_Humbert-Zizou_Bergs,2026-06-27,Grass,False,True,Ugo Humbert,Zizou Bergs,84,48,points
+20260627-M-Eastbourne-F-Ugo_Humbert-Zizou_Bergs,2026-06-27,Grass,False,True,Zizou Bergs,Ugo Humbert,84,55,points
+20260627-M-Mallorca-F-Ethan_Quinn-Alejandro_Davidovich_Fokina,2026-06-27,Grass,False,True,Alejandro Davidovich Fokina,Ethan Quinn,70,48,points
+20260627-M-Mallorca-F-Ethan_Quinn-Alejandro_Davidovich_Fokina,2026-06-27,Grass,False,True,Ethan Quinn,Alejandro Davidovich Fokina,69,42,points
+20260629-M-Wimbledon-R128-Casper_Ruud-Hubert_Hurkacz,2026-06-29,Grass,False,True,Casper Ruud,Hubert Hurkacz,101,61,points
+20260629-M-Wimbledon-R128-Casper_Ruud-Hubert_Hurkacz,2026-06-29,Grass,False,True,Hubert Hurkacz,Casper Ruud,90,65,points
+20260629-M-Wimbledon-R128-Jannik_Sinner-Miomir_Kecmanovic,2026-06-29,Grass,False,True,Jannik Sinner,Miomir Kecmanovic,138,107,points
+20260629-M-Wimbledon-R128-Jannik_Sinner-Miomir_Kecmanovic,2026-06-29,Grass,False,True,Miomir Kecmanovic,Jannik Sinner,147,97,points
+20260629-M-Wimbledon-R128-Learner_Tien-Dalibor_Svrcina,2026-06-29,Grass,False,True,Dalibor Svrcina,Learner Tien,123,66,points
+20260629-M-Wimbledon-R128-Learner_Tien-Dalibor_Svrcina,2026-06-29,Grass,False,True,Learner Tien,Dalibor Svrcina,163,96,points
+20260629-M-Wimbledon-R128-Marin_Cilic-Daniil_Medvedev,2026-06-29,Grass,False,True,Daniil Medvedev,Marin Cilic,78,51,points
+20260629-M-Wimbledon-R128-Marin_Cilic-Daniil_Medvedev,2026-06-29,Grass,False,True,Marin Cilic,Daniil Medvedev,80,40,points
+20260629-M-Wimbledon-R128-Rafael_Jodar-Felix_Gill,2026-06-29,Grass,False,True,Felix Gill,Rafael Jodar,104,58,points
+20260629-M-Wimbledon-R128-Rafael_Jodar-Felix_Gill,2026-06-29,Grass,False,True,Rafael Jodar,Felix Gill,72,57,points
+20260629-M-Wimbledon-R128-Roberto_Bautista_Agut-Joao_Fonseca,2026-06-29,Grass,False,True,Joao Fonseca,Roberto Bautista Agut,112,75,points
+20260629-M-Wimbledon-R128-Roberto_Bautista_Agut-Joao_Fonseca,2026-06-29,Grass,False,True,Roberto Bautista Agut,Joao Fonseca,100,62,points
+20260629-M-Wimbledon-R128-Stefanos_Tsitsipas-Hugo_Gaston,2026-06-29,Grass,False,True,Hugo Gaston,Stefanos Tsitsipas,88,49,points
+20260629-M-Wimbledon-R128-Stefanos_Tsitsipas-Hugo_Gaston,2026-06-29,Grass,False,True,Stefanos Tsitsipas,Hugo Gaston,66,52,points
+20260630-M-Wimbledon-R128-Stan_Wawrinka-Matteo_Berrettini,2026-06-30,Grass,False,True,Matteo Berrettini,Stan Wawrinka,166,129,points
+20260630-M-Wimbledon-R128-Stan_Wawrinka-Matteo_Berrettini,2026-06-30,Grass,False,True,Stan Wawrinka,Matteo Berrettini,180,131,points
+20260630-M-Wimbledon-R128-Taylor_Fritz-Dusan_Lajovic,2026-06-30,Grass,False,True,Dusan Lajovic,Taylor Fritz,86,55,points
+20260630-M-Wimbledon-R128-Taylor_Fritz-Dusan_Lajovic,2026-06-30,Grass,False,True,Taylor Fritz,Dusan Lajovic,73,58,points
+20260701-M-Wimbledon-R64-Hubert_Hurkacz-Sebastian_Ofner,2026-07-01,Grass,False,True,Hubert Hurkacz,Sebastian Ofner,101,75,points
+20260701-M-Wimbledon-R64-Hubert_Hurkacz-Sebastian_Ofner,2026-07-01,Grass,False,True,Sebastian Ofner,Hubert Hurkacz,103,70,points
+20260701-M-Wimbledon-R64-Joao_Fonseca-Jesper_De_Jong,2026-07-01,Grass,False,True,Jesper De Jong,Joao Fonseca,100,56,points
+20260701-M-Wimbledon-R64-Joao_Fonseca-Jesper_De_Jong,2026-07-01,Grass,False,True,Joao Fonseca,Jesper De Jong,91,64,points
+20260701-M-Wimbledon-R64-Novak_Djokovic-Stefanos_Tsitsipas,2026-07-01,Grass,False,True,Novak Djokovic,Stefanos Tsitsipas,66,54,points
+20260701-M-Wimbledon-R64-Novak_Djokovic-Stefanos_Tsitsipas,2026-07-01,Grass,False,True,Stefanos Tsitsipas,Novak Djokovic,70,42,points
+20260702-M-Wimbledon-R64-Alex_De_Minaur-Adrian_Mannarino,2026-07-02,Grass,False,True,Adrian Mannarino,Alex De Minaur,64,30,points
+20260702-M-Wimbledon-R64-Alex_De_Minaur-Adrian_Mannarino,2026-07-02,Grass,False,True,Alex De Minaur,Adrian Mannarino,99,61,points
+20260702-M-Wimbledon-R64-Nuno_Borges-Jannik_Sinner,2026-07-02,Grass,False,True,Jannik Sinner,Nuno Borges,101,75,points
+20260702-M-Wimbledon-R64-Nuno_Borges-Jannik_Sinner,2026-07-02,Grass,False,True,Nuno Borges,Jannik Sinner,119,76,points
+20260703-M-Wimbledon-R32-Hubert_Hurkacz-Tommy_Paul,2026-07-03,Grass,False,True,Hubert Hurkacz,Tommy Paul,136,94,points
+20260703-M-Wimbledon-R32-Hubert_Hurkacz-Tommy_Paul,2026-07-03,Grass,False,True,Tommy Paul,Hubert Hurkacz,138,91,points
+20260703-M-Wimbledon-R32-Jenson_Brooksby-Jannik_Sinner,2026-07-03,Grass,False,True,Jannik Sinner,Jenson Brooksby,80,56,points
+20260703-M-Wimbledon-R32-Jenson_Brooksby-Jannik_Sinner,2026-07-03,Grass,False,True,Jenson Brooksby,Jannik Sinner,91,50,points
+20260703-M-Wimbledon-R32-Rafael_Jodar-Shintaro_Mochizuki,2026-07-03,Grass,False,True,Rafael Jodar,Shintaro Mochizuki,139,77,points
+20260703-M-Wimbledon-R32-Rafael_Jodar-Shintaro_Mochizuki,2026-07-03,Grass,False,True,Shintaro Mochizuki,Rafael Jodar,124,72,points
+20260703-M-Wimbledon-R32-Roman_Safiullin-Joao_Fonseca,2026-07-03,Grass,False,True,Joao Fonseca,Roman Safiullin,98,56,points
+20260703-M-Wimbledon-R32-Roman_Safiullin-Joao_Fonseca,2026-07-03,Grass,False,True,Roman Safiullin,Joao Fonseca,82,58,points
+20260704-M-Wimbledon-R32-Arthur_Fery-Zizou_Bergs,2026-07-04,Grass,False,True,Arthur Fery,Zizou Bergs,190,111,points
+20260704-M-Wimbledon-R32-Arthur_Fery-Zizou_Bergs,2026-07-04,Grass,False,True,Zizou Bergs,Arthur Fery,169,104,points
+20260704-M-Wimbledon-R32-Grigor_Dimitrov-Matteo_Berrettini,2026-07-04,Grass,False,True,Grigor Dimitrov,Matteo Berrettini,131,96,points
+20260704-M-Wimbledon-R32-Grigor_Dimitrov-Matteo_Berrettini,2026-07-04,Grass,False,True,Matteo Berrettini,Grigor Dimitrov,144,96,points
+20260705-M-Wimbledon-R16-Hubert_Hurkacz-Jan_Lennard_Struff,2026-07-05,Grass,False,True,Hubert Hurkacz,Jan Lennard Struff,183,115,aggregates
+20260705-M-Wimbledon-R16-Hubert_Hurkacz-Jan_Lennard_Struff,2026-07-05,Grass,False,True,Jan Lennard Struff,Hubert Hurkacz,151,104,aggregates
+20260706-M-Wimbledon-R16-Grigor_Dimitrov-Arthur_Fery,2026-07-06,Grass,False,True,Arthur Fery,Grigor Dimitrov,174,111,points
+20260706-M-Wimbledon-R16-Grigor_Dimitrov-Arthur_Fery,2026-07-06,Grass,False,True,Grigor Dimitrov,Arthur Fery,153,106,points
+20260706-M-Wimbledon-R16-Shintaro_Mochizuki-Jannik_Sinner,2026-07-06,Grass,False,True,Jannik Sinner,Shintaro Mochizuki,84,63,points
+20260706-M-Wimbledon-R16-Shintaro_Mochizuki-Jannik_Sinner,2026-07-06,Grass,False,True,Shintaro Mochizuki,Jannik Sinner,113,68,points
+20260706-M-Wimbledon-R16-Taylor_Fritz-Alexander_Bublik,2026-07-06,Grass,False,True,Alexander Bublik,Taylor Fritz,85,56,points
+20260706-M-Wimbledon-R16-Taylor_Fritz-Alexander_Bublik,2026-07-06,Grass,False,True,Taylor Fritz,Alexander Bublik,93,71,points
+20260707-M-Wimbledon-QF-Jan_Lennard_Struff-Jannik_Sinner,2026-07-07,Grass,False,True,Jan Lennard Struff,Jannik Sinner,101,65,points
+20260707-M-Wimbledon-QF-Jan_Lennard_Struff-Jannik_Sinner,2026-07-07,Grass,False,True,Jannik Sinner,Jan Lennard Struff,108,78,points
+20260707-M-Wimbledon-QF-Novak_Djokovic-Felix_Auger_Aliassime,2026-07-07,Grass,False,True,Felix Auger Aliassime,Novak Djokovic,199,134,points
+20260707-M-Wimbledon-QF-Novak_Djokovic-Felix_Auger_Aliassime,2026-07-07,Grass,False,True,Novak Djokovic,Felix Auger Aliassime,173,123,points
+20260708-M-Wimbledon-QF-Arthur_Fery-Flavio_Cobolli,2026-07-08,Grass,False,True,Arthur Fery,Flavio Cobolli,82,60,points
+20260708-M-Wimbledon-QF-Arthur_Fery-Flavio_Cobolli,2026-07-08,Grass,False,True,Flavio Cobolli,Arthur Fery,96,54,points
+20260708-M-Wimbledon-QF-Taylor_Fritz-Alexander_Zverev,2026-07-08,Grass,False,True,Alexander Zverev,Taylor Fritz,77,58,points
+20260708-M-Wimbledon-QF-Taylor_Fritz-Alexander_Zverev,2026-07-08,Grass,False,True,Taylor Fritz,Alexander Zverev,88,54,points
+20260710-M-Wimbledon-SF-Alexander_Zverev-Arthur_Fery,2026-07-10,Grass,False,True,Alexander Zverev,Arthur Fery,79,62,points
+20260710-M-Wimbledon-SF-Alexander_Zverev-Arthur_Fery,2026-07-10,Grass,False,True,Arthur Fery,Alexander Zverev,98,53,points
+20260710-M-Wimbledon-SF-Novak_Djokovic-Jannik_Sinner,2026-07-10,Grass,False,True,Jannik Sinner,Novak Djokovic,79,62,points
+20260710-M-Wimbledon-SF-Novak_Djokovic-Jannik_Sinner,2026-07-10,Grass,False,True,Novak Djokovic,Jannik Sinner,105,64,points
+20260712-M-Wimbledon-F-Jannik_Sinner-Alexander_Zverev,2026-07-12,Grass,False,True,Alexander Zverev,Jannik Sinner,138,96,points
+20260712-M-Wimbledon-F-Jannik_Sinner-Alexander_Zverev,2026-07-12,Grass,False,True,Jannik Sinner,Alexander Zverev,136,102,points
+20260713-M-Umag-R32-Dino_Prizmic-Vit_Kopriva,2026-07-13,Clay,False,True,Dino Prizmic,Vit Kopriva,48,34,points
+20260713-M-Umag-R32-Dino_Prizmic-Vit_Kopriva,2026-07-13,Clay,False,True,Vit Kopriva,Dino Prizmic,44,23,points
+20260714-M-Gstaad-R32-Stefanos_Tsitsipas-Ignacio_Buse,2026-07-14,Clay,False,True,Ignacio Buse,Stefanos Tsitsipas,88,49,points
+20260714-M-Gstaad-R32-Stefanos_Tsitsipas-Ignacio_Buse,2026-07-14,Clay,False,True,Stefanos Tsitsipas,Ignacio Buse,48,37,points
+20260716-M-Bastad-R16-Jesper_De_Jong-Sebastian_Baez,2026-07-16,Clay,False,True,Jesper De Jong,Sebastian Baez,48,29,points
+20260716-M-Bastad-R16-Jesper_De_Jong-Sebastian_Baez,2026-07-16,Clay,False,True,Sebastian Baez,Jesper De Jong,46,37,points
+20260717-M-Bastad-QF-Andrey_Rublev-Sebastian_Baez,2026-07-17,Clay,False,True,Andrey Rublev,Sebastian Baez,44,33,points
+20260717-M-Bastad-QF-Andrey_Rublev-Sebastian_Baez,2026-07-17,Clay,False,True,Sebastian Baez,Andrey Rublev,45,22,points
+20260717-M-Gstaad-QF-Casper_Ruud-Juan_Manuel_Cerundolo,2026-07-17,Clay,False,True,Casper Ruud,Juan Manuel Cerundolo,83,53,points
+20260717-M-Gstaad-QF-Casper_Ruud-Juan_Manuel_Cerundolo,2026-07-17,Clay,False,True,Juan Manuel Cerundolo,Casper Ruud,85,55,points
+20260717-M-Umag-SF-Daniel_Merida_Aguilar-Roman_Andres_Burruchaga,2026-07-17,Clay,False,True,Daniel Merida Aguilar,Roman Andres Burruchaga,49,35,points
+20260717-M-Umag-SF-Daniel_Merida_Aguilar-Roman_Andres_Burruchaga,2026-07-17,Clay,False,True,Roman Andres Burruchaga,Daniel Merida Aguilar,62,32,points
+20260718-M-Bastad-SF-Adolfo_Daniel_Vallejo-Luciano_Darderi,2026-07-18,Clay,False,True,Adolfo Daniel Vallejo,Luciano Darderi,100,66,points
+20260718-M-Bastad-SF-Adolfo_Daniel_Vallejo-Luciano_Darderi,2026-07-18,Clay,False,True,Luciano Darderi,Adolfo Daniel Vallejo,134,90,points
+20260718-M-Bastad-SF-Alejandro_Tabilo-Andrey_Rublev,2026-07-18,Clay,False,True,Alejandro Tabilo,Andrey Rublev,96,60,points
+20260718-M-Bastad-SF-Alejandro_Tabilo-Andrey_Rublev,2026-07-18,Clay,False,True,Andrey Rublev,Alejandro Tabilo,89,61,points
+20260718-M-Gstaad-SF-Alexander_Shevchenko-Stefanos_Tsitsipas,2026-07-18,Clay,False,True,Alexander Shevchenko,Stefanos Tsitsipas,85,57,points
+20260718-M-Gstaad-SF-Alexander_Shevchenko-Stefanos_Tsitsipas,2026-07-18,Clay,False,True,Stefanos Tsitsipas,Alexander Shevchenko,70,55,points
+20260718-M-Umag-F-Damir_Dzumhur-Daniel_Merida_Aguilar,2026-07-18,Clay,False,True,Damir Dzumhur,Daniel Merida Aguilar,79,42,points
+20260718-M-Umag-F-Damir_Dzumhur-Daniel_Merida_Aguilar,2026-07-18,Clay,False,True,Daniel Merida Aguilar,Damir Dzumhur,84,50,points
+20260719-M-Bastad-F-Andrey_Rublev-Luciano_Darderi,2026-07-19,Clay,False,True,Andrey Rublev,Luciano Darderi,61,46,points
+20260719-M-Bastad-F-Andrey_Rublev-Luciano_Darderi,2026-07-19,Clay,False,True,Luciano Darderi,Andrey Rublev,53,35,points
+20260719-M-Gstaad-F-Stefanos_Tsitsipas-Raphael_Collignon,2026-07-19,Clay,False,True,Raphael Collignon,Stefanos Tsitsipas,110,65,points
+20260719-M-Gstaad-F-Stefanos_Tsitsipas-Raphael_Collignon,2026-07-19,Clay,False,True,Stefanos Tsitsipas,Raphael Collignon,83,59,points
+20260720-M-Kitzbuhel-R32-Alexandre_Muller-Mariano_Navone,2026-07-20,Clay,False,True,Alexandre Muller,Mariano Navone,53,23,points
+20260720-M-Kitzbuhel-R32-Alexandre_Muller-Mariano_Navone,2026-07-20,Clay,False,True,Mariano Navone,Alexandre Muller,50,34,points
+20260722-M-Estoril-R16-Alejandro_Tabilo-Tiago_Torres,2026-07-22,Clay,False,True,Alejandro Tabilo,Tiago Torres,58,35,points
+20260722-M-Estoril-R16-Alejandro_Tabilo-Tiago_Torres,2026-07-22,Clay,False,True,Tiago Torres,Alejandro Tabilo,74,47,points
+20260722-M-Kitzbuhel-R16-Quentin_Halys-Valentin_Vacherot,2026-07-22,Clay,False,True,Quentin Halys,Valentin Vacherot,55,41,points
+20260722-M-Kitzbuhel-R16-Quentin_Halys-Valentin_Vacherot,2026-07-22,Clay,False,True,Valentin Vacherot,Quentin Halys,56,37,points
+20260723-M-Estoril-R16-Andrey_Rublev-Timofey_Skatov,2026-07-23,Clay,False,True,Andrey Rublev,Timofey Skatov,39,29,points
+20260723-M-Estoril-R16-Andrey_Rublev-Timofey_Skatov,2026-07-23,Clay,False,True,Timofey Skatov,Andrey Rublev,42,15,points
+20260723-M-Kitzbuhel-QF-Quentin_Halys-Mariano_Navone,2026-07-23,Clay,False,True,Mariano Navone,Quentin Halys,56,35,points
+20260723-M-Kitzbuhel-QF-Quentin_Halys-Mariano_Navone,2026-07-23,Clay,False,True,Quentin Halys,Mariano Navone,59,44,points
+20260724-M-Kitzbuhel-SF-Alexander_Bublik-Tomas_Martin_Etcheverry,2026-07-24,Clay,False,True,Alexander Bublik,Tomas Martin Etcheverry,59,41,points
+20260724-M-Kitzbuhel-SF-Alexander_Bublik-Tomas_Martin_Etcheverry,2026-07-24,Clay,False,True,Tomas Martin Etcheverry,Alexander Bublik,63,39,points
+20260725-M-Kitzbuhel-F-Quentin_Halys-Alexander_Bublik,2026-07-25,Clay,False,True,Alexander Bublik,Quentin Halys,85,55,points
+20260725-M-Kitzbuhel-F-Quentin_Halys-Alexander_Bublik,2026-07-25,Clay,False,True,Quentin Halys,Alexander Bublik,65,51,points
+20260726-M-Estoril-F-Alexander_Blockx-Luca_Van_Assche,2026-07-26,Clay,False,True,Alexander Blockx,Luca Van Assche,97,49,points
+20260726-M-Estoril-F-Alexander_Blockx-Luca_Van_Assche,2026-07-26,Clay,False,True,Luca Van Assche,Alexander Blockx,93,50,points
+20260727-M-Washington-R32-Lorenzo_Musetti-Matteo_Arnaldi,2026-07-27,Hard,False,True,Lorenzo Musetti,Matteo Arnaldi,24,20,aggregates
+20260727-M-Washington-R32-Lorenzo_Musetti-Matteo_Arnaldi,2026-07-27,Hard,False,True,Matteo Arnaldi,Lorenzo Musetti,28,11,aggregates
+20260727-M-Washington-R32-Taylor_Fritz-Zizou_Bergs,2026-07-27,Hard,False,True,Taylor Fritz,Zizou Bergs,63,46,points
+20260727-M-Washington-R32-Taylor_Fritz-Zizou_Bergs,2026-07-27,Hard,False,True,Zizou Bergs,Taylor Fritz,55,33,points
+20260728-M-Washington-R32-Alex_Michelsen-Mackenzie_Mcdonald,2026-07-28,Hard,False,True,Alex Michelsen,Mackenzie Mcdonald,69,44,points
+20260728-M-Washington-R32-Alex_Michelsen-Mackenzie_Mcdonald,2026-07-28,Hard,False,True,Mackenzie Mcdonald,Alex Michelsen,65,36,points
+20260728-M-Washington-R32-Cruz_Hewitt-Marcos_Giron,2026-07-28,Hard,False,True,Cruz Hewitt,Marcos Giron,54,41,points
+20260728-M-Washington-R32-Cruz_Hewitt-Marcos_Giron,2026-07-28,Hard,False,True,Marcos Giron,Cruz Hewitt,66,39,points
+20260728-M-Washington-R32-Rafael_Jodar-Arthur_Fils,2026-07-28,Hard,False,True,Arthur Fils,Rafael Jodar,81,51,points
+20260728-M-Washington-R32-Rafael_Jodar-Arthur_Fils,2026-07-28,Hard,False,True,Rafael Jodar,Arthur Fils,73,50,points
+20260729-M-Washington-R32-Stefanos_Tsitsipas-Alex_De_Minaur,2026-07-29,Hard,False,True,Alex De Minaur,Stefanos Tsitsipas,91,60,points
+20260729-M-Washington-R32-Stefanos_Tsitsipas-Alex_De_Minaur,2026-07-29,Hard,False,True,Stefanos Tsitsipas,Alex De Minaur,89,54,points
+20260731-M-Washington-QF-Lorenzo_Musetti-Rafael_Jodar,2026-07-31,Hard,False,True,Lorenzo Musetti,Rafael Jodar,79,47,points
+20260731-M-Washington-QF-Lorenzo_Musetti-Rafael_Jodar,2026-07-31,Hard,False,True,Rafael Jodar,Lorenzo Musetti,72,49,points
+20260731-M-Washington-R16-Taylor_Fritz-Kamil_Majchrzak,2026-07-31,Hard,False,True,Kamil Majchrzak,Taylor Fritz,74,44,points
+20260731-M-Washington-R16-Taylor_Fritz-Kamil_Majchrzak,2026-07-31,Hard,False,True,Taylor Fritz,Kamil Majchrzak,47,40,points
+20260801-M-Los_Cabos-F-Arthur_Gea-Denis_Shapovalov,2026-08-01,Hard,False,True,Arthur Gea,Denis Shapovalov,67,44,points
+20260801-M-Los_Cabos-F-Arthur_Gea-Denis_Shapovalov,2026-08-01,Hard,False,True,Denis Shapovalov,Arthur Gea,52,32,points
+20260801-M-Washington-SF-Rafael_Jodar-Alejandro_Tabilo,2026-08-01,Hard,False,True,Alejandro Tabilo,Rafael Jodar,99,69,points
+20260801-M-Washington-SF-Rafael_Jodar-Alejandro_Tabilo,2026-08-01,Hard,False,True,Rafael Jodar,Alejandro Tabilo,94,71,points
+20260803-M-Washington-F-Taylor_Fritz-Rafael_Jodar,2026-08-03,Hard,False,True,Rafael Jodar,Taylor Fritz,73,45,points
+20260803-M-Washington-F-Taylor_Fritz-Rafael_Jodar,2026-08-03,Hard,False,True,Taylor Fritz,Rafael Jodar,78,55,points
+20260804-M-Canada_Masters-R128-Adrian_Mannarino-Jacob_Fearnley,2026-08-04,Hard,False,True,Adrian Mannarino,Jacob Fearnley,77,44,points
+20260804-M-Canada_Masters-R128-Adrian_Mannarino-Jacob_Fearnley,2026-08-04,Hard,False,True,Jacob Fearnley,Adrian Mannarino,64,41,points
+20260804-M-Canada_Masters-R128-Hubert_Hurkacz-Marcos_Giron,2026-08-04,Hard,False,True,Hubert Hurkacz,Marcos Giron,73,59,points
+20260804-M-Canada_Masters-R128-Hubert_Hurkacz-Marcos_Giron,2026-08-04,Hard,False,True,Marcos Giron,Hubert Hurkacz,88,55,points
+20260804-M-Canada_Masters-R64-Brandon_Nakashima-Daniel_Altmaier,2026-08-04,Hard,False,True,Brandon Nakashima,Daniel Altmaier,41,33,points
+20260804-M-Canada_Masters-R64-Brandon_Nakashima-Daniel_Altmaier,2026-08-04,Hard,False,True,Daniel Altmaier,Brandon Nakashima,52,25,points
+20260805-M-Canada_Masters-R128-Martin_Damm-Stefanos_Tsitsipas,2026-08-05,Hard,False,True,Martin Damm,Stefanos Tsitsipas,68,37,points
+20260805-M-Canada_Masters-R128-Martin_Damm-Stefanos_Tsitsipas,2026-08-05,Hard,False,True,Stefanos Tsitsipas,Martin Damm,62,39,points
+20260805-M-Canada_Masters-R64-Daniil_Medvedev-Botic_Van_De_Zandschulp,2026-08-05,Hard,False,True,Botic Van De Zandschulp,Daniil Medvedev,68,36,points
+20260805-M-Canada_Masters-R64-Daniil_Medvedev-Botic_Van_De_Zandschulp,2026-08-05,Hard,False,True,Daniil Medvedev,Botic Van De Zandschulp,68,31,points
+20260805-M-Canada_Masters-R64-Hubert_Hurkacz-Alejandro_Tabilo,2026-08-05,Hard,False,True,Alejandro Tabilo,Hubert Hurkacz,70,43,points
+20260805-M-Canada_Masters-R64-Hubert_Hurkacz-Alejandro_Tabilo,2026-08-05,Hard,False,True,Hubert Hurkacz,Alejandro Tabilo,71,48,points
+20260805-M-Canada_Masters-R64-Joao_Fonseca-Stefanos_Tsitsipas,2026-08-05,Hard,False,True,Joao Fonseca,Stefanos Tsitsipas,71,50,points
+20260805-M-Canada_Masters-R64-Joao_Fonseca-Stefanos_Tsitsipas,2026-08-05,Hard,False,True,Stefanos Tsitsipas,Joao Fonseca,79,48,points
+20260805-M-Canada_Masters-R64-Tallon_Griekspoor-Alexander_Zverev,2026-08-05,Hard,False,True,Alexander Zverev,Tallon Griekspoor,94,58,points
+20260805-M-Canada_Masters-R64-Tallon_Griekspoor-Alexander_Zverev,2026-08-05,Hard,False,True,Tallon Griekspoor,Alexander Zverev,78,58,points
+20260805-M-Canada_Masters-R64-Taylor_Fritz-Thiago_Agustin_Tirante,2026-08-05,Hard,False,True,Taylor Fritz,Thiago Agustin Tirante,73,43,points
+20260805-M-Canada_Masters-R64-Taylor_Fritz-Thiago_Agustin_Tirante,2026-08-05,Hard,False,True,Thiago Agustin Tirante,Taylor Fritz,53,43,points
+20260805-M-Canada_Masters-R64-Ugo_Humbert-Daniel_Merida_Aguilar,2026-08-05,Hard,False,True,Daniel Merida Aguilar,Ugo Humbert,55,36,points
+20260805-M-Canada_Masters-R64-Ugo_Humbert-Daniel_Merida_Aguilar,2026-08-05,Hard,False,True,Ugo Humbert,Daniel Merida Aguilar,79,43,points
+20260806-M-Canada_Masters-R32-Arthur_Fils-Mariano_Navone,2026-08-06,Hard,False,True,Arthur Fils,Mariano Navone,49,38,points
+20260806-M-Canada_Masters-R32-Arthur_Fils-Mariano_Navone,2026-08-06,Hard,False,True,Mariano Navone,Arthur Fils,63,35,points
+20260806-M-Canada_Masters-R32-Lorenzo_Musetti-Rafael_Jodar,2026-08-06,Hard,False,True,Lorenzo Musetti,Rafael Jodar,66,30,points
+20260806-M-Canada_Masters-R32-Lorenzo_Musetti-Rafael_Jodar,2026-08-06,Hard,False,True,Rafael Jodar,Lorenzo Musetti,52,31,points
+20260807-M-Canada_Masters-R32-Alex_Michelsen-Daniel_Merida_Aguilar,2026-08-07,Hard,False,True,Alex Michelsen,Daniel Merida Aguilar,97,55,points
+20260807-M-Canada_Masters-R32-Alex_Michelsen-Daniel_Merida_Aguilar,2026-08-07,Hard,False,True,Daniel Merida Aguilar,Alex Michelsen,93,60,points
+20260807-M-Canada_Masters-R32-Ben_Shelton-Zizou_Bergs,2026-08-07,Hard,False,True,Ben Shelton,Zizou Bergs,43,36,points
+20260807-M-Canada_Masters-R32-Ben_Shelton-Zizou_Bergs,2026-08-07,Hard,False,True,Zizou Bergs,Ben Shelton,44,28,points
+20260807-M-Canada_Masters-R32-Casper_Ruud-Joao_Fonseca,2026-08-07,Hard,False,True,Casper Ruud,Joao Fonseca,65,41,points
+20260807-M-Canada_Masters-R32-Casper_Ruud-Joao_Fonseca,2026-08-07,Hard,False,True,Joao Fonseca,Casper Ruud,78,51,points
+20260807-M-Canada_Masters-R32-Hubert_Hurkacz-Botic_Van_De_Zandschulp,2026-08-07,Hard,False,True,Botic Van De Zandschulp,Hubert Hurkacz,98,61,points
+20260807-M-Canada_Masters-R32-Hubert_Hurkacz-Botic_Van_De_Zandschulp,2026-08-07,Hard,False,True,Hubert Hurkacz,Botic Van De Zandschulp,114,72,points
+20260808-M-Canada_Masters-R16-Rafael_Jodar-Jiri_Lehecka,2026-08-08,Hard,False,True,Jiri Lehecka,Rafael Jodar,57,30,points
+20260808-M-Canada_Masters-R16-Rafael_Jodar-Jiri_Lehecka,2026-08-08,Hard,False,True,Rafael Jodar,Jiri Lehecka,52,37,points
+20260809-M-Canada_Masters-R16-Ben_Shelton-Joao_Fonseca,2026-08-09,Hard,False,True,Ben Shelton,Joao Fonseca,63,47,points
+20260809-M-Canada_Masters-R16-Ben_Shelton-Joao_Fonseca,2026-08-09,Hard,False,True,Joao Fonseca,Ben Shelton,83,47,points
+20260809-M-Canada_Masters-R16-Learner_Tien-Thiago_Agustin_Tirante,2026-08-09,Hard,False,True,Learner Tien,Thiago Agustin Tirante,80,46,points
+20260809-M-Canada_Masters-R16-Learner_Tien-Thiago_Agustin_Tirante,2026-08-09,Hard,False,True,Thiago Agustin Tirante,Learner Tien,67,36,points
+20260809-M-Canada_Masters-R16-Tallon_Griekspoor-Daniel_Merida_Aguilar,2026-08-09,Hard,False,True,Daniel Merida Aguilar,Tallon Griekspoor,45,35,points
+20260809-M-Canada_Masters-R16-Tallon_Griekspoor-Daniel_Merida_Aguilar,2026-08-09,Hard,False,True,Tallon Griekspoor,Daniel Merida Aguilar,53,27,points
+20260811-M-Canada_Masters-QF-Learner_Tien-Daniel_Merida_Aguilar,2026-08-11,Hard,False,True,Daniel Merida Aguilar,Learner Tien,55,27,points
+20260811-M-Canada_Masters-QF-Learner_Tien-Daniel_Merida_Aguilar,2026-08-11,Hard,False,True,Learner Tien,Daniel Merida Aguilar,52,36,points
+20260811-M-Canada_Masters-QF-Rafael_Jodar-Arthur_Fils,2026-08-11,Hard,False,True,Arthur Fils,Rafael Jodar,76,45,points
+20260811-M-Canada_Masters-QF-Rafael_Jodar-Arthur_Fils,2026-08-11,Hard,False,True,Rafael Jodar,Arthur Fils,76,48,points
+20260812-M-Canada_Masters-QF-Jakub_Mensik-Ben_Shelton,2026-08-12,Hard,False,True,Ben Shelton,Jakub Mensik,44,33,points
+20260812-M-Canada_Masters-QF-Jakub_Mensik-Ben_Shelton,2026-08-12,Hard,False,True,Jakub Mensik,Ben Shelton,53,26,points
+20260812-M-Canada_Masters-SF-Ben_Shelton-Learner_Tien,2026-08-12,Hard,False,True,Ben Shelton,Learner Tien,58,41,points
+20260812-M-Canada_Masters-SF-Ben_Shelton-Learner_Tien,2026-08-12,Hard,False,True,Learner Tien,Ben Shelton,50,27,points
+20260812-M-Canada_Masters-SF-Brandon_Nakashima-Rafael_Jodar,2026-08-12,Hard,False,True,Brandon Nakashima,Rafael Jodar,77,57,points
+20260812-M-Canada_Masters-SF-Brandon_Nakashima-Rafael_Jodar,2026-08-12,Hard,False,True,Rafael Jodar,Brandon Nakashima,96,59,points
+20260813-M-Canada_Masters-F-Brandon_Nakashima-Ben_Shelton,2026-08-13,Hard,False,True,Ben Shelton,Brandon Nakashima,54,45,points
+20260813-M-Canada_Masters-F-Brandon_Nakashima-Ben_Shelton,2026-08-13,Hard,False,True,Brandon Nakashima,Ben Shelton,64,44,points
+20260813-M-Cincinnati_Masters-R128-Gael_Monfils-Rinky_Hijikata,2026-08-13,Hard,False,True,Gael Monfils,Rinky Hijikata,123,73,points
+20260813-M-Cincinnati_Masters-R128-Gael_Monfils-Rinky_Hijikata,2026-08-13,Hard,False,True,Rinky Hijikata,Gael Monfils,101,65,points
+20260814-M-Cincinnati_Masters-R128-Sho_Shimabukuro-Hubert_Hurkacz,2026-08-14,Hard,False,True,Hubert Hurkacz,Sho Shimabukuro,48,38,points
+20260814-M-Cincinnati_Masters-R128-Sho_Shimabukuro-Hubert_Hurkacz,2026-08-14,Hard,False,True,Sho Shimabukuro,Hubert Hurkacz,62,35,points
+20260815-M-Cincinnati_Masters-R64-Hubert_Hurkacz-Tommy_Paul,2026-08-15,Hard,False,True,Hubert Hurkacz,Tommy Paul,95,62,points
+20260815-M-Cincinnati_Masters-R64-Hubert_Hurkacz-Tommy_Paul,2026-08-15,Hard,False,True,Tommy Paul,Hubert Hurkacz,110,74,points
+20260815-M-Cincinnati_Masters-R64-Rafael_Jodar-Denis_Shapovalov,2026-08-15,Hard,False,True,Denis Shapovalov,Rafael Jodar,110,65,points
+20260815-M-Cincinnati_Masters-R64-Rafael_Jodar-Denis_Shapovalov,2026-08-15,Hard,False,True,Rafael Jodar,Denis Shapovalov,115,70,points
+20260816-M-Cincinnati_Masters-R64-Felix_Auger_Aliassime-Stefanos_Tsitsipas,2026-08-16,Hard,False,True,Felix Auger Aliassime,Stefanos Tsitsipas,58,40,points
+20260816-M-Cincinnati_Masters-R64-Felix_Auger_Aliassime-Stefanos_Tsitsipas,2026-08-16,Hard,False,True,Stefanos Tsitsipas,Felix Auger Aliassime,53,27,points
+20260816-M-Cincinnati_Masters-R64-Joao_Fonseca-Botic_Van_De_Zandschulp,2026-08-16,Hard,False,True,Botic Van De Zandschulp,Joao Fonseca,68,38,points
+20260816-M-Cincinnati_Masters-R64-Joao_Fonseca-Botic_Van_De_Zandschulp,2026-08-16,Hard,False,True,Joao Fonseca,Botic Van De Zandschulp,72,46,points
+20260817-M-Cincinnati_Masters-R64-Frances_Tiafoe-Lorenzo_Sonego,2026-08-17,Hard,False,True,Frances Tiafoe,Lorenzo Sonego,55,43,points
+20260817-M-Cincinnati_Masters-R64-Frances_Tiafoe-Lorenzo_Sonego,2026-08-17,Hard,False,True,Lorenzo Sonego,Frances Tiafoe,47,32,points
+20260818-M-Cincinnati_Masters-R32-Alejandro_Tabilo-Rafael_Jodar,2026-08-18,Hard,False,True,Alejandro Tabilo,Rafael Jodar,72,34,points
+20260818-M-Cincinnati_Masters-R32-Alejandro_Tabilo-Rafael_Jodar,2026-08-18,Hard,False,True,Rafael Jodar,Alejandro Tabilo,43,32,points
+20260819-M-Cincinnati_Masters-R16-Arthur_Fils-Alex_De_Minaur,2026-08-19,Hard,False,True,Alex De Minaur,Arthur Fils,64,38,points
+20260819-M-Cincinnati_Masters-R16-Arthur_Fils-Alex_De_Minaur,2026-08-19,Hard,False,True,Arthur Fils,Alex De Minaur,57,43,points
+20260820-M-Cancun_CH-R16-Hubert_Hurkacz-Henrique_Rocha,2026-08-20,Hard,False,False,Henrique Rocha,Hubert Hurkacz,93,56,points
+20260820-M-Cancun_CH-R16-Hubert_Hurkacz-Henrique_Rocha,2026-08-20,Hard,False,False,Hubert Hurkacz,Henrique Rocha,75,51,points
+20260820-M-Cincinnati_Masters-QF-Arthur_Fils-Thiago_Agustin_Tirante,2026-08-20,Hard,False,True,Arthur Fils,Thiago Agustin Tirante,47,37,points
+20260820-M-Cincinnati_Masters-QF-Arthur_Fils-Thiago_Agustin_Tirante,2026-08-20,Hard,False,True,Thiago Agustin Tirante,Arthur Fils,48,26,points
+20260821-M-Cancun_CH-QF-Hubert_Hurkacz-Roman_Safiullin,2026-08-21,Hard,False,False,Hubert Hurkacz,Roman Safiullin,75,49,points
+20260821-M-Cancun_CH-QF-Hubert_Hurkacz-Roman_Safiullin,2026-08-21,Hard,False,False,Roman Safiullin,Hubert Hurkacz,54,35,points
+20260822-M-Cancun_CH-SF-Hubert_Hurkacz-Moez_Echargui,2026-08-22,Hard,False,False,Hubert Hurkacz,Moez Echargui,63,44,points
+20260822-M-Cancun_CH-SF-Hubert_Hurkacz-Moez_Echargui,2026-08-22,Hard,False,False,Moez Echargui,Hubert Hurkacz,65,38,points
+20260822-M-Cincinnati_Masters-SF-Arthur_Fils-Flavio_Cobolli,2026-08-22,Hard,False,True,Arthur Fils,Flavio Cobolli,58,40,points
+20260822-M-Cincinnati_Masters-SF-Arthur_Fils-Flavio_Cobolli,2026-08-22,Hard,False,True,Flavio Cobolli,Arthur Fils,43,27,points
+20260822-M-Cincinnati_Masters-SF-Brandon_Nakashima-Frances_Tiafoe,2026-08-22,Hard,False,True,Brandon Nakashima,Frances Tiafoe,68,37,points
+20260822-M-Cincinnati_Masters-SF-Brandon_Nakashima-Frances_Tiafoe,2026-08-22,Hard,False,True,Frances Tiafoe,Brandon Nakashima,75,46,points
+20260823-M-Cancun_CH-F-Hubert_Hurkacz-Sebastian_Baez,2026-08-23,Hard,False,False,Hubert Hurkacz,Sebastian Baez,67,48,points
+20260823-M-Cancun_CH-F-Hubert_Hurkacz-Sebastian_Baez,2026-08-23,Hard,False,False,Sebastian Baez,Hubert Hurkacz,74,40,points
+20260823-M-Cincinnati_Masters-F-Arthur_Fils-Frances_Tiafoe,2026-08-23,Hard,False,True,Arthur Fils,Frances Tiafoe,59,41,points
+20260823-M-Cincinnati_Masters-F-Arthur_Fils-Frances_Tiafoe,2026-08-23,Hard,False,True,Frances Tiafoe,Arthur Fils,69,41,points
+20260823-M-Winston_Salem-R64-Giovanni_Mpetshi_Perricard-Jenson_Brooksby,2026-08-23,Hard,False,True,Giovanni Mpetshi Perricard,Jenson Brooksby,56,30,points
+20260823-M-Winston_Salem-R64-Giovanni_Mpetshi_Perricard-Jenson_Brooksby,2026-08-23,Hard,False,True,Jenson Brooksby,Giovanni Mpetshi Perricard,41,32,points
+20260824-M-US_Open-Q1-Spencer_Johnson-Cristian_Garin,2026-08-24,Hard,False,True,Cristian Garin,Spencer Johnson,133,79,aggregates
+20260824-M-US_Open-Q1-Spencer_Johnson-Cristian_Garin,2026-08-24,Hard,False,True,Spencer Johnson,Cristian Garin,124,77,aggregates
+20260829-M-Winston_Salem-F-Ignacio_Buse-Arthur_Fery,2026-08-29,Hard,False,True,Arthur Fery,Ignacio Buse,39,19,points
+20260829-M-Winston_Salem-F-Ignacio_Buse-Arthur_Fery,2026-08-29,Hard,False,True,Ignacio Buse,Arthur Fery,54,37,points
+20260830-M-US_Open-R128-Aleksandar_Vukic-Rei_Sakamoto,2026-08-30,Hard,False,True,Aleksandar Vukic,Rei Sakamoto,142,97,points
+20260830-M-US_Open-R128-Aleksandar_Vukic-Rei_Sakamoto,2026-08-30,Hard,False,True,Rei Sakamoto,Aleksandar Vukic,144,103,points
+20260830-M-US_Open-R128-Arthur_Rinderknech-Sho_Shimabukuro,2026-08-30,Hard,False,True,Arthur Rinderknech,Sho Shimabukuro,115,87,points
+20260830-M-US_Open-R128-Arthur_Rinderknech-Sho_Shimabukuro,2026-08-30,Hard,False,True,Sho Shimabukuro,Arthur Rinderknech,138,84,points
+20260830-M-US_Open-R128-Coleman_Wong-Tommy_Paul,2026-08-30,Hard,False,True,Coleman Wong,Tommy Paul,127,75,points
+20260830-M-US_Open-R128-Coleman_Wong-Tommy_Paul,2026-08-30,Hard,False,True,Tommy Paul,Coleman Wong,98,75,points
+20260830-M-US_Open-R128-J_J_Wolf-Alexander_Bublik,2026-08-30,Hard,False,True,Alexander Bublik,J J Wolf,90,63,points
+20260830-M-US_Open-R128-J_J_Wolf-Alexander_Bublik,2026-08-30,Hard,False,True,J J Wolf,Alexander Bublik,93,51,points
+20260830-M-US_Open-R128-Novak_Djokovic-Mariano_Navone,2026-08-30,Hard,False,True,Mariano Navone,Novak Djokovic,156,104,points
+20260830-M-US_Open-R128-Novak_Djokovic-Mariano_Navone,2026-08-30,Hard,False,True,Novak Djokovic,Mariano Navone,155,94,points
+20260831-M-US_Open-R128-Hubert_Hurkacz-Damir_Dzumhur,2026-08-31,Hard,False,True,Damir Dzumhur,Hubert Hurkacz,105,48,points
+20260831-M-US_Open-R128-Hubert_Hurkacz-Damir_Dzumhur,2026-08-31,Hard,False,True,Hubert Hurkacz,Damir Dzumhur,111,67,points
+20260831-M-US_Open-R128-Roman_Safiullin-Carlos_Alcaraz,2026-08-31,Hard,False,True,Carlos Alcaraz,Roman Safiullin,100,64,points
+20260831-M-US_Open-R128-Roman_Safiullin-Carlos_Alcaraz,2026-08-31,Hard,False,True,Roman Safiullin,Carlos Alcaraz,90,55,points
+20260831-M-US_Open-R128-Stan_Wawrinka-Matteo_Berrettini,2026-08-31,Hard,False,True,Matteo Berrettini,Stan Wawrinka,106,72,points
+20260831-M-US_Open-R128-Stan_Wawrinka-Matteo_Berrettini,2026-08-31,Hard,False,True,Stan Wawrinka,Matteo Berrettini,103,58,points
+20260901-M-US_Open-R128-Taylor_Fritz-Darwin_Blanch,2026-09-01,Hard,False,True,Darwin Blanch,Taylor Fritz,90,52,points
+20260901-M-US_Open-R128-Taylor_Fritz-Darwin_Blanch,2026-09-01,Hard,False,True,Taylor Fritz,Darwin Blanch,73,57,points
+20260902-M-US_Open-R128-Lorenzo_Sonego-Alexander_Zverev,2026-09-02,Hard,False,True,Alexander Zverev,Lorenzo Sonego,155,108,points
+20260902-M-US_Open-R128-Lorenzo_Sonego-Alexander_Zverev,2026-09-02,Hard,False,True,Lorenzo Sonego,Alexander Zverev,189,122,points
+20260902-M-US_Open-R64-Ben_Shelton-Hubert_Hurkacz,2026-09-02,Hard,False,True,Ben Shelton,Hubert Hurkacz,138,98,points
+20260902-M-US_Open-R64-Ben_Shelton-Hubert_Hurkacz,2026-09-02,Hard,False,True,Hubert Hurkacz,Ben Shelton,138,92,points
+20260902-M-US_Open-R64-Carlos_Alcaraz-Jaime_Faria,2026-09-02,Hard,False,True,Carlos Alcaraz,Jaime Faria,104,74,points
+20260902-M-US_Open-R64-Carlos_Alcaraz-Jaime_Faria,2026-09-02,Hard,False,True,Jaime Faria,Carlos Alcaraz,107,56,points
+20260903-M-US_Open-R64-Alex_De_Minaur-Botic_Van_De_Zandschulp,2026-09-03,Hard,False,True,Alex De Minaur,Botic Van De Zandschulp,96,56,points
+20260903-M-US_Open-R64-Alex_De_Minaur-Botic_Van_De_Zandschulp,2026-09-03,Hard,False,True,Botic Van De Zandschulp,Alex De Minaur,104,68,points
+20260904-M-US_Open-R64-Learner_Tien-Gael_Monfils,2026-09-04,Hard,False,True,Gael Monfils,Learner Tien,100,56,points
+20260904-M-US_Open-R64-Learner_Tien-Gael_Monfils,2026-09-04,Hard,False,True,Learner Tien,Gael Monfils,95,66,points
+20260905-M-US_Open-R32-Alexander_Blockx-Flavio_Cobolli,2026-09-05,Hard,False,True,Alexander Blockx,Flavio Cobolli,98,74,points
+20260905-M-US_Open-R32-Alexander_Blockx-Flavio_Cobolli,2026-09-05,Hard,False,True,Flavio Cobolli,Alexander Blockx,128,67,points
+20260905-M-US_Open-R32-Zizou_Bergs-Botic_Van_De_Zandschulp,2026-09-05,Hard,False,True,Botic Van De Zandschulp,Zizou Bergs,161,98,points
+20260905-M-US_Open-R32-Zizou_Bergs-Botic_Van_De_Zandschulp,2026-09-05,Hard,False,True,Zizou Bergs,Botic Van De Zandschulp,185,112,points
+20260907-M-US_Open-R16-Arthur_Gea-Botic_Van_De_Zandschulp,2026-09-07,Hard,False,True,Arthur Gea,Botic Van De Zandschulp,210,124,points
+20260907-M-US_Open-R16-Arthur_Gea-Botic_Van_De_Zandschulp,2026-09-07,Hard,False,True,Botic Van De Zandschulp,Arthur Gea,199,115,points
+20260907-M-US_Open-R16-Karen_Khachanov-Learner_Tien,2026-09-07,Hard,False,True,Karen Khachanov,Learner Tien,168,105,points
+20260907-M-US_Open-R16-Karen_Khachanov-Learner_Tien,2026-09-07,Hard,False,True,Learner Tien,Karen Khachanov,155,94,points
+20260908-M-US_Open-QF-Alex_Michelsen-Frances_Tiafoe,2026-09-08,Hard,False,True,Alex Michelsen,Frances Tiafoe,158,96,points
+20260908-M-US_Open-QF-Alex_Michelsen-Frances_Tiafoe,2026-09-08,Hard,False,True,Frances Tiafoe,Alex Michelsen,181,108,points
+20260908-M-US_Open-QF-Ben_Shelton-Carlos_Alcaraz,2026-09-08,Hard,False,True,Ben Shelton,Carlos Alcaraz,158,103,points
+20260908-M-US_Open-QF-Ben_Shelton-Carlos_Alcaraz,2026-09-08,Hard,False,True,Carlos Alcaraz,Ben Shelton,175,109,points
+20260908-M-US_Open-R16-Luciano_Darderi-Alexander_Zverev,2026-09-08,Hard,False,True,Alexander Zverev,Luciano Darderi,82,64,points
+20260908-M-US_Open-R16-Luciano_Darderi-Alexander_Zverev,2026-09-08,Hard,False,True,Luciano Darderi,Alexander Zverev,104,60,points
+20260909-M-US_Open-R16-Carlos_Alcaraz-Tommy_Paul,2026-09-09,Hard,False,True,Carlos Alcaraz,Tommy Paul,84,60,points
+20260909-M-US_Open-R16-Carlos_Alcaraz-Tommy_Paul,2026-09-09,Hard,False,True,Tommy Paul,Carlos Alcaraz,89,50,points
+20260911-M-US_Open-SF-Alexander_Zverev-Karen_Khachanov,2026-09-11,Hard,False,True,Alexander Zverev,Karen Khachanov,110,78,points
+20260911-M-US_Open-SF-Alexander_Zverev-Karen_Khachanov,2026-09-11,Hard,False,True,Karen Khachanov,Alexander Zverev,97,68,points
+20260911-M-US_Open-SF-Ben_Shelton-Frances_Tiafoe,2026-09-11,Hard,False,True,Ben Shelton,Frances Tiafoe,114,81,points
+20260911-M-US_Open-SF-Ben_Shelton-Frances_Tiafoe,2026-09-11,Hard,False,True,Frances Tiafoe,Ben Shelton,121,74,points
+20260913-M-US_Open-F-Ben_Shelton-Alexander_Zverev,2026-09-13,Hard,False,True,Alexander Zverev,Ben Shelton,116,85,points
+20260913-M-US_Open-F-Ben_Shelton-Alexander_Zverev,2026-09-13,Hard,False,True,Ben Shelton,Alexander Zverev,122,82,points
+20260918-M-Davis_Cup_WG1-RR-Johan_Alexander_Rodriguez-Botic_Van_De_Zandschulp,2026-09-18,Hard,False,True,Botic Van De Zandschulp,Johan Alexander Rodriguez,86,57,points
+20260918-M-Davis_Cup_WG1-RR-Johan_Alexander_Rodriguez-Botic_Van_De_Zandschulp,2026-09-18,Hard,False,True,Johan Alexander Rodriguez,Botic Van De Zandschulp,105,56,points
+20260918-M-Davis_Cup_WG1-RR-Nicolas_Mejia-Tallon_Griekspoor,2026-09-18,Hard,False,True,Nicolas Mejia,Tallon Griekspoor,53,28,points
+20260918-M-Davis_Cup_WG1-RR-Nicolas_Mejia-Tallon_Griekspoor,2026-09-18,Hard,False,True,Tallon Griekspoor,Nicolas Mejia,53,39,points
+20260919-M-Davis_Cup_WG1-RR-Samuel_Heredia-Jesper_De_Jong,2026-09-19,Hard,False,True,Jesper De Jong,Samuel Heredia,43,36,points
+20260919-M-Davis_Cup_WG1-RR-Samuel_Heredia-Jesper_De_Jong,2026-09-19,Hard,False,True,Samuel Heredia,Jesper De Jong,59,33,points
+20260924-M-Chengdu-R32-Alexander_Shevchenko-Hubert_Hurkacz,2026-09-24,Hard,False,True,Alexander Shevchenko,Hubert Hurkacz,66,45,points
+20260924-M-Chengdu-R32-Alexander_Shevchenko-Hubert_Hurkacz,2026-09-24,Hard,False,True,Hubert Hurkacz,Alexander Shevchenko,62,48,points
+20260925-M-Hangzhou-R16-Rinky_Hijikata-Andrey_Rublev,2026-09-25,Hard,False,True,Andrey Rublev,Rinky Hijikata,44,36,points
+20260925-M-Hangzhou-R16-Rinky_Hijikata-Andrey_Rublev,2026-09-25,Hard,False,True,Rinky Hijikata,Andrey Rublev,68,38,points
+20260926-M-Chengdu-R16-Hubert_Hurkacz-Martin_Damm,2026-09-26,Hard,False,True,Hubert Hurkacz,Martin Damm,81,59,points
+20260926-M-Chengdu-R16-Hubert_Hurkacz-Martin_Damm,2026-09-26,Hard,False,True,Martin Damm,Hubert Hurkacz,78,51,points
+20260927-M-Chengdu-QF-Hubert_Hurkacz-Lloyd_Harris,2026-09-27,Hard,False,True,Hubert Hurkacz,Lloyd Harris,84,57,points
+20260927-M-Chengdu-QF-Hubert_Hurkacz-Lloyd_Harris,2026-09-27,Hard,False,True,Lloyd Harris,Hubert Hurkacz,82,52,points
+20260928-M-Chengdu-SF-Hubert_Hurkacz-Denis_Shapovalov,2026-09-28,Hard,False,True,Denis Shapovalov,Hubert Hurkacz,109,71,points
+20260928-M-Chengdu-SF-Hubert_Hurkacz-Denis_Shapovalov,2026-09-28,Hard,False,True,Hubert Hurkacz,Denis Shapovalov,97,72,points
+20260929-M-Chengdu-F-Hubert_Hurkacz-Alejandro_Davidovich_Fokina,2026-09-29,Hard,False,True,Alejandro Davidovich Fokina,Hubert Hurkacz,69,54,points
+20260929-M-Chengdu-F-Hubert_Hurkacz-Alejandro_Davidovich_Fokina,2026-09-29,Hard,False,True,Hubert Hurkacz,Alejandro Davidovich Fokina,92,58,points
+20260929-M-Hangzhou-F-Andrey_Rublev-Daniil_Medvedev,2026-09-29,Hard,False,True,Andrey Rublev,Daniil Medvedev,63,42,points
+20260929-M-Hangzhou-F-Andrey_Rublev-Daniil_Medvedev,2026-09-29,Hard,False,True,Daniil Medvedev,Andrey Rublev,67,48,points
+20260930-M-Beijing-R32-Karen_Khachanov-Felix_Auger_Aliassime,2026-09-30,Hard,False,True,Felix Auger Aliassime,Karen Khachanov,47,28,points
+20260930-M-Beijing-R32-Karen_Khachanov-Felix_Auger_Aliassime,2026-09-30,Hard,False,True,Karen Khachanov,Felix Auger Aliassime,45,36,points
+20260930-M-Tokyo-R32-Alejandro_Tabilo-Tommy_Paul,2026-09-30,Hard,False,True,Alejandro Tabilo,Tommy Paul,47,33,points
+20260930-M-Tokyo-R32-Alejandro_Tabilo-Tommy_Paul,2026-09-30,Hard,False,True,Tommy Paul,Alejandro Tabilo,51,22,points
+20261001-M-Beijing-R32-Hubert_Hurkacz-Learner_Tien,2026-10-01,Hard,False,True,Hubert Hurkacz,Learner Tien,91,64,points
+20261001-M-Beijing-R32-Hubert_Hurkacz-Learner_Tien,2026-10-01,Hard,False,True,Learner Tien,Hubert Hurkacz,86,57,points
+20261001-M-Tokyo-R32-Kei_Nishikori-Frances_Tiafoe,2026-10-01,Hard,False,True,Frances Tiafoe,Kei Nishikori,54,38,points
+20261001-M-Tokyo-R32-Kei_Nishikori-Frances_Tiafoe,2026-10-01,Hard,False,True,Kei Nishikori,Frances Tiafoe,52,34,points
+20261001-M-Tokyo-R32-Rafael_Jodar-Adolfo_Daniel_Vallejo,2026-10-01,Hard,False,True,Adolfo Daniel Vallejo,Rafael Jodar,38,26,points
+20261001-M-Tokyo-R32-Rafael_Jodar-Adolfo_Daniel_Vallejo,2026-10-01,Hard,False,True,Rafael Jodar,Adolfo Daniel Vallejo,45,17,points
+20261002-M-Beijing-R16-Arthur_Gea-Hubert_Hurkacz,2026-10-02,Hard,False,True,Arthur Gea,Hubert Hurkacz,97,67,points
+20261002-M-Beijing-R16-Arthur_Gea-Hubert_Hurkacz,2026-10-02,Hard,False,True,Hubert Hurkacz,Arthur Gea,108,76,points
+20261002-M-Beijing-R32-Pablo_Carreno_Busta-Daniil_Medvedev,2026-10-02,Hard,False,True,Daniil Medvedev,Pablo Carreno Busta,51,39,points
+20261002-M-Beijing-R32-Pablo_Carreno_Busta-Daniil_Medvedev,2026-10-02,Hard,False,True,Pablo Carreno Busta,Daniil Medvedev,61,33,points
+20261002-M-Tokyo-R16-Arthur_Fils-Frances_Tiafoe,2026-10-02,Hard,False,True,Arthur Fils,Frances Tiafoe,62,46,points
+20261002-M-Tokyo-R16-Arthur_Fils-Frances_Tiafoe,2026-10-02,Hard,False,True,Frances Tiafoe,Arthur Fils,64,41,points
+20261003-M-Beijing-R16-Alexander_Zverev-Juncheng_Shang,2026-10-03,Hard,False,True,Alexander Zverev,Juncheng Shang,37,32,points
+20261003-M-Beijing-R16-Alexander_Zverev-Juncheng_Shang,2026-10-03,Hard,False,True,Juncheng Shang,Alexander Zverev,40,19,points
+20261003-M-Beijing-R16-Jan_Lennard_Struff-Daniil_Medvedev,2026-10-03,Hard,False,True,Daniil Medvedev,Jan Lennard Struff,50,37,points
+20261003-M-Beijing-R16-Jan_Lennard_Struff-Daniil_Medvedev,2026-10-03,Hard,False,True,Jan Lennard Struff,Daniil Medvedev,76,44,points
+20261004-M-Beijing-QF-Francisco_Cerundolo-Daniil_Medvedev,2026-10-04,Hard,False,True,Daniil Medvedev,Francisco Cerundolo,58,44,points
+20261004-M-Beijing-QF-Francisco_Cerundolo-Daniil_Medvedev,2026-10-04,Hard,False,True,Francisco Cerundolo,Daniil Medvedev,74,44,points
+20261004-M-Beijing-QF-Hubert_Hurkacz-Karen_Khachanov,2026-10-04,Hard,False,True,Hubert Hurkacz,Karen Khachanov,65,49,points
+20261004-M-Beijing-QF-Hubert_Hurkacz-Karen_Khachanov,2026-10-04,Hard,False,True,Karen Khachanov,Hubert Hurkacz,61,40,points
+20261004-M-Beijing-QF-Novak_Djokovic-Alexander_Zverev,2026-10-04,Hard,False,True,Alexander Zverev,Novak Djokovic,90,61,points
+20261004-M-Beijing-QF-Novak_Djokovic-Alexander_Zverev,2026-10-04,Hard,False,True,Novak Djokovic,Alexander Zverev,90,66,points
+20261005-M-Beijing-SF-Hubert_Hurkacz-Alex_De_Minaur,2026-10-05,Hard,False,True,Alex De Minaur,Hubert Hurkacz,45,33,aggregates
+20261005-M-Beijing-SF-Hubert_Hurkacz-Alex_De_Minaur,2026-10-05,Hard,False,True,Hubert Hurkacz,Alex De Minaur,61,33,aggregates
+20261006-M-Beijing-F-Novak_Djokovic-Alex_De_Minaur,2026-10-06,Hard,False,True,Alex De Minaur,Novak Djokovic,50,34,aggregates
+20261006-M-Beijing-F-Novak_Djokovic-Alex_De_Minaur,2026-10-06,Hard,False,True,Novak Djokovic,Alex De Minaur,38,31,aggregates
+20261006-M-Tokyo-F-Carlos_Alcaraz-Jiri_Lehecka,2026-10-06,Hard,False,True,Carlos Alcaraz,Jiri Lehecka,58,46,points
+20261006-M-Tokyo-F-Carlos_Alcaraz-Jiri_Lehecka,2026-10-06,Hard,False,True,Jiri Lehecka,Carlos Alcaraz,71,48,points
+20261007-M-Shanghai_Masters-R128-Arthur_Gea-Jaime_Faria,2026-10-07,Hard,False,True,Arthur Gea,Jaime Faria,74,58,points
+20261007-M-Shanghai_Masters-R128-Arthur_Gea-Jaime_Faria,2026-10-07,Hard,False,True,Jaime Faria,Arthur Gea,94,56,points
+20261008-M-Shanghai_Masters-R128-Hubert_Hurkacz-James_Duckworth,2026-10-08,Hard,False,True,Hubert Hurkacz,James Duckworth,72,56,points
+20261008-M-Shanghai_Masters-R128-Hubert_Hurkacz-James_Duckworth,2026-10-08,Hard,False,True,James Duckworth,Hubert Hurkacz,59,43,points
+20261008-M-Shanghai_Masters-R128-Jaume_Munar-Jenson_Brooksby,2026-10-08,Hard,False,True,Jaume Munar,Jenson Brooksby,77,42,points
+20261008-M-Shanghai_Masters-R128-Jaume_Munar-Jenson_Brooksby,2026-10-08,Hard,False,True,Jenson Brooksby,Jaume Munar,65,45,points
+20261010-M-Shanghai_Masters-R64-Hubert_Hurkacz-Novak_Djokovic,2026-10-10,Hard,False,True,Hubert Hurkacz,Novak Djokovic,63,46,points
+20261010-M-Shanghai_Masters-R64-Hubert_Hurkacz-Novak_Djokovic,2026-10-10,Hard,False,True,Novak Djokovic,Hubert Hurkacz,56,35,points
+20261010-M-Shanghai_Masters-R64-Rafael_Jodar-Thiago_Agustin_Tirante,2026-10-10,Hard,False,True,Rafael Jodar,Thiago Agustin Tirante,96,63,points
+20261010-M-Shanghai_Masters-R64-Rafael_Jodar-Thiago_Agustin_Tirante,2026-10-10,Hard,False,True,Thiago Agustin Tirante,Rafael Jodar,65,45,points
+20261010-M-Shanghai_Masters-R64-Stefanos_Tsitsipas-Luciano_Darderi,2026-10-10,Hard,False,True,Luciano Darderi,Stefanos Tsitsipas,55,36,points
+20261010-M-Shanghai_Masters-R64-Stefanos_Tsitsipas-Luciano_Darderi,2026-10-10,Hard,False,True,Stefanos Tsitsipas,Luciano Darderi,57,44,points
+20261011-M-Shanghai_Masters-R32-Ben_Shelton-Arthur_Gea,2026-10-11,Hard,False,True,Arthur Gea,Ben Shelton,83,55,points
+20261011-M-Shanghai_Masters-R32-Ben_Shelton-Arthur_Gea,2026-10-11,Hard,False,True,Ben Shelton,Arthur Gea,86,51,points
+20261011-M-Shanghai_Masters-R32-Yi_Zhou-Hubert_Hurkacz,2026-10-11,Hard,False,True,Hubert Hurkacz,Yi Zhou,70,52,points
+20261011-M-Shanghai_Masters-R32-Yi_Zhou-Hubert_Hurkacz,2026-10-11,Hard,False,True,Yi Zhou,Hubert Hurkacz,80,51,points
+20261012-M-Shanghai_Masters-R32-Carlos_Alcaraz-Zizou_Bergs,2026-10-12,Hard,False,True,Carlos Alcaraz,Zizou Bergs,79,49,points
+20261012-M-Shanghai_Masters-R32-Carlos_Alcaraz-Zizou_Bergs,2026-10-12,Hard,False,True,Zizou Bergs,Carlos Alcaraz,74,51,points
+20261012-M-Shanghai_Masters-R32-Dalibor_Svrcina-Daniil_Medvedev,2026-10-12,Hard,False,True,Dalibor Svrcina,Daniil Medvedev,62,31,points
+20261012-M-Shanghai_Masters-R32-Dalibor_Svrcina-Daniil_Medvedev,2026-10-12,Hard,False,True,Daniil Medvedev,Dalibor Svrcina,55,35,points
+20261012-M-Shanghai_Masters-R32-Rafael_Jodar-Jiri_Lehecka,2026-10-12,Hard,False,True,Jiri Lehecka,Rafael Jodar,100,68,points
+20261012-M-Shanghai_Masters-R32-Rafael_Jodar-Jiri_Lehecka,2026-10-12,Hard,False,True,Rafael Jodar,Jiri Lehecka,113,76,points
+20261013-M-Shanghai_Masters-R16-Arthur_Gea-Jakub_Mensik,2026-10-13,Hard,False,True,Arthur Gea,Jakub Mensik,75,54,points
+20261013-M-Shanghai_Masters-R16-Arthur_Gea-Jakub_Mensik,2026-10-13,Hard,False,True,Jakub Mensik,Arthur Gea,69,48,points
+20261013-M-Shanghai_Masters-R16-Hubert_Hurkacz-Alejandro_Davidovich_Fokina,2026-10-13,Hard,False,True,Alejandro Davidovich Fokina,Hubert Hurkacz,107,65,points
+20261013-M-Shanghai_Masters-R16-Hubert_Hurkacz-Alejandro_Davidovich_Fokina,2026-10-13,Hard,False,True,Hubert Hurkacz,Alejandro Davidovich Fokina,80,57,points
+20261014-M-Shanghai_Masters-R16-Rafael_Jodar-Botic_Van_De_Zandschulp,2026-10-14,Hard,False,True,Botic Van De Zandschulp,Rafael Jodar,102,60,points
+20261014-M-Shanghai_Masters-R16-Rafael_Jodar-Botic_Van_De_Zandschulp,2026-10-14,Hard,False,True,Rafael Jodar,Botic Van De Zandschulp,95,65,points
+20261014-M-Shanghai_Masters-R16-Stefanos_Tsitsipas-Daniil_Medvedev,2026-10-14,Hard,False,True,Daniil Medvedev,Stefanos Tsitsipas,62,45,points
+20261014-M-Shanghai_Masters-R16-Stefanos_Tsitsipas-Daniil_Medvedev,2026-10-14,Hard,False,True,Stefanos Tsitsipas,Daniil Medvedev,63,40,points
+20261016-M-Shanghai_Masters-QF-Casper_Ruud-Rafael_Jodar,2026-10-16,Hard,False,True,Casper Ruud,Rafael Jodar,106,59,points
+20261016-M-Shanghai_Masters-QF-Casper_Ruud-Rafael_Jodar,2026-10-16,Hard,False,True,Rafael Jodar,Casper Ruud,85,56,points
+20261016-M-Shanghai_Masters-QF-Tommy_Paul-Daniil_Medvedev,2026-10-16,Hard,False,True,Daniil Medvedev,Tommy Paul,91,55,points
+20261016-M-Shanghai_Masters-QF-Tommy_Paul-Daniil_Medvedev,2026-10-16,Hard,False,True,Tommy Paul,Daniil Medvedev,91,52,points
+20261017-M-Shanghai_Masters-SF-Alejandro_Davidovich_Fokina-Alexander_Zverev,2026-10-17,Hard,False,True,Alejandro Davidovich Fokina,Alexander Zverev,83,64,points
+20261017-M-Shanghai_Masters-SF-Alejandro_Davidovich_Fokina-Alexander_Zverev,2026-10-17,Hard,False,True,Alexander Zverev,Alejandro Davidovich Fokina,95,63,points
+20261017-M-Shanghai_Masters-SF-Rafael_Jodar-Daniil_Medvedev,2026-10-17,Hard,False,True,Daniil Medvedev,Rafael Jodar,50,27,points
+20261017-M-Shanghai_Masters-SF-Rafael_Jodar-Daniil_Medvedev,2026-10-17,Hard,False,True,Rafael Jodar,Daniil Medvedev,84,50,points
+20261018-M-Shanghai_Masters-F-Rafael_Jodar-Alejandro_Davidovich_Fokina,2026-10-18,Hard,False,True,Alejandro Davidovich Fokina,Rafael Jodar,110,67,points
+20261018-M-Shanghai_Masters-F-Rafael_Jodar-Alejandro_Davidovich_Fokina,2026-10-18,Hard,False,True,Rafael Jodar,Alejandro Davidovich Fokina,103,65,points
+20261020-M-Brussels-R32-Tallon_Griekspoor-Max_Schoenhaus,2026-10-20,Hard,True,True,Max Schoenhaus,Tallon Griekspoor,112,80,points
+20261020-M-Brussels-R32-Tallon_Griekspoor-Max_Schoenhaus,2026-10-20,Hard,True,True,Tallon Griekspoor,Max Schoenhaus,110,86,points
+20261022-M-Almaty-R16-Sho_Shimabukuro-Daniil_Medvedev,2026-10-22,Hard,True,True,Daniil Medvedev,Sho Shimabukuro,39,31,points
+20261022-M-Almaty-R16-Sho_Shimabukuro-Daniil_Medvedev,2026-10-22,Hard,True,True,Sho Shimabukuro,Daniil Medvedev,46,21,points
+20261023-M-Almaty-QF-Stefanos_Tsitsipas-James_Duckworth,2026-10-23,Hard,True,True,James Duckworth,Stefanos Tsitsipas,74,43,points
+20261023-M-Almaty-QF-Stefanos_Tsitsipas-James_Duckworth,2026-10-23,Hard,True,True,Stefanos Tsitsipas,James Duckworth,46,40,points
+20261024-M-Almaty-QF-Terence_Atmane-Daniil_Medvedev,2026-10-24,Hard,True,True,Daniil Medvedev,Terence Atmane,50,41,points
+20261024-M-Almaty-QF-Terence_Atmane-Daniil_Medvedev,2026-10-24,Hard,True,True,Terence Atmane,Daniil Medvedev,67,40,points
+20261024-M-Almaty-SF-Daniil_Medvedev-Alexander_Bublik,2026-10-24,Hard,True,True,Alexander Bublik,Daniil Medvedev,21,14,aggregates
+20261024-M-Almaty-SF-Daniil_Medvedev-Alexander_Bublik,2026-10-24,Hard,True,True,Daniil Medvedev,Alexander Bublik,23,20,aggregates
+20261024-M-Almaty-SF-Stefanos_Tsitsipas-Nikoloz_Basilashvili,2026-10-24,Hard,True,True,Nikoloz Basilashvili,Stefanos Tsitsipas,93,70,points
+20261024-M-Almaty-SF-Stefanos_Tsitsipas-Nikoloz_Basilashvili,2026-10-24,Hard,True,True,Stefanos Tsitsipas,Nikoloz Basilashvili,99,66,points
+20261025-M-Almaty-F-Nikoloz_Basilashvili-Daniil_Medvedev,2026-10-25,Hard,True,True,Daniil Medvedev,Nikoloz Basilashvili,86,65,points
+20261025-M-Almaty-F-Nikoloz_Basilashvili-Daniil_Medvedev,2026-10-25,Hard,True,True,Nikoloz Basilashvili,Daniil Medvedev,87,56,points
+20261025-M-Lyon-F-Lorenzo_Musetti-Taylor_Fritz,2026-10-25,Hard,True,True,Lorenzo Musetti,Taylor Fritz,62,45,points
+20261025-M-Lyon-F-Lorenzo_Musetti-Taylor_Fritz,2026-10-25,Hard,True,True,Taylor Fritz,Lorenzo Musetti,49,31,points
+20261027-M-Vienna-R32-Andrey_Rublev-Tommy_Paul,2026-10-27,Hard,True,True,Andrey Rublev,Tommy Paul,74,39,points
+20261027-M-Vienna-R32-Andrey_Rublev-Tommy_Paul,2026-10-27,Hard,True,True,Tommy Paul,Andrey Rublev,63,43,points
+20261027-M-Vienna-R32-Carlos_Alcaraz-Karen_Khachanov,2026-10-27,Hard,True,True,Carlos Alcaraz,Karen Khachanov,65,43,points
+20261027-M-Vienna-R32-Carlos_Alcaraz-Karen_Khachanov,2026-10-27,Hard,True,True,Karen Khachanov,Carlos Alcaraz,90,49,points
+20261029-M-Vienna-R16-Carlos_Alcaraz-Nikoloz_Basilashvili,2026-10-29,Hard,True,True,Carlos Alcaraz,Nikoloz Basilashvili,71,47,points
+20261029-M-Vienna-R16-Carlos_Alcaraz-Nikoloz_Basilashvili,2026-10-29,Hard,True,True,Nikoloz Basilashvili,Carlos Alcaraz,69,40,points
+20261029-M-Vienna-R16-Tommy_Paul-Luciano_Darderi,2026-10-29,Hard,True,True,Luciano Darderi,Tommy Paul,42,17,points
+20261029-M-Vienna-R16-Tommy_Paul-Luciano_Darderi,2026-10-29,Hard,True,True,Tommy Paul,Luciano Darderi,32,28,points
+20261030-M-Vienna-QF-Tommy_Paul-Carlos_Alcaraz,2026-10-30,Hard,True,True,Carlos Alcaraz,Tommy Paul,84,57,points
+20261030-M-Vienna-QF-Tommy_Paul-Carlos_Alcaraz,2026-10-30,Hard,True,True,Tommy Paul,Carlos Alcaraz,67,46,points
+20261031-M-Vienna-SF-Carlos_Alcaraz-Daniil_Medvedev,2026-10-31,Hard,True,True,Carlos Alcaraz,Daniil Medvedev,66,43,points
+20261031-M-Vienna-SF-Carlos_Alcaraz-Daniil_Medvedev,2026-10-31,Hard,True,True,Daniil Medvedev,Carlos Alcaraz,68,39,points

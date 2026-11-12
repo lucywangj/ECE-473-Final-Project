@@ -1,0 +1,27 @@
+match_id,date,surface,indoor,tour_level,server,returner,n,won,source
+20261102-M-Paris_Masters-R64-Hubert_Hurkacz-Lorenzo_Musetti,2026-11-02,Hard,True,True,Hubert Hurkacz,Lorenzo Musetti,71,58,points
+20261102-M-Paris_Masters-R64-Hubert_Hurkacz-Lorenzo_Musetti,2026-11-02,Hard,True,True,Lorenzo Musetti,Hubert Hurkacz,81,63,points
+20261102-M-Paris_Masters-R64-Rafael_Jodar-Alejandro_Tabilo,2026-11-02,Hard,True,True,Alejandro Tabilo,Rafael Jodar,57,24,points
+20261102-M-Paris_Masters-R64-Rafael_Jodar-Alejandro_Tabilo,2026-11-02,Hard,True,True,Rafael Jodar,Alejandro Tabilo,66,40,points
+20261103-M-Paris_Masters-R64-Valentin_Vacherot-Novak_Djokovic,2026-11-03,Hard,True,True,Novak Djokovic,Valentin Vacherot,103,70,points
+20261103-M-Paris_Masters-R64-Valentin_Vacherot-Novak_Djokovic,2026-11-03,Hard,True,True,Valentin Vacherot,Novak Djokovic,105,63,points
+20261104-M-Paris_Masters-R32-Alex_Michelsen-Carlos_Alcaraz,2026-11-04,Hard,True,True,Alex Michelsen,Carlos Alcaraz,72,44,points
+20261104-M-Paris_Masters-R32-Alex_Michelsen-Carlos_Alcaraz,2026-11-04,Hard,True,True,Carlos Alcaraz,Alex Michelsen,69,51,points
+20261104-M-Paris_Masters-R32-Daniel_Merida_Aguilar-Tommy_Paul,2026-11-04,Hard,True,True,Daniel Merida Aguilar,Tommy Paul,51,22,points
+20261104-M-Paris_Masters-R32-Daniel_Merida_Aguilar-Tommy_Paul,2026-11-04,Hard,True,True,Tommy Paul,Daniel Merida Aguilar,34,29,points
+20261104-M-Paris_Masters-R32-Lorenzo_Musetti-Alexander_Zverev,2026-11-04,Hard,True,True,Alexander Zverev,Lorenzo Musetti,67,42,points
+20261104-M-Paris_Masters-R32-Lorenzo_Musetti-Alexander_Zverev,2026-11-04,Hard,True,True,Lorenzo Musetti,Alexander Zverev,63,46,points
+20261104-M-Paris_Masters-R32-Rinky_Hijikata-Novak_Djokovic,2026-11-04,Hard,True,True,Novak Djokovic,Rinky Hijikata,93,58,points
+20261104-M-Paris_Masters-R32-Rinky_Hijikata-Novak_Djokovic,2026-11-04,Hard,True,True,Rinky Hijikata,Novak Djokovic,89,56,points
+20261105-M-Paris_Masters-R16-Casper_Ruud-Jan_Lennard_Struff,2026-11-05,Hard,True,True,Casper Ruud,Jan Lennard Struff,47,36,points
+20261105-M-Paris_Masters-R16-Casper_Ruud-Jan_Lennard_Struff,2026-11-05,Hard,True,True,Jan Lennard Struff,Casper Ruud,48,29,points
+20261105-M-Paris_Masters-R16-Quentin_Halys-Tommy_Paul,2026-11-05,Hard,True,True,Quentin Halys,Tommy Paul,86,55,points
+20261105-M-Paris_Masters-R16-Quentin_Halys-Tommy_Paul,2026-11-05,Hard,True,True,Tommy Paul,Quentin Halys,64,52,points
+20261106-M-Paris_Masters-QF-Ben_Shelton-Tommy_Paul,2026-11-06,Hard,True,True,Ben Shelton,Tommy Paul,77,58,points
+20261106-M-Paris_Masters-QF-Ben_Shelton-Tommy_Paul,2026-11-06,Hard,True,True,Tommy Paul,Ben Shelton,77,54,points
+20261106-M-Paris_Masters-QF-Taylor_Fritz-Carlos_Alcaraz,2026-11-06,Hard,True,True,Carlos Alcaraz,Taylor Fritz,125,79,points
+20261106-M-Paris_Masters-QF-Taylor_Fritz-Carlos_Alcaraz,2026-11-06,Hard,True,True,Taylor Fritz,Carlos Alcaraz,109,70,points
+20261107-M-Paris_Masters-SF-Ben_Shelton-Luca_Van_Assche,2026-11-07,Hard,True,True,Ben Shelton,Luca Van Assche,85,63,points
+20261107-M-Paris_Masters-SF-Ben_Shelton-Luca_Van_Assche,2026-11-07,Hard,True,True,Luca Van Assche,Ben Shelton,92,59,points
+20261107-M-Paris_Masters-SF-Casper_Ruud-Carlos_Alcaraz,2026-11-07,Hard,True,True,Carlos Alcaraz,Casper Ruud,49,40,points
+20261107-M-Paris_Masters-SF-Casper_Ruud-Carlos_Alcaraz,2026-11-07,Hard,True,True,Casper Ruud,Carlos Alcaraz,71,42,points

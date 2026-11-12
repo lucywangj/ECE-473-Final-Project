@@ -1,0 +1,251 @@
+match_id,Player 1,Player 2,Date,Tournament,Round,Surface,Best of,Final TB?
+20260522-M-Hamburg-SF-Aleksandar_Kovacevic-Ignacio_Buse,Aleksandar Kovacevic,Ignacio Buse,20260522,Hamburg,SF,Clay,3,1
+20260523-M-Geneva-F-Learner_Tien-Mariano_Navone,Learner Tien,Mariano Navone,20260523,Geneva,F,Clay,3,1
+20260523-M-Hamburg-F-Tommy_Paul-Ignacio_Buse,Tommy Paul,Ignacio Buse,20260523,Hamburg,F,Clay,3,1
+20260523-M-Istanbul_CH-F-Andrej_Nedic-David_Jorda_Sanchis,Andrej Nedic,David Jorda Sanchis,20260523,Istanbul_CH,F,Clay,3,1
+20260524-M-Roland_Garros-R128-Alexander_Blockx-Coleman_Wong,Alexander Blockx,Coleman Wong,20260524,Roland_Garros,R128,Clay,5,A
+20260524-M-Roland_Garros-R128-Alexander_Zverev-Benjamin_Bonzi,Alexander Zverev,Benjamin Bonzi,20260524,Roland_Garros,R128,Clay,5,A
+20260524-M-Roland_Garros-R128-Damir_Dzumhur-Alejandro_Davidovich_Fokina,Damir Dzumhur,Alejandro Davidovich Fokina,20260524,Roland_Garros,R128,Clay,5,A
+20260525-M-Roland_Garros-R128-Hubert_Hurkacz-Jaume_Munar,Hubert Hurkacz,Jaume Munar,20260525,Roland_Garros,R128,Clay,5,A
+20260525-M-Roland_Garros-R128-Hugo_Gaston-Gael_Monfils,Hugo Gaston,Gael Monfils,20260525,Roland_Garros,R128,Clay,5,A
+20260525-M-Roland_Garros-R128-Jesper_De_Jong-Stan_Wawrinka,Jesper De Jong,Stan Wawrinka,20260525,Roland_Garros,R128,Clay,5,A
+20260525-M-Roland_Garros-R128-Rafael_Jodar-Aleksandar_Kovacevic,Rafael Jodar,Aleksandar Kovacevic,20260525,Roland_Garros,R128,Clay,5,A
+20260526-M-Roland_Garros-R128-Clement_Tabur-Jannik_Sinner,Clement Tabur,Jannik Sinner,20260526,Roland_Garros,R128,Clay,5,A
+20260526-M-Roland_Garros-R128-Daniil_Medvedev-Adam_Walton,Daniil Medvedev,Adam Walton,20260526,Roland_Garros,R128,Clay,5,A
+20260526-M-Roland_Garros-R128-Martin_Landaluce-Juan_Carlos_Prado_Angelo,Martin Landaluce,Juan Carlos Prado Angelo,20260526,Roland_Garros,R128,Clay,5,A
+20260527-M-Roland_Garros-R64-Jesper_De_Jong-Federico_Cina,Jesper De Jong,Federico Cina,20260527,Roland_Garros,R64,Clay,5,A
+20260528-M-Roland_Garros-R64-Hubert_Hurkacz-Frances_Tiafoe,Hubert Hurkacz,Frances Tiafoe,20260528,Roland_Garros,R64,Clay,5,A
+20260528-M-Roland_Garros-R64-Jannik_Sinner-Juan_Manuel_Cerundolo,Jannik Sinner,Juan Manuel Cerundolo,20260528,Roland_Garros,R64,Clay,5,A
+20260529-M-Roland_Garros-R32-Casper_Ruud-Tommy_Paul,Casper Ruud,Tommy Paul,20260529,Roland_Garros,R32,Clay,5,A
+20260529-M-Roland_Garros-R32-Jesper_De_Jong-Karen_Khachanov,Jesper De Jong,Karen Khachanov,20260529,Roland_Garros,R32,Hard,5,A
+20260529-M-Roland_Garros-R32-Joao_Fonseca-Novak_Djokovic,Joao Fonseca,Novak Djokovic,20260529,Roland_Garros,R32,Clay,5,A
+20260529-M-Roland_Garros-R32-Rafael_Jodar-Alex_Michelsen,Rafael Jodar,Alex Michelsen,20260529,Roland_Garros,R32,Clay,5,A
+20260530-M-Roland_Garros-R32-Felix_Auger_Aliassime-Brandon_Nakashima,Felix Auger Aliassime,Brandon Nakashima,20260530,Roland_Garros,R32,Clay,5,A
+20260530-M-Roland_Garros-R32-Francisco_Comesana-Matteo_Berrettini,Francisco Comesana,Matteo Berrettini,20260530,Roland_Garros,R32,Clay,5,A
+20260531-M-Roland_Garros-R16-Joao_Fonseca-Casper_Ruud,Joao Fonseca,Casper Ruud,20260531,Roland_Garros,R16,Clay,5,A
+20260602-M-Roland_Garros-QF-Joao_Fonseca-Jakub_Mensik,Joao Fonseca,Jakub Mensik,20260602,Roland_Garros,QF,Clay,5,A
+20260602-M-Roland_Garros-QF-Rafael_Jodar-Alexander_Zverev,Rafael Jodar,Alexander Zverev,20260602,Roland_Garros,QF,Clay,5,A
+20260603-M-Roland_Garros-QF-Felix_Auger_Aliassime-Flavio_Cobolli,Felix Auger Aliassime,Flavio Cobolli,20260603,Roland_Garros,QF,Clay,5,A
+20260603-M-Roland_Garros-QF-Matteo_Arnaldi-Matteo_Berrettini,Matteo Arnaldi,Matteo Berrettini,20260603,Roland_Garros,QF,Clay,5,A
+20260604-M-Monte_Carlo_Masters-R64-Nuno_Borges-Andrey_Rublev,Nuno Borges,Andrey Rublev,20260604,Monte_Carlo_Masters,R64,Clay,3,1
+20260605-M-Roland_Garros-SF-Jakub_Mensik-Alexander_Zverev,Jakub Mensik,Alexander Zverev,20260605,Roland_Garros,SF,Clay,5,A
+20260607-M-Roland_Garros-F-Flavio_Cobolli-Alexander_Zverev,Flavio Cobolli,Alexander Zverev,20260607,Roland_Garros,F,Clay,5,A
+20260608-M-s_Hertogenbosch-R32-Ugo_Humbert-Elias_Ymer,Ugo Humbert,Elias Ymer,20260608,s_Hertogenbosch,R32,Grass,3,1
+20260609-M-s_Hertogenbosch-R32-Gabriel_Diallo-Adrian_Mannarino,Gabriel Diallo,Adrian Mannarino,20260609,s_Hertogenbosch,R32,Grass,3,1
+20260610-M-s_Hertogenbosch-R32-Tallon_Griekspoor-Botic_Van_De_Zandschulp,Tallon Griekspoor,Botic Van De Zandschulp,20260610,s_Hertogenbosch,R32,Grass,3,1
+20260611-M-s_Hertogenbosch-R16-Thijs_Boogaard-Daniil_Medvedev,Thijs Boogaard,Daniil Medvedev,20260611,s_Hertogenbosch,R16,Grass,3,1
+20260612-M-s_Hertogenbosch-QF-Benjamin_Bonzi-Alex_De_Minaur,Benjamin Bonzi,Alex De Minaur,20260612,s_Hertogenbosch,QF,Grass,3,1
+20260612-M-s_Hertogenbosch-QF-Kamil_Majchrzak-Felix_Auger_Aliassime,Kamil Majchrzak,Felix Auger Aliassime,20260612,s_Hertogenbosch,QF,Grass,3,1
+20260612-M-s_Hertogenbosch-QF-Zhizhen_Zhang-Adrian_Mannarino,Zhizhen Zhang,Adrian Mannarino,20260612,s_Hertogenbosch,QF,Grass,3,1
+20260613-M-Stuttgart-SF-Ben_Shelton-Jiri_Lehecka,Ben Shelton,Jiri Lehecka,20260613,Stuttgart,SF,Grass,3,1
+20260613-M-s_Hertogenbosch-SF-Adrian_Mannarino-Alex_De_Minaur,Adrian Mannarino,Alex De Minaur,20260613,s_Hertogenbosch,SF,Grass,3,1
+20260613-M-s_Hertogenbosch-SF-Kamil_Majchrzak-Daniil_Medvedev,Kamil Majchrzak,Daniil Medvedev,20260613,s_Hertogenbosch,SF,Grass,3,1
+20260614-M-Stuttgart-F-Taylor_Fritz-Ben_Shelton,Taylor Fritz,Ben Shelton,20260614,Stuttgart,F,Grass,3,1
+20260614-M-s_Hertogenbosch-F-Kamil_Majchrzak-Alex_De_Minaur,Kamil Majchrzak,Alex De Minaur,20260614,s_Hertogenbosch,F,Grass,3,1
+20260616-M-Halle-R32-Alexander_Zverev-Vit_Kopriva,Alexander Zverev,Vit Kopriva,20260616,Halle,R32,Grass,3,1
+20260616-M-Halle-R32-Hubert_Hurkacz-Andrey_Rublev,Hubert Hurkacz,Andrey Rublev,20260616,Halle,R32,Grass,3,1
+20260617-M-Halle-R16-Hubert_Hurkacz-Daniel_Altmaier,Hubert Hurkacz,Daniel Altmaier,20260617,Halle,R16,Grass,3,1
+20260618-M-Halle-R16-Raphael_Collignon-Mattia_Bellucci,Raphael Collignon,Mattia Bellucci,20260618,Halle,R16,Grass,3,1
+20260618-M-Halle-R32-Joao_Fonseca-Yannick_Hanfmann,Joao Fonseca,Yannick Hanfmann,20260618,Halle,R32,Grass,3,1
+20260619-M-Queens_Club-QF-Francisco_Cerundolo-Arthur_Fery,Francisco Cerundolo,Arthur Fery,20260619,Queens_Club,QF,Grass,3,1
+20260620-M-Halle-SF-Taylor_Fritz-Alexander_Zverev,Taylor Fritz,Alexander Zverev,20260620,Halle,SF,Grass,3,1
+20260621-M-Halle-F-Taylor_Fritz-Frances_Tiafoe,Taylor Fritz,Frances Tiafoe,20260621,Halle,F,Grass,3,1
+20260621-M-Queens_Club-F-Tommy_Paul-Francisco_Cerundolo,Tommy Paul,Francisco Cerundolo,20260621,Queens_Club,F,Grass,3,1
+20260623-M-Eastbourne-R32-Arthur_Fery-Roman_Andres_Burruchaga,Arthur Fery,Roman Andres Burruchaga,20260623,Eastbourne,R32,Grass,3,1
+20260623-M-Eastbourne-R32-Matteo_Arnaldi-Giles_Hussey,Matteo Arnaldi,Giles Hussey,20260623,Eastbourne,R32,Grass,3,1
+20260623-M-Mallorca-R32-Grigor_Dimitrov-Marc_Polmans,Grigor Dimitrov,Marc Polmans,20260623,Mallorca,R32,Grass,3,1
+20260627-M-Eastbourne-F-Ugo_Humbert-Zizou_Bergs,Ugo Humbert,Zizou Bergs,20260627,Eastbourne,F,Grass,3,1
+20260627-M-Mallorca-F-Ethan_Quinn-Alejandro_Davidovich_Fokina,Ethan Quinn,Alejandro Davidovich Fokina,20260627,Mallorca,F,Grass,3,1
+20260629-M-Wimbledon-R128-Casper_Ruud-Hubert_Hurkacz,Casper Ruud,Hubert Hurkacz,20260629,Wimbledon,R128,Grass,5,A
+20260629-M-Wimbledon-R128-Jannik_Sinner-Miomir_Kecmanovic,Jannik Sinner,Miomir Kecmanovic,20260629,Wimbledon,R128,Grass,5,A
+20260629-M-Wimbledon-R128-Learner_Tien-Dalibor_Svrcina,Learner Tien,Dalibor Svrcina,20260629,Wimbledon,R128,Grass,5,A
+20260629-M-Wimbledon-R128-Marin_Cilic-Daniil_Medvedev,Marin Cilic,Daniil Medvedev,20260629,Wimbledon,R128,Grass,5,A
+20260629-M-Wimbledon-R128-Rafael_Jodar-Felix_Gill,Rafael Jodar,Felix Gill,20260629,Wimbledon,R128,Grass,5,A
+20260629-M-Wimbledon-R128-Roberto_Bautista_Agut-Joao_Fonseca,Roberto Bautista Agut,Joao Fonseca,20260629,Wimbledon,R128,Grass,5,A
+20260629-M-Wimbledon-R128-Stefanos_Tsitsipas-Hugo_Gaston,Stefanos Tsitsipas,Hugo Gaston,20260629,Wimbledon,R128,Grass,5,A
+20260630-M-Wimbledon-R128-Stan_Wawrinka-Matteo_Berrettini,Stan Wawrinka,Matteo Berrettini,20260630,Wimbledon,R128,Grass,5,A
+20260630-M-Wimbledon-R128-Taylor_Fritz-Dusan_Lajovic,Taylor Fritz,Dusan Lajovic,20260630,Wimbledon,R128,Grass,5,A
+20260701-M-Wimbledon-R64-Hubert_Hurkacz-Sebastian_Ofner,Hubert Hurkacz,Sebastian Ofner,20260701,Wimbledon,R64,Grass,5,A
+20260701-M-Wimbledon-R64-Joao_Fonseca-Jesper_De_Jong,Joao Fonseca,Jesper De Jong,20260701,Wimbledon,R64,Grass,5,A
+20260701-M-Wimbledon-R64-Novak_Djokovic-Stefanos_Tsitsipas,Novak Djokovic,Stefanos Tsitsipas,20260701,Wimbledon,R64,Grass,5,A
+20260702-M-Wimbledon-R64-Alex_De_Minaur-Adrian_Mannarino,Alex De Minaur,Adrian Mannarino,20260702,Wimbledon,R64,Grass,5,A
+20260702-M-Wimbledon-R64-Nuno_Borges-Jannik_Sinner,Nuno Borges,Jannik Sinner,20260702,Wimbledon,R64,Grass,5,A
+20260703-M-Wimbledon-R32-Hubert_Hurkacz-Tommy_Paul,Hubert Hurkacz,Tommy Paul,20260703,Wimbledon,R32,Grass,5,A
+20260703-M-Wimbledon-R32-Jenson_Brooksby-Jannik_Sinner,Jenson Brooksby,Jannik Sinner,20260703,Wimbledon,R32,Grass,5,A
+20260703-M-Wimbledon-R32-Rafael_Jodar-Shintaro_Mochizuki,Rafael Jodar,Shintaro Mochizuki,20260703,Wimbledon,R32,Grass,5,A
+20260703-M-Wimbledon-R32-Roman_Safiullin-Joao_Fonseca,Roman Safiullin,Joao Fonseca,20260703,Wimbledon,R32,Grass,5,A
+20260704-M-Wimbledon-R32-Arthur_Fery-Zizou_Bergs,Arthur Fery,Zizou Bergs,20260704,Wimbledon,R32,Grass,5,A
+20260704-M-Wimbledon-R32-Grigor_Dimitrov-Matteo_Berrettini,Grigor Dimitrov,Matteo Berrettini,20260704,Wimbledon,R32,Grass,5,A
+20260705-M-Wimbledon-R16-Hubert_Hurkacz-Jan_Lennard_Struff,Hubert Hurkacz,Jan Lennard Struff,20260705,Wimbledon,R16,Grass,5,A
+20260706-M-Wimbledon-R16-Grigor_Dimitrov-Arthur_Fery,Grigor Dimitrov,Arthur Fery,20260706,Wimbledon,R16,Grass,5,A
+20260706-M-Wimbledon-R16-Shintaro_Mochizuki-Jannik_Sinner,Shintaro Mochizuki,Jannik Sinner,20260706,Wimbledon,R16,Grass,5,A
+20260706-M-Wimbledon-R16-Taylor_Fritz-Alexander_Bublik,Taylor Fritz,Alexander Bublik,20260706,Wimbledon,R16,Grass,5,A
+20260707-M-Wimbledon-QF-Jan_Lennard_Struff-Jannik_Sinner,Jan Lennard Struff,Jannik Sinner,20260707,Wimbledon,QF,Grass,5,A
+20260707-M-Wimbledon-QF-Novak_Djokovic-Felix_Auger_Aliassime,Novak Djokovic,Felix Auger Aliassime,20260707,Wimbledon,QF,Grass,5,A
+20260708-M-Wimbledon-QF-Arthur_Fery-Flavio_Cobolli,Arthur Fery,Flavio Cobolli,20260708,Wimbledon,QF,Grass,5,A
+20260708-M-Wimbledon-QF-Taylor_Fritz-Alexander_Zverev,Taylor Fritz,Alexander Zverev,20260708,Wimbledon,QF,Grass,5,A
+20260710-M-Wimbledon-SF-Alexander_Zverev-Arthur_Fery,Alexander Zverev,Arthur Fery,20260710,Wimbledon,SF,Grass,5,A
+20260710-M-Wimbledon-SF-Novak_Djokovic-Jannik_Sinner,Novak Djokovic,Jannik Sinner,20260710,Wimbledon,SF,Grass,5,A
+20260712-M-Wimbledon-F-Jannik_Sinner-Alexander_Zverev,Jannik Sinner,Alexander Zverev,20260712,Wimbledon,F,Grass,5,A
+20260713-M-Umag-R32-Dino_Prizmic-Vit_Kopriva,Dino Prizmic,Vit Kopriva,20260713,Umag,R32,Clay,3,1
+20260714-M-Gstaad-R32-Stefanos_Tsitsipas-Ignacio_Buse,Stefanos Tsitsipas,Ignacio Buse,20260714,Gstaad,R32,Clay,3,1
+20260716-M-Bastad-R16-Jesper_De_Jong-Sebastian_Baez,Jesper De Jong,Sebastian Baez,20260716,Bastad,R16,Clay,3,1
+20260717-M-Bastad-QF-Andrey_Rublev-Sebastian_Baez,Andrey Rublev,Sebastian Baez,20260717,Bastad,QF,Clay,3,1
+20260717-M-Gstaad-QF-Casper_Ruud-Juan_Manuel_Cerundolo,Casper Ruud,Juan Manuel Cerundolo,20260717,Gstaad,QF,Clay,3,1
+20260717-M-Umag-SF-Daniel_Merida_Aguilar-Roman_Andres_Burruchaga,Daniel Merida Aguilar,Roman Andres Burruchaga,20260717,Umag,SF,Clay,3,1
+20260718-M-Bastad-SF-Adolfo_Daniel_Vallejo-Luciano_Darderi,Adolfo Daniel Vallejo,Luciano Darderi,20260718,Bastad,SF,Clay,3,1
+20260718-M-Bastad-SF-Alejandro_Tabilo-Andrey_Rublev,Alejandro Tabilo,Andrey Rublev,20260718,Bastad,SF,Clay,3,1
+20260718-M-Gstaad-SF-Alexander_Shevchenko-Stefanos_Tsitsipas,Alexander Shevchenko,Stefanos Tsitsipas,20260718,Gstaad,SF,Clay,3,1
+20260718-M-Umag-F-Damir_Dzumhur-Daniel_Merida_Aguilar,Damir Dzumhur,Daniel Merida Aguilar,20260718,Umag,F,Clay,3,1
+20260719-M-Bastad-F-Andrey_Rublev-Luciano_Darderi,Andrey Rublev,Luciano Darderi,20260719,Bastad,F,Clay,3,1
+20260719-M-Gstaad-F-Stefanos_Tsitsipas-Raphael_Collignon,Stefanos Tsitsipas,Raphael Collignon,20260719,Gstaad,F,Clay,3,1
+20260720-M-Kitzbuhel-R32-Alexandre_Muller-Mariano_Navone,Alexandre Muller,Mariano Navone,20260720,Kitzbuhel,R32,Clay,3,1
+20260722-M-Estoril-R16-Alejandro_Tabilo-Tiago_Torres,Alejandro Tabilo,Tiago Torres,20260722,Estoril,R16,Clay,3,1
+20260722-M-Kitzbuhel-R16-Quentin_Halys-Valentin_Vacherot,Quentin Halys,Valentin Vacherot,20260722,Kitzbuhel,R16,Clay,3,1
+20260723-M-Estoril-R16-Andrey_Rublev-Timofey_Skatov,Andrey Rublev,Timofey Skatov,20260723,Estoril,R16,Clay,3,1
+20260723-M-Kitzbuhel-QF-Quentin_Halys-Mariano_Navone,Quentin Halys,Mariano Navone,20260723,Kitzbuhel,QF,Clay,3,1
+20260724-M-Kitzbuhel-SF-Alexander_Bublik-Tomas_Martin_Etcheverry,Alexander Bublik,Tomas Martin Etcheverry,20260724,Kitzbuhel,SF,Clay,3,1
+20260725-M-Kitzbuhel-F-Quentin_Halys-Alexander_Bublik,Quentin Halys,Alexander Bublik,20260725,Kitzbuhel,F,Clay,3,1
+20260726-M-Estoril-F-Alexander_Blockx-Luca_Van_Assche,Alexander Blockx,Luca Van Assche,20260726,Estoril,F,Clay,3,1
+20260727-M-Washington-R32-Lorenzo_Musetti-Matteo_Arnaldi,Lorenzo Musetti,Matteo Arnaldi,20260727,Washington,R32,Hard,3,1
+20260727-M-Washington-R32-Taylor_Fritz-Zizou_Bergs,Taylor Fritz,Zizou Bergs,20260727,Washington,R32,Hard,3,1
+20260728-M-Washington-R32-Alex_Michelsen-Mackenzie_Mcdonald,Alex Michelsen,Mackenzie Mcdonald,20260728,Washington,R32,Hard,3,1
+20260728-M-Washington-R32-Cruz_Hewitt-Marcos_Giron,Cruz Hewitt,Marcos Giron,20260728,Washington,R32,Hard,3,1
+20260728-M-Washington-R32-Rafael_Jodar-Arthur_Fils,Rafael Jodar,Arthur Fils,20260728,Washington,R32,Hard,3,1
+20260729-M-Washington-R32-Stefanos_Tsitsipas-Alex_De_Minaur,Stefanos Tsitsipas,Alex De Minaur,20260729,Washington,R32,Hard,3,1
+20260731-M-Washington-QF-Lorenzo_Musetti-Rafael_Jodar,Lorenzo Musetti,Rafael Jodar,20260731,Washington,QF,Hard,3,1
+20260731-M-Washington-R16-Taylor_Fritz-Kamil_Majchrzak,Taylor Fritz,Kamil Majchrzak,20260731,Washington,R16,Hard,3,1
+20260801-M-Los_Cabos-F-Arthur_Gea-Denis_Shapovalov,Arthur Gea,Denis Shapovalov,20260801,Los_Cabos,F,Hard,3,1
+20260801-M-Washington-SF-Rafael_Jodar-Alejandro_Tabilo,Rafael Jodar,Alejandro Tabilo,20260801,Washington,SF,Hard,3,1
+20260803-M-Washington-F-Taylor_Fritz-Rafael_Jodar,Taylor Fritz,Rafael Jodar,20260803,Washington,F,Hard,3,1
+20260804-M-Canada_Masters-R128-Adrian_Mannarino-Jacob_Fearnley,Adrian Mannarino,Jacob Fearnley,20260804,Canada_Masters,R128,Hard,3,1
+20260804-M-Canada_Masters-R128-Hubert_Hurkacz-Marcos_Giron,Hubert Hurkacz,Marcos Giron,20260804,Canada_Masters,R128,Hard,3,1
+20260804-M-Canada_Masters-R64-Brandon_Nakashima-Daniel_Altmaier,Brandon Nakashima,Daniel Altmaier,20260804,Canada_Masters,R64,Hard,3,1
+20260805-M-Canada_Masters-R128-Martin_Damm-Stefanos_Tsitsipas,Martin Damm,Stefanos Tsitsipas,20260805,Canada_Masters,R128,Hard,3,1
+20260805-M-Canada_Masters-R64-Daniil_Medvedev-Botic_Van_De_Zandschulp,Daniil Medvedev,Botic Van De Zandschulp,20260805,Canada_Masters,R64,Hard,3,1
+20260805-M-Canada_Masters-R64-Hubert_Hurkacz-Alejandro_Tabilo,Hubert Hurkacz,Alejandro Tabilo,20260805,Canada_Masters,R64,Hard,3,1
+20260805-M-Canada_Masters-R64-Joao_Fonseca-Stefanos_Tsitsipas,Joao Fonseca,Stefanos Tsitsipas,20260805,Canada_Masters,R64,Hard,3,1
+20260805-M-Canada_Masters-R64-Tallon_Griekspoor-Alexander_Zverev,Tallon Griekspoor,Alexander Zverev,20260805,Canada_Masters,R64,Hard,3,1
+20260805-M-Canada_Masters-R64-Taylor_Fritz-Thiago_Agustin_Tirante,Taylor Fritz,Thiago Agustin Tirante,20260805,Canada_Masters,R64,Hard,3,1
+20260805-M-Canada_Masters-R64-Ugo_Humbert-Daniel_Merida_Aguilar,Ugo Humbert,Daniel Merida Aguilar,20260805,Canada_Masters,R64,Hard,3,1
+20260806-M-Canada_Masters-R32-Arthur_Fils-Mariano_Navone,Arthur Fils,Mariano Navone,20260806,Canada_Masters,R32,Hard,3,1
+20260806-M-Canada_Masters-R32-Lorenzo_Musetti-Rafael_Jodar,Lorenzo Musetti,Rafael Jodar,20260806,Canada_Masters,R32,Hard,3,1
+20260807-M-Canada_Masters-R32-Alex_Michelsen-Daniel_Merida_Aguilar,Alex Michelsen,Daniel Merida Aguilar,20260807,Canada_Masters,R32,Hard,3,1
+20260807-M-Canada_Masters-R32-Ben_Shelton-Zizou_Bergs,Ben Shelton,Zizou Bergs,20260807,Canada_Masters,R32,Hard,3,1
+20260807-M-Canada_Masters-R32-Casper_Ruud-Joao_Fonseca,Casper Ruud,Joao Fonseca,20260807,Canada_Masters,R32,Hard,3,1
+20260807-M-Canada_Masters-R32-Hubert_Hurkacz-Botic_Van_De_Zandschulp,Hubert Hurkacz,Botic Van De Zandschulp,20260807,Canada_Masters,R32,Hard,3,1
+20260808-M-Canada_Masters-R16-Rafael_Jodar-Jiri_Lehecka,Rafael Jodar,Jiri Lehecka,20260808,Canada_Masters,R16,Hard,3,1
+20260809-M-Canada_Masters-R16-Ben_Shelton-Joao_Fonseca,Ben Shelton,Joao Fonseca,20260809,Canada_Masters,R16,Hard,3,1
+20260809-M-Canada_Masters-R16-Learner_Tien-Thiago_Agustin_Tirante,Learner Tien,Thiago Agustin Tirante,20260809,Canada_Masters,R16,Hard,3,1
+20260809-M-Canada_Masters-R16-Tallon_Griekspoor-Daniel_Merida_Aguilar,Tallon Griekspoor,Daniel Merida Aguilar,20260809,Canada_Masters,R16,Hard,3,1
+20260811-M-Canada_Masters-QF-Learner_Tien-Daniel_Merida_Aguilar,Learner Tien,Daniel Merida Aguilar,20260811,Canada_Masters,QF,Hard,3,1
+20260811-M-Canada_Masters-QF-Rafael_Jodar-Arthur_Fils,Rafael Jodar,Arthur Fils,20260811,Canada_Masters,QF,Hard,3,1
+20260812-M-Canada_Masters-QF-Jakub_Mensik-Ben_Shelton,Jakub Mensik,Ben Shelton,20260812,Canada_Masters,QF,Hard,3,1
+20260812-M-Canada_Masters-SF-Ben_Shelton-Learner_Tien,Ben Shelton,Learner Tien,20260812,Canada_Masters,SF,Hard,3,1
+20260812-M-Canada_Masters-SF-Brandon_Nakashima-Rafael_Jodar,Brandon Nakashima,Rafael Jodar,20260812,Canada_Masters,SF,Hard,3,1
+20260813-M-Canada_Masters-F-Brandon_Nakashima-Ben_Shelton,Brandon Nakashima,Ben Shelton,20260813,Canada_Masters,F,Hard,3,1
+20260813-M-Cincinnati_Masters-R128-Gael_Monfils-Rinky_Hijikata,Gael Monfils,Rinky Hijikata,20260813,Cincinnati_Masters,R128,Hard,3,1
+20260814-M-Cincinnati_Masters-R128-Sho_Shimabukuro-Hubert_Hurkacz,Sho Shimabukuro,Hubert Hurkacz,20260814,Cincinnati_Masters,R128,Hard,3,1
+20260815-M-Cincinnati_Masters-R64-Hubert_Hurkacz-Tommy_Paul,Hubert Hurkacz,Tommy Paul,20260815,Cincinnati_Masters,R64,Hard,3,1
+20260815-M-Cincinnati_Masters-R64-Rafael_Jodar-Denis_Shapovalov,Rafael Jodar,Denis Shapovalov,20260815,Cincinnati_Masters,R64,Hard,3,1
+20260816-M-Cincinnati_Masters-R64-Felix_Auger_Aliassime-Stefanos_Tsitsipas,Felix Auger Aliassime,Stefanos Tsitsipas,20260816,Cincinnati_Masters,R64,Hard,3,1
+20260816-M-Cincinnati_Masters-R64-Joao_Fonseca-Botic_Van_De_Zandschulp,Joao Fonseca,Botic Van De Zandschulp,20260816,Cincinnati_Masters,R64,Hard,3,1
+20260817-M-Cincinnati_Masters-R64-Frances_Tiafoe-Lorenzo_Sonego,Frances Tiafoe,Lorenzo Sonego,20260817,Cincinnati_Masters,R64,Hard,3,1
+20260818-M-Cincinnati_Masters-R32-Alejandro_Tabilo-Rafael_Jodar,Alejandro Tabilo,Rafael Jodar,20260818,Cincinnati_Masters,R32,Hard,3,1
+20260819-M-Cincinnati_Masters-R16-Arthur_Fils-Alex_De_Minaur,Arthur Fils,Alex De Minaur,20260819,Cincinnati_Masters,R16,Hard,3,1
+20260820-M-Cancun_CH-R16-Hubert_Hurkacz-Henrique_Rocha,Hubert Hurkacz,Henrique Rocha,20260820,Cancun_CH,R16,Hard,3,1
+20260820-M-Cincinnati_Masters-QF-Arthur_Fils-Thiago_Agustin_Tirante,Arthur Fils,Thiago Agustin Tirante,20260820,Cincinnati_Masters,QF,Hard,3,1
+20260821-M-Cancun_CH-QF-Hubert_Hurkacz-Roman_Safiullin,Hubert Hurkacz,Roman Safiullin,20260821,Cancun_CH,QF,Hard,3,1
+20260822-M-Cancun_CH-SF-Hubert_Hurkacz-Moez_Echargui,Hubert Hurkacz,Moez Echargui,20260822,Cancun_CH,SF,Hard,3,1
+20260822-M-Cincinnati_Masters-SF-Arthur_Fils-Flavio_Cobolli,Arthur Fils,Flavio Cobolli,20260822,Cincinnati_Masters,SF,Hard,3,1
+20260822-M-Cincinnati_Masters-SF-Brandon_Nakashima-Frances_Tiafoe,Brandon Nakashima,Frances Tiafoe,20260822,Cincinnati_Masters,SF,Hard,3,1
+20260823-M-Cancun_CH-F-Hubert_Hurkacz-Sebastian_Baez,Hubert Hurkacz,Sebastian Baez,20260823,Cancun_CH,F,Hard,3,1
+20260823-M-Cincinnati_Masters-F-Arthur_Fils-Frances_Tiafoe,Arthur Fils,Frances Tiafoe,20260823,Cincinnati_Masters,F,Hard,3,1
+20260823-M-Winston_Salem-R64-Giovanni_Mpetshi_Perricard-Jenson_Brooksby,Giovanni Mpetshi Perricard,Jenson Brooksby,20260823,Winston_Salem,R64,Hard,3,1
+20260824-M-US_Open-Q1-Spencer_Johnson-Cristian_Garin,Spencer Johnson,Cristian Garin,20260824,US_Open,Q1,Hard,5,A
+20260829-M-Winston_Salem-F-Ignacio_Buse-Arthur_Fery,Ignacio Buse,Arthur Fery,20260829,Winston_Salem,F,Hard,3,1
+20260830-M-US_Open-R128-Aleksandar_Vukic-Rei_Sakamoto,Aleksandar Vukic,Rei Sakamoto,20260830,US_Open,R128,Hard,5,A
+20260830-M-US_Open-R128-Arthur_Rinderknech-Sho_Shimabukuro,Arthur Rinderknech,Sho Shimabukuro,20260830,US_Open,R128,Hard,5,A
+20260830-M-US_Open-R128-Coleman_Wong-Tommy_Paul,Coleman Wong,Tommy Paul,20260830,US_Open,R128,Hard,5,A
+20260830-M-US_Open-R128-J_J_Wolf-Alexander_Bublik,J J Wolf,Alexander Bublik,20260830,US_Open,R128,Hard,5,A
+20260830-M-US_Open-R128-Novak_Djokovic-Mariano_Navone,Novak Djokovic,Mariano Navone,20260830,US_Open,R128,Hard,5,A
+20260831-M-US_Open-R128-Hubert_Hurkacz-Damir_Dzumhur,Hubert Hurkacz,Damir Dzumhur,20260831,US_Open,R128,Hard,5,A
+20260831-M-US_Open-R128-Roman_Safiullin-Carlos_Alcaraz,Roman Safiullin,Carlos Alcaraz,20260831,US_Open,R128,Hard,5,A
+20260831-M-US_Open-R128-Stan_Wawrinka-Matteo_Berrettini,Stan Wawrinka,Matteo Berrettini,20260831,US_Open,R128,Hard,5,A
+20260901-M-US_Open-R128-Taylor_Fritz-Darwin_Blanch,Taylor Fritz,Darwin Blanch,20260901,US_Open,R128,Hard,5,A
+20260902-M-US_Open-R128-Lorenzo_Sonego-Alexander_Zverev,Lorenzo Sonego,Alexander Zverev,20260902,US_Open,R128,Hard,5,A
+20260902-M-US_Open-R64-Ben_Shelton-Hubert_Hurkacz,Ben Shelton,Hubert Hurkacz,20260902,US_Open,R64,Hard,5,A
+20260902-M-US_Open-R64-Carlos_Alcaraz-Jaime_Faria,Carlos Alcaraz,Jaime Faria,20260902,US_Open,R64,Hard,5,A
+20260903-M-US_Open-R64-Alex_De_Minaur-Botic_Van_De_Zandschulp,Alex De Minaur,Botic Van De Zandschulp,20260903,US_Open,R64,Hard,5,A
+20260904-M-US_Open-R64-Learner_Tien-Gael_Monfils,Learner Tien,Gael Monfils,20260904,US_Open,R64,Hard,5,A
+20260905-M-US_Open-R32-Alexander_Blockx-Flavio_Cobolli,Alexander Blockx,Flavio Cobolli,20260905,US_Open,R32,Hard,5,A
+20260905-M-US_Open-R32-Zizou_Bergs-Botic_Van_De_Zandschulp,Zizou Bergs,Botic Van De Zandschulp,20260905,US_Open,R32,Hard,5,A
+20260907-M-US_Open-R16-Arthur_Gea-Botic_Van_De_Zandschulp,Arthur Gea,Botic Van De Zandschulp,20260907,US_Open,R16,Hard,5,A
+20260907-M-US_Open-R16-Karen_Khachanov-Learner_Tien,Karen Khachanov,Learner Tien,20260907,US_Open,R16,Hard,5,A
+20260908-M-US_Open-QF-Alex_Michelsen-Frances_Tiafoe,Alex Michelsen,Frances Tiafoe,20260908,US_Open,QF,Hard,5,A
+20260908-M-US_Open-QF-Ben_Shelton-Carlos_Alcaraz,Ben Shelton,Carlos Alcaraz,20260908,US_Open,QF,Hard,5,A
+20260908-M-US_Open-R16-Luciano_Darderi-Alexander_Zverev,Luciano Darderi,Alexander Zverev,20260908,US_Open,R16,Hard,5,A
+20260909-M-US_Open-R16-Carlos_Alcaraz-Tommy_Paul,Carlos Alcaraz,Tommy Paul,20260909,US_Open,R16,Hard,5,A
+20260911-M-US_Open-SF-Alexander_Zverev-Karen_Khachanov,Alexander Zverev,Karen Khachanov,20260911,US_Open,SF,Hard,5,A
+20260911-M-US_Open-SF-Ben_Shelton-Frances_Tiafoe,Ben Shelton,Frances Tiafoe,20260911,US_Open,SF,Hard,5,A
+20260913-M-US_Open-F-Ben_Shelton-Alexander_Zverev,Ben Shelton,Alexander Zverev,20260913,US_Open,F,Hard,5,A
+20260918-M-Davis_Cup_WG1-RR-Johan_Alexander_Rodriguez-Botic_Van_De_Zandschulp,Johan Alexander Rodriguez,Botic Van De Zandschulp,20260918,Davis_Cup_WG1,RR,Hard,3,1
+20260918-M-Davis_Cup_WG1-RR-Nicolas_Mejia-Tallon_Griekspoor,Nicolas Mejia,Tallon Griekspoor,20260918,Davis_Cup_WG1,RR,Hard,3,1
+20260919-M-Davis_Cup_WG1-RR-Samuel_Heredia-Jesper_De_Jong,Samuel Heredia,Jesper De Jong,20260919,Davis_Cup_WG1,RR,Hard,3,1
+20260924-M-Chengdu-R32-Alexander_Shevchenko-Hubert_Hurkacz,Alexander Shevchenko,Hubert Hurkacz,20260924,Chengdu,R32,Hard,3,1
+20260925-M-Hangzhou-R16-Rinky_Hijikata-Andrey_Rublev,Rinky Hijikata,Andrey Rublev,20260925,Hangzhou,R16,Hard,3,1
+20260926-M-Chengdu-R16-Hubert_Hurkacz-Martin_Damm,Hubert Hurkacz,Martin Damm,20260926,Chengdu,R16,Hard,3,1
+20260927-M-Chengdu-QF-Hubert_Hurkacz-Lloyd_Harris,Hubert Hurkacz,Lloyd Harris,20260927,Chengdu,QF,Hard,3,1
+20260928-M-Chengdu-SF-Hubert_Hurkacz-Denis_Shapovalov,Hubert Hurkacz,Denis Shapovalov,20260928,Chengdu,SF,Hard,3,1
+20260929-M-Chengdu-F-Hubert_Hurkacz-Alejandro_Davidovich_Fokina,Hubert Hurkacz,Alejandro Davidovich Fokina,20260929,Chengdu,F,Hard,3,1
+20260929-M-Hangzhou-F-Andrey_Rublev-Daniil_Medvedev,Andrey Rublev,Daniil Medvedev,20260929,Hangzhou,F,Hard,3,1
+20260930-M-Beijing-R32-Karen_Khachanov-Felix_Auger_Aliassime,Karen Khachanov,Felix Auger Aliassime,20260930,Beijing,R32,Hard,3,1
+20260930-M-Tokyo-R32-Alejandro_Tabilo-Tommy_Paul,Alejandro Tabilo,Tommy Paul,20260930,Tokyo,R32,Hard,3,1
+20261001-M-Beijing-R32-Hubert_Hurkacz-Learner_Tien,Hubert Hurkacz,Learner Tien,20261001,Beijing,R32,Hard,3,1
+20261001-M-Tokyo-R32-Kei_Nishikori-Frances_Tiafoe,Kei Nishikori,Frances Tiafoe,20261001,Tokyo,R32,Hard,3,1
+20261001-M-Tokyo-R32-Rafael_Jodar-Adolfo_Daniel_Vallejo,Rafael Jodar,Adolfo Daniel Vallejo,20261001,Tokyo,R32,Hard,3,1
+20261002-M-Beijing-R16-Arthur_Gea-Hubert_Hurkacz,Arthur Gea,Hubert Hurkacz,20261002,Beijing,R16,Hard,3,1
+20261002-M-Beijing-R32-Pablo_Carreno_Busta-Daniil_Medvedev,Pablo Carreno Busta,Daniil Medvedev,20261002,Beijing,R32,Hard,3,1
+20261002-M-Tokyo-R16-Arthur_Fils-Frances_Tiafoe,Arthur Fils,Frances Tiafoe,20261002,Tokyo,R16,Hard,3,1
+20261003-M-Beijing-R16-Alexander_Zverev-Juncheng_Shang,Alexander Zverev,Juncheng Shang,20261003,Beijing,R16,Hard,3,1
+20261003-M-Beijing-R16-Jan_Lennard_Struff-Daniil_Medvedev,Jan Lennard Struff,Daniil Medvedev,20261003,Beijing,R16,Hard,3,1
+20261004-M-Beijing-QF-Francisco_Cerundolo-Daniil_Medvedev,Francisco Cerundolo,Daniil Medvedev,20261004,Beijing,QF,Hard,3,1
+20261004-M-Beijing-QF-Hubert_Hurkacz-Karen_Khachanov,Hubert Hurkacz,Karen Khachanov,20261004,Beijing,QF,Hard,3,1
+20261004-M-Beijing-QF-Novak_Djokovic-Alexander_Zverev,Novak Djokovic,Alexander Zverev,20261004,Beijing,QF,Hard,3,1
+20261005-M-Beijing-SF-Hubert_Hurkacz-Alex_De_Minaur,Hubert Hurkacz,Alex De Minaur,20261005,Beijing,SF,Hard,3,1
+20261006-M-Beijing-F-Novak_Djokovic-Alex_De_Minaur,Novak Djokovic,Alex De Minaur,20261006,Beijing,F,Hard,3,1
+20261006-M-Tokyo-F-Carlos_Alcaraz-Jiri_Lehecka,Carlos Alcaraz,Jiri Lehecka,20261006,Tokyo,F,Hard,3,1
+20261007-M-Shanghai_Masters-R128-Arthur_Gea-Jaime_Faria,Arthur Gea,Jaime Faria,20261007,Shanghai_Masters,R128,Hard,3,1
+20261008-M-Shanghai_Masters-R128-Hubert_Hurkacz-James_Duckworth,Hubert Hurkacz,James Duckworth,20261008,Shanghai_Masters,R128,Hard,3,1
+20261008-M-Shanghai_Masters-R128-Jaume_Munar-Jenson_Brooksby,Jaume Munar,Jenson Brooksby,20261008,Shanghai_Masters,R128,Hard,3,1
+20261010-M-Shanghai_Masters-R64-Hubert_Hurkacz-Novak_Djokovic,Hubert Hurkacz,Novak Djokovic,20261010,Shanghai_Masters,R64,Hard,3,1
+20261010-M-Shanghai_Masters-R64-Rafael_Jodar-Thiago_Agustin_Tirante,Rafael Jodar,Thiago Agustin Tirante,20261010,Shanghai_Masters,R64,Hard,3,1
+20261010-M-Shanghai_Masters-R64-Stefanos_Tsitsipas-Luciano_Darderi,Stefanos Tsitsipas,Luciano Darderi,20261010,Shanghai_Masters,R64,Hard,3,1
+20261011-M-Shanghai_Masters-R32-Ben_Shelton-Arthur_Gea,Ben Shelton,Arthur Gea,20261011,Shanghai_Masters,R32,Hard,3,1
+20261011-M-Shanghai_Masters-R32-Yi_Zhou-Hubert_Hurkacz,Yi Zhou,Hubert Hurkacz,20261011,Shanghai_Masters,R32,Hard,3,1
+20261012-M-Shanghai_Masters-R32-Carlos_Alcaraz-Zizou_Bergs,Carlos Alcaraz,Zizou Bergs,20261012,Shanghai_Masters,R32,Hard,3,1
+20261012-M-Shanghai_Masters-R32-Dalibor_Svrcina-Daniil_Medvedev,Dalibor Svrcina,Daniil Medvedev,20261012,Shanghai_Masters,R32,Hard,3,1
+20261012-M-Shanghai_Masters-R32-Rafael_Jodar-Jiri_Lehecka,Rafael Jodar,Jiri Lehecka,20261012,Shanghai_Masters,R32,Hard,3,1
+20261013-M-Shanghai_Masters-R16-Arthur_Gea-Jakub_Mensik,Arthur Gea,Jakub Mensik,20261013,Shanghai_Masters,R16,Hard,3,1
+20261013-M-Shanghai_Masters-R16-Hubert_Hurkacz-Alejandro_Davidovich_Fokina,Hubert Hurkacz,Alejandro Davidovich Fokina,20261013,Shanghai_Masters,R16,Hard,3,1
+20261014-M-Shanghai_Masters-R16-Rafael_Jodar-Botic_Van_De_Zandschulp,Rafael Jodar,Botic Van De Zandschulp,20261014,Shanghai_Masters,R16,Hard,3,1
+20261014-M-Shanghai_Masters-R16-Stefanos_Tsitsipas-Daniil_Medvedev,Stefanos Tsitsipas,Daniil Medvedev,20261014,Shanghai_Masters,R16,Hard,3,1
+20261016-M-Shanghai_Masters-QF-Casper_Ruud-Rafael_Jodar,Casper Ruud,Rafael Jodar,20261016,Shanghai_Masters,QF,Hard,3,1
+20261016-M-Shanghai_Masters-QF-Tommy_Paul-Daniil_Medvedev,Tommy Paul,Daniil Medvedev,20261016,Shanghai_Masters,QF,Hard,3,1
+20261017-M-Shanghai_Masters-SF-Alejandro_Davidovich_Fokina-Alexander_Zverev,Alejandro Davidovich Fokina,Alexander Zverev,20261017,Shanghai_Masters,SF,Hard,3,1
+20261017-M-Shanghai_Masters-SF-Rafael_Jodar-Daniil_Medvedev,Rafael Jodar,Daniil Medvedev,20261017,Shanghai_Masters,SF,Hard,3,1
+20261018-M-Shanghai_Masters-F-Rafael_Jodar-Alejandro_Davidovich_Fokina,Rafael Jodar,Alejandro Davidovich Fokina,20261018,Shanghai_Masters,F,Hard,3,1
+20261020-M-Brussels-R32-Tallon_Griekspoor-Max_Schoenhaus,Tallon Griekspoor,Max Schoenhaus,20261020,Brussels,R32,Hard,3,1
+20261022-M-Almaty-R16-Sho_Shimabukuro-Daniil_Medvedev,Sho Shimabukuro,Daniil Medvedev,20261022,Almaty,R16,Hard,3,1
+20261023-M-Almaty-QF-Stefanos_Tsitsipas-James_Duckworth,Stefanos Tsitsipas,James Duckworth,20261023,Almaty,QF,Hard,3,1
+20261024-M-Almaty-QF-Terence_Atmane-Daniil_Medvedev,Terence Atmane,Daniil Medvedev,20261024,Almaty,QF,Hard,3,1
+20261024-M-Almaty-SF-Daniil_Medvedev-Alexander_Bublik,Daniil Medvedev,Alexander Bublik,20261024,Almaty,SF,Hard,3,1
+20261024-M-Almaty-SF-Stefanos_Tsitsipas-Nikoloz_Basilashvili,Stefanos Tsitsipas,Nikoloz Basilashvili,20261024,Almaty,SF,Hard,3,1
+20261025-M-Almaty-F-Nikoloz_Basilashvili-Daniil_Medvedev,Nikoloz Basilashvili,Daniil Medvedev,20261025,Almaty,F,Hard,3,1
+20261025-M-Lyon-F-Lorenzo_Musetti-Taylor_Fritz,Lorenzo Musetti,Taylor Fritz,20261025,Lyon,F,Hard,3,1
+20261027-M-Vienna-R32-Andrey_Rublev-Tommy_Paul,Andrey Rublev,Tommy Paul,20261027,Vienna,R32,Hard,3,1
+20261027-M-Vienna-R32-Carlos_Alcaraz-Karen_Khachanov,Carlos Alcaraz,Karen Khachanov,20261027,Vienna,R32,Hard,3,1
+20261029-M-Vienna-R16-Carlos_Alcaraz-Nikoloz_Basilashvili,Carlos Alcaraz,Nikoloz Basilashvili,20261029,Vienna,R16,Hard,3,1
+20261029-M-Vienna-R16-Tommy_Paul-Luciano_Darderi,Tommy Paul,Luciano Darderi,20261029,Vienna,R16,Hard,3,1
+20261030-M-Vienna-QF-Tommy_Paul-Carlos_Alcaraz,Tommy Paul,Carlos Alcaraz,20261030,Vienna,QF,Hard,3,1
+20261031-M-Vienna-SF-Carlos_Alcaraz-Daniil_Medvedev,Carlos Alcaraz,Daniil Medvedev,20261031,Vienna,SF,Hard,3,1

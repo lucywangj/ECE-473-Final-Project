@@ -1,0 +1,19 @@
+data: data/processed (processed)
+test predictions: results/paris (45 matches, 6691 points)
+validation predictions: results/historical (437 matches)
+tuning quoting policy per model on validation:
+  constant               jump_mult=2.0 base=0.02
+  elo                    jump_mult=2.0 base=0.02
+  point_share            jump_mult=0.0 base=0.04
+  logistic               jump_mult=0.0 base=0.04
+  domain                 jump_mult=0.0 base=0.04
+  domain_prematch_held   jump_mult=2.0 base=0.02
+  test constant               mean PnL/match  -7.033
+  test elo                    mean PnL/match  -2.035
+  test point_share            mean PnL/match   3.715
+  test logistic               mean PnL/match   6.207
+  test domain                 mean PnL/match   5.431
+  test domain_prematch_held   mean PnL/match  -2.823
+test simulation done (510s)
+sensitivity done (746s)
+done in 746s

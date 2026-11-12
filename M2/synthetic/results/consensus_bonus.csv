@@ -1,0 +1,11 @@
+model,in_consensus,pnl_consensus_minus_truth_ref
+truth,False,0.6662620000000015
+serve_noise_0.01,False,0.4033869999999995
+serve_noise_0.02,True,0.9080250000000003
+serve_noise_0.03,False,0.4738849999999992
+serve_noise_0.05,True,0.2822479999999996
+lag1,True,0.8869799999999994
+lag2,False,0.724791999999999
+prematch_held,False,0.6211520000000001
+noisy_held,False,0.36355099999999996
+constant,False,0.19705999999999868

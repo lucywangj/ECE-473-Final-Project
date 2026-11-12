@@ -1,0 +1,28 @@
+data: data/processed (processed)
+test predictions: results/historical (437 matches, 68765 points)
+2024-01-01..2025-01-01: 390 matches, 60957 points
+  domain model 2024-01: 71 matches
+  domain model 2024-02: 55 matches
+  domain model 2024-03: 86 matches
+  domain model 2024-07: 2 matches
+  domain model 2024-08: 72 matches
+  domain model 2024-09: 29 matches
+  domain model 2024-10: 42 matches
+  domain model 2024-11: 23 matches
+  domain model 2024-12: 10 matches
+tuning quoting policy per model on validation:
+  constant               jump_mult=2.0 base=0.02
+  elo                    jump_mult=2.0 base=0.02
+  point_share            jump_mult=0.5 base=0.02
+  logistic               jump_mult=0.0 base=0.04
+  domain                 jump_mult=0.0 base=0.04
+  domain_prematch_held   jump_mult=2.0 base=0.02
+  test constant               mean PnL/match  -9.766
+  test elo                    mean PnL/match  -2.692
+  test point_share            mean PnL/match   2.979
+  test logistic               mean PnL/match   7.764
+  test domain                 mean PnL/match   7.993
+  test domain_prematch_held   mean PnL/match  -3.518
+test simulation done (274s)
+sensitivity done (424s)
+done in 424s

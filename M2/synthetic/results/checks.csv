@@ -1,0 +1,11 @@
+check,pass,detail
+C1 perfect forecaster has the highest PnL (truth reference),True,best = truth
+C2 PnL falls as serve-probability noise grows,True,"8.00, 7.56, 6.31, 4.35, 1.34"
+C3 PnL falls as the price lags further behind,True,8.00 > 6.71 > 6.41
+C4 frozen pre-match prices lose to courtsiders and trail every live forecaster,True,held -1.42 vs worst live 1.34
+"C5 PnL rank matches true forecast-error rank (truth ref, Spearman >= 0.9)",True,rho = 0.964
+C6 consensus reference preserves that rank (Spearman >= 0.9),True,rho = 0.939
+C7 truth beats each serve-noise level significantly (95% CI > 0),False,"0.01: [-0.05, 0.91], 0.02: [0.92, 2.42], 0.03: [2.75, 4.53], 0.05: [5.55, 7.72]"
+"C8 courtsiders always cost the MM, measured by markout vs the reference (every forecaster)",True,max = -0.862/match
+"C9 settlement split by counterparty is biased by informed flow (truth MM: courtsider settlement > 0 with informed, < 0 without)",True,2.04 with vs -0.77 without
+C10 own-price rule flatters frozen prices (held PnL higher than with truth reference),True,held: own 4.52 vs truth -1.42

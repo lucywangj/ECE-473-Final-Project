@@ -1,0 +1,56 @@
+match_id,round,player_top,player_bottom,source_url,eligible,n_points,status,reason
+2026-paris-MS033,R64,Lorenzo Musetti,Hubert Hurkacz,https://www.tennisrace.ai/match/5308958-lorenzo-musetti-vs-hubert-hurkacz-paris-atp-2026,True,152,validated,
+2026-paris-MS034,R64,Luca Van Assche,Mariano Navone,https://www.tennisrace.ai/match/5308961-luca-van-assche-vs-mariano-navone-paris-atp-2026,True,150,validated,
+2026-paris-MS035,R64,Adolfo Daniel Vallejo,Learner Tien,https://www.tennisrace.ai/match/5313850-learner-tien-vs-adolfo-daniel-vallejo-paris-atp-2026,False,0,quarantined,"Game ending contradicts recorded point winners at source point 60, set 2, game 3"
+2026-paris-MS036,R64,Novak Djokovic,Valentin Vacherot,https://www.tennisrace.ai/match/5312179-novak-djokovic-vs-valentin-vacherot-paris-atp-2026,True,208,validated,
+2026-paris-MS037,R64,Luciano Darderi,Rinky Hijikata,https://www.tennisrace.ai/match/5308959-rinky-hijikata-vs-luciano-darderi-paris-atp-2026,True,99,validated,
+2026-paris-MS038,R64,Andrey Rublev,Tomas Martin Etcheverry,https://www.tennisrace.ai/match/5312174-tomas-martin-etcheverry-vs-andrey-rublev-paris-atp-2026,False,0,quarantined,"Game ending contradicts recorded point winners at source point 117, set 2, game 7"
+2026-paris-MS041,R64,Cameron Norrie,Matteo Arnaldi,https://www.tennisrace.ai/match/5308964-cameron-norrie-vs-matteo-arnaldi-paris-atp-2026,True,146,validated,
+2026-paris-MS042,R64,Mattia Bellucci,Lorenzo Sonego,https://www.tennisrace.ai/match/5308965-mattia-bellucci-vs-lorenzo-sonego-paris-atp-2026,True,105,validated,
+2026-paris-MS043,R64,Arthur Rinderknech,Francisco Cerundolo,https://www.tennisrace.ai/match/5312173-arthur-rinderknech-vs-francisco-cerundolo-paris-atp-2026,False,0,excluded_retirement,Settlement needs a separate retirement policy
+2026-paris-MS044,R64,Tommy Paul,Holger Rune,https://www.tennisrace.ai/match/5312180-tommy-paul-vs-holger-rune-paris-atp-2026,True,125,validated,
+2026-paris-MS045,R64,Daniel Merida,Sebastian Baez,https://www.tennisrace.ai/match/5310108-daniel-merida-aguilar-vs-sebastian-baez-paris-atp-2026,True,122,validated,
+2026-paris-MS046,R64,Quentin Halys,Arthur Fery,https://www.tennisrace.ai/match/5312175-quentin-halys-vs-arthur-fery-paris-atp-2026,True,150,validated,
+2026-paris-MS049,R64,Jan-Lennard Struff,Arthur Gea,https://www.tennisrace.ai/match/5312183-jan-lennard-struff-vs-arthur-gea-paris-atp-2026,True,129,validated,
+2026-paris-MS050,R64,Casper Ruud,Juan Manuel Cerundolo,https://www.tennisrace.ai/match/5308962-casper-ruud-vs-juan-manuel-cerundolo-paris-atp-2026,True,93,validated,
+2026-paris-MS051,R64,Alejandro Tabilo,Rafael Jodar,https://www.tennisrace.ai/match/5308960-rafael-jodar-vs-alejandro-tabilo-paris-atp-2026,True,123,validated,
+2026-paris-MS052,R64,Nuno Borges,Moise Kouame,https://www.tennisrace.ai/match/5313848-nuno-borges-vs-moise-kouame-paris-atp-2026,False,0,quarantined,Official pointsWonTotal mismatch for Moise Kouame: 99 vs 97
+2026-paris-MS053,R64,Denis Shapovalov,Karen Khachanov,https://www.tennisrace.ai/match/5308968-karen-khachanov-vs-denis-shapovalov-paris-atp-2026,False,0,excluded_retirement,Settlement needs a separate retirement policy
+2026-paris-MS054,R64,Ignacio Buse,Zizou Bergs,https://www.tennisrace.ai/match/5308957-ignacio-buse-vs-zizou-bergs-paris-atp-2026,True,115,validated,
+2026-paris-MS057,R64,Kyrian Jacquet,Tomas Machac,https://www.tennisrace.ai/match/5308966-tomas-machac-vs-kyrian-jacquet-paris-atp-2026,True,132,validated,
+2026-paris-MS058,R64,Alex Molcan,Titouan Droguet,https://www.tennisrace.ai/match/5308967-alex-molcan-vs-titouan-droguet-paris-atp-2026,True,199,validated,
+2026-paris-MS059,R64,Benjamin Bonzi,Taylor Fritz,https://www.tennisrace.ai/match/5312182-taylor-fritz-vs-benjamin-bonzi-paris-atp-2026,True,161,validated,
+2026-paris-MS060,R64,Brandon Nakashima,Matteo Berrettini,https://www.tennisrace.ai/match/5312177-matteo-berrettini-vs-brandon-nakashima-paris-atp-2026,False,0,quarantined,"Game ending contradicts recorded point winners at source point 64, set 2, game 2"
+2026-paris-MS061,R64,Ugo Humbert,Botic van de Zandschulp,https://www.tennisrace.ai/match/5308969-ugo-humbert-vs-botic-van-de-zandschulp-paris-atp-2026,True,216,validated,
+2026-paris-MS062,R64,Alex Michelsen,Jiri Lehecka,https://www.tennisrace.ai/match/5312181-alex-michelsen-vs-jiri-lehecka-paris-atp-2026,True,196,validated,
+2026-paris-MS016,R32,Alexander Zverev,Lorenzo Musetti,https://www.tennisrace.ai/match/5317838-lorenzo-musetti-vs-alexander-zverev-paris-atp-2026,True,130,validated,
+2026-paris-MS017,R32,Luca Van Assche,Learner Tien,https://www.tennisrace.ai/match/5317835-luca-van-assche-vs-learner-tien-paris-atp-2026,True,156,validated,
+2026-paris-MS018,R32,Novak Djokovic,Rinky Hijikata,https://www.tennisrace.ai/match/5317840-rinky-hijikata-vs-novak-djokovic-paris-atp-2026,True,182,validated,
+2026-paris-MS019,R32,Tomas Martin Etcheverry,Alex de Minaur,https://www.tennisrace.ai/match/5317839-tomas-martin-etcheverry-vs-alex-de-minaur-paris-atp-2026,True,144,validated,
+2026-paris-MS020,R32,Ben Shelton,Cameron Norrie,https://www.tennisrace.ai/match/5312184-ben-shelton-vs-cameron-norrie-paris-atp-2026,True,107,validated,
+2026-paris-MS021,R32,Mattia Bellucci,Arthur Rinderknech,https://www.tennisrace.ai/match/5317834-arthur-rinderknech-vs-mattia-bellucci-paris-atp-2026,False,0,quarantined,Official pointsWonTotal mismatch for Arthur Rinderknech: 92 vs 93
+2026-paris-MS022,R32,Tommy Paul,Daniel Merida,https://www.tennisrace.ai/match/5317836-tommy-paul-vs-daniel-merida-aguilar-paris-atp-2026,True,85,validated,
+2026-paris-MS023,R32,Quentin Halys,Frances Tiafoe,https://www.tennisrace.ai/match/5317833-quentin-halys-vs-frances-tiafoe-paris-atp-2026,True,178,validated,
+2026-paris-MS024,R32,Thiago Agustin Tirante,Jan-Lennard Struff,https://www.tennisrace.ai/match/5317843-jan-lennard-struff-vs-thiago-agustin-tirante-paris-atp-2026,True,216,validated,
+2026-paris-MS025,R32,Casper Ruud,Rafael Jodar,https://www.tennisrace.ai/match/5312185-casper-ruud-vs-rafael-jodar-paris-atp-2026,True,109,validated,
+2026-paris-MS026,R32,Nuno Borges,Karen Khachanov,https://www.tennisrace.ai/match/5317842-nuno-borges-vs-karen-khachanov-paris-atp-2026,True,110,validated,
+2026-paris-MS027,R32,Ignacio Buse,Daniil Medvedev,https://www.tennisrace.ai/match/5317837-ignacio-buse-vs-daniil-medvedev-paris-atp-2026,False,0,quarantined,"Game ending contradicts recorded point winners at source point 84, set 2, game 4"
+2026-paris-MS028,R32,Arthur Fils,Tomas Machac,https://www.tennisrace.ai/match/5317846-arthur-fils-vs-tomas-machac-paris-atp-2026,True,147,validated,
+2026-paris-MS029,R32,Alex Molcan,Taylor Fritz,https://www.tennisrace.ai/match/5317841-taylor-fritz-vs-alex-molcan-paris-atp-2026,True,233,validated,
+2026-paris-MS030,R32,Matteo Berrettini,Ugo Humbert,https://www.tennisrace.ai/match/5317844-matteo-berrettini-vs-ugo-humbert-paris-atp-2026,True,145,validated,
+2026-paris-MS031,R32,Alex Michelsen,Carlos Alcaraz,https://www.tennisrace.ai/match/5317845-carlos-alcaraz-vs-alex-michelsen-paris-atp-2026,True,141,validated,
+2026-paris-MS008,R16,Lorenzo Musetti,Luca Van Assche,https://www.tennisrace.ai/match/5321204-luca-van-assche-vs-lorenzo-musetti-paris-atp-2026,True,184,validated,
+2026-paris-MS009,R16,Rinky Hijikata,Tomas Martin Etcheverry,https://www.tennisrace.ai/match/5321205-rinky-hijikata-vs-tomas-martin-etcheverry-paris-atp-2026,True,162,validated,
+2026-paris-MS010,R16,Ben Shelton,Arthur Rinderknech,https://www.tennisrace.ai/match/5321203-ben-shelton-vs-arthur-rinderknech-paris-atp-2026,False,0,quarantined,"Game ending contradicts recorded point winners at source point 28, set 1, game 6"
+2026-paris-MS011,R16,Tommy Paul,Quentin Halys,https://www.tennisrace.ai/match/5321202-tommy-paul-vs-quentin-halys-paris-atp-2026,True,150,validated,
+2026-paris-MS012,R16,Jan-Lennard Struff,Casper Ruud,https://www.tennisrace.ai/match/5321207-casper-ruud-vs-jan-lennard-struff-paris-atp-2026,True,95,validated,
+2026-paris-MS013,R16,Nuno Borges,Ignacio Buse,https://www.tennisrace.ai/match/5321206-nuno-borges-vs-ignacio-buse-paris-atp-2026,True,96,validated,
+2026-paris-MS014,R16,Arthur Fils,Taylor Fritz,https://www.tennisrace.ai/match/5321209-taylor-fritz-vs-arthur-fils-paris-atp-2026,True,112,validated,
+2026-paris-MS015,R16,Matteo Berrettini,Carlos Alcaraz,,False,0,excluded_walkover,No played points
+2026-paris-MS004,QF,Luca Van Assche,Rinky Hijikata,https://www.tennisrace.ai/match/5323677-luca-van-assche-vs-rinky-hijikata-paris-atp-2026,True,212,validated,
+2026-paris-MS005,QF,Ben Shelton,Tommy Paul,https://www.tennisrace.ai/match/5323676-ben-shelton-vs-tommy-paul-paris-atp-2026,True,154,validated,
+2026-paris-MS006,QF,Casper Ruud,Nuno Borges,https://www.tennisrace.ai/match/5323679-casper-ruud-vs-nuno-borges-paris-atp-2026,True,133,validated,
+2026-paris-MS007,QF,Taylor Fritz,Carlos Alcaraz,https://www.tennisrace.ai/match/5323678-carlos-alcaraz-vs-taylor-fritz-paris-atp-2026,True,234,validated,
+2026-paris-MS002,SF,Luca Van Assche,Ben Shelton,https://www.tennisrace.ai/match/5325600-ben-shelton-vs-luca-van-assche-paris-atp-2026,True,177,validated,
+2026-paris-MS003,SF,Casper Ruud,Carlos Alcaraz,https://www.tennisrace.ai/match/5325601-carlos-alcaraz-vs-casper-ruud-paris-atp-2026,True,120,validated,
+2026-paris-MS001,F,Ben Shelton,Carlos Alcaraz,https://www.tennisrace.ai/match/5327941-carlos-alcaraz-vs-ben-shelton-paris-atp-2026,True,158,validated,

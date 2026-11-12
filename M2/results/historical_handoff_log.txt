@@ -1,0 +1,2 @@
+historical {'quote': 68765, 'point_result': 68765, 'settlement': 437}
+All five predictions align; replay events contain no outcomes at quote time.

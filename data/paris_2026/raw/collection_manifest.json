@@ -1,0 +1,504 @@
+{
+  "source": {
+    "retrieved_at_utc": "2026-11-12T18:30:56.195856+00:00",
+    "official_url": "https://www.rolexparismasters.com/en/draws/",
+    "official_html_sha256": "333ee86989fc4bf529c4e34f77467b3a730aa69839e63c17ec83b57a55bcc067",
+    "index_url": "https://www.tennisrace.ai/tournament/paris-atp-2026",
+    "index_html_sha256": "0df6fd01ef05ce23f945b1fb71138c68118515bcc8198295b036bc9fce02713d"
+  },
+  "matches": [
+    {
+      "match_id": "2026-paris-MS033",
+      "round": "R64",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5308958-lorenzo-musetti-vs-hubert-hurkacz-paris-atp-2026",
+      "snapshot_sha256": "6f7e6f01e095cfd70109a57e418f9a49aa174bf424e11a0a4abfb6b2d58a0064",
+      "snapshot": "2026-paris-MS033.json"
+    },
+    {
+      "match_id": "2026-paris-MS034",
+      "round": "R64",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5308961-luca-van-assche-vs-mariano-navone-paris-atp-2026",
+      "snapshot_sha256": "ed6ec0184c57c321c366b9be6b904562112b74b537066d8b8371016886999737",
+      "snapshot": "2026-paris-MS034.json"
+    },
+    {
+      "match_id": "2026-paris-MS035",
+      "round": "R64",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5313850-learner-tien-vs-adolfo-daniel-vallejo-paris-atp-2026",
+      "snapshot_sha256": "2fb2973d7f8b5ad11c044b9d66dc805df3fd46740f34aae1e0054691db0cd07d",
+      "snapshot": "2026-paris-MS035.json"
+    },
+    {
+      "match_id": "2026-paris-MS036",
+      "round": "R64",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5312179-novak-djokovic-vs-valentin-vacherot-paris-atp-2026",
+      "snapshot_sha256": "37436ce6b481c3093c0d22c4f3a5c05edf57d373700c39518068f8b1626d4424",
+      "snapshot": "2026-paris-MS036.json"
+    },
+    {
+      "match_id": "2026-paris-MS037",
+      "round": "R64",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5308959-rinky-hijikata-vs-luciano-darderi-paris-atp-2026",
+      "snapshot_sha256": "037cf4ef5a408f94141831d8b152e6d3adcd663e7cc424d5fb16f4bc00c9a114",
+      "snapshot": "2026-paris-MS037.json"
+    },
+    {
+      "match_id": "2026-paris-MS038",
+      "round": "R64",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5312174-tomas-martin-etcheverry-vs-andrey-rublev-paris-atp-2026",
+      "snapshot_sha256": "33a65a2a863b3a3426f03ee832d6a2b51eec127dace64ad0129ee9940b27c712",
+      "snapshot": "2026-paris-MS038.json"
+    },
+    {
+      "match_id": "2026-paris-MS041",
+      "round": "R64",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5308964-cameron-norrie-vs-matteo-arnaldi-paris-atp-2026",
+      "snapshot_sha256": "1b401b201f7a9c9c710b0ecf4b15f61b44ad07656f25555eaefb099491855014",
+      "snapshot": "2026-paris-MS041.json"
+    },
+    {
+      "match_id": "2026-paris-MS042",
+      "round": "R64",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5308965-mattia-bellucci-vs-lorenzo-sonego-paris-atp-2026",
+      "snapshot_sha256": "c6b98cde69b453e4f80e0804d049b0eb4ae592503d5c42746494f41096da7efd",
+      "snapshot": "2026-paris-MS042.json"
+    },
+    {
+      "match_id": "2026-paris-MS043",
+      "round": "R64",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5312173-arthur-rinderknech-vs-francisco-cerundolo-paris-atp-2026",
+      "snapshot_sha256": "41962837792048954e78126294f67146f9fa0ced71b080cbd501a0b7ca446736",
+      "snapshot": "2026-paris-MS043.json"
+    },
+    {
+      "match_id": "2026-paris-MS044",
+      "round": "R64",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5312180-tommy-paul-vs-holger-rune-paris-atp-2026",
+      "snapshot_sha256": "b59bec459bb329f84fd1f311ff5bbef139ad68e3ff871202d085609c190833d0",
+      "snapshot": "2026-paris-MS044.json"
+    },
+    {
+      "match_id": "2026-paris-MS045",
+      "round": "R64",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5310108-daniel-merida-aguilar-vs-sebastian-baez-paris-atp-2026",
+      "snapshot_sha256": "2c72b32505cc24be5c8707df7d21833f65b4aa329a0e06b1d4b82c1d133184d3",
+      "snapshot": "2026-paris-MS045.json"
+    },
+    {
+      "match_id": "2026-paris-MS046",
+      "round": "R64",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5312175-quentin-halys-vs-arthur-fery-paris-atp-2026",
+      "snapshot_sha256": "519e108c3694e81163851c23efebd0e22e0692b28e66d0f4ae839a60ae43cd5f",
+      "snapshot": "2026-paris-MS046.json"
+    },
+    {
+      "match_id": "2026-paris-MS049",
+      "round": "R64",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5312183-jan-lennard-struff-vs-arthur-gea-paris-atp-2026",
+      "snapshot_sha256": "e23ac7ad3d9f7d265a5c036116eefee7e58620c904c17c566ddec9471ad89a49",
+      "snapshot": "2026-paris-MS049.json"
+    },
+    {
+      "match_id": "2026-paris-MS050",
+      "round": "R64",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5308962-casper-ruud-vs-juan-manuel-cerundolo-paris-atp-2026",
+      "snapshot_sha256": "ca9127b36bf28fd5b7dc7260f65ee4c0bcf7d34b2b6a5d25fd80323af8be9dc8",
+      "snapshot": "2026-paris-MS050.json"
+    },
+    {
+      "match_id": "2026-paris-MS051",
+      "round": "R64",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5308960-rafael-jodar-vs-alejandro-tabilo-paris-atp-2026",
+      "snapshot_sha256": "e50f214ff9506d2246f396248f15255c834333b07b2328dff58e517c07b1a662",
+      "snapshot": "2026-paris-MS051.json"
+    },
+    {
+      "match_id": "2026-paris-MS052",
+      "round": "R64",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5313848-nuno-borges-vs-moise-kouame-paris-atp-2026",
+      "snapshot_sha256": "62a78d2483120d1b85c3d50a0a698715aec2d2d1e8dd1d49adf5ccd6623094a4",
+      "snapshot": "2026-paris-MS052.json"
+    },
+    {
+      "match_id": "2026-paris-MS053",
+      "round": "R64",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5308968-karen-khachanov-vs-denis-shapovalov-paris-atp-2026",
+      "snapshot_sha256": "99dedc8c53bef3c9f1111989fa72797de38e9483875313ae58fe99cec3d11ca7",
+      "snapshot": "2026-paris-MS053.json"
+    },
+    {
+      "match_id": "2026-paris-MS054",
+      "round": "R64",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5308957-ignacio-buse-vs-zizou-bergs-paris-atp-2026",
+      "snapshot_sha256": "433775e2c8d2bbd1ea272882d401cdd15a7665bf35e2e56a1990e8453a93a219",
+      "snapshot": "2026-paris-MS054.json"
+    },
+    {
+      "match_id": "2026-paris-MS057",
+      "round": "R64",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5308966-tomas-machac-vs-kyrian-jacquet-paris-atp-2026",
+      "snapshot_sha256": "0c4ab1ecebf1b1b221b1cb5523b27f7cf6d5bf78e70b8d659b96cb53db731e9b",
+      "snapshot": "2026-paris-MS057.json"
+    },
+    {
+      "match_id": "2026-paris-MS058",
+      "round": "R64",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5308967-alex-molcan-vs-titouan-droguet-paris-atp-2026",
+      "snapshot_sha256": "194762e7cfb398dd6d8a9de3a468268689c6ca9290613388042d7e061d0bbbb5",
+      "snapshot": "2026-paris-MS058.json"
+    },
+    {
+      "match_id": "2026-paris-MS059",
+      "round": "R64",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5312182-taylor-fritz-vs-benjamin-bonzi-paris-atp-2026",
+      "snapshot_sha256": "8396bac91583f1852008dd73c03f6c3f2cf7f371ba9aaff7bee567dad19abc62",
+      "snapshot": "2026-paris-MS059.json"
+    },
+    {
+      "match_id": "2026-paris-MS060",
+      "round": "R64",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5312177-matteo-berrettini-vs-brandon-nakashima-paris-atp-2026",
+      "snapshot_sha256": "5ddb6943b8c49beefb2db290b3e0f8b106e68c5a560d9738a1908b05f4bdc9f1",
+      "snapshot": "2026-paris-MS060.json"
+    },
+    {
+      "match_id": "2026-paris-MS061",
+      "round": "R64",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5308969-ugo-humbert-vs-botic-van-de-zandschulp-paris-atp-2026",
+      "snapshot_sha256": "5c5489f54205ea8673b97ee1945bc13fa6e5e922a34b12521a79c4c433c76a64",
+      "snapshot": "2026-paris-MS061.json"
+    },
+    {
+      "match_id": "2026-paris-MS062",
+      "round": "R64",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5312181-alex-michelsen-vs-jiri-lehecka-paris-atp-2026",
+      "snapshot_sha256": "a44a7bc8e29c77b3688dece682937cf9cedc5d74b6f689fdb2f6f2295f836cd8",
+      "snapshot": "2026-paris-MS062.json"
+    },
+    {
+      "match_id": "2026-paris-MS016",
+      "round": "R32",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5317838-lorenzo-musetti-vs-alexander-zverev-paris-atp-2026",
+      "snapshot_sha256": "1214b446f8d36bc526da65bfec09e1c7667b652cd6d25c9fe2120ca390402298",
+      "snapshot": "2026-paris-MS016.json"
+    },
+    {
+      "match_id": "2026-paris-MS017",
+      "round": "R32",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5317835-luca-van-assche-vs-learner-tien-paris-atp-2026",
+      "snapshot_sha256": "5bf65c004dedc872fa4de4b4454370ab8bc155c427f34a35cd0d3e7182146a34",
+      "snapshot": "2026-paris-MS017.json"
+    },
+    {
+      "match_id": "2026-paris-MS018",
+      "round": "R32",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5317840-rinky-hijikata-vs-novak-djokovic-paris-atp-2026",
+      "snapshot_sha256": "59d308691b8f17e013c724e3a3103bd68cfb3524178d65facd2ce79f3973f6e6",
+      "snapshot": "2026-paris-MS018.json"
+    },
+    {
+      "match_id": "2026-paris-MS019",
+      "round": "R32",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5317839-tomas-martin-etcheverry-vs-alex-de-minaur-paris-atp-2026",
+      "snapshot_sha256": "4d05966257bdab28be465442760efe7a74118675afbdae996641a72f66d643dd",
+      "snapshot": "2026-paris-MS019.json"
+    },
+    {
+      "match_id": "2026-paris-MS020",
+      "round": "R32",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5312184-ben-shelton-vs-cameron-norrie-paris-atp-2026",
+      "snapshot_sha256": "57ea9abdc363f09f30169d4eabb3a472cdea61a07a6ca831c7ab0f10412ab2fb",
+      "snapshot": "2026-paris-MS020.json"
+    },
+    {
+      "match_id": "2026-paris-MS021",
+      "round": "R32",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5317834-arthur-rinderknech-vs-mattia-bellucci-paris-atp-2026",
+      "snapshot_sha256": "ae989c640273a757c05fd82b870b0b41bcadad7c1aaa8bd4726c17f8fba527d1",
+      "snapshot": "2026-paris-MS021.json"
+    },
+    {
+      "match_id": "2026-paris-MS022",
+      "round": "R32",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5317836-tommy-paul-vs-daniel-merida-aguilar-paris-atp-2026",
+      "snapshot_sha256": "9587f6305b2989587550f0db947b263e49b4bdf2851dd9f3291eb77ee8add92c",
+      "snapshot": "2026-paris-MS022.json"
+    },
+    {
+      "match_id": "2026-paris-MS023",
+      "round": "R32",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5317833-quentin-halys-vs-frances-tiafoe-paris-atp-2026",
+      "snapshot_sha256": "7a558484bbec97231b6bb67243a9c91c29221dd5d9bfdb239a866ecb4d4af616",
+      "snapshot": "2026-paris-MS023.json"
+    },
+    {
+      "match_id": "2026-paris-MS024",
+      "round": "R32",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5317843-jan-lennard-struff-vs-thiago-agustin-tirante-paris-atp-2026",
+      "snapshot_sha256": "c99e90fc0ff0d7f7d9fb902c9c5556eb31cc9ded310c3001d2f2ae41c5196aa2",
+      "snapshot": "2026-paris-MS024.json"
+    },
+    {
+      "match_id": "2026-paris-MS025",
+      "round": "R32",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5312185-casper-ruud-vs-rafael-jodar-paris-atp-2026",
+      "snapshot_sha256": "3a1a7b709c28d2565d341e7905dc47fc90a700d87ea1766aef4a71f859152c2c",
+      "snapshot": "2026-paris-MS025.json"
+    },
+    {
+      "match_id": "2026-paris-MS026",
+      "round": "R32",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5317842-nuno-borges-vs-karen-khachanov-paris-atp-2026",
+      "snapshot_sha256": "65d9ece8ac9f2ec36101dc009483a8c253925068000443665135ad9bd7deaab8",
+      "snapshot": "2026-paris-MS026.json"
+    },
+    {
+      "match_id": "2026-paris-MS027",
+      "round": "R32",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5317837-ignacio-buse-vs-daniil-medvedev-paris-atp-2026",
+      "snapshot_sha256": "4c0a8c9c738730765e51aac3481c4abc01c1adf0fd48f43ff82bd8bf3781b3e8",
+      "snapshot": "2026-paris-MS027.json"
+    },
+    {
+      "match_id": "2026-paris-MS028",
+      "round": "R32",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5317846-arthur-fils-vs-tomas-machac-paris-atp-2026",
+      "snapshot_sha256": "56db6679f9ad6ffaabafd8bb4858dbc61424fdf07592e47704e1befbc8314188",
+      "snapshot": "2026-paris-MS028.json"
+    },
+    {
+      "match_id": "2026-paris-MS029",
+      "round": "R32",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5317841-taylor-fritz-vs-alex-molcan-paris-atp-2026",
+      "snapshot_sha256": "dd1c410753112d6f66276688e097fa90ee4c6f9f5280c65110ac1544e4eccdc3",
+      "snapshot": "2026-paris-MS029.json"
+    },
+    {
+      "match_id": "2026-paris-MS030",
+      "round": "R32",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5317844-matteo-berrettini-vs-ugo-humbert-paris-atp-2026",
+      "snapshot_sha256": "8815a3c0ee33230d8d63b3490af00654453ee4bbd5a11efdb43cc08ab5b83acf",
+      "snapshot": "2026-paris-MS030.json"
+    },
+    {
+      "match_id": "2026-paris-MS031",
+      "round": "R32",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5317845-carlos-alcaraz-vs-alex-michelsen-paris-atp-2026",
+      "snapshot_sha256": "46894ac744740084515c6a41c065892b820bea30a15590cebf20dc365aff3318",
+      "snapshot": "2026-paris-MS031.json"
+    },
+    {
+      "match_id": "2026-paris-MS008",
+      "round": "R16",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5321204-luca-van-assche-vs-lorenzo-musetti-paris-atp-2026",
+      "snapshot_sha256": "8de251a24101ac7b656960beb171f1a7fd8828b66078646ae85c52572159a5a0",
+      "snapshot": "2026-paris-MS008.json"
+    },
+    {
+      "match_id": "2026-paris-MS009",
+      "round": "R16",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5321205-rinky-hijikata-vs-tomas-martin-etcheverry-paris-atp-2026",
+      "snapshot_sha256": "ec48109e61ef4240ef6f61d549bfbf66cd35963cb8e183bb3e1acb2121327469",
+      "snapshot": "2026-paris-MS009.json"
+    },
+    {
+      "match_id": "2026-paris-MS010",
+      "round": "R16",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5321203-ben-shelton-vs-arthur-rinderknech-paris-atp-2026",
+      "snapshot_sha256": "c3d809e00d4ec427f04910b46d07f7097e3ee2e50084d8bb912a3e7f5801bd01",
+      "snapshot": "2026-paris-MS010.json"
+    },
+    {
+      "match_id": "2026-paris-MS011",
+      "round": "R16",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5321202-tommy-paul-vs-quentin-halys-paris-atp-2026",
+      "snapshot_sha256": "bcb754b98b217cfd2cb1a5347fa5504a3898488881b5e0c3330b59551429949b",
+      "snapshot": "2026-paris-MS011.json"
+    },
+    {
+      "match_id": "2026-paris-MS012",
+      "round": "R16",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5321207-casper-ruud-vs-jan-lennard-struff-paris-atp-2026",
+      "snapshot_sha256": "5226130b66f978dfd2b7e819aa5d81de19b97865a664157ea15adb9244c35864",
+      "snapshot": "2026-paris-MS012.json"
+    },
+    {
+      "match_id": "2026-paris-MS013",
+      "round": "R16",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5321206-nuno-borges-vs-ignacio-buse-paris-atp-2026",
+      "snapshot_sha256": "92549ba49102c322a809ae5f99e41a63a2e29ba6802821afaf6713733a473a96",
+      "snapshot": "2026-paris-MS013.json"
+    },
+    {
+      "match_id": "2026-paris-MS014",
+      "round": "R16",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5321209-taylor-fritz-vs-arthur-fils-paris-atp-2026",
+      "snapshot_sha256": "9cd20fbce9223bed09de6f6c3ba200ed5c96d1d6f3c8c033bc41dd1af4e33cbe",
+      "snapshot": "2026-paris-MS014.json"
+    },
+    {
+      "match_id": "2026-paris-MS015",
+      "round": "R16",
+      "status": "walkover",
+      "detail": "No played point sequence",
+      "source_url": ""
+    },
+    {
+      "match_id": "2026-paris-MS004",
+      "round": "QF",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5323677-luca-van-assche-vs-rinky-hijikata-paris-atp-2026",
+      "snapshot_sha256": "8e0f100773560d78e79d17f4a033ecfcfccabee8fee4c772c34ba0f8508bad19",
+      "snapshot": "2026-paris-MS004.json"
+    },
+    {
+      "match_id": "2026-paris-MS005",
+      "round": "QF",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5323676-ben-shelton-vs-tommy-paul-paris-atp-2026",
+      "snapshot_sha256": "8cb50d9cc73cc89d8b05cd27d895eb1b9997d6a86760b67c8eff5e2c7dab3d17",
+      "snapshot": "2026-paris-MS005.json"
+    },
+    {
+      "match_id": "2026-paris-MS006",
+      "round": "QF",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5323679-casper-ruud-vs-nuno-borges-paris-atp-2026",
+      "snapshot_sha256": "e15214227ee720c71df68d39f5c06508f6578617c9a9c7c0530a8257a961b7ae",
+      "snapshot": "2026-paris-MS006.json"
+    },
+    {
+      "match_id": "2026-paris-MS007",
+      "round": "QF",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5323678-carlos-alcaraz-vs-taylor-fritz-paris-atp-2026",
+      "snapshot_sha256": "0d2f229027ec5b5706f625fb4ea3941e9d2f6bde271c18f0c517329c93c20594",
+      "snapshot": "2026-paris-MS007.json"
+    },
+    {
+      "match_id": "2026-paris-MS002",
+      "round": "SF",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5325600-ben-shelton-vs-luca-van-assche-paris-atp-2026",
+      "snapshot_sha256": "e2d87ec3257cc231ee3a5cd8b9e949fb2809807ca63fd1964685a263781f7d5b",
+      "snapshot": "2026-paris-MS002.json"
+    },
+    {
+      "match_id": "2026-paris-MS003",
+      "round": "SF",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5325601-carlos-alcaraz-vs-casper-ruud-paris-atp-2026",
+      "snapshot_sha256": "57835f03bbd3712b1859ba8e2db3c5f3d5772733e6adf7d9cb321266fa8050c9",
+      "snapshot": "2026-paris-MS003.json"
+    },
+    {
+      "match_id": "2026-paris-MS001",
+      "round": "F",
+      "status": "downloaded",
+      "detail": "",
+      "source_url": "https://www.tennisrace.ai/match/5327941-carlos-alcaraz-vs-ben-shelton-paris-atp-2026",
+      "snapshot_sha256": "155bcdccb381747558683a0fedc3edba303a13a86078b3823f43b51d0e9dd734",
+      "snapshot": "2026-paris-MS001.json"
+    }
+  ]
+}

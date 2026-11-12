@@ -1,0 +1,91 @@
+match_id,date,surface,indoor,tour_level,server,returner,n,won,source
+2026-paris-MS001,2026-11-08,Hard,True,True,Carlos Alcaraz,Ben Shelton,78,53,recorded_point_path
+2026-paris-MS001,2026-11-08,Hard,True,True,Ben Shelton,Carlos Alcaraz,80,48,recorded_point_path
+2026-paris-MS002,2026-11-07,Hard,True,True,Luca Van Assche,Ben Shelton,92,59,recorded_point_path
+2026-paris-MS002,2026-11-07,Hard,True,True,Ben Shelton,Luca Van Assche,85,63,recorded_point_path
+2026-paris-MS003,2026-11-07,Hard,True,True,Carlos Alcaraz,Casper Ruud,49,40,recorded_point_path
+2026-paris-MS003,2026-11-07,Hard,True,True,Casper Ruud,Carlos Alcaraz,71,42,recorded_point_path
+2026-paris-MS004,2026-11-06,Hard,True,True,Luca Van Assche,Rinky Hijikata,109,72,recorded_point_path
+2026-paris-MS004,2026-11-06,Hard,True,True,Rinky Hijikata,Luca Van Assche,103,62,recorded_point_path
+2026-paris-MS005,2026-11-06,Hard,True,True,Tommy Paul,Ben Shelton,77,54,recorded_point_path
+2026-paris-MS005,2026-11-06,Hard,True,True,Ben Shelton,Tommy Paul,77,58,recorded_point_path
+2026-paris-MS006,2026-11-06,Hard,True,True,Nuno Borges,Casper Ruud,60,46,recorded_point_path
+2026-paris-MS006,2026-11-06,Hard,True,True,Casper Ruud,Nuno Borges,73,54,recorded_point_path
+2026-paris-MS007,2026-11-06,Hard,True,True,Carlos Alcaraz,Taylor Fritz,125,79,recorded_point_path
+2026-paris-MS007,2026-11-06,Hard,True,True,Taylor Fritz,Carlos Alcaraz,109,70,recorded_point_path
+2026-paris-MS008,2026-11-05,Hard,True,True,Lorenzo Musetti,Luca Van Assche,83,54,recorded_point_path
+2026-paris-MS008,2026-11-05,Hard,True,True,Luca Van Assche,Lorenzo Musetti,101,65,recorded_point_path
+2026-paris-MS009,2026-11-05,Hard,True,True,Tomas Martin Etcheverry,Rinky Hijikata,83,56,recorded_point_path
+2026-paris-MS009,2026-11-05,Hard,True,True,Rinky Hijikata,Tomas Martin Etcheverry,79,58,recorded_point_path
+2026-paris-MS011,2026-11-05,Hard,True,True,Tommy Paul,Quentin Halys,64,52,recorded_point_path
+2026-paris-MS011,2026-11-05,Hard,True,True,Quentin Halys,Tommy Paul,86,55,recorded_point_path
+2026-paris-MS012,2026-11-05,Hard,True,True,Jan Lennard Struff,Casper Ruud,48,29,recorded_point_path
+2026-paris-MS012,2026-11-05,Hard,True,True,Casper Ruud,Jan Lennard Struff,47,36,recorded_point_path
+2026-paris-MS013,2026-11-05,Hard,True,True,Nuno Borges,Ignacio Buse,40,30,recorded_point_path
+2026-paris-MS013,2026-11-05,Hard,True,True,Ignacio Buse,Nuno Borges,56,25,recorded_point_path
+2026-paris-MS014,2026-11-05,Hard,True,True,Arthur Fils,Taylor Fritz,61,36,recorded_point_path
+2026-paris-MS014,2026-11-05,Hard,True,True,Taylor Fritz,Arthur Fils,51,41,recorded_point_path
+2026-paris-MS016,2026-11-04,Hard,True,True,Alexander Zverev,Lorenzo Musetti,67,42,recorded_point_path
+2026-paris-MS016,2026-11-04,Hard,True,True,Lorenzo Musetti,Alexander Zverev,63,46,recorded_point_path
+2026-paris-MS017,2026-11-04,Hard,True,True,Luca Van Assche,Learner Tien,83,59,recorded_point_path
+2026-paris-MS017,2026-11-04,Hard,True,True,Learner Tien,Luca Van Assche,73,49,recorded_point_path
+2026-paris-MS018,2026-11-04,Hard,True,True,Novak Djokovic,Rinky Hijikata,93,58,recorded_point_path
+2026-paris-MS018,2026-11-04,Hard,True,True,Rinky Hijikata,Novak Djokovic,89,56,recorded_point_path
+2026-paris-MS019,2026-11-04,Hard,True,True,Tomas Martin Etcheverry,Alex De Minaur,85,57,recorded_point_path
+2026-paris-MS019,2026-11-04,Hard,True,True,Alex De Minaur,Tomas Martin Etcheverry,59,39,recorded_point_path
+2026-paris-MS020,2026-11-03,Hard,True,True,Cameron Norrie,Ben Shelton,60,35,recorded_point_path
+2026-paris-MS020,2026-11-03,Hard,True,True,Ben Shelton,Cameron Norrie,47,37,recorded_point_path
+2026-paris-MS022,2026-11-04,Hard,True,True,Tommy Paul,Daniel Merida,34,29,recorded_point_path
+2026-paris-MS022,2026-11-04,Hard,True,True,Daniel Merida,Tommy Paul,51,22,recorded_point_path
+2026-paris-MS023,2026-11-04,Hard,True,True,Frances Tiafoe,Quentin Halys,89,53,recorded_point_path
+2026-paris-MS023,2026-11-04,Hard,True,True,Quentin Halys,Frances Tiafoe,89,57,recorded_point_path
+2026-paris-MS024,2026-11-04,Hard,True,True,Jan Lennard Struff,Thiago Agustin Tirante,107,75,recorded_point_path
+2026-paris-MS024,2026-11-04,Hard,True,True,Thiago Agustin Tirante,Jan Lennard Struff,109,71,recorded_point_path
+2026-paris-MS025,2026-11-03,Hard,True,True,Rafael Jodar,Casper Ruud,57,33,recorded_point_path
+2026-paris-MS025,2026-11-03,Hard,True,True,Casper Ruud,Rafael Jodar,52,37,recorded_point_path
+2026-paris-MS026,2026-11-04,Hard,True,True,Karen Khachanov,Nuno Borges,60,37,recorded_point_path
+2026-paris-MS026,2026-11-04,Hard,True,True,Nuno Borges,Karen Khachanov,50,40,recorded_point_path
+2026-paris-MS028,2026-11-04,Hard,True,True,Tomas Machac,Arthur Fils,88,56,recorded_point_path
+2026-paris-MS028,2026-11-04,Hard,True,True,Arthur Fils,Tomas Machac,59,49,recorded_point_path
+2026-paris-MS029,2026-11-04,Hard,True,True,Alex Molcan,Taylor Fritz,129,89,recorded_point_path
+2026-paris-MS029,2026-11-04,Hard,True,True,Taylor Fritz,Alex Molcan,104,82,recorded_point_path
+2026-paris-MS030,2026-11-04,Hard,True,True,Matteo Berrettini,Ugo Humbert,78,54,recorded_point_path
+2026-paris-MS030,2026-11-04,Hard,True,True,Ugo Humbert,Matteo Berrettini,67,45,recorded_point_path
+2026-paris-MS031,2026-11-04,Hard,True,True,Carlos Alcaraz,Alex Michelsen,69,51,recorded_point_path
+2026-paris-MS031,2026-11-04,Hard,True,True,Alex Michelsen,Carlos Alcaraz,72,44,recorded_point_path
+2026-paris-MS033,2026-11-02,Hard,True,True,Lorenzo Musetti,Hubert Hurkacz,81,63,recorded_point_path
+2026-paris-MS033,2026-11-02,Hard,True,True,Hubert Hurkacz,Lorenzo Musetti,71,58,recorded_point_path
+2026-paris-MS034,2026-11-02,Hard,True,True,Luca Van Assche,Mariano Navone,68,48,recorded_point_path
+2026-paris-MS034,2026-11-02,Hard,True,True,Mariano Navone,Luca Van Assche,82,46,recorded_point_path
+2026-paris-MS036,2026-11-03,Hard,True,True,Novak Djokovic,Valentin Vacherot,103,70,recorded_point_path
+2026-paris-MS036,2026-11-03,Hard,True,True,Valentin Vacherot,Novak Djokovic,105,63,recorded_point_path
+2026-paris-MS037,2026-11-02,Hard,True,True,Rinky Hijikata,Luciano Darderi,41,28,recorded_point_path
+2026-paris-MS037,2026-11-02,Hard,True,True,Luciano Darderi,Rinky Hijikata,58,25,recorded_point_path
+2026-paris-MS041,2026-11-02,Hard,True,True,Cameron Norrie,Matteo Arnaldi,74,49,recorded_point_path
+2026-paris-MS041,2026-11-02,Hard,True,True,Matteo Arnaldi,Cameron Norrie,72,48,recorded_point_path
+2026-paris-MS042,2026-11-02,Hard,True,True,Mattia Bellucci,Lorenzo Sonego,47,34,recorded_point_path
+2026-paris-MS042,2026-11-02,Hard,True,True,Lorenzo Sonego,Mattia Bellucci,58,32,recorded_point_path
+2026-paris-MS044,2026-11-03,Hard,True,True,Tommy Paul,Holger Rune,67,47,recorded_point_path
+2026-paris-MS044,2026-11-03,Hard,True,True,Holger Rune,Tommy Paul,58,35,recorded_point_path
+2026-paris-MS045,2026-11-02,Hard,True,True,Daniel Merida,Sebastian Baez,64,43,recorded_point_path
+2026-paris-MS045,2026-11-02,Hard,True,True,Sebastian Baez,Daniel Merida,58,35,recorded_point_path
+2026-paris-MS046,2026-11-03,Hard,True,True,Arthur Fery,Quentin Halys,74,53,recorded_point_path
+2026-paris-MS046,2026-11-03,Hard,True,True,Quentin Halys,Arthur Fery,76,55,recorded_point_path
+2026-paris-MS049,2026-11-03,Hard,True,True,Jan Lennard Struff,Arthur Gea,71,52,recorded_point_path
+2026-paris-MS049,2026-11-03,Hard,True,True,Arthur Gea,Jan Lennard Struff,58,42,recorded_point_path
+2026-paris-MS050,2026-11-02,Hard,True,True,Juan Manuel Cerundolo,Casper Ruud,48,27,recorded_point_path
+2026-paris-MS050,2026-11-02,Hard,True,True,Casper Ruud,Juan Manuel Cerundolo,45,37,recorded_point_path
+2026-paris-MS051,2026-11-02,Hard,True,True,Alejandro Tabilo,Rafael Jodar,57,24,recorded_point_path
+2026-paris-MS051,2026-11-02,Hard,True,True,Rafael Jodar,Alejandro Tabilo,66,40,recorded_point_path
+2026-paris-MS054,2026-11-02,Hard,True,True,Ignacio Buse,Zizou Bergs,60,40,recorded_point_path
+2026-paris-MS054,2026-11-02,Hard,True,True,Zizou Bergs,Ignacio Buse,55,31,recorded_point_path
+2026-paris-MS057,2026-11-02,Hard,True,True,Tomas Machac,Kyrian Jacquet,70,49,recorded_point_path
+2026-paris-MS057,2026-11-02,Hard,True,True,Kyrian Jacquet,Tomas Machac,62,38,recorded_point_path
+2026-paris-MS058,2026-11-02,Hard,True,True,Alex Molcan,Titouan Droguet,99,65,recorded_point_path
+2026-paris-MS058,2026-11-02,Hard,True,True,Titouan Droguet,Alex Molcan,100,62,recorded_point_path
+2026-paris-MS059,2026-11-03,Hard,True,True,Taylor Fritz,Benjamin Bonzi,87,62,recorded_point_path
+2026-paris-MS059,2026-11-03,Hard,True,True,Benjamin Bonzi,Taylor Fritz,74,52,recorded_point_path
+2026-paris-MS061,2026-11-02,Hard,True,True,Botic Van De Zandschulp,Ugo Humbert,108,67,recorded_point_path
+2026-paris-MS061,2026-11-02,Hard,True,True,Ugo Humbert,Botic Van De Zandschulp,108,74,recorded_point_path
+2026-paris-MS062,2026-11-03,Hard,True,True,Jiri Lehecka,Alex Michelsen,109,66,recorded_point_path
+2026-paris-MS062,2026-11-03,Hard,True,True,Alex Michelsen,Jiri Lehecka,87,63,recorded_point_path

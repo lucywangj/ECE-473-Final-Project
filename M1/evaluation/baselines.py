@@ -36,10 +36,12 @@ class ConstantBaseline:
 
 class EloBaseline:
     def __init__(self, k_scale: float = 250.0, k_offset: float = 5.0, k_shape: float = 0.4,
-                 surface_weight: float = 0.5, init: float = 1500.0):
+                 surface_weight: float = 0.5, init: float = 1500.0,
+                 update_on_predict: bool = True):
         self.k_scale, self.k_offset, self.k_shape = k_scale, k_offset, k_shape
         self.surface_weight = surface_weight
         self.init = init
+        self.update_on_predict = update_on_predict
         self.ratings: dict = {}
         self.counts: dict = {}
 
@@ -49,29 +51,41 @@ class EloBaseline:
         return self
 
     def prematch(self, points: pd.DataFrame) -> dict[str, float]:
-        return self._run(match_table(points), dict(self.ratings), dict(self.counts))
+        return self._run(match_table(points), dict(self.ratings), dict(self.counts),
+                         update=self.update_on_predict)
 
     def predict(self, points: pd.DataFrame) -> pd.DataFrame:
         out = points[KEY].copy()
         out["p1_win"] = points["match_id"].map(self.prematch(points)).to_numpy()
         return out
 
-    def _run(self, matches: pd.DataFrame, ratings: dict, counts: dict) -> dict[str, float]:
+    def _run(self, matches: pd.DataFrame, ratings: dict, counts: dict,
+             update: bool = True) -> dict[str, float]:
         use_surface = self.surface_weight > 0 and "surface" in matches
         probs = {}
-        for m in matches.to_dict("records"):
-            keys1, keys2 = [m["player1"]], [m["player2"]]
-            if use_surface:
-                keys1.append((m["player1"], m["surface"]))
-                keys2.append((m["player2"], m["surface"]))
-            probs[m["match_id"]] = self._expected(self._rating(ratings, keys1), self._rating(ratings, keys2))
-            y = 1.0 if m["match_winner"] == 1 else 0.0
-            for k1, k2 in zip(keys1, keys2):
-                e = self._expected(ratings.get(k1, self.init), ratings.get(k2, self.init))
-                ratings[k1] = ratings.get(k1, self.init) + self._k(counts.get(k1, 0)) * (y - e)
-                ratings[k2] = ratings.get(k2, self.init) - self._k(counts.get(k2, 0)) * (y - e)
-                counts[k1] = counts.get(k1, 0) + 1
-                counts[k2] = counts.get(k2, 0) + 1
+        # Dates do not establish within-day availability. Quote every match on a
+        # date from the same snapshot, then apply that day's updates together.
+        for _, day in matches.groupby("date", sort=True):
+            deltas, increments = {}, {}
+            for m in day.to_dict("records"):
+                keys1, keys2 = [m["player1"]], [m["player2"]]
+                if use_surface:
+                    keys1.append((m["player1"], m["surface"]))
+                    keys2.append((m["player2"], m["surface"]))
+                probs[m["match_id"]] = self._expected(self._rating(ratings, keys1), self._rating(ratings, keys2))
+                if not update:
+                    continue
+                if m["match_winner"] not in (1, 2):
+                    raise ValueError("Elo updates require a completed match outcome")
+                y = float(m["match_winner"] == 1)
+                for k1, k2 in zip(keys1, keys2):
+                    e = self._expected(ratings.get(k1, self.init), ratings.get(k2, self.init))
+                    for key, sign in ((k1, 1), (k2, -1)):
+                        deltas[key] = deltas.get(key, 0.0) + sign * self._k(counts.get(key, 0)) * (y - e)
+                        increments[key] = increments.get(key, 0) + 1
+            for key, delta in deltas.items():
+                ratings[key] = ratings.get(key, self.init) + delta
+                counts[key] = counts.get(key, 0) + increments[key]
         return probs
 
     def _rating(self, ratings: dict, keys: list) -> float:

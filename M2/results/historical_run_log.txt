@@ -1,0 +1,29 @@
+2025-01: trained on 2943 matches; predicted 71 matches / 13673 points
+2025-02: trained on 3004 matches; predicted 59 matches / 8760 points
+2025-03: trained on 3053 matches; predicted 55 matches / 8028 points
+2025-07: trained on 3157 matches; predicted 11 matches / 1532 points
+2025-08: trained on 3186 matches; predicted 28 matches / 4698 points
+2025-09: trained on 3194 matches; predicted 26 matches / 3776 points
+2025-10: trained on 3217 matches; predicted 36 matches / 4951 points
+2025-11: trained on 3233 matches; predicted 21 matches / 3029 points
+2025-12: trained on 3244 matches; predicted 1 matches / 153 points
+2026-01: trained on 3245 matches; predicted 50 matches / 8886 points
+2026-02: trained on 3279 matches; predicted 45 matches / 6418 points
+2026-03: trained on 3316 matches; predicted 34 matches / 4861 points
+      model    brier  log_loss      ece  accuracy  prematch_brier  prematch_log_loss  n_matches  n_points      subset
+     domain 0.126116  0.388243 0.023218  0.819239        0.196273           0.574007      437.0   68765.0    all_hard
+   constant 0.250000  0.693147 0.003432  0.503432        0.250000           0.693147      437.0   68765.0    all_hard
+        elo 0.195046  0.570824 0.048823  0.709382        0.195046           0.570824      437.0   68765.0    all_hard
+point_share 0.147938  0.450810 0.036199  0.785167        0.195046           0.570824      437.0   68765.0    all_hard
+   logistic 0.128715  0.400276 0.040206  0.810742        0.196297           0.575767      437.0   68765.0    all_hard
+     domain 0.120023  0.376962 0.049448  0.837383        0.183825           0.550962      101.0   14553.0 indoor_hard
+   constant 0.250000  0.693147 0.074257  0.574257        0.250000           0.693147      101.0   14553.0 indoor_hard
+        elo 0.185912  0.542808 0.102607  0.702970        0.185912           0.542808      101.0   14553.0 indoor_hard
+point_share 0.138940  0.422095 0.067977  0.802877        0.185912           0.542808      101.0   14553.0 indoor_hard
+   logistic 0.120249  0.381783 0.074705  0.822812        0.189352           0.558950      101.0   14553.0 indoor_hard
+     domain 0.120399  0.380684 0.115627  0.824143        0.192507           0.611350        8.0     937.0  paris_2025
+   constant 0.250000  0.693147 0.125000  0.625000        0.250000           0.693147        8.0     937.0  paris_2025
+        elo 0.182930  0.545241 0.169636  0.750000        0.182930           0.545241        8.0     937.0  paris_2025
+point_share 0.167464  0.464538 0.177358  0.751549        0.182930           0.545241        8.0     937.0  paris_2025
+   logistic 0.128815  0.387956 0.119108  0.806903        0.171769           0.514172        8.0     937.0  paris_2025
+Saved: /workspace/scratch/3f3472937a34/ECE-473-Final-Project-main/M2/results/historical

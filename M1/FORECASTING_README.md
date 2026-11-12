@@ -1,5 +1,11 @@
 # Paris Masters 2026 — domain-specific forecasting model (Milestone 1, Emma)
 
+**Milestone 2 update:** the [new guide](../M2/README.md) provides collected Paris
+2026 point sequences and completed comparisons of all five models. Use
+`M2/results/` for the cleaned-data results. Performance tables below describe
+the older M1 run. M2 also batches Elo training updates by date and freezes
+cross-match ratings within each test fold to enforce the information boundary.
+
 Initial version of the tennis-specific model that prices men's singles matches at the
 2026 Rolex Paris Masters (31 Oct – 8 Nov 2026, Paris La Défense Arena, indoor hard,
 best of 3, 7-point tiebreak at 6-6 in every set). It produces a pre-match price and an

@@ -40,7 +40,7 @@ def from_paris_tables(matches: pd.DataFrame, points: pd.DataFrame) -> pd.DataFra
     if "evaluation_eligible" in matches:
         eligible &= matches["evaluation_eligible"]
     if "point_kind" in points:
-        coarse_ids = points.loc[~points["point_kind"].eq("charted"), "match_id"]
+        coarse_ids = points.loc[~points["point_kind"].isin(["charted", "recorded"]), "match_id"]
         eligible &= ~matches["match_id"].isin(coarse_ids)
     m = matches[eligible].rename(columns={"p1": "player1", "p2": "player2"})
     m["match_winner"] = np.where(m["p1_wins"] == 1, 1, 2)

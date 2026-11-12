@@ -1,0 +1,37 @@
+{
+  "historical": {
+    "matches": 437,
+    "points": 68765,
+    "all_code_and_output_hashes_match": true,
+    "strict_temporal_boundaries": true,
+    "train_test_disjoint_per_fold": true,
+    "run_manifest_sha256": "db46ede037d4fa08ed0c2f39d614c739d5278cce030d1270fe4db0f3e4342683"
+  },
+  "paris": {
+    "matches": 45,
+    "points": 6691,
+    "all_code_and_output_hashes_match": true,
+    "strict_temporal_boundaries": true,
+    "train_test_disjoint_per_fold": true,
+    "run_manifest_sha256": "df49919542fb5f75aa3227df6eebf5deb857e6be8a8e7eacfb41399de8ce72d5"
+  },
+  "paris_coverage": {
+    "validated": 45,
+    "quarantined": 7,
+    "excluded_retirement": 2,
+    "excluded_walkover": 1
+  },
+  "tests": "59 passed",
+  "source_and_processed_hashes_match": true,
+  "modified_original_files": [
+    ".gitignore",
+    "M1/FORECASTING_README.md",
+    "M1/evaluation/baselines.py",
+    "M1/evaluation/schema.py",
+    "M1/paris_forecast/data.py",
+    "README.md",
+    "pytest.ini",
+    "requirements.txt"
+  ],
+  "all_original_historical_data_and_results_unchanged": true
+}

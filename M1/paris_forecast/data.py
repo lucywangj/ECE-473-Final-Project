@@ -56,7 +56,7 @@ def load_points(mcp_dir: str | Path, matches: pd.DataFrame) -> pd.DataFrame:
 def serve_table(matches: pd.DataFrame, points: pd.DataFrame) -> pd.DataFrame:
     """Aggregate charted serve points; omit outcome-only rows and penalties."""
     if "point_kind" in points:
-        points = points[points["point_kind"].eq("charted")]
+        points = points[points["point_kind"].isin(["charted", "recorded"])]
     g = points.groupby(["match_id", "p1_serving"]).agg(
         n=("p1_won", "size"), p1_won=("p1_won", "sum")).reset_index()
     g = g.merge(matches[["match_id", "date", "surface", "indoor", "p1", "p2", "tour_level"]],

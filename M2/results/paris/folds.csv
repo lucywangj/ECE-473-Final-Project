@@ -1,0 +1,2 @@
+fold,asof_exclusive,n_train_matches,n_test_matches,n_test_points,max_train_date,min_test_date,max_test_date,data_age_days,training_id_sha256
+paris_2026,2026-11-02,3218,45,6691,2026-05-21,2026-11-02,2026-11-08,165,368924fabfb7217c69b4d73982175506eb8898bf06d72278809edb04eeea00ae

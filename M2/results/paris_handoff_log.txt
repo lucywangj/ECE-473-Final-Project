@@ -1,0 +1,2 @@
+paris {'quote': 6691, 'point_result': 6691, 'settlement': 45}
+All five predictions align; replay events contain no outcomes at quote time.

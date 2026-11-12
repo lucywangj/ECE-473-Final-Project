@@ -1,0 +1,1658 @@
+{
+  "event": {
+    "@context": "https://schema.org",
+    "@type": "SportsEvent",
+    "name": "Alex Michelsen vs Jiri Lehecka",
+    "sport": "Tennis",
+    "startDate": "2026-11-03",
+    "eventStatus": "https://schema.org/EventCompleted",
+    "url": "https://www.tennisrace.ai/match/5312181-alex-michelsen-vs-jiri-lehecka-paris-atp-2026",
+    "location": {
+      "@type": "Place",
+      "name": "Paris Masters 2026"
+    },
+    "competitor": [
+      {
+        "@type": "Person",
+        "name": "Alex Michelsen",
+        "url": "https://www.tennisrace.ai/player/alex-michelsen"
+      },
+      {
+        "@type": "Person",
+        "name": "Jiri Lehecka",
+        "url": "https://www.tennisrace.ai/player/jiri-lehecka"
+      }
+    ],
+    "description": "Alex Michelsen 6-7 6-2 6-4",
+    "image": "https://www.tennisrace.ai/media/pair/210506-208103.jpg"
+  },
+  "momentum": {
+    "line": [
+      {
+        "at": 0,
+        "lead": 0,
+        "set": 1,
+        "game": 1
+      },
+      {
+        "at": 1,
+        "lead": 1,
+        "set": 1,
+        "game": 1
+      },
+      {
+        "at": 2,
+        "lead": 2,
+        "set": 1,
+        "game": 1
+      },
+      {
+        "at": 3,
+        "lead": 3,
+        "set": 1,
+        "game": 1
+      },
+      {
+        "at": 4,
+        "lead": 4,
+        "set": 1,
+        "game": 1
+      },
+      {
+        "at": 5,
+        "lead": 3,
+        "set": 1,
+        "game": 2
+      },
+      {
+        "at": 6,
+        "lead": 4,
+        "set": 1,
+        "game": 2
+      },
+      {
+        "at": 7,
+        "lead": 3,
+        "set": 1,
+        "game": 2
+      },
+      {
+        "at": 8,
+        "lead": 2,
+        "set": 1,
+        "game": 2
+      },
+      {
+        "at": 9,
+        "lead": 1,
+        "set": 1,
+        "game": 2
+      },
+      {
+        "at": 10,
+        "lead": 2,
+        "set": 1,
+        "game": 3
+      },
+      {
+        "at": 11,
+        "lead": 3,
+        "set": 1,
+        "game": 3
+      },
+      {
+        "at": 12,
+        "lead": 4,
+        "set": 1,
+        "game": 3
+      },
+      {
+        "at": 13,
+        "lead": 5,
+        "set": 1,
+        "game": 3
+      },
+      {
+        "at": 14,
+        "lead": 6,
+        "set": 1,
+        "game": 4
+      },
+      {
+        "at": 15,
+        "lead": 5,
+        "set": 1,
+        "game": 4
+      },
+      {
+        "at": 16,
+        "lead": 4,
+        "set": 1,
+        "game": 4
+      },
+      {
+        "at": 17,
+        "lead": 3,
+        "set": 1,
+        "game": 4
+      },
+      {
+        "at": 18,
+        "lead": 4,
+        "set": 1,
+        "game": 4
+      },
+      {
+        "at": 19,
+        "lead": 5,
+        "set": 1,
+        "game": 4
+      },
+      {
+        "at": 20,
+        "lead": 6,
+        "set": 1,
+        "game": 4
+      },
+      {
+        "at": 21,
+        "lead": 5,
+        "set": 1,
+        "game": 4
+      },
+      {
+        "at": 22,
+        "lead": 6,
+        "set": 1,
+        "game": 4
+      },
+      {
+        "at": 23,
+        "lead": 5,
+        "set": 1,
+        "game": 4
+      },
+      {
+        "at": 24,
+        "lead": 6,
+        "set": 1,
+        "game": 4
+      },
+      {
+        "at": 25,
+        "lead": 5,
+        "set": 1,
+        "game": 4
+      },
+      {
+        "at": 26,
+        "lead": 4,
+        "set": 1,
+        "game": 4
+      },
+      {
+        "at": 27,
+        "lead": 5,
+        "set": 1,
+        "game": 4
+      },
+      {
+        "at": 28,
+        "lead": 6,
+        "set": 1,
+        "game": 4
+      },
+      {
+        "at": 29,
+        "lead": 7,
+        "set": 1,
+        "game": 4
+      },
+      {
+        "at": 30,
+        "lead": 6,
+        "set": 1,
+        "game": 5
+      },
+      {
+        "at": 31,
+        "lead": 5,
+        "set": 1,
+        "game": 5
+      },
+      {
+        "at": 32,
+        "lead": 4,
+        "set": 1,
+        "game": 5
+      },
+      {
+        "at": 33,
+        "lead": 5,
+        "set": 1,
+        "game": 5
+      },
+      {
+        "at": 34,
+        "lead": 6,
+        "set": 1,
+        "game": 5
+      },
+      {
+        "at": 35,
+        "lead": 7,
+        "set": 1,
+        "game": 5
+      },
+      {
+        "at": 36,
+        "lead": 6,
+        "set": 1,
+        "game": 5
+      },
+      {
+        "at": 37,
+        "lead": 5,
+        "set": 1,
+        "game": 5
+      },
+      {
+        "at": 38,
+        "lead": 4,
+        "set": 1,
+        "game": 6
+      },
+      {
+        "at": 39,
+        "lead": 3,
+        "set": 1,
+        "game": 6
+      },
+      {
+        "at": 40,
+        "lead": 2,
+        "set": 1,
+        "game": 6
+      },
+      {
+        "at": 41,
+        "lead": 3,
+        "set": 1,
+        "game": 6
+      },
+      {
+        "at": 42,
+        "lead": 2,
+        "set": 1,
+        "game": 6
+      },
+      {
+        "at": 43,
+        "lead": 3,
+        "set": 1,
+        "game": 7
+      },
+      {
+        "at": 44,
+        "lead": 4,
+        "set": 1,
+        "game": 7
+      },
+      {
+        "at": 45,
+        "lead": 5,
+        "set": 1,
+        "game": 7
+      },
+      {
+        "at": 46,
+        "lead": 4,
+        "set": 1,
+        "game": 7
+      },
+      {
+        "at": 47,
+        "lead": 5,
+        "set": 1,
+        "game": 7
+      },
+      {
+        "at": 48,
+        "lead": 6,
+        "set": 1,
+        "game": 8
+      },
+      {
+        "at": 49,
+        "lead": 5,
+        "set": 1,
+        "game": 8
+      },
+      {
+        "at": 50,
+        "lead": 6,
+        "set": 1,
+        "game": 8
+      },
+      {
+        "at": 51,
+        "lead": 5,
+        "set": 1,
+        "game": 8
+      },
+      {
+        "at": 52,
+        "lead": 4,
+        "set": 1,
+        "game": 8
+      },
+      {
+        "at": 53,
+        "lead": 3,
+        "set": 1,
+        "game": 8
+      },
+      {
+        "at": 54,
+        "lead": 4,
+        "set": 1,
+        "game": 9
+      },
+      {
+        "at": 55,
+        "lead": 3,
+        "set": 1,
+        "game": 9
+      },
+      {
+        "at": 56,
+        "lead": 4,
+        "set": 1,
+        "game": 9
+      },
+      {
+        "at": 57,
+        "lead": 5,
+        "set": 1,
+        "game": 9
+      },
+      {
+        "at": 58,
+        "lead": 4,
+        "set": 1,
+        "game": 9
+      },
+      {
+        "at": 59,
+        "lead": 5,
+        "set": 1,
+        "game": 9
+      },
+      {
+        "at": 60,
+        "lead": 4,
+        "set": 1,
+        "game": 10
+      },
+      {
+        "at": 61,
+        "lead": 3,
+        "set": 1,
+        "game": 10
+      },
+      {
+        "at": 62,
+        "lead": 2,
+        "set": 1,
+        "game": 10
+      },
+      {
+        "at": 63,
+        "lead": 1,
+        "set": 1,
+        "game": 10
+      },
+      {
+        "at": 64,
+        "lead": 2,
+        "set": 1,
+        "game": 11
+      },
+      {
+        "at": 65,
+        "lead": 3,
+        "set": 1,
+        "game": 11
+      },
+      {
+        "at": 66,
+        "lead": 4,
+        "set": 1,
+        "game": 11
+      },
+      {
+        "at": 67,
+        "lead": 3,
+        "set": 1,
+        "game": 11
+      },
+      {
+        "at": 68,
+        "lead": 2,
+        "set": 1,
+        "game": 11
+      },
+      {
+        "at": 69,
+        "lead": 3,
+        "set": 1,
+        "game": 11
+      },
+      {
+        "at": 70,
+        "lead": 4,
+        "set": 1,
+        "game": 12
+      },
+      {
+        "at": 71,
+        "lead": 5,
+        "set": 1,
+        "game": 12
+      },
+      {
+        "at": 72,
+        "lead": 6,
+        "set": 1,
+        "game": 12
+      },
+      {
+        "at": 73,
+        "lead": 5,
+        "set": 1,
+        "game": 12
+      },
+      {
+        "at": 74,
+        "lead": 4,
+        "set": 1,
+        "game": 12
+      },
+      {
+        "at": 75,
+        "lead": 3,
+        "set": 1,
+        "game": 12
+      },
+      {
+        "at": 76,
+        "lead": 2,
+        "set": 1,
+        "game": 12
+      },
+      {
+        "at": 77,
+        "lead": 1,
+        "set": 1,
+        "game": 12
+      },
+      {
+        "at": 78,
+        "lead": 0,
+        "set": 1,
+        "game": 13
+      },
+      {
+        "at": 79,
+        "lead": 1,
+        "set": 1,
+        "game": 13
+      },
+      {
+        "at": 80,
+        "lead": 0,
+        "set": 1,
+        "game": 13
+      },
+      {
+        "at": 81,
+        "lead": -1,
+        "set": 1,
+        "game": 13
+      },
+      {
+        "at": 82,
+        "lead": 0,
+        "set": 1,
+        "game": 13
+      },
+      {
+        "at": 83,
+        "lead": -1,
+        "set": 1,
+        "game": 13
+      },
+      {
+        "at": 84,
+        "lead": -2,
+        "set": 1,
+        "game": 13
+      },
+      {
+        "at": 85,
+        "lead": -3,
+        "set": 1,
+        "game": 13
+      },
+      {
+        "at": 86,
+        "lead": -2,
+        "set": 1,
+        "game": 13
+      },
+      {
+        "at": 87,
+        "lead": -1,
+        "set": 1,
+        "game": 13
+      },
+      {
+        "at": 88,
+        "lead": 0,
+        "set": 1,
+        "game": 13
+      },
+      {
+        "at": 89,
+        "lead": -1,
+        "set": 1,
+        "game": 13
+      },
+      {
+        "at": 90,
+        "lead": -2,
+        "set": 2,
+        "game": 1
+      },
+      {
+        "at": 91,
+        "lead": -3,
+        "set": 2,
+        "game": 1
+      },
+      {
+        "at": 92,
+        "lead": -4,
+        "set": 2,
+        "game": 1
+      },
+      {
+        "at": 93,
+        "lead": -5,
+        "set": 2,
+        "game": 1
+      },
+      {
+        "at": 94,
+        "lead": -6,
+        "set": 2,
+        "game": 2
+      },
+      {
+        "at": 95,
+        "lead": -5,
+        "set": 2,
+        "game": 2
+      },
+      {
+        "at": 96,
+        "lead": -4,
+        "set": 2,
+        "game": 2
+      },
+      {
+        "at": 97,
+        "lead": -5,
+        "set": 2,
+        "game": 2
+      },
+      {
+        "at": 98,
+        "lead": -4,
+        "set": 2,
+        "game": 2
+      },
+      {
+        "at": 99,
+        "lead": -3,
+        "set": 2,
+        "game": 2
+      },
+      {
+        "at": 100,
+        "lead": -4,
+        "set": 2,
+        "game": 3
+      },
+      {
+        "at": 101,
+        "lead": -3,
+        "set": 2,
+        "game": 3
+      },
+      {
+        "at": 102,
+        "lead": -4,
+        "set": 2,
+        "game": 3
+      },
+      {
+        "at": 103,
+        "lead": -3,
+        "set": 2,
+        "game": 3
+      },
+      {
+        "at": 104,
+        "lead": -4,
+        "set": 2,
+        "game": 3
+      },
+      {
+        "at": 105,
+        "lead": -3,
+        "set": 2,
+        "game": 3
+      },
+      {
+        "at": 106,
+        "lead": -4,
+        "set": 2,
+        "game": 3
+      },
+      {
+        "at": 107,
+        "lead": -5,
+        "set": 2,
+        "game": 3
+      },
+      {
+        "at": 108,
+        "lead": -6,
+        "set": 2,
+        "game": 4
+      },
+      {
+        "at": 109,
+        "lead": -5,
+        "set": 2,
+        "game": 4
+      },
+      {
+        "at": 110,
+        "lead": -4,
+        "set": 2,
+        "game": 4
+      },
+      {
+        "at": 111,
+        "lead": -3,
+        "set": 2,
+        "game": 4
+      },
+      {
+        "at": 112,
+        "lead": -2,
+        "set": 2,
+        "game": 4
+      },
+      {
+        "at": 113,
+        "lead": -3,
+        "set": 2,
+        "game": 5
+      },
+      {
+        "at": 114,
+        "lead": -2,
+        "set": 2,
+        "game": 5
+      },
+      {
+        "at": 115,
+        "lead": -1,
+        "set": 2,
+        "game": 5
+      },
+      {
+        "at": 116,
+        "lead": -2,
+        "set": 2,
+        "game": 5
+      },
+      {
+        "at": 117,
+        "lead": -1,
+        "set": 2,
+        "game": 5
+      },
+      {
+        "at": 118,
+        "lead": -2,
+        "set": 2,
+        "game": 5
+      },
+      {
+        "at": 119,
+        "lead": -1,
+        "set": 2,
+        "game": 5
+      },
+      {
+        "at": 120,
+        "lead": -2,
+        "set": 2,
+        "game": 5
+      },
+      {
+        "at": 121,
+        "lead": -1,
+        "set": 2,
+        "game": 5
+      },
+      {
+        "at": 122,
+        "lead": -2,
+        "set": 2,
+        "game": 5
+      },
+      {
+        "at": 123,
+        "lead": -1,
+        "set": 2,
+        "game": 5
+      },
+      {
+        "at": 124,
+        "lead": 0,
+        "set": 2,
+        "game": 5
+      },
+      {
+        "at": 125,
+        "lead": -1,
+        "set": 2,
+        "game": 6
+      },
+      {
+        "at": 126,
+        "lead": -2,
+        "set": 2,
+        "game": 6
+      },
+      {
+        "at": 127,
+        "lead": -1,
+        "set": 2,
+        "game": 6
+      },
+      {
+        "at": 128,
+        "lead": -2,
+        "set": 2,
+        "game": 6
+      },
+      {
+        "at": 129,
+        "lead": -1,
+        "set": 2,
+        "game": 6
+      },
+      {
+        "at": 130,
+        "lead": 0,
+        "set": 2,
+        "game": 6
+      },
+      {
+        "at": 131,
+        "lead": -1,
+        "set": 2,
+        "game": 6
+      },
+      {
+        "at": 132,
+        "lead": 0,
+        "set": 2,
+        "game": 6
+      },
+      {
+        "at": 133,
+        "lead": 1,
+        "set": 2,
+        "game": 6
+      },
+      {
+        "at": 134,
+        "lead": 2,
+        "set": 2,
+        "game": 6
+      },
+      {
+        "at": 135,
+        "lead": 1,
+        "set": 2,
+        "game": 7
+      },
+      {
+        "at": 136,
+        "lead": 2,
+        "set": 2,
+        "game": 7
+      },
+      {
+        "at": 137,
+        "lead": 3,
+        "set": 2,
+        "game": 7
+      },
+      {
+        "at": 138,
+        "lead": 2,
+        "set": 2,
+        "game": 7
+      },
+      {
+        "at": 139,
+        "lead": 3,
+        "set": 2,
+        "game": 7
+      },
+      {
+        "at": 140,
+        "lead": 4,
+        "set": 2,
+        "game": 7
+      },
+      {
+        "at": 141,
+        "lead": 5,
+        "set": 2,
+        "game": 8
+      },
+      {
+        "at": 142,
+        "lead": 6,
+        "set": 2,
+        "game": 8
+      },
+      {
+        "at": 143,
+        "lead": 7,
+        "set": 2,
+        "game": 8
+      },
+      {
+        "at": 144,
+        "lead": 8,
+        "set": 2,
+        "game": 8
+      },
+      {
+        "at": 145,
+        "lead": 7,
+        "set": 3,
+        "game": 1
+      },
+      {
+        "at": 146,
+        "lead": 6,
+        "set": 3,
+        "game": 1
+      },
+      {
+        "at": 147,
+        "lead": 5,
+        "set": 3,
+        "game": 1
+      },
+      {
+        "at": 148,
+        "lead": 6,
+        "set": 3,
+        "game": 1
+      },
+      {
+        "at": 149,
+        "lead": 5,
+        "set": 3,
+        "game": 1
+      },
+      {
+        "at": 150,
+        "lead": 6,
+        "set": 3,
+        "game": 2
+      },
+      {
+        "at": 151,
+        "lead": 7,
+        "set": 3,
+        "game": 2
+      },
+      {
+        "at": 152,
+        "lead": 8,
+        "set": 3,
+        "game": 2
+      },
+      {
+        "at": 153,
+        "lead": 9,
+        "set": 3,
+        "game": 2
+      },
+      {
+        "at": 154,
+        "lead": 8,
+        "set": 3,
+        "game": 3
+      },
+      {
+        "at": 155,
+        "lead": 9,
+        "set": 3,
+        "game": 3
+      },
+      {
+        "at": 156,
+        "lead": 8,
+        "set": 3,
+        "game": 3
+      },
+      {
+        "at": 157,
+        "lead": 9,
+        "set": 3,
+        "game": 3
+      },
+      {
+        "at": 158,
+        "lead": 10,
+        "set": 3,
+        "game": 3
+      },
+      {
+        "at": 159,
+        "lead": 9,
+        "set": 3,
+        "game": 3
+      },
+      {
+        "at": 160,
+        "lead": 10,
+        "set": 3,
+        "game": 3
+      },
+      {
+        "at": 161,
+        "lead": 9,
+        "set": 3,
+        "game": 3
+      },
+      {
+        "at": 162,
+        "lead": 8,
+        "set": 3,
+        "game": 3
+      },
+      {
+        "at": 163,
+        "lead": 7,
+        "set": 3,
+        "game": 3
+      },
+      {
+        "at": 164,
+        "lead": 8,
+        "set": 3,
+        "game": 4
+      },
+      {
+        "at": 165,
+        "lead": 7,
+        "set": 3,
+        "game": 4
+      },
+      {
+        "at": 166,
+        "lead": 8,
+        "set": 3,
+        "game": 4
+      },
+      {
+        "at": 167,
+        "lead": 9,
+        "set": 3,
+        "game": 4
+      },
+      {
+        "at": 168,
+        "lead": 10,
+        "set": 3,
+        "game": 4
+      },
+      {
+        "at": 169,
+        "lead": 11,
+        "set": 3,
+        "game": 5
+      },
+      {
+        "at": 170,
+        "lead": 10,
+        "set": 3,
+        "game": 5
+      },
+      {
+        "at": 171,
+        "lead": 11,
+        "set": 3,
+        "game": 5
+      },
+      {
+        "at": 172,
+        "lead": 12,
+        "set": 3,
+        "game": 5
+      },
+      {
+        "at": 173,
+        "lead": 13,
+        "set": 3,
+        "game": 5
+      },
+      {
+        "at": 174,
+        "lead": 14,
+        "set": 3,
+        "game": 6
+      },
+      {
+        "at": 175,
+        "lead": 15,
+        "set": 3,
+        "game": 6
+      },
+      {
+        "at": 176,
+        "lead": 16,
+        "set": 3,
+        "game": 6
+      },
+      {
+        "at": 177,
+        "lead": 17,
+        "set": 3,
+        "game": 6
+      },
+      {
+        "at": 178,
+        "lead": 18,
+        "set": 3,
+        "game": 7
+      },
+      {
+        "at": 179,
+        "lead": 17,
+        "set": 3,
+        "game": 7
+      },
+      {
+        "at": 180,
+        "lead": 16,
+        "set": 3,
+        "game": 7
+      },
+      {
+        "at": 181,
+        "lead": 15,
+        "set": 3,
+        "game": 7
+      },
+      {
+        "at": 182,
+        "lead": 14,
+        "set": 3,
+        "game": 7
+      },
+      {
+        "at": 183,
+        "lead": 13,
+        "set": 3,
+        "game": 8
+      },
+      {
+        "at": 184,
+        "lead": 14,
+        "set": 3,
+        "game": 8
+      },
+      {
+        "at": 185,
+        "lead": 13,
+        "set": 3,
+        "game": 8
+      },
+      {
+        "at": 186,
+        "lead": 14,
+        "set": 3,
+        "game": 8
+      },
+      {
+        "at": 187,
+        "lead": 15,
+        "set": 3,
+        "game": 8
+      },
+      {
+        "at": 188,
+        "lead": 16,
+        "set": 3,
+        "game": 8
+      },
+      {
+        "at": 189,
+        "lead": 15,
+        "set": 3,
+        "game": 9
+      },
+      {
+        "at": 190,
+        "lead": 14,
+        "set": 3,
+        "game": 9
+      },
+      {
+        "at": 191,
+        "lead": 13,
+        "set": 3,
+        "game": 9
+      },
+      {
+        "at": 192,
+        "lead": 12,
+        "set": 3,
+        "game": 9
+      },
+      {
+        "at": 193,
+        "lead": 13,
+        "set": 3,
+        "game": 10
+      },
+      {
+        "at": 194,
+        "lead": 14,
+        "set": 3,
+        "game": 10
+      },
+      {
+        "at": 195,
+        "lead": 15,
+        "set": 3,
+        "game": 10
+      },
+      {
+        "at": 196,
+        "lead": 16,
+        "set": 3,
+        "game": 10
+      }
+    ],
+    "games": [
+      {
+        "from": 0,
+        "to": 4,
+        "set": 1,
+        "game": 1,
+        "p1": 1,
+        "p2": 0,
+        "server": 1,
+        "winner": 1,
+        "broken": false
+      },
+      {
+        "from": 4,
+        "to": 9,
+        "set": 1,
+        "game": 2,
+        "p1": 1,
+        "p2": 1,
+        "server": 2,
+        "winner": 2,
+        "broken": false
+      },
+      {
+        "from": 9,
+        "to": 13,
+        "set": 1,
+        "game": 3,
+        "p1": 2,
+        "p2": 1,
+        "server": 1,
+        "winner": 1,
+        "broken": false
+      },
+      {
+        "from": 13,
+        "to": 29,
+        "set": 1,
+        "game": 4,
+        "p1": 3,
+        "p2": 1,
+        "server": 2,
+        "winner": 1,
+        "broken": true
+      },
+      {
+        "from": 29,
+        "to": 37,
+        "set": 1,
+        "game": 5,
+        "p1": 3,
+        "p2": 2,
+        "server": 1,
+        "winner": 2,
+        "broken": true
+      },
+      {
+        "from": 37,
+        "to": 42,
+        "set": 1,
+        "game": 6,
+        "p1": 3,
+        "p2": 3,
+        "server": 2,
+        "winner": 2,
+        "broken": false
+      },
+      {
+        "from": 42,
+        "to": 47,
+        "set": 1,
+        "game": 7,
+        "p1": 4,
+        "p2": 3,
+        "server": 1,
+        "winner": 1,
+        "broken": false
+      },
+      {
+        "from": 47,
+        "to": 53,
+        "set": 1,
+        "game": 8,
+        "p1": 4,
+        "p2": 4,
+        "server": 2,
+        "winner": 2,
+        "broken": false
+      },
+      {
+        "from": 53,
+        "to": 59,
+        "set": 1,
+        "game": 9,
+        "p1": 5,
+        "p2": 4,
+        "server": 1,
+        "winner": 1,
+        "broken": false
+      },
+      {
+        "from": 59,
+        "to": 63,
+        "set": 1,
+        "game": 10,
+        "p1": 5,
+        "p2": 5,
+        "server": 2,
+        "winner": 2,
+        "broken": false
+      },
+      {
+        "from": 63,
+        "to": 69,
+        "set": 1,
+        "game": 11,
+        "p1": 6,
+        "p2": 5,
+        "server": 1,
+        "winner": 1,
+        "broken": false
+      },
+      {
+        "from": 69,
+        "to": 77,
+        "set": 1,
+        "game": 12,
+        "p1": 6,
+        "p2": 6,
+        "server": 2,
+        "winner": 2,
+        "broken": false
+      },
+      {
+        "from": 77,
+        "to": 89,
+        "set": 1,
+        "game": 13,
+        "p1": 6,
+        "p2": 7,
+        "server": 1,
+        "winner": 2,
+        "broken": false,
+        "tiebreak": true
+      },
+      {
+        "from": 89,
+        "to": 93,
+        "set": 2,
+        "game": 1,
+        "p1": 0,
+        "p2": 1,
+        "server": 2,
+        "winner": 2,
+        "broken": false
+      },
+      {
+        "from": 93,
+        "to": 99,
+        "set": 2,
+        "game": 2,
+        "p1": 1,
+        "p2": 1,
+        "server": 1,
+        "winner": 1,
+        "broken": false
+      },
+      {
+        "from": 99,
+        "to": 107,
+        "set": 2,
+        "game": 3,
+        "p1": 1,
+        "p2": 2,
+        "server": 2,
+        "winner": 2,
+        "broken": false
+      },
+      {
+        "from": 107,
+        "to": 112,
+        "set": 2,
+        "game": 4,
+        "p1": 2,
+        "p2": 2,
+        "server": 1,
+        "winner": 1,
+        "broken": false
+      },
+      {
+        "from": 112,
+        "to": 124,
+        "set": 2,
+        "game": 5,
+        "p1": 3,
+        "p2": 2,
+        "server": 2,
+        "winner": 1,
+        "broken": true
+      },
+      {
+        "from": 124,
+        "to": 134,
+        "set": 2,
+        "game": 6,
+        "p1": 4,
+        "p2": 2,
+        "server": 1,
+        "winner": 1,
+        "broken": false
+      },
+      {
+        "from": 134,
+        "to": 140,
+        "set": 2,
+        "game": 7,
+        "p1": 5,
+        "p2": 2,
+        "server": 2,
+        "winner": 1,
+        "broken": true
+      },
+      {
+        "from": 140,
+        "to": 144,
+        "set": 2,
+        "game": 8,
+        "p1": 6,
+        "p2": 2,
+        "server": 1,
+        "winner": 1,
+        "broken": false
+      },
+      {
+        "from": 144,
+        "to": 149,
+        "set": 3,
+        "game": 1,
+        "p1": 0,
+        "p2": 1,
+        "server": 2,
+        "winner": 2,
+        "broken": false
+      },
+      {
+        "from": 149,
+        "to": 153,
+        "set": 3,
+        "game": 2,
+        "p1": 1,
+        "p2": 1,
+        "server": 1,
+        "winner": 1,
+        "broken": false
+      },
+      {
+        "from": 153,
+        "to": 163,
+        "set": 3,
+        "game": 3,
+        "p1": 1,
+        "p2": 2,
+        "server": 2,
+        "winner": 2,
+        "broken": false
+      },
+      {
+        "from": 163,
+        "to": 168,
+        "set": 3,
+        "game": 4,
+        "p1": 2,
+        "p2": 2,
+        "server": 1,
+        "winner": 1,
+        "broken": false
+      },
+      {
+        "from": 168,
+        "to": 173,
+        "set": 3,
+        "game": 5,
+        "p1": 3,
+        "p2": 2,
+        "server": 2,
+        "winner": 1,
+        "broken": true
+      },
+      {
+        "from": 173,
+        "to": 177,
+        "set": 3,
+        "game": 6,
+        "p1": 4,
+        "p2": 2,
+        "server": 1,
+        "winner": 1,
+        "broken": false
+      },
+      {
+        "from": 177,
+        "to": 182,
+        "set": 3,
+        "game": 7,
+        "p1": 4,
+        "p2": 3,
+        "server": 2,
+        "winner": 2,
+        "broken": false
+      },
+      {
+        "from": 182,
+        "to": 188,
+        "set": 3,
+        "game": 8,
+        "p1": 5,
+        "p2": 3,
+        "server": 1,
+        "winner": 1,
+        "broken": false
+      },
+      {
+        "from": 188,
+        "to": 192,
+        "set": 3,
+        "game": 9,
+        "p1": 5,
+        "p2": 4,
+        "server": 2,
+        "winner": 2,
+        "broken": false
+      },
+      {
+        "from": 192,
+        "to": 196,
+        "set": 3,
+        "game": 10,
+        "p1": 6,
+        "p2": 4,
+        "server": 1,
+        "winner": 1,
+        "broken": false
+      }
+    ],
+    "setStarts": [
+      {
+        "set": 1,
+        "at": 0
+      },
+      {
+        "set": 2,
+        "at": 89
+      },
+      {
+        "set": 3,
+        "at": 144
+      }
+    ],
+    "maxLead": 18,
+    "total": 196
+  },
+  "sets": [
+    {
+      "p1": 6,
+      "p2": 7,
+      "set": 1,
+      "minutes": 60,
+      "tiebreak": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "tiebreakP1": 5,
+      "tiebreakP2": 7
+    },
+    {
+      "p1": 6,
+      "p2": 2,
+      "set": 2,
+      "minutes": 43,
+      "tiebreakP1": null,
+      "tiebreakP2": null
+    },
+    {
+      "p1": 6,
+      "p2": 4,
+      "set": 3,
+      "minutes": 36,
+      "tiebreakP1": null,
+      "tiebreakP2": null
+    }
+  ],
+  "source": {
+    "url": "https://www.tennisrace.ai/match/5312181-alex-michelsen-vs-jiri-lehecka-paris-atp-2026",
+    "retrieved_at_utc": "2026-11-12T18:32:48.125378+00:00",
+    "html_sha256": "5765521e6028d73006e152261aecf210b719a79567f3b142b2a11b77932c69b4",
+    "collection_started_at_utc": "2026-11-12T18:30:56.195856+00:00",
+    "retrieval_time_basis": "downloaded response file write time"
+  }
+}

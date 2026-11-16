@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tennis Market Maker</title>
+<style>
+:root {
+  --bg: #f7f7f5; --panel: #ffffff; --ink: #1d1f23; --muted: #626872; --faint: #9aa0a8;
+  --line: #e3e4e1; --grid: #eeefec; --accent: #0f6b5c; --pos: #1b7f4a; --neg: #b3402f;
+  --chip: #eef1ef; --shadow: 0 1px 2px rgba(0,0,0,.05);
+  --m-domain: #0f6b5c; --m-logistic: #c26a1b; --m-point_share: #6f5bb5; --m-elo: #3a78b5; --m-constant: #9aa0a8;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #121416; --panel: #1a1d20; --ink: #e8e9e6; --muted: #a2a8b0; --faint: #6d737b;
+    --line: #2b2f33; --grid: #23272a; --accent: #4cc2a8; --pos: #5cc98a; --neg: #ec7a68;
+    --chip: #23282b; --shadow: none;
+    --m-domain: #4cc2a8; --m-logistic: #ec9a4a; --m-point_share: #a493e6; --m-elo: #6fa8e0; --m-constant: #7d838b;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #121416; --panel: #1a1d20; --ink: #e8e9e6; --muted: #a2a8b0; --faint: #6d737b;
+  --line: #2b2f33; --grid: #23272a; --accent: #4cc2a8; --pos: #5cc98a; --neg: #ec7a68;
+  --chip: #23282b; --shadow: none;
+  --m-domain: #4cc2a8; --m-logistic: #ec9a4a; --m-point_share: #a493e6; --m-elo: #6fa8e0; --m-constant: #7d838b;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink);
+  font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 16px 64px; }
+header { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); }
+header .wrap { display: flex; flex-wrap: wrap; gap: 10px 20px; align-items: center; padding-top: 12px; padding-bottom: 12px; }
+h1 { font-size: 17px; margin: 0; letter-spacing: -.01em; }
+h1 span { color: var(--muted); font-weight: 400; }
+.controls { display: flex; flex-wrap: wrap; gap: 8px; margin-left: auto; align-items: center; }
+.seg { display: inline-flex; background: var(--chip); border-radius: 8px; padding: 3px; gap: 2px; flex-wrap: wrap; }
+.seg button { border: 0; background: transparent; color: var(--muted); font: inherit; font-size: 13px;
+  padding: 5px 10px; border-radius: 6px; cursor: pointer; }
+.seg button[aria-pressed="true"] { background: var(--panel); color: var(--ink); box-shadow: var(--shadow); font-weight: 600; }
+.icon-btn { border: 1px solid var(--line); background: var(--panel); color: var(--muted); border-radius: 8px;
+  font: inherit; font-size: 13px; padding: 5px 9px; cursor: pointer; }
+nav.toc { display: flex; gap: 16px; flex-wrap: wrap; font-size: 13px; padding: 14px 0 0; }
+nav.toc a { color: var(--muted); text-decoration: none; }
+nav.toc a:hover { color: var(--ink); }
+section { margin-top: 36px; }
+h2 { font-size: 20px; margin: 0 0 4px; letter-spacing: -.01em; }
+.lede { color: var(--muted); margin: 0 0 16px; max-width: 760px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; box-shadow: var(--shadow); }
+.card .k { font-size: 12.5px; color: var(--muted); }
+.card .v { font-size: 26px; font-weight: 650; letter-spacing: -.02em; margin-top: 2px; font-variant-numeric: tabular-nums; }
+.card .s { font-size: 12.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 480px), 1fr)); gap: 12px; }
+.panel { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; box-shadow: var(--shadow); min-width: 0; }
+.panel h3 { font-size: 14px; margin: 0 0 2px; }
+.panel .sub { font-size: 12.5px; color: var(--muted); margin: 0 0 8px; }
+.tbl { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; font-variant-numeric: tabular-nums; }
+th, td { padding: 6px 8px; text-align: right; border-bottom: 1px solid var(--line); white-space: nowrap; }
+th { color: var(--muted); font-weight: 500; font-size: 12px; }
+th:first-child, td:first-child { text-align: left; }
+tr.hl td { font-weight: 650; }
+.pos { color: var(--pos); } .neg { color: var(--neg); } .mut { color: var(--muted); }
+.dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 7px; vertical-align: 0; }
+svg { display: block; width: 100%; height: auto; overflow: visible; }
+svg text { fill: var(--muted); font-size: 11px; font-family: inherit; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12.5px; margin: 4px 0 6px; }
+.legend button { border: 0; background: none; color: var(--ink); font: inherit; cursor: pointer; padding: 0; }
+.legend button[aria-pressed="false"] { opacity: .35; }
+.tip { position: fixed; pointer-events: none; z-index: 20; background: var(--panel); border: 1px solid var(--line);
+  border-radius: 8px; padding: 8px 10px; font-size: 12.5px; box-shadow: 0 4px 16px rgba(0,0,0,.12);
+  font-variant-numeric: tabular-nums; display: none; max-width: 280px; }
+.tip b { font-weight: 650; }
+.tip .row { display: flex; justify-content: space-between; gap: 14px; }
+.explorer { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); gap: 12px; }
+@media (max-width: 760px) { .explorer { grid-template-columns: 1fr; } .controls { margin-left: 0; } }
+.mlist { max-height: 520px; overflow-y: auto; border-top: 1px solid var(--line); margin-top: 8px; }
+.mlist button { display: block; width: 100%; text-align: left; border: 0; border-bottom: 1px solid var(--line);
+  background: none; color: var(--ink); font: inherit; font-size: 13px; padding: 7px 4px; cursor: pointer; }
+.mlist button:hover { background: var(--chip); }
+.mlist button[aria-current="true"] { background: var(--chip); font-weight: 600; }
+.mlist .meta { color: var(--muted); font-size: 11.5px; font-weight: 400; }
+input[type=search], select { width: 100%; font: inherit; font-size: 13px; padding: 7px 9px; border-radius: 8px;
+  border: 1px solid var(--line); background: var(--bg); color: var(--ink); }
+.row2 { display: flex; gap: 8px; margin-top: 8px; }
+.mtitle { font-size: 16px; font-weight: 650; }
+.note { font-size: 12.5px; color: var(--muted); margin-top: 10px; }
+.badge { display: inline-block; font-size: 11px; padding: 1px 7px; border-radius: 999px; background: var(--chip); color: var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Tennis Market Maker <span>· ECE 473</span></h1>
+    <div class="controls">
+      <div class="seg" id="runSeg" role="group" aria-label="Run"></div>
+      <div class="seg" id="dsSeg" role="group" aria-label="Test set"></div>
+      <button class="icon-btn" id="themeBtn" title="Toggle light/dark">◐</button>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="toc">
+    <a href="#overview">Overview</a><a href="#compare">All runs</a><a href="#mm">Market making</a>
+    <a href="#forecast">Forecasting</a><a href="#explorer">Match explorer</a>
+  </nav>
+
+  <section id="overview">
+    <h2 id="ovTitle"></h2>
+    <p class="lede" id="ovDesc"></p>
+    <div class="cards" id="cards"></div>
+  </section>
+
+  <section id="compare">
+    <h2>All runs side by side</h2>
+    <p class="lede">Domain-model advantage in each setup. Market-making PnL is per match (simulated $; positive means the domain market maker earned more); Brier is in-play, lower is better. Brackets are 95% bootstrap intervals over matches.</p>
+    <div class="panel tbl"><table id="cmpTable"></table></div>
+  </section>
+
+  <section id="mm">
+    <h2>Market making</h2>
+    <p class="lede">Each model quotes a two-sided market on every point against simulated noise, informed and latency traders. Quoting policies (spread width, jump response) are tuned on a separate validation set, then frozen for the test set.</p>
+    <div class="grid2">
+      <div class="panel"><h3>Domain minus baseline, PnL per match</h3><p class="sub">Right of zero: the domain market maker earned more. Filled: interval excludes zero.</p><div id="mmForest"></div></div>
+      <div class="panel"><h3>Cumulative PnL</h3><p class="sub">Matches in date order, simulated $.</p><div class="legend" id="cumLegend"></div><div id="cumChart"></div></div>
+    </div>
+    <div class="panel tbl" style="margin-top:12px"><h3>Summary by model</h3><p class="sub">CVaR 5% = average loss on the worst 5% of matches. Spread in probability points.</p><table id="mmTable"></table></div>
+    <div class="panel tbl" style="margin-top:12px"><h3>PnL by counterparty</h3><p class="sub">Mean per match. Noise traders pay the spread; informed and latency traders take it back.</p><table id="cpTable"></table></div>
+  </section>
+
+  <section id="forecast">
+    <h2>Forecasting</h2>
+    <p class="lede">Win probability for player 1 before every point. Each match gets equal weight in every metric.</p>
+    <div class="panel tbl"><table id="fmTable"></table></div>
+    <div class="grid2" style="margin-top:12px">
+      <div class="panel"><h3>Domain minus baseline, in-play Brier</h3><p class="sub">Left of zero: the domain model forecast better.</p><div id="brForest"></div></div>
+      <div class="panel"><h3>Calibration</h3><p class="sub">Predicted vs observed win rate, deciles (bins with fewer than 30 points hidden). On the diagonal is perfect.</p><div class="legend" id="calLegend"></div><div id="calChart"></div></div>
+      <div class="panel"><h3>Brier by match phase</h3><p class="sub">Quarter of the match by point count. Uncertainty falls as matches progress.</p><div class="legend" id="phLegend"></div><div id="phChart"></div></div>
+      <div class="panel"><h3>Training data</h3><p class="sub">From the backtest fold log.</p><div id="info"></div></div>
+    </div>
+  </section>
+
+  <section id="explorer">
+    <h2>Match explorer</h2>
+    <p class="lede">Every model's win probability through a match, with the score at each point. Hover the chart for details.</p>
+    <div class="explorer">
+      <div class="panel">
+        <input type="search" id="mSearch" placeholder="Search player or round">
+        <div class="row2"><select id="mSort">
+          <option value="date">Sort by date</option>
+          <option value="edge">Biggest domain edge vs Elo (PnL)</option>
+          <option value="loss">Worst domain PnL</option>
+        </select></div>
+        <div class="mlist" id="mList"></div>
+      </div>
+      <div class="panel">
+        <div class="mtitle" id="mTitle"></div>
+        <div class="sub" id="mMeta"></div>
+        <div class="legend" id="pathLegend"></div>
+        <div id="pathChart"></div>
+        <div class="tbl" style="margin-top:10px"><table id="mPnl"></table></div>
+        <div class="note">Probabilities are for <b id="mP1"></b> winning. Score shown is before each point; • marks the server.</div>
+      </div>
+    </div>
+  </section>
+</main>
+<div class="tip" id="tip"></div>
+
+<script>
+const DATA = /*__DATA__*/null;
+const M = DATA.models;
+const NAMES = {domain: "Domain", logistic: "Logistic", point_share: "Point share", elo: "Elo", constant: "Constant"};
+const state = {run: DATA.runs[DATA.runs.length - 1].id, ds: "paris", hidden: new Set(), match: null};
+try { const s = JSON.parse(localStorage.getItem("tmm-state") || "{}");
+  if (DATA.results[s.run]) state.run = s.run; if (DATA.datasets[s.ds]) state.ds = s.ds;
+  if (s.theme) document.documentElement.dataset.theme = s.theme; } catch (e) {}
+const save = () => { try { localStorage.setItem("tmm-state", JSON.stringify({run: state.run, ds: state.ds,
+  theme: document.documentElement.dataset.theme || ""})); } catch (e) {} };
+
+const $ = id => document.getElementById(id);
+const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const color = m => css("--m-" + m);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+const f = (x, d = 2) => x == null || isNaN(x) ? "–" : Number(x).toFixed(d);
+const sgn = (x, d = 2) => (x > 0 ? "+" : x < 0 ? "−" : "") + Math.abs(x).toFixed(d);
+const money = (x, d = 2) => (x < 0 ? "−$" : "$") + Math.abs(x).toFixed(d);
+const smoney = (x, d = 2) => (x > 0 ? "+" : x < 0 ? "−" : "") + "$" + Math.abs(x).toFixed(d);
+const cur = () => DATA.results[state.run][state.ds];
+const dset = () => DATA.datasets[state.ds];
+const dot = m => `<span class="dot" style="background:${color(m)}"></span>`;
+const SVGNS = "http://www.w3.org/2000/svg";
+
+/* ---------- tooltip ---------- */
+const tip = $("tip");
+function showTip(html, ev) {
+  tip.innerHTML = html; tip.style.display = "block";
+  const w = tip.offsetWidth, h = tip.offsetHeight;
+  let x = ev.clientX + 14, y = ev.clientY + 14;
+  if (x + w > innerWidth - 8) x = ev.clientX - w - 14;
+  if (y + h > innerHeight - 8) y = ev.clientY - h - 14;
+  tip.style.left = Math.max(8, x) + "px"; tip.style.top = Math.max(8, y) + "px";
+}
+const hideTip = () => { tip.style.display = "none"; };
+
+/* ---------- svg helpers ---------- */
+function svg(w, h) { const s = document.createElementNS(SVGNS, "svg"); s.setAttribute("viewBox", `0 0 ${w} ${h}`); return s; }
+function el(parent, tag, attrs = {}, text) {
+  const e = document.createElementNS(SVGNS, tag);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  if (text != null) e.textContent = text;
+  parent.appendChild(e); return e;
+}
+function niceTicks(lo, hi, n = 5) {
+  const span = hi - lo || 1, step0 = span / n, mag = Math.pow(10, Math.floor(Math.log10(step0)));
+  const step = [1, 2, 2.5, 5, 10].map(k => k * mag).find(s => span / s <= n) || 10 * mag;
+  const out = []; for (let v = Math.ceil(lo / step) * step; v <= hi + 1e-9; v += step) out.push(+v.toFixed(10));
+  return out;
+}
+
+/* Horizontal interval plot. rows: {label, color, mid, lo, hi, sig} */
+function forest(container, rows, {fmt = v => sgn(v), betterRight = true, unit = ""} = {}) {
+  container.innerHTML = "";
+  const W = 520, L = 96, R = 70, rowH = 30, T = 8, B = 26, H = T + rows.length * rowH + B;
+  const lo = Math.min(0, ...rows.map(r => r.lo)), hi = Math.max(0, ...rows.map(r => r.hi));
+  const pad = (hi - lo) * 0.08 || 1, x0 = lo - pad, x1 = hi + pad;
+  const X = v => L + (v - x0) / (x1 - x0) * (W - L - R);
+  const s = svg(W, H);
+  for (const t of niceTicks(x0, x1, 5)) {
+    el(s, "line", {x1: X(t), x2: X(t), y1: T, y2: H - B, stroke: css("--grid")});
+    el(s, "text", {x: X(t), y: H - B + 16, "text-anchor": "middle"}, fmt(t));
+  }
+  el(s, "line", {x1: X(0), x2: X(0), y1: T, y2: H - B, stroke: css("--faint"), "stroke-width": 1.2});
+  rows.forEach((r, i) => {
+    const y = T + i * rowH + rowH / 2;
+    el(s, "text", {x: L - 10, y: y + 4, "text-anchor": "end", style: `fill:${css("--ink")}`}, r.label);
+    el(s, "line", {x1: X(r.lo), x2: X(r.hi), y1: y, y2: y, stroke: r.color, "stroke-width": 2.5, "stroke-linecap": "round"});
+    el(s, "circle", {cx: X(r.mid), cy: y, r: 5.5, fill: r.sig ? r.color : css("--panel"), stroke: r.color, "stroke-width": 2});
+    el(s, "text", {x: W - R + 8, y: y + 4, style: `fill:${css("--ink")};font-weight:600`}, fmt(r.mid));
+    const hit = el(s, "rect", {x: 0, y: y - rowH / 2, width: W, height: rowH, fill: "transparent"});
+    hit.addEventListener("mousemove", ev => showTip(`<b>${esc(r.label)}</b><div>${fmt(r.mid)}${unit} [${fmt(r.lo)}, ${fmt(r.hi)}]</div>` +
+      `<div class="mut">${r.sig ? "Interval excludes zero" : "Not significant"}${r.extra ? " · " + r.extra : ""}</div>`, ev));
+    hit.addEventListener("mouseleave", hideTip);
+  });
+  el(s, "text", {x: betterRight ? W - R : L, y: T - 0, "text-anchor": betterRight ? "end" : "start",
+    style: "font-size:10.5px"}, betterRight ? "domain better →" : "← domain better");
+  container.appendChild(s);
+}
+
+/* Multi-line chart. series: {key, color, values[], width}. */
+function lineChart(container, series, {height = 260, yMin, yMax, yFmt = v => v, xLabel = "", xTicks, hover, onLeave, bands = []} = {}) {
+  container.innerHTML = "";
+  const W = 640, L = 46, R = 12, T = 10, B = xLabel ? 34 : 22, H = height;
+  const n = Math.max(...series.map(s => s.values.length));
+  const vals = series.flatMap(s => s.values);
+  const lo = yMin ?? Math.min(...vals), hi = yMax ?? Math.max(...vals);
+  const X = i => L + (n <= 1 ? 0 : i / (n - 1)) * (W - L - R);
+  const Y = v => T + (1 - (v - lo) / (hi - lo || 1)) * (H - T - B);
+  const s = svg(W, H);
+  for (const b of bands) el(s, "rect", {x: X(b.from), y: T, width: Math.max(0, X(b.to) - X(b.from)), height: H - T - B, fill: css("--grid"), opacity: .7});
+  for (const t of niceTicks(lo, hi, 5)) {
+    el(s, "line", {x1: L, x2: W - R, y1: Y(t), y2: Y(t), stroke: css("--grid")});
+    el(s, "text", {x: L - 6, y: Y(t) + 4, "text-anchor": "end"}, yFmt(t));
+  }
+  for (const t of (xTicks || niceTicks(0, n - 1, 6).filter(Number.isInteger)))
+    el(s, "text", {x: X(t), y: H - B + 15, "text-anchor": "middle"}, t);
+  if (xLabel) el(s, "text", {x: (L + W - R) / 2, y: H - 4, "text-anchor": "middle"}, xLabel);
+  for (const sr of series) {
+    if (!sr.values.length) continue;
+    const d = sr.values.map((v, i) => (i ? "L" : "M") + X(i).toFixed(1) + " " + Y(v).toFixed(1)).join("");
+    el(s, "path", {d, fill: "none", stroke: sr.color, "stroke-width": sr.width || 1.8, "stroke-linejoin": "round", opacity: sr.opacity || 1});
+  }
+  if (hover) {
+    const guide = el(s, "line", {y1: T, y2: H - B, stroke: css("--faint"), "stroke-dasharray": "3 3", visibility: "hidden"});
+    const marks = series.map(sr => el(s, "circle", {r: 3.5, fill: sr.color, visibility: "hidden"}));
+    const hit = el(s, "rect", {x: L, y: T, width: W - L - R, height: H - T - B, fill: "transparent"});
+    hit.addEventListener("mousemove", ev => {
+      const box = s.getBoundingClientRect(), px = (ev.clientX - box.left) / box.width * W;
+      const i = Math.max(0, Math.min(n - 1, Math.round((px - L) / (W - L - R) * (n - 1))));
+      guide.setAttribute("x1", X(i)); guide.setAttribute("x2", X(i)); guide.setAttribute("visibility", "visible");
+      series.forEach((sr, k) => { if (i < sr.values.length) { marks[k].setAttribute("cx", X(i)); marks[k].setAttribute("cy", Y(sr.values[i])); marks[k].setAttribute("visibility", "visible"); } });
+      showTip(hover(i), ev);
+    });
+    hit.addEventListener("mouseleave", () => { guide.setAttribute("visibility", "hidden"); marks.forEach(m => m.setAttribute("visibility", "hidden")); hideTip(); onLeave && onLeave(); });
+  }
+  container.appendChild(s);
+}
+
+function legend(container, onChange) {
+  container.innerHTML = M.map(m => `<button data-m="${m}" aria-pressed="${!state.hidden.has(m)}">${dot(m)}${NAMES[m]}</button>`).join("");
+  container.querySelectorAll("button").forEach(b => b.onclick = () => {
+    const m = b.dataset.m; state.hidden.has(m) ? state.hidden.delete(m) : state.hidden.add(m); onChange();
+  });
+}
+const shown = () => M.filter(m => !state.hidden.has(m));
+
+/* ---------- controls ---------- */
+function controls() {
+  $("runSeg").innerHTML = DATA.runs.map(r => `<button data-id="${r.id}" aria-pressed="${r.id === state.run}" title="${esc(r.description)}">${esc(r.label)}</button>`).join("");
+  $("runSeg").querySelectorAll("button").forEach(b => b.onclick = () => { state.run = b.dataset.id; state.match = null; renderAll(); });
+  const dss = Object.keys(DATA.datasets);
+  $("dsSeg").innerHTML = dss.map(d => `<button data-id="${d}" aria-pressed="${d === state.ds}">${d === "paris" ? "Paris 2026" : "Holdout"}</button>`).join("");
+  $("dsSeg").querySelectorAll("button").forEach(b => b.onclick = () => { state.ds = b.dataset.id; state.match = null; renderAll(); });
+}
+$("themeBtn").onclick = () => {
+  const r = document.documentElement, dark = r.dataset.theme ? r.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+  r.dataset.theme = dark ? "light" : "dark"; save(); renderAll();
+};
+
+/* ---------- sections ---------- */
+const diff = (r, vs) => r.diffs.find(d => d.model === "domain" && d.vs === vs);
+const boot = (r, vs, metric = "brier") => r.boot.find(d => d.baseline === vs && d.metric === metric);
+const fm = (r, m) => r.forecast.find(d => d.model === m);
+const mmRow = (r, m) => r.mm.find(d => d.model === m);
+
+function overview() {
+  const run = DATA.runs.find(r => r.id === state.run), r = cur();
+  $("ovTitle").textContent = `${run.label} · ${dset().label}`;
+  $("ovDesc").textContent = run.description;
+  if (!r) { $("cards").innerHTML = `<div class="card">No results for this test set.</div>`; return; }
+  const dE = diff(r, "elo"), dL = diff(r, "logistic"), dm = mmRow(r, "domain"), fd = fm(r, "domain");
+  const rank = [...r.forecast].sort((a, b) => a.brier - b.brier).findIndex(x => x.model === "domain") + 1;
+  const card = (k, v, s, cls = "") => `<div class="card"><div class="k">${k}</div><div class="v ${cls}">${v}</div><div class="s">${s}</div></div>`;
+  const dcard = (k, d) => card(k, smoney(d.mean_diff_per_match), `95% CI [${smoney(d.ci_lo)}, ${smoney(d.ci_hi)}] · ${d.significant ? "significant" : "not significant"}`, d.significant ? (d.mean_diff_per_match > 0 ? "pos" : "neg") : "");
+  $("cards").innerHTML =
+    card("Domain market maker, PnL per match", money(dm.mean_pnl), `CVaR 5%: ${money(dm["cvar_0.05"], 1)} · Sharpe ${f(dm.sharpe_per_match)}`) +
+    dcard("Domain vs Elo, PnL per match", dE) + dcard("Domain vs Logistic, PnL per match", dL) +
+    card("Domain in-play Brier", f(fd.brier, 4), `Rank ${rank} of ${r.forecast.length} · ${fd.n_matches} matches, ${fd.n_points.toLocaleString()} points`);
+}
+
+function compare() {
+  const cell = d => d ? `<span class="${d.sig ? (d.v > 0 === d.goodPos ? "pos" : "neg") : ""}">${d.txt}</span><div class="mut" style="font-size:11.5px">[${d.ci}]</div>` : "–";
+  let h = `<tr><th>Run</th><th>Test set</th><th>vs Elo PnL</th><th>vs Logistic PnL</th><th>Domain Brier</th><th>vs Logistic Brier</th><th>Domain CVaR 5%</th></tr>`;
+  for (const run of DATA.runs) for (const ds of Object.keys(DATA.datasets)) {
+    const r = DATA.results[run.id][ds]; if (!r) continue;
+    const pd = d => ({v: d.mean_diff_per_match, sig: d.significant, goodPos: true, txt: smoney(d.mean_diff_per_match), ci: `${smoney(d.ci_lo)}, ${smoney(d.ci_hi)}`});
+    const b = boot(r, "logistic"), bs = b.ci_hi < 0 || b.ci_lo > 0;
+    const hl = run.id === state.run && ds === state.ds ? ' class="hl"' : "";
+    h += `<tr${hl}><td>${esc(run.label)}</td><td>${ds === "paris" ? "Paris 2026" : "Holdout"}</td><td>${cell(pd(diff(r, "elo")))}</td><td>${cell(pd(diff(r, "logistic")))}</td>` +
+      `<td>${f(fm(r, "domain").brier, 4)}</td><td>${cell({v: b.diff, sig: bs, goodPos: false, txt: sgn(b.diff, 4), ci: `${sgn(b.ci_lo, 4)}, ${sgn(b.ci_hi, 4)}`})}</td>` +
+      `<td>${money(mmRow(r, "domain")["cvar_0.05"], 1)}</td></tr>`;
+  }
+  $("cmpTable").innerHTML = h;
+}
+
+function marketMaking() {
+  const r = cur(); if (!r) return;
+  forest($("mmForest"), M.filter(m => m !== "domain").map(m => { const d = diff(r, m);
+    return {label: "vs " + NAMES[m], color: color(m), mid: d.mean_diff_per_match, lo: d.ci_lo, hi: d.ci_hi, sig: d.significant,
+      extra: `domain better in ${Math.round(d.a_better_share * 100)}% of matches`}; }),
+    {fmt: v => smoney(v), betterRight: true});
+  const order = dset().matches.map(m => m.id).filter(id => r.pnl[id]);
+  const cum = M.map((m, k) => { let c = 0; return order.map(id => (c += r.pnl[id][k])); });
+  const drawCum = () => {
+    legend($("cumLegend"), drawCum);
+    lineChart($("cumChart"), M.map((m, k) => ({key: m, color: color(m), values: state.hidden.has(m) ? [] : cum[k], width: m === "domain" ? 2.6 : 1.6})),
+      {yFmt: v => (v < 0 ? "−$" : "$") + Math.abs(v), xLabel: "match", hover: i => {
+        const mt = dset().matches.find(x => x.id === order[i]);
+        return `<b>${esc(mt.p1)} v ${esc(mt.p2)}</b><div class="mut">${mt.date} · ${esc(mt.round)}</div>` +
+          shown().map(m => `<div class="row"><span>${dot(m)}${NAMES[m]}</span><span>${money(cum[M.indexOf(m)][i], 0)}</span></div>`).join(""); }});
+  };
+  drawCum();
+  const cols = [["mean_pnl", "Mean PnL", v => money(v)], ["std_pnl", "Std", v => f(v, 1)], ["sharpe_per_match", "Sharpe", v => f(v)],
+    ["hit_rate", "Hit rate", v => f(v * 100, 0) + "%"], ["cvar_0.05", "CVaR 5%", v => money(v, 1)], ["worst_match", "Worst match", v => money(v, 1)],
+    ["mean_spread", "Mean spread", v => f(v * 100, 1)], ["base_half_spread", "Tuned half-spread", v => f(v * 100, 1)], ["jump_mult", "Jump mult.", v => f(v, 1)]];
+  const rows = [...r.mm].filter(x => M.includes(x.model)).sort((a, b) => b.mean_pnl - a.mean_pnl);
+  $("mmTable").innerHTML = `<tr><th>Model</th>${cols.map(c => `<th>${c[1]}</th>`).join("")}</tr>` +
+    rows.map(x => `<tr${x.model === "domain" ? ' class="hl"' : ""}><td>${dot(x.model)}${NAMES[x.model]}</td>${cols.map(c => `<td>${c[2](x[c[0]])}</td>`).join("")}</tr>`).join("");
+  $("cpTable").innerHTML = `<tr><th>Model</th><th>Noise</th><th>Informed</th><th>Latency</th><th>Total</th></tr>` +
+    rows.map(x => r.counterparty.find(c => c.model === x.model)).filter(Boolean).map(c =>
+      `<tr${c.model === "domain" ? ' class="hl"' : ""}><td>${dot(c.model)}${NAMES[c.model]}</td>${["noise", "informed", "latency", "total"].map(k => `<td class="${c[k] < 0 ? "neg" : "pos"}">${money(c[k])}</td>`).join("")}</tr>`).join("");
+}
+
+function forecasting() {
+  const r = cur(); if (!r) return;
+  const rows = [...r.forecast].sort((a, b) => a.brier - b.brier);
+  const best = k => Math.min(...rows.map(x => x[k]));
+  const c = (x, k, d) => `<td${x[k] === best(k) ? ' class="pos"' : ""}>${f(x[k], d)}</td>`;
+  $("fmTable").innerHTML = `<tr><th>Model</th><th>In-play Brier</th><th>Log loss</th><th>ECE</th><th>Accuracy</th><th>Pre-match Brier</th><th>Pre-match log loss</th></tr>` +
+    rows.map(x => `<tr${x.model === "domain" ? ' class="hl"' : ""}><td>${dot(x.model)}${NAMES[x.model]}</td>${c(x, "brier", 4)}${c(x, "log_loss", 4)}${c(x, "ece", 4)}<td>${f(x.accuracy * 100, 1)}%</td>${c(x, "prematch_brier", 4)}${c(x, "prematch_log_loss", 4)}</tr>`).join("");
+  forest($("brForest"), M.filter(m => m !== "domain").map(m => { const b = boot(r, m);
+    return {label: "vs " + NAMES[m], color: color(m), mid: b.diff, lo: b.ci_lo, hi: b.ci_hi, sig: b.ci_hi < 0 || b.ci_lo > 0}; }),
+    {fmt: v => sgn(v, 4), betterRight: false});
+  const drawCal = () => {
+    legend($("calLegend"), drawCal);
+    const box = $("calChart"); box.innerHTML = "";
+    const W = 360, L = 40, R = 10, T = 10, B = 34, H = 330, X = v => L + v * (W - L - R), Y = v => T + (1 - v) * (H - T - B);
+    const s = svg(W, H);
+    for (const t of [0, .2, .4, .6, .8, 1]) {
+      el(s, "line", {x1: L, x2: W - R, y1: Y(t), y2: Y(t), stroke: css("--grid")});
+      el(s, "text", {x: L - 6, y: Y(t) + 4, "text-anchor": "end"}, t.toFixed(1));
+      el(s, "text", {x: X(t), y: H - B + 15, "text-anchor": "middle"}, t.toFixed(1));
+    }
+    el(s, "text", {x: (L + W - R) / 2, y: H - 4, "text-anchor": "middle"}, "predicted");
+    el(s, "line", {x1: X(0), y1: Y(0), x2: X(1), y2: Y(1), stroke: css("--faint"), "stroke-dasharray": "4 4"});
+    for (const m of shown()) {
+      const pts = r.calibration.filter(x => x.model === m && x.n >= 30);
+      el(s, "path", {d: pts.map((p, i) => (i ? "L" : "M") + X(p.mean_pred) + " " + Y(p.frac_pos)).join(""), fill: "none", stroke: color(m), "stroke-width": m === "domain" ? 2.4 : 1.4});
+      for (const p of pts) {
+        const c = el(s, "circle", {cx: X(p.mean_pred), cy: Y(p.frac_pos), r: m === "domain" ? 4 : 3, fill: color(m)});
+        c.addEventListener("mousemove", ev => showTip(`<b>${NAMES[m]}</b><div>predicted ${f(p.mean_pred, 3)} → observed ${f(p.frac_pos, 3)}</div><div class="mut">${p.n} points</div>`, ev));
+        c.addEventListener("mouseleave", hideTip);
+      }
+    }
+    box.appendChild(s);
+  };
+  drawCal();
+  const drawPh = () => {
+    legend($("phLegend"), drawPh);
+    const vals = m => r.phase.filter(x => x.model === m).sort((a, b) => a.phase - b.phase).map(x => x.brier);
+    lineChart($("phChart"), shown().map(m => ({key: m, color: color(m), values: vals(m), width: m === "domain" ? 2.6 : 1.6})),
+      {height: 240, yFmt: v => v.toFixed(2), xTicks: [0, 1, 2, 3], xLabel: "match quarter (0 = first 25% of points)",
+        hover: i => `<b>Quarter ${i + 1}</b>` + shown().map(m => `<div class="row"><span>${dot(m)}${NAMES[m]}</span><span>${f(vals(m)[i], 4)}</span></div>`).join("")});
+  };
+  drawPh();
+  const i = r.info;
+  $("info").innerHTML = `<table>
+    <tr><td>Protocol</td><td><span class="badge">${esc(i.protocol)}</span></td></tr>
+    <tr><td>Refits</td><td>${i.n_folds}</td></tr>
+    <tr><td>MCP training matches (first → last refit)</td><td>${i.n_train_first.toLocaleString()} → ${i.n_train_last.toLocaleString()}</td></tr>
+    <tr><td>TML serve matches, domain model (last refit)</td><td>${i.n_tml_serve_last ? i.n_tml_serve_last.toLocaleString() : "none"}</td></tr>
+    <tr><td>TML result matches, every Elo (last refit)</td><td>${i.n_tml_results_last ? i.n_tml_results_last.toLocaleString() : "none"}</td></tr>
+  </table>`;
+}
+
+/* ---------- explorer ---------- */
+const PT = ["0", "15", "30", "40"];
+function score(p, i, bestOf) {
+  const [s1, s2, g1, g2, a, b, srv] = p.map(c => c[i]);
+  const tb = g1 === g2 && g1 >= 6;
+  let pts;
+  if (tb) pts = `${a}–${b}`;
+  else if (a >= 3 && b >= 3) pts = a === b ? "40–40" : a > b ? "Ad–40" : "40–Ad";
+  else pts = `${PT[Math.min(a, 3)]}–${PT[Math.min(b, 3)]}`;
+  return {sets: `${s1}–${s2}`, games: `${g1}–${g2}`, pts, tb, srv};
+}
+
+function explorer() {
+  const r = cur(), ds = dset(); if (!r) return;
+  const q = $("mSearch").value.trim().toLowerCase(), sort = $("mSort").value, di = M.indexOf("domain"), ei = M.indexOf("elo");
+  let list = ds.matches.filter(m => r.panel[m.id] && (!q || `${m.p1} ${m.p2} ${m.round} ${m.tournament}`.toLowerCase().includes(q)));
+  if (sort === "edge") list.sort((a, b) => (r.pnl[b.id][di] - r.pnl[b.id][ei]) - (r.pnl[a.id][di] - r.pnl[a.id][ei]));
+  if (sort === "loss") list.sort((a, b) => r.pnl[a.id][di] - r.pnl[b.id][di]);
+  if (sort === "date") list.reverse();
+  if (!state.match || !r.panel[state.match]) state.match = (list[0] || ds.matches[0]).id;
+  $("mList").innerHTML = list.slice(0, 600).map(m => {
+    const p = r.pnl[m.id], extra = sort === "date" ? "" : ` · domain ${money(p[di], 1)}${sort === "edge" ? ` vs Elo ${money(p[ei], 1)}` : ""}`;
+    return `<button data-id="${m.id}" aria-current="${m.id === state.match}">${esc(m.p1)} v ${esc(m.p2)}<div class="meta">${m.date} · ${esc(m.tournament)} ${esc(m.round)}${extra}</div></button>`;
+  }).join("") || `<div class="note">No matches.</div>`;
+  $("mList").querySelectorAll("button").forEach(b => b.onclick = () => { state.match = b.dataset.id; explorer(); });
+  drawMatch();
+}
+
+function drawMatch() {
+  const r = cur(), ds = dset(), mt = ds.matches.find(m => m.id === state.match), pan = r.panel[mt.id], pts = ds.points[mt.id];
+  const winner = mt.winner === 1 ? mt.p1 : mt.p2;
+  $("mTitle").textContent = `${mt.p1} v ${mt.p2}`;
+  $("mMeta").textContent = `${mt.date} · ${mt.tournament} ${mt.round} · best of ${mt.best_of} · ${winner} won`;
+  $("mP1").textContent = mt.p1;
+  // shade every other set
+  const bands = []; let start = 0;
+  for (let i = 1; i <= pts[0].length; i++) {
+    const changed = i === pts[0].length || pts[0][i] + pts[1][i] !== pts[0][i - 1] + pts[1][i - 1];
+    if (changed) { if ((pts[0][start] + pts[1][start]) % 2 === 1) bands.push({from: start, to: i - 1}); start = i; }
+  }
+  const draw = () => {
+    legend($("pathLegend"), draw);
+    lineChart($("pathChart"), M.map((m, k) => ({key: m, color: color(m), values: state.hidden.has(m) ? [] : pan[k], width: m === "domain" ? 2.6 : 1.5})),
+      {height: 300, yMin: 0, yMax: 1, yFmt: v => Math.round(v * 100) + "%", xLabel: "point (shaded = alternate sets)", bands,
+        hover: i => {
+          const sc = score(pts, i, mt.best_of), won = pts[7][i] === 1 ? mt.p1 : mt.p2;
+          const sv = n => sc.srv === n ? " •" : "";
+          return `<b>Point ${i + 1}</b><div class="mut">Sets ${sc.sets} · Games ${sc.games} · ${sc.tb ? "Tiebreak " : ""}${sc.pts}</div>` +
+            `<div class="mut" style="margin-bottom:4px">${esc(mt.p1)}${sv(1)} v ${esc(mt.p2)}${sv(2)} · won by ${esc(won)}</div>` +
+            shown().map(m => `<div class="row"><span>${dot(m)}${NAMES[m]}</span><span>${f(pan[M.indexOf(m)][i] * 100, 1)}%</span></div>`).join("");
+        }});
+  };
+  draw();
+  const pnl = r.pnl[mt.id];
+  $("mPnl").innerHTML = `<tr><th>Market-making PnL this match</th>${M.map(m => `<th>${dot(m)}${NAMES[m]}</th>`).join("")}</tr>` +
+    `<tr><td>Simulated $</td>${M.map((m, k) => `<td class="${pnl[k] < 0 ? "neg" : "pos"}">${money(pnl[k])}</td>`).join("")}</tr>`;
+}
+$("mSearch").oninput = explorer;
+$("mSort").onchange = explorer;
+
+function renderAll() { save(); controls(); overview(); compare(); marketMaking(); forecasting(); explorer(); }
+renderAll();
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change", renderAll);
+</script>
+</body>
+</html>

@@ -60,6 +60,13 @@ recorded code hashes differ from the current code; the speed-up leaves
 predictions unchanged (checked on the daily Paris bundle). The bundles contain
 predictions only, never raw TML rows.
 
+Local results dashboard (one self-contained HTML file, no network needed):
+
+```bash
+python M2/site/build.py           # builds M2/site/index.html and opens it
+python M2/site/build.py --serve   # or serve it at http://127.0.0.1:8473
+```
+
 See [the forecasting guide](M1/FORECASTING_README.md) for the model,
 [the historical pipeline guide](M1/DATA_PIPELINE_README.md) for cleaning,
 and [Josh's completed milestone report](M2/MILESTONE_REPORT.md) for coverage,

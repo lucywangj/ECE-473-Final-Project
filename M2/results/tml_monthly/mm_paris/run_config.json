@@ -1,0 +1,109 @@
+{
+  "data": {
+    "source": "processed",
+    "schema": 1,
+    "source_commit": "1813a1309b7ed7ebf1c7e884b32bf675d00e4edf",
+    "rows": {
+      "matches": 7420,
+      "points": 1245472,
+      "serve": 14804,
+      "match_totals": 14782,
+      "audit": 2129,
+      "evaluation_points": 972260
+    },
+    "date_range": {
+      "start": "1960-05-29",
+      "end": "2026-05-21"
+    }
+  },
+  "preds": "M2/results/tml_monthly/paris",
+  "val_preds": "M2/results/tml_monthly/historical",
+  "val_start": "2024-01-01",
+  "test_start": "2025-01-01",
+  "test_end": null,
+  "seeds": 20,
+  "market": {
+    "noise_rate": 2.0,
+    "noise_size": 4.0,
+    "noise_elasticity": 0.03,
+    "informed_rate": 0.03,
+    "informed_size": 5.0,
+    "latency_prob": 0.2,
+    "latency_size": 5.0,
+    "latency_min_edge": 0.01,
+    "prematch_mult": 30.0
+  },
+  "reference_models": [
+    "point_share",
+    "logistic",
+    "domain"
+  ],
+  "policies": {
+    "constant": {
+      "base_half_spread": 0.02,
+      "jump_mult": 2.0,
+      "gamma": 0.001,
+      "quote_size": 10.0,
+      "max_inventory": 100.0,
+      "tick": 0.01,
+      "use_model_jump": true,
+      "ewma_alpha": 0.1,
+      "ewma_init": 0.02
+    },
+    "elo": {
+      "base_half_spread": 0.02,
+      "jump_mult": 2.0,
+      "gamma": 0.001,
+      "quote_size": 10.0,
+      "max_inventory": 100.0,
+      "tick": 0.01,
+      "use_model_jump": true,
+      "ewma_alpha": 0.1,
+      "ewma_init": 0.02
+    },
+    "point_share": {
+      "base_half_spread": 0.04,
+      "jump_mult": 0.0,
+      "gamma": 0.001,
+      "quote_size": 10.0,
+      "max_inventory": 100.0,
+      "tick": 0.01,
+      "use_model_jump": true,
+      "ewma_alpha": 0.1,
+      "ewma_init": 0.02
+    },
+    "logistic": {
+      "base_half_spread": 0.04,
+      "jump_mult": 0.0,
+      "gamma": 0.001,
+      "quote_size": 10.0,
+      "max_inventory": 100.0,
+      "tick": 0.01,
+      "use_model_jump": true,
+      "ewma_alpha": 0.1,
+      "ewma_init": 0.02
+    },
+    "domain": {
+      "base_half_spread": 0.04,
+      "jump_mult": 0.0,
+      "gamma": 0.001,
+      "quote_size": 10.0,
+      "max_inventory": 100.0,
+      "tick": 0.01,
+      "use_model_jump": true,
+      "ewma_alpha": 0.1,
+      "ewma_init": 0.02
+    },
+    "domain_prematch_held": {
+      "base_half_spread": 0.02,
+      "jump_mult": 2.0,
+      "gamma": 0.001,
+      "quote_size": 10.0,
+      "max_inventory": 100.0,
+      "tick": 0.01,
+      "use_model_jump": true,
+      "ewma_alpha": 0.1,
+      "ewma_init": 0.02
+    }
+  }
+}

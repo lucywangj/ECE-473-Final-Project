@@ -37,6 +37,7 @@ class RatingConfig:
     indoor_scale: float = 0.5     # <1 => indoor deviations shrunk harder than main skills
     lookback_years: float = 8.0
     min_weight: float = 1e-3
+    w_lower_level: float = 1.0    # Challenger/qualifying rows (tour_level False); 1.0 = unchanged
 
 
 @dataclass
@@ -58,6 +59,8 @@ class ServeReturnRatings:
             sw = np.where(surf == "Grass", self.cfg.w_grass, sw)
         else:  # simple symmetric fallback for other target surfaces
             sw = np.where(surf != target_surface, 0.5, sw)
+        if self.cfg.w_lower_level != 1.0 and "tour_level" in df:
+            sw = sw * np.where(df["tour_level"].values.astype(bool), 1.0, self.cfg.w_lower_level)
         return w * sw
 
     # --------------------------------------------------------------------- fit

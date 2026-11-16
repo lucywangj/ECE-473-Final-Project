@@ -1,0 +1,31 @@
+C:\Users\emmat\ECE-473-Final-Project\M1\paris_forecast\ratings.py:23: UserWarning: A NumPy version >=1.23.5 and <2.3.0 is required for this version of SciPy (detected version 2.5.3)
+  import scipy.sparse as sp
+2025-01: trained on 2943 matches (+54589 TML serve, +55513 TML results); predicted 71 matches / 13673 points
+2025-02: trained on 3004 matches (+55284 TML serve, +56208 TML results); predicted 59 matches / 8760 points
+2025-03: trained on 3053 matches (+55967 TML serve, +57019 TML results); predicted 55 matches / 8028 points
+2025-07: trained on 3157 matches (+59268 TML serve, +60344 TML results); predicted 11 matches / 1532 points
+2025-08: trained on 3186 matches (+60433 TML serve, +61516 TML results); predicted 28 matches / 4698 points
+2025-09: trained on 3194 matches (+61227 TML serve, +62310 TML results); predicted 26 matches / 3776 points
+2025-10: trained on 3217 matches (+62325 TML serve, +63453 TML results); predicted 36 matches / 4951 points
+2025-11: trained on 3233 matches (+63345 TML serve, +64475 TML results); predicted 21 matches / 3029 points
+2025-12: trained on 3244 matches (+64198 TML serve, +65332 TML results); predicted 1 matches / 153 points
+2026-01: trained on 3245 matches (+64442 TML serve, +65578 TML results); predicted 50 matches / 8886 points
+2026-02: trained on 3279 matches (+64391 TML serve, +65527 TML results); predicted 45 matches / 6418 points
+2026-03: trained on 3316 matches (+64878 TML serve, +66013 TML results); predicted 34 matches / 4861 points
+      model    brier  log_loss      ece  accuracy  prematch_brier  prematch_log_loss  n_matches  n_points      subset
+     domain 0.125931  0.389157 0.028552  0.819650        0.194357           0.567568      437.0   68765.0    all_hard
+   constant 0.250000  0.693147 0.003432  0.503432        0.250000           0.693147      437.0   68765.0    all_hard
+        elo 0.192206  0.567040 0.044105  0.718535        0.192206           0.567040      437.0   68765.0    all_hard
+point_share 0.150519  0.459768 0.028456  0.786826        0.192206           0.567040      437.0   68765.0    all_hard
+   logistic 0.130376  0.404543 0.035787  0.814074        0.194741           0.573103      437.0   68765.0    all_hard
+     domain 0.115312  0.367432 0.063348  0.850028        0.178926           0.535599      101.0   14553.0 indoor_hard
+   constant 0.250000  0.693147 0.074257  0.574257        0.250000           0.693147      101.0   14553.0 indoor_hard
+        elo 0.182596  0.546751 0.098822  0.742574        0.182596           0.546751      101.0   14553.0 indoor_hard
+point_share 0.145885  0.445840 0.056087  0.798419        0.182596           0.546751      101.0   14553.0 indoor_hard
+   logistic 0.123135  0.390009 0.062367  0.830915        0.187300           0.559139      101.0   14553.0 indoor_hard
+     domain 0.109621  0.365456 0.089021  0.852128        0.181661           0.602151        8.0     937.0  paris_2025
+   constant 0.250000  0.693147 0.125000  0.625000        0.250000           0.693147        8.0     937.0  paris_2025
+        elo 0.196828  0.635749 0.256086  0.750000        0.196828           0.635749        8.0     937.0  paris_2025
+point_share 0.180734  0.531348 0.178153  0.750933        0.196828           0.635749        8.0     937.0  paris_2025
+   logistic 0.140536  0.440440 0.128637  0.805037        0.193812           0.593067        8.0     937.0  paris_2025
+Saved: M2/results/tml_monthly/historical

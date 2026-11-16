@@ -1,0 +1,19 @@
+data: C:\Users\emmat\ECE-473-Final-Project\data\processed (processed)
+test predictions: M2/results/tml_daily/historical (437 matches, 68765 points)
+validation predictions: M2/results/tml_daily/validation_2024 (390 matches)
+tuning quoting policy per model on validation:
+  constant               jump_mult=2.0 base=0.02
+  elo                    jump_mult=2.0 base=0.02
+  point_share            jump_mult=0.5 base=0.02
+  logistic               jump_mult=0.0 base=0.04
+  domain                 jump_mult=0.5 base=0.02
+  domain_prematch_held   jump_mult=2.0 base=0.02
+  test constant               mean PnL/match  -9.601
+  test elo                    mean PnL/match  -2.464
+  test point_share            mean PnL/match   2.998
+  test logistic               mean PnL/match   7.772
+  test domain                 mean PnL/match   8.991
+  test domain_prematch_held   mean PnL/match  -2.469
+test simulation done (387s)
+sensitivity done (660s)
+done in 660s

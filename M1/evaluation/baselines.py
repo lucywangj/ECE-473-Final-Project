@@ -3,6 +3,11 @@
   EloBaseline          Pre-match skill rating; held constant for the whole match.
   PointShareBaseline   Elo prior plus the share of points won so far.
   LogisticBaseline     L2-regularised logistic regression on raw score features + Elo log-odds.
+
+Every `fit` takes an optional `history`: extra completed matches (match_id, date,
+surface, player1, player2, match_winner) dated before the training cutoff, e.g.
+TennisMyLife results. Only the Elo ratings consume it, so baselines see the same
+extra history as the domain model.
 """
 from __future__ import annotations
 
@@ -21,11 +26,20 @@ def _sigmoid(z):
     return 1 / (1 + np.exp(-z))
 
 
+def _with_history(points: pd.DataFrame, history: pd.DataFrame | None) -> pd.DataFrame:
+    """Training matches plus extra result history, in date order."""
+    m = match_table(points)
+    if history is None or history.empty:
+        return m
+    h = history[[c for c in m.columns if c in history.columns]]
+    return pd.concat([h, m], ignore_index=True).sort_values("date", kind="stable").reset_index(drop=True)
+
+
 class ConstantBaseline:
     def __init__(self, p: float = 0.5):
         self.p = p
 
-    def fit(self, points: pd.DataFrame) -> "ConstantBaseline":
+    def fit(self, points: pd.DataFrame, history=None) -> "ConstantBaseline":
         return self
 
     def predict(self, points: pd.DataFrame) -> pd.DataFrame:
@@ -45,10 +59,15 @@ class EloBaseline:
         self.ratings: dict = {}
         self.counts: dict = {}
 
-    def fit(self, points: pd.DataFrame) -> "EloBaseline":
+    def fit(self, points: pd.DataFrame, history=None) -> "EloBaseline":
         self.ratings, self.counts = {}, {}
-        self._run(match_table(points), self.ratings, self.counts)
+        # The same pass gives each training match an out-of-sample pre-match probability.
+        self.train_prematch_ = self._run(_with_history(points, history), self.ratings, self.counts)
         return self
+
+    def sequential_prematch(self, points: pd.DataFrame, history=None) -> dict[str, float]:
+        """Out-of-sample pre-match probability for every training match, from scratch."""
+        return self._run(_with_history(points, history), {}, {})
 
     def prematch(self, points: pd.DataFrame) -> dict[str, float]:
         return self._run(match_table(points), dict(self.ratings), dict(self.counts),
@@ -65,27 +84,39 @@ class EloBaseline:
         probs = {}
         # Dates do not establish within-day availability. Quote every match on a
         # date from the same snapshot, then apply that day's updates together.
-        for _, day in matches.groupby("date", sort=True):
-            deltas, increments = {}, {}
-            for m in day.to_dict("records"):
-                keys1, keys2 = [m["player1"]], [m["player2"]]
-                if use_surface:
-                    keys1.append((m["player1"], m["surface"]))
-                    keys2.append((m["player2"], m["surface"]))
-                probs[m["match_id"]] = self._expected(self._rating(ratings, keys1), self._rating(ratings, keys2))
-                if not update:
-                    continue
-                if m["match_winner"] not in (1, 2):
-                    raise ValueError("Elo updates require a completed match outcome")
-                y = float(m["match_winner"] == 1)
-                for k1, k2 in zip(keys1, keys2):
-                    e = self._expected(ratings.get(k1, self.init), ratings.get(k2, self.init))
-                    for key, sign in ((k1, 1), (k2, -1)):
-                        deltas[key] = deltas.get(key, 0.0) + sign * self._k(counts.get(key, 0)) * (y - e)
-                        increments[key] = increments.get(key, 0) + 1
+        matches = matches.sort_values("date", kind="stable")
+        cols = [matches[c].tolist() for c in ("date", "match_id", "player1", "player2")]
+        surfaces = matches["surface"].tolist() if use_surface else [None] * len(matches)
+        winners = matches["match_winner"].tolist() if update else [None] * len(matches)
+        deltas, increments, current = {}, {}, None
+
+        def flush():
             for key, delta in deltas.items():
                 ratings[key] = ratings.get(key, self.init) + delta
                 counts[key] = counts.get(key, 0) + increments[key]
+            deltas.clear()
+            increments.clear()
+
+        for date, mid, p1, p2, surface, winner in zip(*cols, surfaces, winners):
+            if date != current:
+                flush()
+                current = date
+            keys1, keys2 = [p1], [p2]
+            if use_surface:
+                keys1.append((p1, surface))
+                keys2.append((p2, surface))
+            probs[mid] = self._expected(self._rating(ratings, keys1), self._rating(ratings, keys2))
+            if not update:
+                continue
+            if winner not in (1, 2):
+                raise ValueError("Elo updates require a completed match outcome")
+            y = float(winner == 1)
+            for k1, k2 in zip(keys1, keys2):
+                e = self._expected(ratings.get(k1, self.init), ratings.get(k2, self.init))
+                for key, sign in ((k1, 1), (k2, -1)):
+                    deltas[key] = deltas.get(key, 0.0) + sign * self._k(counts.get(key, 0)) * (y - e)
+                    increments[key] = increments.get(key, 0) + 1
+        flush()
         return probs
 
     def _rating(self, ratings: dict, keys: list) -> float:
@@ -116,8 +147,9 @@ class PointShareBaseline:
         n = pts["pt"].to_numpy(float)
         return (diff / np.sqrt(n + self.tau)).reindex(points.index).to_numpy()
 
-    def fit(self, points: pd.DataFrame) -> "PointShareBaseline":
-        prior = _logit(points["match_id"].map(EloBaseline().prematch(points)))
+    def fit(self, points: pd.DataFrame, history=None) -> "PointShareBaseline":
+        self.elo.fit(points, history)
+        prior = _logit(points["match_id"].map(self.elo.train_prematch_))
         x = self._signal(points)
         y = (points["match_winner"] == 1).to_numpy(float)
         beta = 0.0
@@ -128,7 +160,6 @@ class PointShareBaseline:
             if abs(step) < 1e-8:
                 break
         self.beta = float(beta)
-        self.elo.fit(points)
         return self
 
     def predict(self, points: pd.DataFrame) -> pd.DataFrame:
@@ -157,9 +188,9 @@ class LogisticBaseline:
             cols.append(_logit(points["match_id"].map(elo_probs)))
         return np.column_stack(cols)
 
-    def fit(self, points: pd.DataFrame) -> "LogisticBaseline":
-        elo_probs = EloBaseline().prematch(points) if self.use_elo else None
-        self.elo.fit(points)
+    def fit(self, points: pd.DataFrame, history=None) -> "LogisticBaseline":
+        self.elo.fit(points, history)
+        elo_probs = self.elo.train_prematch_ if self.use_elo else None
         X = self._features(points, elo_probs)
         y = (points["match_winner"] == 1).to_numpy(float)
         reg = self.l2 * len(y) * np.eye(X.shape[1])

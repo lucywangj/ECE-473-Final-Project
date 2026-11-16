@@ -1,0 +1,15 @@
+C:\Users\emmat\ECE-473-Final-Project\M1\paris_forecast\ratings.py:23: UserWarning: A NumPy version >=1.23.5 and <2.3.0 is required for this version of SciPy (detected version 2.5.3)
+  import scipy.sparse as sp
+paris_2026: trained on 3218 matches (+66718 TML serve, +67831 TML results); predicted 45 matches / 6691 points
+      model    brier  log_loss      ece  accuracy  prematch_brier  prematch_log_loss  n_matches  n_points      subset
+     domain 0.170344  0.510939 0.055486  0.758934        0.232222           0.656220       45.0    6691.0    all_hard
+   constant 0.250000  0.693147 0.055556  0.555556        0.250000           0.693147       45.0    6691.0    all_hard
+        elo 0.232445  0.662000 0.114886  0.622222        0.232445           0.662000       45.0    6691.0    all_hard
+point_share 0.188585  0.573359 0.066114  0.713757        0.232445           0.662000       45.0    6691.0    all_hard
+   logistic 0.170528  0.513542 0.036950  0.745422        0.228925           0.650977       45.0    6691.0    all_hard
+     domain 0.170344  0.510939 0.055486  0.758934        0.232222           0.656220       45.0    6691.0 indoor_hard
+   constant 0.250000  0.693147 0.055556  0.555556        0.250000           0.693147       45.0    6691.0 indoor_hard
+        elo 0.232445  0.662000 0.114886  0.622222        0.232445           0.662000       45.0    6691.0 indoor_hard
+point_share 0.188585  0.573359 0.066114  0.713757        0.232445           0.662000       45.0    6691.0 indoor_hard
+   logistic 0.170528  0.513542 0.036950  0.745422        0.228925           0.650977       45.0    6691.0 indoor_hard
+Saved: M2/results/tml_monthly/paris

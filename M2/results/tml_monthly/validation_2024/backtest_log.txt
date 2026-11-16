@@ -1,0 +1,23 @@
+C:\Users\emmat\ECE-473-Final-Project\M1\paris_forecast\ratings.py:23: UserWarning: A NumPy version >=1.23.5 and <2.3.0 is required for this version of SciPy (detected version 2.5.3)
+  import scipy.sparse as sp
+2024-01: trained on 2445 matches (+45001 TML serve, +45868 TML results); predicted 71 matches / 14302 points
+2024-02: trained on 2496 matches (+45757 TML serve, +46624 TML results); predicted 55 matches / 8044 points
+2024-03: trained on 2553 matches (+46591 TML serve, +47458 TML results); predicted 86 matches / 11429 points
+2024-07: trained on 2761 matches (+50025 TML serve, +50903 TML results); predicted 2 matches / 266 points
+2024-08: trained on 2802 matches (+51037 TML serve, +51915 TML results); predicted 72 matches / 12479 points
+2024-09: trained on 2868 matches (+51901 TML serve, +52781 TML results); predicted 29 matches / 4794 points
+2024-10: trained on 2889 matches (+52813 TML serve, +53734 TML results); predicted 42 matches / 5378 points
+2024-11: trained on 2923 matches (+53687 TML serve, +54609 TML results); predicted 23 matches / 2949 points
+2024-12: trained on 2933 matches (+54298 TML serve, +55221 TML results); predicted 10 matches / 1316 points
+      model    brier  log_loss      ece  accuracy  prematch_brier  prematch_log_loss  n_matches  n_points      subset
+     domain 0.120702  0.377220 0.033762  0.829409        0.187997           0.557285      390.0   60957.0    all_hard
+   constant 0.250000  0.693147 0.030769  0.469231        0.250000           0.693147      390.0   60957.0    all_hard
+        elo 0.194533  0.571524 0.043982  0.687179        0.194533           0.571524      390.0   60957.0    all_hard
+point_share 0.144650  0.444587 0.021459  0.789075        0.194533           0.571524      390.0   60957.0    all_hard
+   logistic 0.128007  0.401836 0.039010  0.819707        0.197669           0.579989      390.0   60957.0    all_hard
+     domain 0.114119  0.362763 0.065511  0.850571        0.192176           0.567977       75.0   10042.0 indoor_hard
+   constant 0.250000  0.693147 0.073333  0.426667        0.250000           0.693147       75.0   10042.0 indoor_hard
+        elo 0.197552  0.574627 0.043351  0.693333        0.197552           0.574627       75.0   10042.0 indoor_hard
+point_share 0.132480  0.413036 0.033955  0.814618        0.197552           0.574627       75.0   10042.0 indoor_hard
+   logistic 0.119507  0.382781 0.070302  0.835231        0.203115           0.591260       75.0   10042.0 indoor_hard
+Saved: M2/results/tml_monthly/validation_2024

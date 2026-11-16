@@ -18,6 +18,7 @@ from .schema import KEY, SCORE_COLS, check_predictions, from_paris_tables, match
 from paris_forecast.markov import MatchFormat
 from paris_forecast.model import ForecasterConfig, ParisForecaster
 from paris_forecast.ratings import RatingConfig
+from paris_forecast.tml import drop_mcp_overlap
 
 MODELS = ["domain", "constant", "elo", "point_share", "logistic"]
 
@@ -32,8 +33,14 @@ def load_config(path):
                             k_gap=raw["k_gap"], n0=raw["n0"])
 
 
-def fit_models(matches, evaluation, serve, asof, config):
-    """All five models see identical eligible completed match IDs before cutoff."""
+def fit_models(matches, evaluation, serve, asof, config, supplement=None, results=None):
+    """All five models see identical eligible completed match IDs before cutoff.
+
+    Optional TennisMyLife history, dated before the cutoff with MCP-covered matches
+    dropped: `supplement` serve rows feed the domain ratings and `results` feed the
+    Elo ratings inside every Elo-based baseline. Baselines cannot use serve totals
+    and TML has no point paths, so this is the closest to equal information.
+    """
     asof = pd.Timestamp(asof)
     lo = asof - pd.Timedelta(days=365.25 * config.rating.lookback_years)
     selected = matches[matches.evaluation_eligible & matches.tour_level &
@@ -47,9 +54,13 @@ def fit_models(matches, evaluation, serve, asof, config):
         raise ValueError("Training rows cross forecast cutoff")
     if set(train.match_id) != ids or set(srv.match_id) != ids:
         raise ValueError("The five models do not share exactly the same training matches")
+    history = None
+    if results is not None:
+        history = results[results.date.lt(asof) & results.date.ge(lo)]
+        history = drop_mcp_overlap(history, match_table(train))
     fitted = {}
     for name, cls in BASELINES.items():
-        baseline = cls().fit(train)
+        baseline = cls().fit(train, history=history)
         # During each held-out fold, no outcome updates. In-match updates still
         # consume only the current match's earlier points.
         if name == "elo":
@@ -57,7 +68,15 @@ def fit_models(matches, evaluation, serve, asof, config):
         elif hasattr(baseline, "elo"):
             baseline.elo.update_on_predict = False
         fitted[name] = baseline
-    fitted["domain"] = ParisForecaster(config).fit(srv, asof=asof)
+    domain_serve, n_extra = srv, 0
+    if supplement is not None:
+        extra = supplement[supplement.date.lt(asof) & supplement.date.ge(lo)]
+        extra = drop_mcp_overlap(extra, srv)
+        n_extra = extra.match_id.nunique()
+        domain_serve = pd.concat([srv, extra[srv.columns.intersection(extra.columns)]], ignore_index=True)
+    fitted["domain"] = ParisForecaster(config).fit(domain_serve, asof=asof)
+    fitted["domain"].supplement_matches_ = n_extra
+    fitted["domain"].history_matches_ = 0 if history is None else len(history)
     return fitted, selected
 
 
@@ -158,26 +177,45 @@ def write_bundle(out_dir, matches, points, evaluation, predictions, folds, membe
 
 
 def run_backtest(history, event, out_dir, config, *, start="2025-01-01", end="2026-06-01",
-                 event_asof="2026-11-02", smoke=False, provenance=None):
-    """Monthly expanding historical test, or frozen pre-event Paris test.
+                 event_asof="2026-11-02", smoke=False, provenance=None, supplement=None,
+                 results=None, refit="monthly"):
+    """Expanding-window backtest on held-out historical matches or the Paris event.
 
     History = (matches, points, serve); event=None selects held-out historical
     hard-court matches. Evaluation is a retrospective score-state replay: source
     publication timestamps are unknown, so this is not an as-published/live test.
+
+    refit="monthly": historical folds refit on the 1st of each month; Paris is
+    frozen before the event. refit="daily": every model refits before each test
+    day on all results from earlier days (a live market maker updating after
+    finished matches); for Paris, earlier rounds join the training history.
+    Matches on the same day never see each other.
     """
+    if refit not in ("monthly", "daily"):
+        raise ValueError("refit must be 'monthly' or 'daily'")
     hm, hp, hs = history
+    if event is not None and refit == "daily":
+        em, ep, es = event
+        hm = pd.concat([hm, em[hm.columns]], ignore_index=True)
+        hp = pd.concat([hp, ep[hp.columns]], ignore_index=True)
+        hs = pd.concat([hs, es[hs.columns]], ignore_index=True)
     historical_eval = from_paris_tables(hm[hm.tour_level], hp)
     if event is None:
         candidates = hm[hm.evaluation_eligible & hm.tour_level & hm.surface.eq("Hard") &
                         hm.date.ge(pd.Timestamp(start)) & hm.date.lt(pd.Timestamp(end))].copy()
         if smoke:
             candidates = candidates.sort_values(["date", "match_id"]).head(3)
-        candidates["fold"] = candidates.date.dt.to_period("M").astype(str)
-        folds_to_run = [(label, pd.Timestamp(label + "-01"), group)
-                        for label, group in candidates.groupby("fold", sort=True)]
+        if refit == "daily":
+            candidates["fold"] = candidates.date.dt.strftime("%Y-%m-%d")
+            folds_to_run = [(label, pd.Timestamp(label), group)
+                            for label, group in candidates.groupby("fold", sort=True)]
+        else:
+            candidates["fold"] = candidates.date.dt.to_period("M").astype(str)
+            folds_to_run = [(label, pd.Timestamp(label + "-01"), group)
+                            for label, group in candidates.groupby("fold", sort=True)]
         target_points = hp[hp.match_id.isin(candidates.match_id)]
         target_eval = historical_eval[historical_eval.match_id.isin(candidates.match_id)]
-        protocol = "monthly_refit_frozen_within_month"
+        protocol = "daily_refit_walk_forward" if refit == "daily" else "monthly_refit_frozen_within_month"
     else:
         em, ep, _ = event
         candidates = em[em.evaluation_eligible & em.surface.eq("Hard")].copy()
@@ -187,13 +225,18 @@ def run_backtest(history, event, out_dir, config, *, start="2025-01-01", end="20
             raise ValueError("Event training cutoff is after an evaluation match")
         target_points = ep[ep.match_id.isin(candidates.match_id)]
         target_eval = from_paris_tables(candidates, target_points)
-        folds_to_run = [("paris_2026", pd.Timestamp(event_asof), candidates)]
-        protocol = "frozen_pre_event_no_cross_match_updates"
+        if refit == "daily":
+            folds_to_run = [(f"paris_{day:%Y-%m-%d}", day, group)
+                            for day, group in candidates.groupby("date", sort=True)]
+            protocol = "daily_refit_walk_forward_event"
+        else:
+            folds_to_run = [("paris_2026", pd.Timestamp(event_asof), candidates)]
+            protocol = "frozen_pre_event_no_cross_match_updates"
     if candidates.empty:
         raise ValueError("No evaluation matches for requested interval")
     combined, folds, membership, diagnostics = {name: [] for name in MODELS}, [], [], []
     for label, cutoff, test_matches in folds_to_run:
-        fitted, training = fit_models(hm, historical_eval, hs, cutoff, config)
+        fitted, training = fit_models(hm, historical_eval, hs, cutoff, config, supplement, results)
         if set(training.match_id) & set(test_matches.match_id):
             raise ValueError("Training/test overlap")
         test_eval = target_eval[target_eval.match_id.isin(test_matches.match_id)]
@@ -203,22 +246,36 @@ def run_backtest(history, event, out_dir, config, *, start="2025-01-01", end="20
             combined[name].append(p)
         diagnostics.append(known.assign(fold=label))
         fold = {"fold": label, "asof_exclusive": str(cutoff.date()),
-                "n_train_matches": len(training), "n_test_matches": len(test_matches),
+                "n_train_matches": len(training),
+                "n_domain_supplement_matches": fitted["domain"].supplement_matches_,
+                "n_baseline_history_matches": fitted["domain"].history_matches_,
+                "n_test_matches": len(test_matches),
                 "n_test_points": len(test_eval), "max_train_date": str(training.date.max().date()),
                 "min_test_date": str(test_matches.date.min().date()),
                 "max_test_date": str(test_matches.date.max().date()),
                 "data_age_days": int((cutoff - training.date.max()).days),
                 "training_id_sha256": hashlib.sha256("\n".join(sorted(training.match_id)).encode()).hexdigest()}
         folds.append(fold)
-        for role, frame in [("train", training), ("test", test_matches)]:
+        # Daily folds record only test membership; training_id_sha256 identifies the train set.
+        roles = [("test", test_matches)] if refit == "daily" else [("train", training), ("test", test_matches)]
+        for role, frame in roles:
             membership.extend({"fold": label, "role": role, "match_id": m.match_id,
                                "date": str(m.date.date())} for m in frame.itertuples())
-        print(f"{label}: trained on {len(training)} matches; predicted {len(test_matches)} matches / {len(test_eval)} points", flush=True)
+        print(f"{label}: trained on {len(training)} matches (+{fitted['domain'].supplement_matches_} TML serve, +{fitted['domain'].history_matches_} TML results); predicted {len(test_matches)} matches / {len(test_eval)} points", flush=True)
     pred = {name: pd.concat(parts, ignore_index=True) for name, parts in combined.items()}
     manifest = {"protocol": protocol, "smoke_only": smoke, "config": asdict(config),
                 "settings_provenance": "existing M1 chosen_config.json; no tuning on these holdouts",
                 "history_policy": f"same strict eligible tour matches, all surfaces, {config.rating.lookback_years:g}-year lookback, date < cutoff",
-                "baseline_policy": "Elo updates batched by date in training; frozen across test matches",
+                "baseline_policy": ("Elo updates batched by date in training; frozen within each fold"
+                                    + ("; every model refits before each test day" if refit == "daily" else "")),
+                "domain_supplement": ("none" if supplement is None else
+                                      "TennisMyLife serve totals; dated at tournament start + conservative "
+                                      "length, date < cutoff, MCP-covered matches dropped; "
+                                      f"levels={sorted(supplement.level.unique())}"),
+                "baseline_history": ("none" if results is None else
+                                     "TennisMyLife match results feed every Elo rating (elo, point_share, "
+                                     "logistic); same dating, cutoff and MCP-overlap rules; "
+                                     f"levels={sorted(results.level.unique())}"),
                 "availability_caveat": "retrospective source snapshot; historical publication time unavailable",
                 "input_provenance": provenance or {}}
     return write_bundle(out_dir, candidates, target_points, target_eval, pred, folds, membership,

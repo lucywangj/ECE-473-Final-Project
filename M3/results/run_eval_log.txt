@@ -1,0 +1,155 @@
+evaluation set: 4538 of 4853 matched events (valid pre-match book)
+{'250': 1074, 'Q': 1050, 'M': 1046, 'G': 704, '500': 631, 'F': 30, 'C': 3}
+
+== Forecast accuracy, all events ==
+             forecast     n  logloss   brier  accuracy  dlogloss_vs_market   ci_lo   ci_hi
+0           p_market  4538   0.5884  0.2026    0.6798              0.0000  0.0000  0.0000
+1              p_elo  4538   0.6196  0.2158    0.6565              0.0312  0.0244  0.0379
+2  p_elo_rank_markov  4538   0.6078  0.2106    0.6695              0.0194  0.0137  0.0249
+3    p_logistic_full  4538   0.6018  0.2079    0.6772              0.0134  0.0084  0.0185
+4              p_gbm  4538   0.6022  0.2081    0.6741              0.0138  0.0086  0.0188
+5              p_mlp  4538   0.6027  0.2084    0.6692              0.0143  0.0092  0.0197
+6         p_ensemble  4538   0.6010  0.2076    0.6752              0.0126  0.0076  0.0177
+
+== Rolling market+model combination (months with >=600 earlier events; n=3892) ==
+                    forecast     n  logloss   brier  accuracy  dlogloss_vs_market   ci_lo   ci_hi
+0                  p_market  3892   0.5929  0.2043    0.6750              0.0000  0.0000  0.0000
+1                     p_elo  3892   0.6215  0.2164    0.6570              0.0286  0.0213  0.0360
+2         p_elo_rank_markov  3892   0.6123  0.2123    0.6665              0.0194  0.0132  0.0259
+3           p_logistic_full  3892   0.6061  0.2095    0.6747              0.0132  0.0075  0.0190
+4                     p_gbm  3892   0.6063  0.2097    0.6727              0.0134  0.0078  0.0192
+5                     p_mlp  3892   0.6063  0.2097    0.6673              0.0134  0.0075  0.0194
+6                p_ensemble  3892   0.6050  0.2091    0.6719              0.0121  0.0066  0.0179
+7               p_stack_elo  3892   0.5945  0.2050    0.6739              0.0016  0.0002  0.0029
+8   p_stack_elo_rank_markov  3892   0.5940  0.2047    0.6778              0.0011  0.0001  0.0021
+9     p_stack_logistic_full  3892   0.5936  0.2045    0.6770              0.0007 -0.0004  0.0017
+10              p_stack_gbm  3892   0.5937  0.2046    0.6770              0.0008 -0.0002  0.0018
+11              p_stack_mlp  3892   0.5936  0.2046    0.6763              0.0007 -0.0004  0.0017
+12         p_stack_ensemble  3892   0.5936  0.2045    0.6765              0.0007 -0.0004  0.0017
+
+== By segment ==
+                        segment    forecast     n  logloss  dlogloss_vs_market   ci_lo   ci_hi
+0  lvl_group=ATP 250/500/other    p_market  2788   0.5945              0.0000  0.0000  0.0000
+1  lvl_group=ATP 250/500/other  p_ensemble  2788   0.6074              0.0130  0.0065  0.0199
+2  lvl_group=ATP 250/500/other       p_elo  2788   0.6220              0.0275  0.0190  0.0361
+0         lvl_group=Grand Slam    p_market   704   0.5309              0.0000  0.0000  0.0000
+1         lvl_group=Grand Slam  p_ensemble   704   0.5489              0.0180  0.0033  0.0334
+2         lvl_group=Grand Slam       p_elo   704   0.5811              0.0502  0.0304  0.0706
+0            lvl_group=Masters    p_market  1046   0.6109              0.0000  0.0000  0.0000
+1            lvl_group=Masters  p_ensemble  1046   0.6191              0.0081 -0.0013  0.0174
+2            lvl_group=Masters       p_elo  1046   0.6394              0.0284  0.0155  0.0406
+0                      liq=low    p_market  1513   0.5824              0.0000  0.0000  0.0000
+1                      liq=low  p_ensemble  1513   0.5981              0.0157  0.0080  0.0233
+2                      liq=low       p_elo  1513   0.6211              0.0387  0.0275  0.0494
+0                      liq=mid    p_market  1512   0.5852              0.0000  0.0000  0.0000
+1                      liq=mid  p_ensemble  1512   0.6012              0.0159  0.0082  0.0239
+2                      liq=mid       p_elo  1512   0.6212              0.0360  0.0243  0.0474
+0                     liq=high    p_market  1513   0.5975              0.0000  0.0000  0.0000
+1                     liq=high  p_ensemble  1513   0.6038              0.0063 -0.0044  0.0170
+2                     liq=high       p_elo  1513   0.6166              0.0190  0.0062  0.0316
+0                 surface=Clay    p_market  1150   0.5914              0.0000  0.0000  0.0000
+1                 surface=Clay  p_ensemble  1150   0.6026              0.0112  0.0024  0.0202
+2                 surface=Clay       p_elo  1150   0.6172              0.0258  0.0130  0.0392
+0                surface=Grass    p_market   526   0.5829              0.0000  0.0000  0.0000
+1                surface=Grass  p_ensemble   526   0.5947              0.0118 -0.0060  0.0309
+2                surface=Grass       p_elo   526   0.6303              0.0474  0.0197  0.0734
+0                 surface=Hard    p_market  2862   0.5882              0.0000  0.0000  0.0000
+1                 surface=Hard  p_ensemble  2862   0.6016              0.0133  0.0068  0.0196
+2                 surface=Hard       p_elo  2862   0.6187              0.0304  0.0229  0.0380
+
+== Encompassing regression y ~ logit(market) + logit(model) (in-sample) ==
+                model  intercept  b_market  b_model  lr_stat  p_value
+0              p_elo    -0.0117    1.0320  -0.0610   0.5517   0.4576
+1  p_elo_rank_markov    -0.0115    0.9457   0.0627   0.4761   0.4902
+2    p_logistic_full    -0.0108    0.8614   0.1663   3.1472   0.0761
+3              p_gbm    -0.0112    0.8886   0.1266   1.8941   0.1687
+4              p_mlp    -0.0107    0.8795   0.1325   2.4297   0.1191
+5         p_ensemble    -0.0108    0.8669   0.1537   2.6427   0.1040
+
+== Single features vs market residual (in-sample, Bonferroni over 27 tests) ==
+          feature  coef_per_sd  lr_stat  p_value  bonferroni_sig
+18  d_ev_matches       0.0642   3.3722   0.0663           False
+13         d_m30       0.0612   3.2705   0.0705           False
+16    d_prev_min       0.0539   2.4692   0.1161           False
+22     d_elo_mom      -0.0504   2.3081   0.1287           False
+12         d_m14       0.0487   2.1642   0.1413           False
+24        d_lpts       0.0758   1.9974   0.1576           False
+6         d_ssrv       0.0474   1.9282   0.1650           False
+15        d_min7       0.0426   1.6462   0.1995           False
+17   d_prev_sets       0.0426   1.5633   0.2112           False
+11        d_rest      -0.0740   1.2952   0.2551           False
+7         d_sret       0.0353   1.0324   0.3096           False
+23       d_lrank      -0.0520   0.9050   0.3414           False
+
+== Market calibration ==
+          mbin    n  mean_mid  win_rate  mean_model
+0  (0.0, 0.1]  142     0.064     0.085       0.129
+1  (0.1, 0.2]  282     0.157     0.145       0.210
+2  (0.2, 0.3]  477     0.255     0.268       0.292
+3  (0.3, 0.4]  701     0.355     0.334       0.382
+4  (0.4, 0.5]  681     0.445     0.468       0.457
+5  (0.5, 0.6]  615     0.556     0.538       0.537
+6  (0.6, 0.7]  709     0.649     0.650       0.625
+7  (0.7, 0.8]  489     0.748     0.738       0.708
+8  (0.8, 0.9]  308     0.844     0.825       0.791
+9  (0.9, 1.0]  134     0.935     0.963       0.873
+
+== Taker backtest: 1 contract at Kalshi ask/bid, 7% fee formula, held to settlement ==
+            forecast  threshold  n_trades  pnl_per_contract   ci_lo   ci_hi     roi  total_pnl
+0             p_elo       0.00      4260           -0.0311 -0.0439 -0.0172 -0.0810  -132.5067
+1             p_elo       0.02      3556           -0.0276 -0.0417 -0.0138 -0.0750   -97.9897
+2             p_elo       0.04      2912           -0.0256 -0.0421 -0.0088 -0.0719   -74.4426
+3             p_elo       0.06      2296           -0.0252 -0.0434 -0.0074 -0.0735   -57.8834
+4             p_elo       0.08      1756           -0.0143 -0.0350  0.0060 -0.0436   -25.1614
+5             p_elo       0.10      1313           -0.0269 -0.0504 -0.0027 -0.0858   -35.2979
+0             p_gbm       0.00      4116           -0.0135 -0.0273  0.0003 -0.0320   -55.7631
+1             p_gbm       0.02      3044           -0.0093 -0.0255  0.0075 -0.0230   -28.3854
+2             p_gbm       0.04      2151           -0.0103 -0.0298  0.0086 -0.0264   -22.2273
+3             p_gbm       0.06      1501           -0.0096 -0.0324  0.0137 -0.0254   -14.4448
+4             p_gbm       0.08       996           -0.0012 -0.0309  0.0258 -0.0034    -1.2253
+5             p_gbm       0.10       672            0.0039 -0.0292  0.0379  0.0112     2.6312
+0             p_mlp       0.00      4118           -0.0174 -0.0308 -0.0033 -0.0391   -71.8018
+1             p_mlp       0.02      3083           -0.0140 -0.0307  0.0015 -0.0327   -43.1722
+2             p_mlp       0.04      2245           -0.0149 -0.0348  0.0039 -0.0359   -33.5238
+3             p_mlp       0.06      1581           -0.0001 -0.0222  0.0232 -0.0002    -0.1338
+4             p_mlp       0.08      1082            0.0077 -0.0193  0.0344  0.0196     8.2927
+5             p_mlp       0.10       715            0.0082 -0.0249  0.0397  0.0218     5.8893
+0        p_ensemble       0.00      4100           -0.0137 -0.0275  0.0001 -0.0327   -56.1218
+1        p_ensemble       0.02      3042           -0.0110 -0.0275  0.0059 -0.0272   -33.3589
+2        p_ensemble       0.04      2136           -0.0135 -0.0324  0.0052 -0.0347   -28.7769
+3        p_ensemble       0.06      1441           -0.0013 -0.0232  0.0222 -0.0034    -1.8193
+4        p_ensemble       0.08       958            0.0140 -0.0150  0.0437  0.0384    13.3685
+5        p_ensemble       0.10       638            0.0165 -0.0185  0.0515  0.0473    10.5305
+0  p_stack_ensemble       0.00      2468           -0.0308 -0.0495 -0.0130 -0.0549   -76.1364
+1  p_stack_ensemble       0.02       174           -0.0014 -0.0678  0.0667 -0.0024    -0.2352
+2  p_stack_ensemble       0.04         7            0.4000  0.2087  0.5611  0.9032     2.8001
+3  p_stack_ensemble       0.06         1               NaN     NaN     NaN     NaN        NaN
+4  p_stack_ensemble       0.08         0               NaN     NaN     NaN     NaN        NaN
+5  p_stack_ensemble       0.10         0               NaN     NaN     NaN     NaN        NaN
+0       p_stack_gbm       0.00      2405           -0.0315 -0.0486 -0.0133 -0.0562   -75.7693
+1       p_stack_gbm       0.02       190           -0.0169 -0.0838  0.0495 -0.0308    -3.2204
+2       p_stack_gbm       0.04         8            0.1527 -0.1499  0.4284  0.3338     1.2219
+3       p_stack_gbm       0.06         3               NaN     NaN     NaN     NaN        NaN
+4       p_stack_gbm       0.08         0               NaN     NaN     NaN     NaN        NaN
+5       p_stack_gbm       0.10         0               NaN     NaN     NaN     NaN        NaN
+
+== Pre-match market making on Kalshi's real tape (last 6h before start), $ per event, size 10, |inv|<=100 ==
+    half      mm  n_events  mean_pnl  ci_lo  ci_hi  fills  volume  abs_final_inv
+0  0.01   blend      3892    -0.023 -0.287  0.240  2.830  28.302         10.239
+1  0.01  market      3892    -0.120 -0.254  0.014  2.812  28.124          3.962
+2  0.01   model      3892     0.469 -0.246  1.195  4.224  42.240         34.142
+3  0.02   blend      3892     0.081 -0.102  0.262  1.465  14.648          5.455
+4  0.02  market      3892    -0.083 -0.183  0.020  1.285  12.847          2.210
+5  0.02   model      3892     0.500 -0.186  1.187  3.582  35.822         30.488
+6  0.03   blend      3892     0.044 -0.092  0.177  0.810   8.104          2.688
+7  0.03  market      3892    -0.063 -0.154  0.029  0.775   7.752          1.580
+8  0.03   model      3892     0.496 -0.151  1.130  3.078  30.779         26.637
+
+== Paired differences ==
+    half            diff   mean  ci_lo  ci_hi  share_better
+0  0.01  model - market  0.589 -0.099  1.282         0.329
+1  0.01  blend - market  0.097 -0.189  0.385         0.321
+2  0.02  model - market  0.583 -0.080  1.253         0.290
+3  0.02  blend - market  0.164 -0.028  0.349         0.186
+4  0.03  model - market  0.559 -0.086  1.178         0.252
+5  0.03  blend - market  0.108 -0.029  0.238         0.098

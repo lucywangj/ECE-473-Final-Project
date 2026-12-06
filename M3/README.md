@@ -1,0 +1,158 @@
+# M3: benchmarking a tennis model against real Kalshi prices
+
+This responds to the M2 feedback ("basic ML project with limited data and testing; to be
+competitive you must outperform Kalshi market makers"). It implements the revamped plan
+on real data and records where that plan works and where it does not.
+
+## Critique of the revamped plan
+
+| Plan step | Assessment | What we did |
+|---|---|---|
+| Deep neural net on tennis features | The bottleneck is information, not model capacity. Pre-match tennis outcomes have few useful signals, and a DNN on a few thousand tabular rows rarely beats a tuned GBM or logistic model. The plan must also show the result is not leaked. | Logistic, GBM and MLP (sklearn; torch is not installed) on the same features, refit monthly. They finish within 0.002 log-loss of each other, so model class does not matter here. |
+| Market-price forecast as the baseline | Right idea, but the Kalshi mid is not a baseline: it is the **bar to clear**. It aggregates every bettor's information, including ours. | The Kalshi mid at a verified pre-match time is the reference forecast. |
+| "When each score became available" for the in-play comparison | **This is the plan's main blocker.** Our point data (MCP, TennisRace for Paris) has no per-point timestamps, and Kalshi gives 1-minute candles while points come every ~40 s. A point-level in-play comparison cannot be built without a timestamped score feed. | Pre-match is aligned exactly. In-play is tested with Kalshi-only data (efficiency, over-reaction). |
+| Same MM strategy driven by each forecast | Good design, but the result depends entirely on the fill model, which must come from **real trades**, not simulated order flow (M2's synthetic noise/informed/courtsider traders). | Passive quoting is replayed on Kalshi's real 1-minute trade tape (fills only when a real trade printed through our quote), plus a taker test at the real bid/ask with Kalshi's fee. |
+| Missing from the plan | A test of whether the model adds *anything beyond* the market. Beating the market standalone is the wrong target: combining market and model can win even when the model alone loses. | Rolling market+model stacking and an encompassing regression. |
+
+## Data (all real, 2025-06 → 2026-11)
+
+* Kalshi: 5,097 settled `KXATPMATCH` events with 1-minute bid/ask/trade candles
+  (`M2/scripts/collect_kalshi.py`). Median pre-match spread 1–2¢; median 350k contracts traded per market.
+* TennisMyLife: 108k ATP tour / Challenger / qualifying matches, 2015–2026, used for
+  features and training (local only: `M1/scripts/prepare_tml.py --download`).
+* Join: 4,853 events (95%) matched to a TML match; **99.96% agree on the winner**.
+  4,538 events have a valid pre-match book (bid ≥ 1¢, ask ≤ 99¢, spread ≤ 10¢).
+* Data fix (2026-12-06): Kalshi's API switched to `*_dollars` / `*_fp` fields around
+  2026-09-29, and the collector's parser dropped every price after that date, including
+  all of Paris 2026. `M2/scripts/collect_kalshi.py` now reads both formats. Every number
+  below is from the rebuilt data.
+* Pre-match decision time `T = settlement − TML match duration − 15 min`. Check: the mid
+  moves 0.07 in total over the 30 min before T, versus 0.60 over the 30 min after the
+  estimated start, so T is genuinely pre-match.
+
+## Model
+
+`kalshi_bench/features.py`, one chronological pass with no look-ahead: overall and
+surface Elo, opponent-adjusted serve and return ratings (overall and per surface) with
+the Markov match probability they imply, rank and points, workload (rest, matches in the
+last 14 and 30 days, minutes in the last 3 and 7 days, length of the previous match at
+this event), form, Elo momentum, retirement history, H2H, age, height, handedness, level,
+round, best-of. Swap-symmetric training; monthly walk-forward refits with a 7-day guard.
+
+**Leakage found and fixed along the way.** The first run showed the model beating Kalshi by
+0.045 log-loss, with a +15% taker ROI. The cause: the round label `"QF".startswith("Q")`
+dated quarterfinals as qualifying matches, so QF results entered the features of earlier
+rounds. Olympic bronze-medal matches and inconsistent tournament start dates caused
+smaller cases of the same problem. `check_round_order` now refuses to build features if any
+player's matches are processed out of round order, and `M3/tests/` covers these cases.
+Lesson: an apparent edge over a liquid market is a bug until proven otherwise.
+
+## Results
+
+Reproduce (after the TML download): `python M3/kalshi_bench/features.py`,
+`python M3/scripts/build_matched.py`, `python M3/scripts/run_models.py`,
+`python M3/scripts/run_eval.py`, `python M3/scripts/run_timing.py`. Tables are in `M3/results/`.
+
+**1. Pre-match accuracy (4,538 events; Δ = model − market log-loss, 95% bootstrap CI)**
+
+| forecast | log-loss | Brier | Δ vs market |
+|---|---|---|---|
+| Kalshi mid | **0.5884** | **0.2026** | — |
+| Elo | 0.6196 | 0.2158 | +0.031 [0.024, 0.038] |
+| Elo + rank + Markov | 0.6078 | 0.2106 | +0.019 [0.014, 0.025] |
+| logistic, all features | 0.6018 | 0.2079 | +0.013 [0.008, 0.019] |
+| GBM | 0.6022 | 0.2081 | +0.014 [0.009, 0.019] |
+| MLP | 0.6027 | 0.2084 | +0.014 [0.009, 0.020] |
+| ensemble | 0.6010 | 0.2076 | +0.013 [0.008, 0.018] |
+
+The richer feature set closes about 60% of the gap between Elo and Kalshi, but the market
+is still significantly better. That holds in every segment: Slams +0.018, Masters +0.008
+(CI includes 0), ATP 250/500 +0.013, and on every surface. The gap is smallest in the
+most liquid third of markets (+0.006, CI includes 0).
+
+**2. Does the model add information beyond the market?** Barely, and not significantly.
+In the rolling stack `P = σ(a + b·logit(mid) + c·logit(model))`, fit only on earlier months,
+the result is +0.0007 log-loss [−0.0004, 0.0017] versus the market alone. In the
+in-sample encompassing regression the model coefficient is 0.15 against 0.87 for the
+market (likelihood-ratio p = 0.10). No single feature (fatigue, rest, serve/return, age,
+etc.) significantly explains the market's errors after Bonferroni correction.
+
+**3. When is the market beatable?** On 1,897 events with quotes at every horizon, the gap
+(model − market) grows from **+0.008 [0.002, 0.014] at T−24h** to +0.010 at T−6h and T−1h,
+and to +0.017 at T. Kalshi absorbs information in the final hours (late news, physical
+condition, smart money). Our public-data model is closest to the market a day out.
+
+**4. Trading at real quotes** (1 contract, Kalshi fee 0.07·P·(1−P), held to settlement):
+
+* Taker, buying whenever model − ask > θ: every model loses at θ ≤ 0.04 (ensemble
+  −1.1¢ to −1.4¢ per contract; Elo −2.6¢ to −3.1¢, significant). At θ = 0.08–0.10 the
+  ensemble shows +1.4¢ to +1.7¢, but the CIs include 0 and this is the best of many thresholds.
+* Market making on the real tape (last 6 h before the start, size 10, |inventory| ≤ 100):
+
+| quoting around | half-spread 2¢: $ / event [95% CI] | contracts traded / event | \|final inventory\| |
+|---|---|---|---|
+| Kalshi mid ("market MM") | −0.08 [−0.18, 0.02] | 13 | 2 |
+| our model | +0.50 [−0.19, 1.19] | 36 | 30 |
+| market+model blend | +0.08 [−0.10, 0.26] | 15 | 5 |
+
+Quoting around the mid roughly breaks even: spread capture is offset by adverse
+selection. The model MM's higher mean comes from carrying a directional inventory (its
+disagreement with the market), not from better market making, and it is not significant.
+
+**5. In-play efficiency** (35k snapshots, 4,675 events): Kalshi's in-play prices are well
+calibrated (coefficient on logit(mid) = 1.02 [0.96, 1.08]), and the 5-minute price change
+has no predictive power beyond the current price (0.06 [−0.00, 0.13]). Fading 5-minute
+moves loses −2¢ to −3¢ per contract (significant); following them is about −1¢ (n.s.).
+At 1-minute resolution there is no over-reaction to exploit.
+
+## What this means for the project
+
+1. **The honest headline:** using public data and standard ML (including a neural net),
+   we could not beat Kalshi's pre-match ATP prices. Over 4,500 real markets, Kalshi beats
+   Elo by 0.031 log-loss and our best model by 0.013, and the model adds no significant
+   information on top of the market. With leakage-checked, real-quote trading
+   backtests, that is a substantive and defensible result, and much stronger
+   evidence than M2's 45-match Paris simulation.
+2. **A bigger DNN is not the next step.** The ML models already agree within 0.002, so any
+   remaining edge has to come from new information or from speed:
+   * **Latency in play.** The only source of in-play edge is reacting to a point before
+     the market does, which needs a timestamped point feed. That is the "score
+     availability" step the plan assumed. If the team can get one (official live-score
+     API or scraped live-scoring timestamps), our in-play Markov model can be tested
+     properly against the Kalshi tape.
+   * **Earlier horizons.** The model is closest to the market a day out. Testing quotes
+     posted at market open (thinner markets) is the most promising pre-match angle.
+   * **Information the market lacks.** Examples: Match Charting shot-level tendencies,
+     travel and time-zone changes, schedule and court conditions. Each new feature can be
+     checked cheaply with `market_residual_features.csv`'s test (does it explain y − mid?).
+3. **Market making as a business, not a forecast.** For an MM the question is spread capture
+   versus adverse selection on the real tape (here ≈ 0), and how the result depends on
+   quote width, inventory limits and the Kalshi maker fee (`maker_fee_rate`). That can be
+   studied with this simulator without beating the market's forecast.
+
+## Workstreams 1–3 (2026-12-06)
+
+These follow up on the next steps above. Details are in each folder's README.
+
+| | Question | Answer |
+|---|---|---|
+| [ws1_news](ws1_news/README.md) | Do news signals extracted by an LLM (injury, withdrawal, fatigue, form) beat Kalshi pre-match? | **No.** 4,678 timestamped articles from 2 outlets; hand-extracted LLM signals on a 200-event pilot, regex signals on all 4,538 events; 1,452 events settled after the extractor's knowledge cutoff. No signal explains the market's errors after Bonferroni correction; stacking is +0.002 log-loss [−0.001, 0.004] (n.s.) on the clean set and +0.004 [0.001, 0.006] (worse) on all events; news-driven taker rules lose or break even. The market barely moves between publication and T, so it had already priced the news. |
+| [ws2_inplay](ws2_inplay/README.md) | Can points be timed against Kalshi's tape, and does the in-play domain model beat Kalshi? | **Timing: yes. Model: no.** 262 matches (Paris 2026 + 217 charted 2025–26 matches) aligned with a model-independent fit. Synthetic test: median error 1 min. Real data: match length within 2.0 min of official. Domain model vs mid: +0.014 log-loss [−0.009, 0.036]; it adds nothing beyond the market (encompassing coefficient 0.29 [−0.29, 0.84]) and shows no lead over Kalshi once the score is delayed 1–2 min. A real latency edge needs a timestamped live score feed. |
+| [ws3_mm](ws3_mm/README.md) | Does the model help a market maker trading on the real tape? | **Only early, as a filter.** Mid-quoting earns about 3¢ of spread per contract but loses about 4¢ to adverse selection. T−24h → T−6h, test period: pulling quotes the model says are mispriced by > 4¢ beats mid-quoting by **+$0.60 per event [0.38, 0.82]**, robust to fill model and maker fee. Early prices drift about a third of the way toward the model (slope 0.36 [0.29, 0.43]). Not significant in the last 6 h. |
+
+**Overall finding.** Kalshi's final pre-match and in-play prices incorporate everything we
+could add: richer stats, ML models, news text and point-level in-play modelling. Our one
+measurable edge is **early**: a day before the match, Kalshi's price is less complete, and
+our public-data model predicts part of its later move. A market maker can monetise that
+modestly by not quoting into the drift. This matches the horizon result in section 3 above.
+
+## Caveats
+
+* The fill model assumes we would have been filled whenever a real trade printed through
+  our price (or at our price when we were alone at the best price). It ignores queue
+  position and how our presence would change other traders' behaviour, and candles only
+  show each minute's min/max trade price.
+* T relies on TML durations and on settlement following the match end. The pre/post
+  volatility check supports it, but individual events can be off.
+* One market per event (alphabetical ticker); the two sides of an event are near mirror images.
+* Fees are approximated per contract, without Kalshi's per-order rounding up to the cent.

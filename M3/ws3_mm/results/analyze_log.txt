@@ -1,0 +1,411 @@
+events 3892 (train 1071, test 2821); split at 2026-03-01 by settlement time
+blend uses rolling stack coefficients fit on earlier months only; months: ['2025-10', '2025-11', '2025-12', '2026-01', '2026-02', '2026-03', '2026-04', '2026-05', '2026-06', '2026-07', '2026-08', '2026-09', '2026-10', '2026-11']
+
+== Strategies selected on the TRAINING period (max mean $/event, fee 0, base fill) ==
+window              label                        strategy  train_pnl  train_lo  train_hi  train_fills
+  late     a_baseline_mid            mid|h3|sk0.05|inv100     -0.191    -0.440     0.045        1.214
+  late     b_model_filter mid|h2|sk0.05|inv100|d0.02-pull      0.116    -0.237     0.477        0.764
+  late            c_blend           blend|h2|sk0.0|inv100      0.348    -0.523     1.246        2.993
+  late     d_mid_skew_inv             mid|h3|sk0.2|inv100     -0.048    -0.190     0.095        1.317
+  late        e_liquidity  mid|h2|sk0.05|inv100|a1.0-v200     -0.035    -0.275     0.198        1.551
+  late ref_model_centered          model|h3|sk0.05|inv100     -0.258    -1.570     1.070        4.260
+ early     a_baseline_mid            mid|h3|sk0.05|inv100     -0.323    -0.679     0.032        1.425
+ early     b_model_filter mid|h2|sk0.05|inv100|d0.04-pull      0.372    -0.009     0.788        0.905
+ early            c_blend           blend|h3|sk0.0|inv100     -0.168    -0.609     0.288        1.410
+ early     d_mid_skew_inv             mid|h3|sk0.05|inv50     -0.266    -0.560     0.028        1.349
+ early        e_liquidity mid|h2|sk0.05|inv100|a1.0-v1000      0.110    -0.029     0.248        0.557
+ early ref_model_centered          model|h3|sk0.05|inv100     -0.155    -1.085     0.783        2.864
+
+== Selection-bias check: train vs test mean for the top-5 training strategies per window (base fill) ==
+late                                  train   test
+strategy                                     
+blend|h2|sk0.0|inv100            0.348  0.195
+mid|h2|sk0.05|inv100|d0.02-pull  0.116  0.088
+mid|h2|sk0.05|inv100|d0.04-pull  0.115  0.106
+blend|h3|sk0.0|inv100            0.082  0.227
+blend|h2|sk0.05|inv100           0.076  0.088
+early                                  train   test
+strategy                                     
+mid|h2|sk0.05|inv100|d0.04-pull  0.372  0.380
+mid|h1|sk0.05|inv100|d0.02-pull  0.357  0.460
+mid|h2|sk0.05|inv100|d0.06-pull  0.348  0.357
+mid|h3|sk0.05|inv100|d0.06-pull  0.334  0.300
+mid|h1|sk0.05|inv100|d0.04-pull  0.331  0.431
+
+== TEST period (2026-03-01 onward), base fill, no maker fee, inventory held to settlement: $ per event ==
+window              label    n    pnl  ci_lo  ci_hi  diff_vs_base  diff_lo  diff_hi  share_better  share_worse  fills  volume  abs_inv  pnl_sd
+  late     a_baseline_mid 2821 -0.020 -0.092  0.055         0.000    0.000    0.000         0.000        0.000  0.603   5.910    0.939   2.006
+  late     b_model_filter 2821  0.088 -0.069  0.250         0.108   -0.046    0.268         0.048        0.063  0.376   3.706    2.104   4.250
+  late            c_blend 2821  0.195 -0.190  0.598         0.215   -0.176    0.605         0.134        0.100  1.314  12.605    8.043  10.685
+  late     d_mid_skew_inv 2821 -0.038 -0.090  0.016        -0.018   -0.067    0.028         0.026        0.033  0.666   6.515    0.539   1.423
+  late        e_liquidity 2821 -0.038 -0.122  0.045        -0.018   -0.077    0.041         0.054        0.066  0.985   9.775    1.251   2.225
+  late ref_model_centered 2821  0.770  0.055  1.483         0.790    0.072    1.501         0.235        0.310  2.939  26.641   23.524  19.412
+ early     a_baseline_mid 2782 -0.220 -0.401 -0.048         0.000    0.000    0.000         0.000        0.000  1.343  11.289    3.575   4.760
+ early     b_model_filter 2782  0.380  0.171  0.599         0.600    0.380    0.820         0.150        0.152  0.907   7.630    3.712   5.883
+ early            c_blend 2782  0.143 -0.161  0.443         0.363    0.105    0.619         0.171        0.092  1.259  10.304    5.394   8.090
+ early     d_mid_skew_inv 2782 -0.219 -0.383 -0.062         0.002   -0.037    0.039         0.007        0.004  1.307  10.922    3.430   4.314
+ early        e_liquidity 2782  0.005 -0.076  0.086         0.226    0.083    0.376         0.148        0.112  1.070  10.543    1.434   2.172
+ early ref_model_centered 2782  1.124  0.458  1.824         1.345    0.692    2.027         0.307        0.316  3.288  26.816   21.661  17.944
+
+== TEST: alternative PnL accounting (mtm_end: inventory marked at window-end mid; liq_end: flattened at window-end bid/ask with taker fee; maker: 0.0175*P*(1-P) maker fee) ==
+window     pnl_def              label    pnl  ci_lo  ci_hi  diff_vs_base  diff_lo  diff_hi
+  late pnl_mtm_end     a_baseline_mid -0.034 -0.061 -0.009         0.000    0.000    0.000
+  late pnl_mtm_end     b_model_filter  0.030 -0.037  0.098         0.064   -0.008    0.138
+  late pnl_mtm_end            c_blend  0.015 -0.104  0.129         0.049   -0.069    0.164
+  late pnl_mtm_end     d_mid_skew_inv -0.055 -0.078 -0.033        -0.020   -0.038   -0.002
+  late pnl_mtm_end        e_liquidity -0.053 -0.087 -0.022        -0.018   -0.039    0.001
+  late pnl_mtm_end ref_model_centered -0.035 -0.154  0.083        -0.000   -0.123    0.121
+ early pnl_mtm_end     a_baseline_mid -0.141 -0.203 -0.083         0.000    0.000    0.000
+ early pnl_mtm_end     b_model_filter  0.283  0.203  0.375         0.424    0.320    0.538
+ early pnl_mtm_end            c_blend  0.017 -0.073  0.114         0.158    0.067    0.261
+ early pnl_mtm_end     d_mid_skew_inv -0.137 -0.195 -0.083         0.004   -0.006    0.015
+ early pnl_mtm_end        e_liquidity  0.002 -0.031  0.034         0.142    0.096    0.192
+ early pnl_mtm_end ref_model_centered  0.283  0.168  0.410         0.424    0.292    0.568
+  late pnl_liq_end     a_baseline_mid -0.057 -0.085 -0.031         0.000    0.000    0.000
+  late pnl_liq_end     b_model_filter -0.019 -0.086  0.050         0.039   -0.034    0.114
+  late pnl_liq_end            c_blend -0.167 -0.289 -0.053        -0.110   -0.231    0.008
+  late pnl_liq_end     d_mid_skew_inv -0.068 -0.092 -0.045        -0.011   -0.029    0.007
+  late pnl_liq_end        e_liquidity -0.083 -0.118 -0.050        -0.025   -0.046   -0.005
+  late pnl_liq_end ref_model_centered -0.556 -0.681 -0.434        -0.499   -0.629   -0.373
+ early pnl_liq_end     a_baseline_mid -0.216 -0.279 -0.157         0.000    0.000    0.000
+ early pnl_liq_end     b_model_filter  0.203  0.125  0.294         0.419    0.316    0.533
+ early pnl_liq_end            c_blend -0.096 -0.186 -0.002         0.120    0.029    0.220
+ early pnl_liq_end     d_mid_skew_inv -0.209 -0.267 -0.154         0.007   -0.003    0.019
+ early pnl_liq_end        e_liquidity -0.028 -0.061  0.004         0.188    0.140    0.240
+ early pnl_liq_end ref_model_centered -0.174 -0.288 -0.047         0.042   -0.092    0.187
+  late   pnl_maker     a_baseline_mid -0.042 -0.113  0.034         0.000    0.000    0.000
+  late   pnl_maker     b_model_filter  0.074 -0.082  0.235         0.116   -0.038    0.277
+  late   pnl_maker            c_blend  0.148 -0.235  0.553         0.190   -0.201    0.580
+  late   pnl_maker     d_mid_skew_inv -0.062 -0.115 -0.008        -0.020   -0.069    0.026
+  late   pnl_maker        e_liquidity -0.074 -0.159  0.010        -0.032   -0.092    0.028
+  late   pnl_maker ref_model_centered  0.670 -0.045  1.389         0.712   -0.005    1.422
+ early   pnl_maker     a_baseline_mid -0.262 -0.444 -0.091         0.000    0.000    0.000
+ early   pnl_maker     b_model_filter  0.352  0.143  0.568         0.614    0.393    0.835
+ early   pnl_maker            c_blend  0.104 -0.200  0.404         0.367    0.108    0.622
+ early   pnl_maker     d_mid_skew_inv -0.259 -0.425 -0.101         0.003   -0.035    0.041
+ early   pnl_maker        e_liquidity -0.032 -0.114  0.049         0.230    0.088    0.382
+ early   pnl_maker ref_model_centered  1.025  0.359  1.723         1.287    0.635    1.967
+
+== TEST sensitivity: fill model x maker fee (selected strategies; $ per event) ==
+window    fill   pnl_def              label    pnl  ci_lo  ci_hi  diff_vs_base  diff_lo  diff_hi  fills
+  late  strict       pnl     a_baseline_mid -0.022 -0.094  0.054         0.000    0.000    0.000  0.599
+  late  strict       pnl     b_model_filter  0.084 -0.072  0.246         0.106   -0.047    0.266  0.374
+  late  strict       pnl            c_blend  0.212 -0.139  0.581         0.234   -0.117    0.599  1.226
+  late  strict       pnl     d_mid_skew_inv -0.036 -0.088  0.018        -0.014   -0.063    0.031  0.661
+  late  strict       pnl        e_liquidity -0.038 -0.124  0.048        -0.016   -0.076    0.043  0.981
+  late  strict       pnl ref_model_centered  0.746  0.048  1.425         0.768    0.073    1.441  2.745
+ early  strict       pnl     a_baseline_mid -0.226 -0.407 -0.051         0.000    0.000    0.000  1.326
+ early  strict       pnl     b_model_filter  0.378  0.168  0.594         0.604    0.385    0.824  0.890
+ early  strict       pnl            c_blend  0.138 -0.168  0.440         0.363    0.105    0.617  1.243
+ early  strict       pnl     d_mid_skew_inv -0.221 -0.386 -0.063         0.004   -0.036    0.045  1.294
+ early  strict       pnl        e_liquidity  0.004 -0.077  0.084         0.230    0.087    0.381  1.065
+ early  strict       pnl ref_model_centered  1.099  0.442  1.783         1.325    0.682    1.990  3.160
+  late  strict pnl_maker     a_baseline_mid -0.044 -0.116  0.032         0.000    0.000    0.000  0.599
+  late  strict pnl_maker     b_model_filter  0.071 -0.084  0.232         0.115   -0.040    0.275  0.374
+  late  strict pnl_maker            c_blend  0.168 -0.184  0.535         0.212   -0.139    0.576  1.226
+  late  strict pnl_maker     d_mid_skew_inv -0.060 -0.113 -0.005        -0.016   -0.065    0.030  0.661
+  late  strict pnl_maker        e_liquidity -0.073 -0.161  0.013        -0.030   -0.090    0.029  0.981
+  late  strict pnl_maker ref_model_centered  0.653 -0.044  1.332         0.697   -0.000    1.371  2.745
+ early  strict pnl_maker     a_baseline_mid -0.267 -0.449 -0.094         0.000    0.000    0.000  1.326
+ early  strict pnl_maker     b_model_filter  0.351  0.140  0.565         0.617    0.397    0.839  0.890
+ early  strict pnl_maker            c_blend  0.100 -0.205  0.402         0.367    0.108    0.620  1.243
+ early  strict pnl_maker     d_mid_skew_inv -0.261 -0.427 -0.102         0.006   -0.035    0.046  1.294
+ early  strict pnl_maker        e_liquidity -0.033 -0.115  0.049         0.234    0.091    0.385  1.065
+ early  strict pnl_maker ref_model_centered  1.004  0.351  1.687         1.270    0.627    1.936  3.160
+  late    base       pnl     a_baseline_mid -0.020 -0.092  0.055         0.000    0.000    0.000  0.603
+  late    base       pnl     b_model_filter  0.088 -0.069  0.250         0.108   -0.046    0.268  0.376
+  late    base       pnl            c_blend  0.195 -0.190  0.598         0.215   -0.176    0.605  1.314
+  late    base       pnl     d_mid_skew_inv -0.038 -0.090  0.016        -0.018   -0.067    0.028  0.666
+  late    base       pnl        e_liquidity -0.038 -0.122  0.045        -0.018   -0.077    0.041  0.985
+  late    base       pnl ref_model_centered  0.770  0.055  1.483         0.790    0.072    1.501  2.939
+ early    base       pnl     a_baseline_mid -0.220 -0.401 -0.048         0.000    0.000    0.000  1.343
+ early    base       pnl     b_model_filter  0.380  0.171  0.599         0.600    0.380    0.820  0.907
+ early    base       pnl            c_blend  0.143 -0.161  0.443         0.363    0.105    0.619  1.259
+ early    base       pnl     d_mid_skew_inv -0.219 -0.383 -0.062         0.002   -0.037    0.039  1.307
+ early    base       pnl        e_liquidity  0.005 -0.076  0.086         0.226    0.083    0.376  1.070
+ early    base       pnl ref_model_centered  1.124  0.458  1.824         1.345    0.692    2.027  3.288
+  late    base pnl_maker     a_baseline_mid -0.042 -0.113  0.034         0.000    0.000    0.000  0.603
+  late    base pnl_maker     b_model_filter  0.074 -0.082  0.235         0.116   -0.038    0.277  0.376
+  late    base pnl_maker            c_blend  0.148 -0.235  0.553         0.190   -0.201    0.580  1.314
+  late    base pnl_maker     d_mid_skew_inv -0.062 -0.115 -0.008        -0.020   -0.069    0.026  0.666
+  late    base pnl_maker        e_liquidity -0.074 -0.159  0.010        -0.032   -0.092    0.028  0.985
+  late    base pnl_maker ref_model_centered  0.670 -0.045  1.389         0.712   -0.005    1.422  2.939
+ early    base pnl_maker     a_baseline_mid -0.262 -0.444 -0.091         0.000    0.000    0.000  1.343
+ early    base pnl_maker     b_model_filter  0.352  0.143  0.568         0.614    0.393    0.835  0.907
+ early    base pnl_maker            c_blend  0.104 -0.200  0.404         0.367    0.108    0.622  1.259
+ early    base pnl_maker     d_mid_skew_inv -0.259 -0.425 -0.101         0.003   -0.035    0.041  1.307
+ early    base pnl_maker        e_liquidity -0.032 -0.114  0.049         0.230    0.088    0.382  1.070
+ early    base pnl_maker ref_model_centered  1.025  0.359  1.723         1.287    0.635    1.967  3.288
+  late lenient       pnl     a_baseline_mid  0.071 -0.020  0.163         0.000    0.000    0.000  1.049
+  late lenient       pnl     b_model_filter  0.235  0.036  0.443         0.164   -0.031    0.370  0.761
+  late lenient       pnl            c_blend  0.362 -0.406  1.108         0.291   -0.472    1.042  3.721
+  late lenient       pnl     d_mid_skew_inv  0.046 -0.007  0.098        -0.025   -0.088    0.040  1.161
+  late lenient       pnl        e_liquidity  0.138  0.024  0.252         0.068   -0.018    0.152  2.190
+  late lenient       pnl ref_model_centered  1.250  0.190  2.317         1.180    0.109    2.242  6.056
+ early lenient       pnl     a_baseline_mid -0.155 -0.341  0.028         0.000    0.000    0.000  1.948
+ early lenient       pnl     b_model_filter  0.538  0.285  0.799         0.693    0.447    0.935  1.631
+ early lenient       pnl            c_blend  0.305 -0.120  0.720         0.459    0.080    0.833  2.083
+ early lenient       pnl     d_mid_skew_inv -0.133 -0.307  0.037         0.022   -0.014    0.059  1.903
+ early lenient       pnl        e_liquidity  0.168  0.051  0.290         0.323    0.189    0.467  2.237
+ early lenient       pnl ref_model_centered  1.313  0.364  2.261         1.468    0.510    2.419  6.111
+  late lenient pnl_maker     a_baseline_mid  0.033 -0.058  0.125         0.000    0.000    0.000  1.049
+  late lenient pnl_maker     b_model_filter  0.207  0.008  0.415         0.174   -0.022    0.381  0.761
+  late lenient pnl_maker            c_blend  0.236 -0.531  0.981         0.203   -0.566    0.956  3.721
+  late lenient pnl_maker     d_mid_skew_inv  0.005 -0.047  0.058        -0.028   -0.092    0.036  1.161
+  late lenient pnl_maker        e_liquidity  0.059 -0.056  0.172         0.027   -0.059    0.112  2.190
+  late lenient pnl_maker ref_model_centered  1.060  0.000  2.125         1.027   -0.042    2.089  6.056
+ early lenient pnl_maker     a_baseline_mid -0.216 -0.404 -0.035         0.000    0.000    0.000  1.948
+ early lenient pnl_maker     b_model_filter  0.487  0.235  0.745         0.703    0.456    0.945  1.631
+ early lenient pnl_maker            c_blend  0.242 -0.180  0.655         0.458    0.078    0.830  2.083
+ early lenient pnl_maker     d_mid_skew_inv -0.193 -0.365 -0.024         0.023   -0.012    0.061  1.903
+ early lenient pnl_maker        e_liquidity  0.091 -0.020  0.206         0.307    0.174    0.450  2.237
+ early lenient pnl_maker ref_model_centered  1.133  0.189  2.079         1.349    0.389    2.297  6.111
+
+== Re-selecting on training under each fill/fee assumption, then testing ==
+   fill   pnl_def window family  train   test  test_lo  test_hi
+ strict       pnl   late    mid -0.063  0.065   -0.084    0.216
+ strict       pnl   late filter  0.120  0.107   -0.049    0.273
+ strict       pnl   late  blend  0.193  0.212   -0.139    0.581
+ strict       pnl   late    liq -0.062 -0.038   -0.124    0.048
+ strict       pnl  early    mid -0.242 -0.221   -0.386   -0.063
+ strict       pnl  early filter  0.362  0.378    0.168    0.594
+ strict       pnl  early  blend -0.170  0.138   -0.168    0.440
+ strict       pnl  early    liq  0.113  0.004   -0.077    0.084
+ strict pnl_maker   late    mid -0.106  0.045   -0.103    0.195
+ strict pnl_maker   late filter  0.090  0.091   -0.066    0.256
+ strict pnl_maker   late  blend  0.103  0.168   -0.184    0.535
+ strict pnl_maker   late    liq -0.111 -0.072   -0.154    0.009
+ strict pnl_maker  early    mid -0.284 -0.261   -0.427   -0.102
+ strict pnl_maker  early filter  0.335  0.351    0.140    0.565
+ strict pnl_maker  early  blend -0.214  0.100   -0.205    0.402
+ strict pnl_maker  early    liq  0.093 -0.033   -0.115    0.049
+   base       pnl   late    mid -0.048 -0.038   -0.090    0.016
+   base       pnl   late filter  0.116  0.088   -0.069    0.250
+   base       pnl   late  blend  0.348  0.195   -0.190    0.598
+   base       pnl   late    liq -0.035 -0.038   -0.122    0.045
+   base       pnl  early    mid -0.266 -0.219   -0.383   -0.062
+   base       pnl  early filter  0.372  0.380    0.171    0.599
+   base       pnl  early  blend -0.168  0.143   -0.161    0.443
+   base       pnl  early    liq  0.110  0.005   -0.076    0.086
+   base pnl_maker   late    mid -0.095 -0.062   -0.115   -0.008
+   base pnl_maker   late filter  0.089  0.074   -0.082    0.235
+   base pnl_maker   late  blend  0.241  0.148   -0.235    0.553
+   base pnl_maker   late    liq -0.091 -0.074   -0.159    0.010
+   base pnl_maker  early    mid -0.309 -0.259   -0.425   -0.101
+   base pnl_maker  early filter  0.345  0.352    0.143    0.568
+   base pnl_maker  early  blend -0.213  0.104   -0.200    0.404
+   base pnl_maker  early    liq  0.089 -0.032   -0.114    0.049
+lenient       pnl   late    mid  0.286  0.445    0.303    0.594
+lenient       pnl   late filter  0.398  0.827    0.519    1.138
+lenient       pnl   late  blend  1.187  0.362   -0.406    1.108
+lenient       pnl   late    liq  0.494  0.592    0.410    0.786
+lenient       pnl  early    mid -0.127  0.254    0.060    0.443
+lenient       pnl  early filter  0.443  0.516    0.261    0.775
+lenient       pnl  early  blend -0.057  0.305   -0.120    0.720
+lenient       pnl  early    liq  0.663  0.740    0.533    0.950
+lenient pnl_maker   late    mid  0.062  0.005   -0.047    0.058
+lenient pnl_maker   late filter  0.257  0.494    0.158    0.835
+lenient pnl_maker   late  blend  0.982  0.236   -0.531    0.981
+lenient pnl_maker   late    liq  0.183  0.202    0.050    0.360
+lenient pnl_maker  early    mid -0.236 -0.214   -0.402   -0.032
+lenient pnl_maker  early filter  0.403  0.546    0.296    0.805
+lenient pnl_maker  early  blend -0.130  0.242   -0.180    0.655
+lenient pnl_maker  early    liq  0.482  0.400    0.209    0.585
+
+== TEST decomposition, selected strategies (base fill). Per contract in cents [95% event-cluster CI]. ==
+   spread = mid_at_quote - fill price (signed); AS_h = mid move h min after the fill (signed, capped at window end);
+   AS_end = move to window end; inv_risk = settlement minus window-end mid on inventory still held
+window              label  volume  spread_cap spread_cap_ci   mk1         mk1_ci   mk5         mk5_ci  mk30        mk30_ci  mk_end      mk_end_ci  inv_risk   inv_risk_ci   pnl         pnl_ci  pnl_sd_per_event  share_var_from_inv_risk
+  late     a_baseline_mid    5.91        3.11  [3.08, 3.14] -3.76 [-4.10, -3.40] -3.90 [-4.38, -3.41] -3.87 [-4.32, -3.42]   -3.69 [-4.12, -3.27]      0.24 [-1.00, 1.53] -0.34  [-1.58, 0.97]              2.01                     0.87
+  late     b_model_filter    3.71        2.62  [2.51, 2.73] -3.11 [-3.50, -2.73] -3.22 [-3.84, -2.56] -2.62 [-4.11, -1.18]   -1.82 [-3.73, -0.04]      1.57 [-2.19, 5.66]  2.37  [-1.96, 6.74]              4.25                     0.81
+  late            c_blend   12.61        1.35  [1.24, 1.44] -1.85 [-2.05, -1.63] -1.93 [-2.22, -1.64] -1.75 [-2.45, -1.06]   -1.23 [-2.19, -0.35]      1.43 [-1.53, 4.48]  1.55  [-1.55, 4.74]             10.68                     0.91
+  late     d_mid_skew_inv    6.52        2.60  [2.57, 2.65] -3.30 [-3.59, -3.01] -3.43 [-3.84, -3.05] -3.46 [-3.78, -3.14]   -3.44 [-3.74, -3.14]      0.25 [-0.53, 1.03] -0.58  [-1.39, 0.25]              1.42                     0.81
+  late        e_liquidity    9.78        2.17  [2.13, 2.23] -2.71 [-2.93, -2.48] -2.72 [-3.06, -2.40] -2.85 [-3.17, -2.51]   -2.71 [-2.99, -2.42]      0.15 [-0.66, 0.95] -0.39  [-1.25, 0.49]              2.23                     0.84
+  late ref_model_centered   26.64        0.28  [0.24, 0.32] -0.61 [-0.70, -0.53] -0.67 [-0.81, -0.53] -0.61 [-0.96, -0.25]   -0.41  [-0.85, 0.02]      3.02  [0.38, 5.63]  2.89   [0.20, 5.57]             19.41                     0.97
+ early     a_baseline_mid   11.29        3.28  [3.23, 3.34] -3.49 [-3.79, -3.19] -3.69 [-4.08, -3.32] -4.19 [-4.78, -3.69]   -4.53 [-5.16, -3.98]     -0.71 [-2.24, 0.70] -1.95 [-3.62, -0.42]              4.76                     0.89
+ early     b_model_filter    7.63        2.50  [2.44, 2.57] -2.06 [-2.30, -1.81] -1.72 [-2.15, -1.33] -0.92 [-1.84, -0.16]    1.21   [0.37, 2.04]      1.27 [-1.36, 3.85]  4.97   [2.30, 7.59]              5.88                     0.84
+ early            c_blend   10.30        3.37  [3.25, 3.50] -3.39 [-3.69, -3.09] -3.43 [-3.80, -3.08] -3.68 [-4.46, -2.92]   -3.20 [-4.17, -2.30]      1.22 [-1.71, 4.09]  1.38  [-1.63, 4.25]              8.09                     0.90
+ early     d_mid_skew_inv   10.92        3.24  [3.20, 3.29] -3.54 [-3.84, -3.24] -3.71 [-4.12, -3.34] -4.13 [-4.67, -3.66]   -4.49 [-5.10, -3.97]     -0.75 [-2.18, 0.58] -2.00 [-3.59, -0.58]              4.31                     0.88
+ early        e_liquidity   10.54        3.05  [2.78, 3.46] -2.98 [-3.32, -2.72] -2.93 [-3.34, -2.62] -3.00 [-3.56, -2.55]   -3.04 [-3.52, -2.66]      0.03 [-0.74, 0.80]  0.05  [-0.74, 0.87]              2.17                     0.82
+ early ref_model_centered   26.82        0.58  [0.45, 0.72] -0.75 [-0.86, -0.65] -0.68 [-0.84, -0.54] -0.48 [-0.91, -0.06]    0.47   [0.08, 0.88]      3.14  [0.72, 5.75]  4.19   [1.71, 6.76]             17.94                     0.97
+
+== Fill-level analysis (test period, base fill) ==
+sanity: fills priced better than the real tape: 0 of 21988
+sanity: bids at/above Kalshi ask or asks at/below Kalshi bid (crossing): 0
+cents per contract; settle = spread + all later moves = realised edge to settlement (before fees)
+window          label                             taker taker_bought through    ttT  n_fills  spread  as_m1  as_m5  as_m30  as_m_end  settle  settle_lo  settle_hi
+ early a_baseline_mid taker BOUGHT yes (our ask lifted)          NaN     NaN    NaN     2364    3.70  -3.09  -3.33   -4.41     -5.25    0.56      -7.54       8.34
+ early a_baseline_mid      taker SOLD yes (our bid hit)          NaN     NaN    NaN     1373    2.61  -4.12  -4.26   -3.85     -3.37   -5.97     -17.25       6.09
+ early b_model_filter taker BOUGHT yes (our ask lifted)          NaN     NaN    NaN     1666    2.79  -1.79  -1.47   -1.15      0.78    5.87      -1.36      12.99
+ early b_model_filter      taker SOLD yes (our bid hit)          NaN     NaN    NaN      857    1.97  -2.54  -2.18   -0.52      1.98    3.36      -8.20      15.72
+ early        c_blend taker BOUGHT yes (our ask lifted)          NaN     NaN    NaN     2145    3.98  -3.03  -3.15   -3.76     -3.96    1.90      -5.60       9.02
+ early        c_blend      taker SOLD yes (our bid hit)          NaN     NaN    NaN     1358    2.46  -3.93  -3.84   -3.56     -2.07    0.61      -9.99      12.16
+ early    e_liquidity taker BOUGHT yes (our ask lifted)          NaN     NaN    NaN     1610    3.67  -2.88  -2.82   -3.22     -4.45    4.75      -9.09      17.73
+ early    e_liquidity      taker SOLD yes (our bid hit)          NaN     NaN    NaN     1367    2.33  -3.09  -3.07   -2.74     -1.37   -5.47     -20.49      10.74
+  late a_baseline_mid taker BOUGHT yes (our ask lifted)          NaN     NaN    NaN      942    3.39  -3.01  -2.83   -1.80     -0.26    5.77      -3.32      14.65
+  late a_baseline_mid      taker SOLD yes (our bid hit)          NaN     NaN    NaN      758    2.75  -4.68  -5.23   -6.44     -7.93   -7.90     -17.77       2.51
+  late b_model_filter taker BOUGHT yes (our ask lifted)          NaN     NaN    NaN      591    2.81  -2.77  -2.83   -1.67      0.20    8.45      -0.40      17.13
+  late b_model_filter      taker SOLD yes (our bid hit)          NaN     NaN    NaN      470    2.37  -3.54  -3.71   -3.80     -4.34   -5.20     -14.02       4.33
+  late        c_blend taker BOUGHT yes (our ask lifted)          NaN     NaN    NaN     1618    1.85  -1.78  -1.85   -1.25      0.19    7.55       0.45      14.39
+  late        c_blend      taker SOLD yes (our bid hit)          NaN     NaN    NaN     2089    0.96  -1.89  -2.00   -2.13     -2.33   -3.12      -9.15       3.17
+  late    e_liquidity taker BOUGHT yes (our ask lifted)          NaN     NaN    NaN     1513    2.47  -2.28  -2.07   -1.48      0.27    4.71      -3.57      12.79
+  late    e_liquidity      taker SOLD yes (our bid hit)          NaN     NaN    NaN     1267    1.81  -3.23  -3.50   -4.50     -6.30   -6.51     -15.72       3.50
+ early a_baseline_mid                               NaN    favourite     NaN    NaN     1667    3.44  -2.53  -2.12   -1.81     -0.01    8.03       0.51      15.13
+ early a_baseline_mid                               NaN      pick'em     NaN    NaN       61    3.45  -4.68  -5.48   -5.36     -9.20    0.47     -14.90      16.00
+ early a_baseline_mid                               NaN     underdog     NaN    NaN     2009    3.15  -4.24  -4.93   -6.11     -8.10  -10.16     -16.02      -4.30
+ early b_model_filter                               NaN    favourite     NaN    NaN     1533    2.60  -1.69  -1.24   -0.54      2.09    7.00       0.90      13.22
+ early b_model_filter                               NaN      pick'em     NaN    NaN       29    2.55  -1.03   1.86    4.14      8.64   35.98      16.74      50.83
+ early b_model_filter                               NaN     underdog     NaN    NaN      961    2.35  -2.65  -2.56   -1.62     -0.33    1.12      -8.01       9.86
+ early        c_blend                               NaN    favourite     NaN    NaN     1531    3.47  -2.35  -1.82   -1.16      1.04   12.47       5.17      19.50
+ early        c_blend                               NaN      pick'em     NaN    NaN       61    4.49  -4.48  -5.71   -5.99     -9.07    3.84     -10.98      19.11
+ early        c_blend                               NaN     underdog     NaN    NaN     1911    3.26  -4.20  -4.67   -5.65     -6.47   -7.59     -13.22      -1.85
+ early    e_liquidity                               NaN    favourite     NaN    NaN     1376    2.89  -2.41  -1.83   -0.92      1.54   13.16       2.91      23.28
+ early    e_liquidity                               NaN      pick'em     NaN    NaN       10    6.98  -4.67  -5.70   -4.98     -7.19   13.97     -15.84      46.49
+ early    e_liquidity                               NaN     underdog     NaN    NaN     1591    3.17  -3.46  -3.87   -4.78     -6.97  -11.37     -19.88      -2.06
+  late a_baseline_mid                               NaN    favourite     NaN    NaN      754    3.21  -3.67  -3.76   -3.05     -2.36    1.37      -5.38       8.26
+  late a_baseline_mid                               NaN      pick'em     NaN    NaN       18    3.06  -6.80  -5.74   -3.75     -7.17   -7.32     -38.47      22.27
+  late a_baseline_mid                               NaN     underdog     NaN    NaN      928    3.02  -3.77  -3.98   -4.54     -4.70   -1.60      -7.31       3.89
+  late b_model_filter                               NaN    favourite     NaN    NaN      687    2.65  -3.07  -3.09   -2.56     -2.15    2.98      -2.57       8.87
+  late b_model_filter                               NaN      pick'em     NaN    NaN        9    2.89  -3.22   0.11    5.33      7.61  -13.78     -39.08      27.38
+  late b_model_filter                               NaN     underdog     NaN    NaN      365    2.55  -3.18  -3.55   -2.92     -1.44    1.61      -8.98      11.62
+  late        c_blend                               NaN    favourite     NaN    NaN     1473    1.49  -1.96  -2.02   -1.36     -0.54    6.04       0.03      12.77
+  late        c_blend                               NaN      pick'em     NaN    NaN       25    1.72  -4.90  -5.23   -4.72     -6.11  -11.13     -35.08      15.95
+  late        c_blend                               NaN     underdog     NaN    NaN     2209    1.25  -1.73  -1.84   -1.97     -1.64   -1.33      -6.21       3.40
+  late    e_liquidity                               NaN    favourite     NaN    NaN     1281    2.22  -2.64  -2.57   -2.12     -1.51    2.44      -3.70       9.30
+  late    e_liquidity                               NaN      pick'em     NaN    NaN       14    3.86  -7.54  -6.21   -4.75     -7.21   -3.29     -36.67      24.39
+  late    e_liquidity                               NaN     underdog     NaN    NaN     1485    2.11  -2.73  -2.82   -3.47     -3.71   -2.80      -8.73       2.92
+ early a_baseline_mid                               NaN          NaN   False    NaN       46    2.45  -0.28  -1.04    0.39     -2.44   -2.02     -15.26      11.87
+ early a_baseline_mid                               NaN          NaN    True    NaN     3691    3.29  -3.52  -3.72   -4.24     -4.55   -1.95      -3.74      -0.38
+ early b_model_filter                               NaN          NaN   False    NaN       49    1.52   0.22  -0.70    2.71     -0.04    5.93      -8.28      20.07
+ early b_model_filter                               NaN          NaN    True    NaN     2474    2.52  -2.10  -1.74   -0.98      1.23    4.96       2.26       7.67
+ early        c_blend                               NaN          NaN   False    NaN       56    2.00   0.40   0.30    0.66      2.70    7.81      -8.58      23.54
+ early        c_blend                               NaN          NaN    True    NaN     3447    3.39  -3.44  -3.48   -3.74     -3.29    1.29      -1.67       4.12
+ early    e_liquidity                               NaN          NaN   False    NaN        9    1.56   0.17  -1.00   -3.94     -9.61   -5.78     -19.78      25.20
+ early    e_liquidity                               NaN          NaN    True    NaN     2968    3.06  -2.99  -2.94   -2.99     -3.02    0.07      -0.72       0.88
+  late a_baseline_mid                               NaN          NaN   False    NaN       12    2.73  -0.56   1.76   -0.39     -1.99   -3.53     -29.97      19.99
+  late a_baseline_mid                               NaN          NaN    True    NaN     1688    3.11  -3.77  -3.93   -3.89     -3.70   -0.32      -1.59       0.94
+  late b_model_filter                               NaN          NaN   False    NaN        8    1.25   0.86   1.90    3.99      3.78   13.42     -10.06      40.34
+  late b_model_filter                               NaN          NaN    True    NaN     1053    2.63  -3.14  -3.25   -2.66     -1.86    2.29      -1.99       6.67
+  late        c_blend                               NaN          NaN   False    NaN      285    0.11  -0.20  -0.27   -0.06      0.29   -2.34     -12.78       7.61
+  late        c_blend                               NaN          NaN    True    NaN     3422    1.44  -1.97  -2.06   -1.88     -1.35    1.85      -1.16       4.97
+  late    e_liquidity                               NaN          NaN   False    NaN       14    1.32   0.36   0.82    2.64      2.32   -8.07     -26.75      11.50
+  late    e_liquidity                               NaN          NaN    True    NaN     2766    2.18  -2.73  -2.74   -2.88     -2.74   -0.35      -1.20       0.53
+ early a_baseline_mid                               NaN          NaN     NaN  6-12h      275    3.11  -3.39  -3.42   -3.93     -3.19    0.07      -7.32       7.16
+ early a_baseline_mid                               NaN          NaN     NaN 12-24h     3462    3.29  -3.50  -3.71   -4.21     -4.63   -2.11      -3.97      -0.40
+ early b_model_filter                               NaN          NaN     NaN  6-12h      238    2.39  -1.49  -1.24   -1.31     -0.07   -6.24     -14.03       1.86
+ early b_model_filter                               NaN          NaN     NaN 12-24h     2285    2.51  -2.12  -1.77   -0.88      1.34    6.11       3.25       8.99
+ early        c_blend                               NaN          NaN     NaN  6-12h      314    3.14  -3.04  -3.10   -3.59     -3.02    1.96      -4.32       8.41
+ early        c_blend                               NaN          NaN     NaN 12-24h     3189    3.39  -3.42  -3.46   -3.69     -3.22    1.33      -1.90       4.30
+ early    e_liquidity                               NaN          NaN     NaN  6-12h      182    3.87  -2.97  -2.94   -2.99     -2.88   -2.09      -8.86       4.13
+ early    e_liquidity                               NaN          NaN     NaN 12-24h     2795    3.00  -2.98  -2.93   -3.00     -3.05    0.19      -0.60       1.02
+  late a_baseline_mid                               NaN          NaN     NaN   0-1h     1126    3.09  -3.69  -3.93   -3.63     -3.56    0.59      -1.14       2.33
+  late a_baseline_mid                               NaN          NaN     NaN   1-3h      477    3.14  -4.14  -4.21   -4.80     -4.29   -2.68      -5.97       0.04
+  late a_baseline_mid                               NaN          NaN     NaN   3-6h       97    3.11  -2.66  -1.94   -2.13     -2.20    0.18      -9.57       8.60
+  late b_model_filter                               NaN          NaN     NaN   0-1h      633    2.64  -3.33  -3.48   -2.75     -2.46    3.57      -2.14       9.28
+  late b_model_filter                               NaN          NaN     NaN   1-3h      351    2.59  -3.10  -3.14   -2.86     -2.56   -0.67      -7.56       6.06
+  late b_model_filter                               NaN          NaN     NaN   3-6h       77    2.54  -1.37  -1.43   -0.44      6.79    6.12     -11.18      22.63
+  late        c_blend                               NaN          NaN     NaN   0-1h     1996    1.56  -2.03  -2.21   -1.59     -1.57    1.59      -2.12       5.27
+  late        c_blend                               NaN          NaN     NaN   1-3h     1109    1.33  -2.11  -2.07   -2.50     -1.92   -0.69      -5.60       4.17
+  late        c_blend                               NaN          NaN     NaN   3-6h      602    0.63  -0.70  -0.71   -0.85      1.31    5.70      -3.04      14.64
+  late    e_liquidity                               NaN          NaN     NaN   0-1h     1831    2.15  -2.80  -2.84   -2.82     -2.73   -0.32      -1.53       0.88
+  late    e_liquidity                               NaN          NaN     NaN   1-3h      777    2.14  -2.70  -2.77   -3.35     -2.98   -1.06      -3.02       0.89
+  late    e_liquidity                               NaN          NaN     NaN   3-6h      172    2.53  -1.81  -1.28   -0.99     -1.27    1.88      -3.57       8.42
+
+== TEST segments ($ per event, base fill, no fee) ==
+window          label     segment                 value    n    pnl  ci_lo  ci_hi  mtm_end  diff_vs_base  diff_lo  diff_hi  fills
+  late a_baseline_mid       level                   250  551  0.014 -0.145  0.179   -0.038         0.000    0.000    0.000  0.401
+  late a_baseline_mid       level                   500  297 -0.011 -0.129  0.124    0.039         0.000    0.000    0.000  0.428
+  late a_baseline_mid       level                     C    2  0.000  0.000  0.000    0.000         0.000    0.000    0.000  0.000
+  late a_baseline_mid       level                     F   15  0.000  0.000  0.000    0.000         0.000    0.000    0.000  0.000
+  late a_baseline_mid       level                     G  371  0.002 -0.141  0.161   -0.047         0.000    0.000    0.000  0.504
+  late a_baseline_mid       level                     M  751 -0.025 -0.149  0.096   -0.023         0.000    0.000    0.000  0.652
+  late a_baseline_mid       level                     Q  834 -0.051 -0.234  0.128   -0.063         0.000    0.000    0.000  0.809
+  late a_baseline_mid liq_tercile                  high 1049 -0.030 -0.173  0.107   -0.057         0.000    0.000    0.000  1.288
+  late a_baseline_mid liq_tercile                   low  809  0.018 -0.115  0.157   -0.019         0.000    0.000    0.000  0.163
+  late a_baseline_mid liq_tercile                   mid  963 -0.041 -0.136  0.057   -0.022         0.000    0.000    0.000  0.225
+  late a_baseline_mid  fav_bucket close (mid 0.35-0.65) 1306  0.033 -0.089  0.149   -0.020         0.000    0.000    0.000  0.437
+  late a_baseline_mid  fav_bucket              lopsided 1515 -0.066 -0.161  0.027   -0.046         0.000    0.000    0.000  0.745
+  late b_model_filter       level                   250  551  0.449  0.111  0.809    0.011         0.435    0.133    0.762  0.279
+  late b_model_filter       level                   500  297  0.057 -0.450  0.638   -0.080         0.068   -0.477    0.675  0.215
+  late b_model_filter       level                     C    2  0.000  0.000  0.000    0.000         0.000    0.000    0.000  0.000
+  late b_model_filter       level                     F   15  0.000  0.000  0.000    0.000         0.000    0.000    0.000  0.000
+  late b_model_filter       level                     G  371  0.104 -0.372  0.562   -0.124         0.102   -0.364    0.575  0.253
+  late b_model_filter       level                     M  751 -0.156 -0.415  0.097    0.044        -0.131   -0.376    0.110  0.397
+  late b_model_filter       level                     Q  834  0.074 -0.212  0.388    0.136         0.125   -0.149    0.445  0.541
+  late b_model_filter liq_tercile                  high 1049  0.263 -0.093  0.623    0.073         0.293   -0.057    0.648  0.743
+  late b_model_filter liq_tercile                   low  809 -0.053 -0.203  0.098    0.022        -0.070   -0.199    0.055  0.132
+  late b_model_filter liq_tercile                   mid  963  0.014 -0.160  0.200   -0.012         0.055   -0.111    0.250  0.182
+  late b_model_filter  fav_bucket close (mid 0.35-0.65) 1306  0.185 -0.026  0.393    0.104         0.151   -0.043    0.350  0.296
+  late b_model_filter  fav_bucket              lopsided 1515  0.004 -0.224  0.234   -0.035         0.070   -0.154    0.305  0.445
+  late        c_blend       level                   250  551  0.565 -0.363  1.492   -0.061         0.551   -0.359    1.487  1.076
+  late        c_blend       level                   500  297  0.365 -0.366  1.145   -0.053         0.375   -0.395    1.183  0.835
+  late        c_blend       level                     C    2  2.800  0.000  5.600    0.000         2.800    0.000    5.600  0.500
+  late        c_blend       level                     F   15  0.227  0.000  0.680    0.007         0.227    0.000    0.680  0.133
+  late        c_blend       level                     G  371  0.012 -1.393  1.390   -0.154         0.010   -1.438    1.404  1.248
+  late        c_blend       level                     M  751  0.044 -0.737  0.823    0.185         0.069   -0.703    0.862  1.438
+  late        c_blend       level                     Q  834  0.100 -0.566  0.756    0.011         0.152   -0.496    0.793  1.583
+  late        c_blend liq_tercile                  high 1049  0.578 -0.325  1.480    0.106         0.608   -0.296    1.501  2.469
+  late        c_blend liq_tercile                   low  809  0.069 -0.274  0.423   -0.013         0.051   -0.254    0.372  0.496
+  late        c_blend liq_tercile                   mid  963 -0.118 -0.598  0.362   -0.061        -0.077   -0.564    0.402  0.744
+  late        c_blend  fav_bucket close (mid 0.35-0.65) 1306  0.374 -0.249  0.987    0.111         0.341   -0.280    0.946  1.188
+  late        c_blend  fav_bucket              lopsided 1515  0.040 -0.472  0.541   -0.068         0.106   -0.395    0.601  1.422
+  late    e_liquidity       level                   250  551  0.025 -0.165  0.211   -0.017         0.011   -0.129    0.145  0.742
+  late    e_liquidity       level                   500  297 -0.137 -0.329  0.035    0.028        -0.126   -0.298    0.027  0.663
+  late    e_liquidity       level                     C    2  0.000  0.000  0.000    0.000         0.000    0.000    0.000  0.000
+  late    e_liquidity       level                     F   15  0.000  0.000  0.000    0.000         0.000    0.000    0.000  0.000
+  late    e_liquidity       level                     G  371 -0.020 -0.198  0.148   -0.081        -0.022   -0.121    0.065  0.900
+  late    e_liquidity       level                     M  751 -0.068 -0.228  0.088   -0.093        -0.043   -0.154    0.065  1.052
+  late    e_liquidity       level                     Q  834 -0.026 -0.208  0.152   -0.057         0.026   -0.109    0.161  1.259
+  late    e_liquidity liq_tercile                  high 1049 -0.139 -0.312  0.027   -0.125        -0.109   -0.228    0.015  2.153
+  late    e_liquidity liq_tercile                   low  809  0.063 -0.049  0.180    0.002         0.045   -0.048    0.137  0.192
+  late    e_liquidity liq_tercile                   mid  963 -0.013 -0.128  0.105   -0.020         0.028   -0.053    0.108  0.380
+  late    e_liquidity  fav_bucket close (mid 0.35-0.65) 1306  0.057 -0.065  0.182   -0.020         0.024   -0.064    0.117  0.719
+  late    e_liquidity  fav_bucket              lopsided 1515 -0.120 -0.230 -0.013   -0.081        -0.054   -0.131    0.023  1.215
+ early a_baseline_mid       level                   250  539 -0.154 -0.649  0.327   -0.113         0.000    0.000    0.000  1.557
+ early a_baseline_mid       level                   500  295  0.131 -0.369  0.663   -0.140         0.000    0.000    0.000  1.580
+ early a_baseline_mid       level                     C    2  0.000  0.000  0.000    0.000         0.000    0.000    0.000  0.000
+ early a_baseline_mid       level                     F   15 -0.465 -1.570  0.174    0.033         0.000    0.000    0.000  0.267
+ early a_baseline_mid       level                     G  371  0.052 -0.139  0.270   -0.001         0.000    0.000    0.000  1.561
+ early a_baseline_mid       level                     M  740 -0.183 -0.488  0.117   -0.168         0.000    0.000    0.000  0.682
+ early a_baseline_mid       level                     Q  820 -0.544 -0.910 -0.171   -0.201         0.000    0.000    0.000  1.639
+ early a_baseline_mid liq_tercile                  high 1046 -0.094 -0.381  0.188   -0.151         0.000    0.000    0.000  2.292
+ early a_baseline_mid liq_tercile                   low  780 -0.451 -0.768 -0.153   -0.130         0.000    0.000    0.000  0.740
+ early a_baseline_mid liq_tercile                   mid  956 -0.170 -0.498  0.158   -0.137         0.000    0.000    0.000  0.798
+ early a_baseline_mid  fav_bucket close (mid 0.35-0.65) 1287 -0.120 -0.416  0.165   -0.048         0.000    0.000    0.000  1.277
+ early a_baseline_mid  fav_bucket              lopsided 1495 -0.307 -0.519 -0.099   -0.221         0.000    0.000    0.000  1.401
+ early b_model_filter       level                   250  539  0.861  0.328  1.472    0.235         1.015    0.460    1.608  1.102
+ early b_model_filter       level                   500  295  0.917  0.230  1.773    0.558         0.786    0.113    1.614  1.146
+ early b_model_filter       level                     C    2  0.000  0.000  0.000    0.000         0.000    0.000    0.000  0.000
+ early b_model_filter       level                     F   15 -0.287 -0.860  0.000    0.058         0.179   -0.174    0.710  0.400
+ early b_model_filter       level                     G  371  0.229 -0.488  0.933    0.294         0.177   -0.581    0.957  0.898
+ early b_model_filter       level                     M  740  0.212 -0.034  0.489    0.089         0.395    0.112    0.689  0.470
+ early b_model_filter       level                     Q  820  0.102 -0.293  0.508    0.391         0.646    0.248    1.061  1.102
+ early b_model_filter liq_tercile                  high 1046  0.854  0.383  1.337    0.477         0.948    0.456    1.487  1.506
+ early b_model_filter liq_tercile                   low  780  0.016 -0.228  0.290    0.125         0.467    0.236    0.729  0.558
+ early b_model_filter liq_tercile                   mid  956  0.157 -0.128  0.451    0.200         0.327    0.039    0.640  0.537
+ early b_model_filter  fav_bucket close (mid 0.35-0.65) 1287  0.483  0.147  0.825    0.309         0.602    0.291    0.922  0.856
+ early b_model_filter  fav_bucket              lopsided 1495  0.291  0.029  0.576    0.261         0.598    0.289    0.929  0.951
+ early        c_blend       level                   250  539  0.625 -0.134  1.433   -0.005         0.779    0.170    1.439  1.406
+ early        c_blend       level                   500  295  1.153  0.296  2.206    0.128         1.022    0.358    1.834  1.502
+ early        c_blend       level                     C    2  0.000  0.000  0.000    0.000         0.000    0.000    0.000  0.000
+ early        c_blend       level                     F   15 -0.590 -2.190  0.420    0.085        -0.125   -0.678    0.362  0.333
+ early        c_blend       level                     G  371  0.169 -0.851  1.232    0.206         0.117   -0.963    1.228  1.140
+ early        c_blend       level                     M  740 -0.060 -0.587  0.457   -0.096         0.123   -0.304    0.533  0.736
+ early        c_blend       level                     Q  820 -0.353 -0.781  0.103    0.007         0.191   -0.154    0.534  1.621
+ early        c_blend liq_tercile                  high 1046  0.598 -0.080  1.264    0.146         0.692    0.045    1.320  2.054
+ early        c_blend liq_tercile                   low  780 -0.380 -0.715 -0.045   -0.092         0.071   -0.094    0.233  0.744
+ early        c_blend liq_tercile                   mid  956  0.071 -0.292  0.446   -0.035         0.241    0.033    0.469  0.811
+ early        c_blend  fav_bucket close (mid 0.35-0.65) 1287  0.414 -0.006  0.834    0.030         0.533    0.218    0.858  1.217
+ early        c_blend  fav_bucket              lopsided 1495 -0.091 -0.507  0.327    0.007         0.216   -0.157    0.607  1.296
+ early    e_liquidity       level                   250  539  0.165 -0.031  0.365    0.039         0.319   -0.081    0.749  1.286
+ early    e_liquidity       level                   500  295  0.046 -0.230  0.305   -0.041        -0.084   -0.543    0.339  1.461
+ early    e_liquidity       level                     C    2  0.000  0.000  0.000    0.000         0.000    0.000    0.000  0.000
+ early    e_liquidity       level                     F   15 -0.340 -1.347  0.553   -0.093         0.125   -0.995    1.092  0.267
+ early    e_liquidity       level                     G  371  0.023 -0.123  0.183   -0.035        -0.029   -0.177    0.128  2.493
+ early    e_liquidity       level                     M  740  0.024 -0.102  0.150    0.019         0.207   -0.025    0.450  0.347
+ early    e_liquidity       level                     Q  820 -0.132 -0.308  0.039   -0.004         0.411    0.087    0.711  0.813
+ early    e_liquidity liq_tercile                  high 1046  0.087 -0.061  0.235    0.004         0.181   -0.046    0.412  2.516
+ early    e_liquidity liq_tercile                   low  780 -0.087 -0.201  0.028    0.001         0.364    0.092    0.659  0.162
+ early    e_liquidity liq_tercile                   mid  956 -0.008 -0.150  0.135   -0.001         0.162   -0.090    0.415  0.229
+ early    e_liquidity  fav_bucket close (mid 0.35-0.65) 1287  0.093 -0.032  0.216    0.030         0.213   -0.027    0.464  0.860
+ early    e_liquidity  fav_bucket              lopsided 1495 -0.070 -0.175  0.032   -0.023         0.237    0.071    0.410  1.251

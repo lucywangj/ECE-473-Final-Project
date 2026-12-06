@@ -5,3 +5,7 @@ __pycache__/
 .pytest_cache/
 data/tennismylife/
 M2/site/index.html
+data/kalshi/
+M3/cache/
+data/news/
+M3/ws3_mm/cache/

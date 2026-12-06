@@ -1,0 +1,40 @@
+start end period  liq    n  slope     lo    hi  med_spread
+  m24  m6  train  all  442  0.600  0.483 0.696        0.02
+  m24  m6  train  low  167  0.575  0.393 0.705        0.02
+  m24  m6  train  mid  152  0.654  0.435 0.796        0.02
+  m24  m6  train high  123  0.548  0.312 0.712        0.01
+  m24  m6   test  all 1638  0.361  0.285 0.434        0.01
+  m24  m6   test  low  322  0.473  0.322 0.608        0.01
+  m24  m6   test  mid  579  0.374  0.251 0.483        0.01
+  m24  m6   test high  737  0.277  0.160 0.393        0.01
+  m24  mT  train  all  442  0.578  0.447 0.686        0.02
+  m24  mT  train  low  167  0.529  0.292 0.690        0.02
+  m24  mT  train  mid  152  0.616  0.378 0.769        0.02
+  m24  mT  train high  123  0.603  0.340 0.838        0.01
+  m24  mT   test  all 1638  0.363  0.281 0.442        0.01
+  m24  mT   test  low  322  0.473  0.313 0.612        0.01
+  m24  mT   test  mid  579  0.370  0.234 0.486        0.01
+  m24  mT   test high  737  0.284  0.150 0.409        0.01
+  m12  m6  train  all  849  0.348  0.251 0.439        0.01
+  m12  m6  train  low  368  0.499  0.358 0.618        0.02
+  m12  m6  train  mid  250  0.188  0.027 0.369        0.01
+  m12  m6  train high  231  0.102  0.008 0.211        0.01
+  m12  m6   test  all 2765  0.161  0.119 0.212        0.01
+  m12  m6   test  low  772  0.356  0.256 0.452        0.01
+  m12  m6   test  mid  953  0.139  0.066 0.219        0.01
+  m12  m6   test high 1040  0.025  0.009 0.044        0.01
+  m12  mT  train  all  849  0.416  0.303 0.523        0.01
+  m12  mT  train  low  368  0.601  0.447 0.715        0.02
+  m12  mT  train  mid  250  0.182 -0.031 0.392        0.01
+  m12  mT  train high  231  0.154  0.019 0.293        0.01
+  m12  mT   test  all 2765  0.190  0.139 0.246        0.01
+  m12  mT   test  low  772  0.369  0.269 0.466        0.01
+  m12  mT   test  mid  953  0.178  0.086 0.270        0.01
+  m12  mT   test high 1040  0.059  0.007 0.116        0.01
+   mT   y  train  all 1071 -0.025 -0.309 0.271         NaN
+   mT   y   test  all 2821  0.250  0.058 0.450         NaN
+ first_match_at_event period   n  slope_m24_to_m6    lo    hi
+                 True  train 210            0.488 0.253 0.634
+                 True   test 664            0.324 0.206 0.438
+                False  train 232            0.694 0.548 0.812
+                False   test 974            0.396 0.295 0.486

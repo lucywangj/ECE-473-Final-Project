@@ -1,0 +1,32 @@
+== Market vs model by time before start (same events at every horizon) ==
+   horizon     n  market_logloss  model_minus_market   ci_lo   ci_hi
+0   T-24h  1897          0.5756              0.0075  0.0015  0.0135
+1    T-6h  1897          0.5735              0.0096  0.0027  0.0165
+2    T-1h  1897          0.5728              0.0103  0.0028  0.0178
+3       T  1897          0.5661              0.0170  0.0084  0.0255
+model logloss 0.5831
+
+== In-play: y ~ logit(mid) + 5-min change, 34718 snapshots from 4675 events ==
+coef logit(mid) 1.024 [0.963, 1.081]
+coef change     0.060 [-0.004, 0.132]
+               n    mid    win
+bin                           
+(0.0, 0.1]  4207  0.050  0.042
+(0.1, 0.2]  3764  0.151  0.149
+(0.2, 0.3]  3158  0.251  0.259
+(0.3, 0.4]  3149  0.351  0.339
+(0.4, 0.5]  3039  0.450  0.446
+(0.5, 0.6]  3070  0.553  0.563
+(0.6, 0.7]  3285  0.651  0.647
+(0.7, 0.8]  3343  0.752  0.759
+(0.8, 0.9]  3699  0.851  0.862
+(0.9, 1.0]  4004  0.951  0.952
+
+== In-play fade/follow a 5-minute move (1 contract at real quotes, with fees) ==
+    threshold_logit    mode     n  pnl_per_contract   ci_lo   ci_hi
+0              0.3    fade  4406           -0.0342 -0.0455 -0.0222
+1              0.3  follow  4406           -0.0060 -0.0179  0.0052
+2              0.5    fade  3876           -0.0275 -0.0394 -0.0154
+3              0.5  follow  3876           -0.0101 -0.0221  0.0019
+4              0.8    fade  2571           -0.0218 -0.0353 -0.0085
+5              0.8  follow  2571           -0.0117 -0.0252  0.0018

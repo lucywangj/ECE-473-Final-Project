@@ -1,0 +1,27 @@
+       corr_heldout  corr_insample  ci_lo  ci_hi
+shift                                           
+-6            0.003          0.001 -0.018  0.022
+-5            0.018         -0.004 -0.008  0.043
+-4            0.027          0.007  0.001  0.054
+-3           -0.001          0.018 -0.026  0.023
+-2            0.022         -0.008 -0.013  0.053
+-1            0.122          0.101  0.096  0.147
+ 0            0.290          0.765  0.248  0.334
+ 1            0.256          0.127  0.212  0.302
+ 2            0.065          0.001  0.029  0.101
+ 3            0.029         -0.001  0.001  0.062
+ 4            0.043          0.024  0.016  0.070
+ 5            0.006         -0.003 -0.020  0.031
+ 6            0.007         -0.003 -0.015  0.029
+all          n=262 |aligned-TML| med 2.0 mean 4.2  |prior-TML| med 6.5 mean 8.1  corr(aligned,TML)=0.978 corr(prior,TML)=0.970
+paris2026    n=45 |aligned-TML| med 2.0 mean 2.7  |prior-TML| med 8.0 mean 8.8  corr(aligned,TML)=0.994 corr(prior,TML)=0.954
+competitive  n=199 |aligned-TML| med 2.0 mean 3.2  |prior-TML| med 7.0 mean 8.2  corr(aligned,TML)=0.988 corr(prior,TML)=0.973
+       start_after_T  end_to_settle  resid_sd_generic  resid_sd_domain  resid_ac1
+count         262.00         262.00            262.00           262.00     262.00
+mean            6.75          10.81              0.28             0.32       0.57
+std             9.03           9.29              0.15             0.16       0.21
+min           -28.69           0.33              0.08             0.10      -0.24
+25%             3.91           6.28              0.18             0.21       0.44
+50%             6.85           9.46              0.23             0.28       0.60
+75%             9.49          12.30              0.35             0.39       0.72
+max           101.31         112.69              1.14             1.00       0.96

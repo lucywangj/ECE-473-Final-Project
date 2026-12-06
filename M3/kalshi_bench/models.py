@@ -32,16 +32,22 @@ def _augment(X, y):
     return pd.concat([X, _swap(X)], ignore_index=True), np.concatenate([y, 1 - y])
 
 
-def make_models(seed=0):
+DEFAULT_MODEL_HP = dict(lr_C=0.3, gbm_iter=400, gbm_lr=0.04, gbm_leaves=15, gbm_min_leaf=200, gbm_l2=1.0,
+                        mlp_hidden=(64, 32), mlp_alpha=1e-2)
+
+
+def make_models(seed=0, hp=None):
+    """Defaults = the original hand-set values; tuned values come from M3/scripts/tune_2024.py."""
+    h = {**DEFAULT_MODEL_HP, **(hp or {})}
     return {
         "elo": (ELO_ONLY, lambda: LogisticRegression(C=1.0, fit_intercept=False)),
         "elo_rank_markov": (ELO_RANK, lambda: make_pipeline(StandardScaler(), LogisticRegression(C=1.0))),
-        "logistic_full": (FEATURES, lambda: make_pipeline(StandardScaler(), LogisticRegression(C=0.3, max_iter=2000))),
+        "logistic_full": (FEATURES, lambda: make_pipeline(StandardScaler(), LogisticRegression(C=h["lr_C"], max_iter=2000))),
         "gbm": (FEATURES, lambda: HistGradientBoostingClassifier(
-            max_iter=400, learning_rate=0.04, max_leaf_nodes=15, min_samples_leaf=200,
-            l2_regularization=1.0, random_state=seed)),
+            max_iter=h["gbm_iter"], learning_rate=h["gbm_lr"], max_leaf_nodes=h["gbm_leaves"],
+            min_samples_leaf=h["gbm_min_leaf"], l2_regularization=h["gbm_l2"], random_state=seed)),
         "mlp": (FEATURES, lambda: make_pipeline(StandardScaler(), MLPClassifier(
-            hidden_layer_sizes=(64, 32), alpha=1e-2, learning_rate_init=1e-3, batch_size=512,
+            hidden_layer_sizes=tuple(h["mlp_hidden"]), alpha=h["mlp_alpha"], learning_rate_init=1e-3, batch_size=512,
             max_iter=60, early_stopping=True, n_iter_no_change=6, random_state=seed))),
     }
 

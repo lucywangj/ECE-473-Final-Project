@@ -1,0 +1,19 @@
+[    0s] stage 1: 25 rating configs (first = original defaults)
+[  477s] stage 1 done
+ k_scale  k_exp  surf_blend  sr_blend  mu_serve    eta  eta_pts  surf_eta  form_w  val_logloss  n_val  ll_elo  ll_logistic_full  ll_gbm  is_default
+393.4904 0.5438     26.9372   72.2401      0.64 0.0584     70.0    0.3742  0.2769       0.5976   4189  0.6198            0.5979  0.5988       False
+242.4936 0.4471     36.7283   26.1497      0.64 0.0682     70.0    0.2588  0.0887       0.5981   4189  0.6185            0.5988  0.5989       False
+171.9940 0.4671     12.3157   36.4423      0.64 0.0836     70.0    0.4273  0.2033       0.5982   4189  0.6234            0.5985  0.5992       False
+255.9536 0.3870      9.5619   51.4573      0.62 0.0509     70.0    0.2478  0.1147       0.5982   4189  0.6226            0.5984  0.5994       False
+266.2798 0.5915     32.9800   51.7776      0.62 0.0833     70.0    0.5542  0.1195       0.5988   4189  0.6219            0.5993  0.5996       False
+155.2546 0.5640     26.0785   71.3634      0.64 0.1429     70.0    0.4664  0.0834       0.5991   4189  0.6267            0.6004  0.5993       False
+318.9578 0.3250     15.8308   65.9626      0.64 0.0699     70.0    0.2630  0.0952       0.5997   4189  0.6252            0.6003  0.6003       False
+205.0301 0.5819     35.5765   19.8587      0.62 0.2038     70.0    0.2052  0.2160       0.5997   4189  0.6236            0.6001  0.6008       False
+[  515s] stage 2: 41 model configs
+[  719s] stage 2 best per model:
+        model  lr_C  val_logloss  gbm_lr  gbm_leaves  gbm_min_leaf mlp_hidden  mlp_alpha
+          gbm   NaN       0.5985    0.04        31.0         500.0        NaN        NaN
+logistic_full   3.0       0.5979     NaN         NaN           NaN        NaN        NaN
+          mlp   NaN       0.5976     NaN         NaN           NaN   [64, 32]        0.1
+[  757s] validation summary: {"n_val": 4189, "val_ll_elo": 0.6213, "val_ll_ensemble_original": 0.5999, "val_ll_ensemble_tuned": 0.5965, "tuned_minus_original": -0.0034, "ci_lo": -0.0053, "ci_hi": -0.0016}
+[  757s] wrote /Users/lucyj/ECE-473-Final-Project/M3/results/tuning/tuned_params.json

@@ -1,0 +1,35 @@
+{
+  "rating_params": {
+    "k_scale": 393.4904217219799,
+    "k_exp": 0.543762230121771,
+    "surf_blend": 26.93723518288295,
+    "sr_blend": 72.24007220648386,
+    "mu_serve": 0.64,
+    "eta": 0.058379865552491354,
+    "eta_pts": 70.0,
+    "surf_eta": 0.37415074687943506,
+    "form_w": 0.27687172700416623
+  },
+  "model_params": {
+    "lr_C": 3.0,
+    "gbm_iter": 400,
+    "gbm_lr": 0.04,
+    "gbm_leaves": 31,
+    "gbm_min_leaf": 500,
+    "gbm_l2": 1.0,
+    "mlp_hidden": [
+      64,
+      32
+    ],
+    "mlp_alpha": 0.1
+  },
+  "validation": {
+    "n_val": 4189,
+    "val_ll_elo": 0.6213071142045263,
+    "val_ll_ensemble_original": 0.5998919775386946,
+    "val_ll_ensemble_tuned": 0.5964981671538132,
+    "tuned_minus_original": -0.0033938103848814025,
+    "ci_lo": -0.005254472095680157,
+    "ci_hi": -0.0015993473861974816
+  }
+}

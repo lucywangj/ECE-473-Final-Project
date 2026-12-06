@@ -146,6 +146,57 @@ measurable edge is **early**: a day before the match, Kalshi's price is less com
 our public-data model predicts part of its later move. A market maker can monetise that
 modestly by not quoting into the drift. This matches the horizon result in section 3 above.
 
+## Explicit early drift trade (2026-12-06)
+
+`M3/scripts/run_drift_trade.py` tests the market maker's early edge as a plain bet. At T − 24 h,
+if the model is above the ask by more than a threshold, buy YES at the ask; if it is below the
+bid, sell YES at the bid. One contract, with Kalshi's taker fee 0.07·P·(1−P) on every leg. The
+threshold is chosen on events settled before 2026-03-01; the table reports events settled after
+(1,934 events have a book at both T − 24 h and T − 6 h; 1,431 of them in the test period).
+
+| exit (threshold chosen on train) | trades | ¢ per contract, test |
+|---|---|---|
+| close at T − 6 h | 599 | **−3.8 [−4.0, −3.5]** |
+| close at T | 905 | **−4.0 [−4.4, −3.6]** |
+| hold to settlement | 225 | +2.8 [−3.2, +8.9] (not significant; best of 6 thresholds on train) |
+| *frictionless: mid at T − 24 h → mid at T − 6 h, no fees* | 599 | *+0.47 [0.20, 0.73]* |
+
+The drift is real (about half a cent per contract before costs), but crossing the spread twice
+plus two taker fees costs about 4¢, so betting on it loses. Holding to settlement isn't
+significant either way, consistent with the model being no better than the T − 24 h price at
+predicting the winner (section 3). The edge exists only for a **market maker**, who earns the
+spread instead of paying it and uses the model to avoid quotes about to be run over
+(ws3_mm: +$0.60 per match over plain mid quoting).
+
+## Hyperparameter tuning on a 2024 validation year (2026-12-06)
+
+The original settings were chosen by hand and never tuned. To check whether that explains the
+gap to Kalshi, `M3/scripts/tune_2024.py` tunes them with a proper split:
+
+| split | dates | used for |
+|---|---|---|
+| train | 2016-01 → 2023-12-24 | fitting |
+| validation | 2024 (4,189 tour-level and qualifying matches; no Kalshi data exists yet) | choosing settings |
+| test | the Kalshi events, 2025-06 → 2026-11 | scored **once**, after tuning (`M3/scripts/run_tuned.py`) |
+
+* Stage 1: random search over the rating settings (Elo K-factor scale and decay, surface-Elo
+  blend, serve/return update rate, serve baseline, form weight); 24 random configurations plus
+  the original, scored on validation log-loss.
+* Stage 2: grid over the logistic, GBM and MLP settings (41 configurations).
+* Chosen (`M3/results/tuning/tuned_params.json`): faster Elo (K ≈ 390/(n+5)^0.54 vs 250/(n+5)^0.4),
+  slower serve/return updates (0.06 vs 0.12), heavier form weight, logistic C = 3, GBM with 31
+  leaves and ≥ 500 samples per leaf, MLP with weight decay 0.1.
+
+| | tuned − original ensemble (log-loss) |
+|---|---|
+| validation 2024 | **−0.0034 [−0.0053, −0.0016]** (optimistic: best of about 66 configurations) |
+| Kalshi test | −0.0002 [−0.0017, +0.0015] (no change) |
+| tuned ensemble vs Kalshi mid | +0.0124 [0.0075, 0.0175] (original: +0.0126) |
+| tuned Kalshi + model stack vs Kalshi | +0.0008 [−0.0002, 0.0017] (original: +0.0007) |
+
+Tuning bought a small gain on validation that did not carry over to the Kalshi period, and the
+gap to the market is unchanged. Under-tuning is not why we lose to Kalshi.
+
 ## Caveats
 
 * The fill model assumes we would have been filled whenever a real trade printed through

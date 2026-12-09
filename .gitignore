@@ -9,3 +9,13 @@ data/kalshi/
 M3/cache/
 data/news/
 M3/ws3_mm/cache/
+data/odds/
+M3/ws4_odds/cache_joined.pkl
+data/polymarket/
+M3/ws5_thin/cache/
+data/kalshi_ws6/
+M3/ws8_edges/cache/
+data/weather/
+M3/ws7_weather/cache/
+data/kalshi_wta/
+M3/ws10_slam_weather/cache/

@@ -1,0 +1,11 @@
+fetching history for 4120 joined markets
+history: 100 markets fetched
+history: 200 markets fetched
+history: 300 markets fetched
+history: 400 markets fetched
+history: 500 markets fetched
+history: 600 markets fetched
+history: 700 markets fetched
+history: 800 markets fetched
+history: 900 markets fetched
+history: 1000 markets fetched

@@ -33,3 +33,77 @@ def test_mm_fills_only_on_real_trades_and_settles():
     # bid 0.48 (not better than Kalshi's bid) fills only because a trade printed below it
     assert r["volume"] == 10 and r["final_inv"] == 10
     assert r["pnl"] == pytest.approx(10 * (1 - 0.48))
+
+
+def test_odds_name_parsing_and_join():
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "ws4_odds"))
+    from odds import _td_name, join_odds
+    assert _td_name("De Minaur A.") == ("de minaur", "a")
+    assert _td_name("Struff J.L.") == ("struff", "j")
+    assert _td_name("O'Connell C.") == ("oconnell", "c")
+    o = pd.DataFrame(dict(Date=pd.to_datetime(["2026-03-10", "2026-03-10"]), Tournament="X", Series="M",
+                          Round="R32", Winner=["Moreno De Alboran N.", "Zverev M."],
+                          Loser=["Walton A.", "Zverev A."], src="t", q_pin_w=[0.7, 0.6]))
+    for k in ["pin", "b365", "avg", "max", "bfe"]:
+        o[f"q_{k}_w"] = o.get(f"q_{k}_w", 0.5)
+        o[f"over_{k}"] = 0.03
+    o[["w_sur", "w_ini"]] = o.Winner.map(_td_name).apply(pd.Series)
+    o[["l_sur", "l_ini"]] = o.Loser.map(_td_name).apply(pd.Series)
+    mm = pd.DataFrame(dict(player=["Adam Walton", "Alexander Zverev"],
+                           opponent=["Nicolas Moreno de Alboran", "Mischa Zverev"],
+                           settle=pd.to_datetime(["2026-03-11", "2026-03-10"]), y=[0, 0]))
+    j = join_odds(mm, o)
+    # YES = Walton, who lost: P(YES) = 1 - 0.7; Zverev brothers resolved by the initial
+    assert len(j) == 2 and abs(j.p_pin.iat[0] - 0.3) < 1e-9 and abs(j.p_pin.iat[1] - 0.4) < 1e-9
+
+
+def test_edges_recovery_hours_and_surface_openers():
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "ws8_edges"))
+    import numpy as np
+    from build import recovery_hours, surface_openers
+    from venues import canon, local_hour
+    closes = np.array(pd.to_datetime(["2026-01-14 13:00", "2026-01-15 15:50"]), dtype="datetime64[ns]")
+    # the close 10 min before start is inside the 20-min guard (same match), so the earlier one counts
+    h, prev = recovery_hours(pd.Timestamp("2026-01-15 16:00"), closes)
+    assert prev == pd.Timestamp("2026-01-14 13:00") and h == 27
+    assert recovery_hours(pd.Timestamp("2026-01-14 12:00"), closes) == (None, None)
+    assert canon("Monte Carlo Masters") == canon("Monte Carlo") and canon("Rio de Jainero") == "rio"
+    assert local_hour("Australia/Melbourne", pd.Timestamp("2026-01-20 14:30").to_pydatetime()) == 1.5
+    d = pd.DataFrame(dict(surface=["Grass"] * 4, level="250", is_quali=False,
+                          start=pd.to_datetime(["2025-06-09", "2025-06-16", "2025-06-23", "2026-06-08"])))
+    op = surface_openers(d)
+    assert ("Grass", pd.Timestamp("2025-06-16")) in op and ("Grass", pd.Timestamp("2025-06-23")) not in op
+    assert ("Grass", pd.Timestamp("2026-06-08")) in op
+
+
+def test_late_finish_rule_and_polymarket_end():
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "ws8_edges"))
+    import numpy as np
+    from confirm import late_finish
+    from pm_end import detect_end
+    ends = np.array(pd.to_datetime(["2026-01-20 13:30"]), dtype="datetime64[ns]")  # 00:30 in Melbourne
+    assert late_finish(pd.Timestamp("2026-01-21 03:00"), ends, "Australia/Melbourne") == 1.0
+    assert late_finish(pd.Timestamp("2026-01-22 03:00"), ends, "Australia/Melbourne") == 0.0  # > 36 h later
+    assert late_finish(pd.Timestamp("2026-01-21 03:00"), ends, "Europe/London") == 0.0  # 13:30 local
+    t = pd.date_range("2026-01-01 10:00", periods=10, freq="min")
+    s = pd.Series([0.5, 0.6, 0.8, 0.95, 0.99, 0.995, 1.0, 1.0, 1.0, 1.0], index=t)
+    assert detect_end(s) == t[3] + pd.Timedelta(minutes=1)
+    assert detect_end(s.iloc[:5]) is None  # history stops while the match is still live
+
+
+def test_slam_weather_fit_and_betting():
+    import importlib.util
+    import numpy as np
+    f = Path(__file__).resolve().parents[1] / "ws10_slam_weather/analyze.py"
+    spec = importlib.util.spec_from_file_location("ws10_analyze", f)  # other ws also have analyze.py
+    A = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(A)
+    rng = np.random.default_rng(1)
+    lp, z = rng.normal(0, 1.5, 20000), rng.normal(0, 1, 20000)
+    y = (rng.random(20000) < A.sigmoid(1.2 * lp - 0.3 * z * lp)).astype(float)
+    assert np.allclose(A.fit(np.c_[lp, z * lp], y), [1.2, -0.3], atol=0.05)
+    d = pd.DataFrame({"Odd_1": [2.0, 2.0, 1.5], "Odd_2": [2.0, 2.0, 3.0], "y": [1.0, 0.0, 0.0],
+                      "day": ["a", "b", "c"]})
+    r = pd.DataFrame(A.betting(d, np.array([0.6, 0.6, 0.5]), "t")).set_index("theta")
+    # bets: P1 at 2.0 wins (+1), P1 at 2.0 loses (-1), P2 at 3.0 wins (+2), since 0.5*3 - 1 > 0.5*1.5 - 1
+    assert r.loc[0.0, "bets"] == 3 and r.loc[0.0, "roi"] == pytest.approx(2 / 3)

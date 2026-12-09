@@ -53,8 +53,8 @@ def _day_offset(rnd: str, draw: float, is_quali: bool) -> int:
 def load_tml(raw_dir=ROOT / "data/tennismylife/raw", first_year=2015) -> pd.DataFrame:
     frames = []
     for f in sorted(glob.glob(str(Path(raw_dir) / "*.csv"))):
-        year = int(re.match(r"(\d{4})", Path(f).name).group(1))
-        if year < first_year:
+        m = re.match(r"(\d{4})", Path(f).name)
+        if m is None or int(m.group(1)) < first_year:  # e.g. ongoing_tourneys.csv
             continue
         d = pd.read_csv(f, low_memory=False)
         d["is_quali"] = "quali" in Path(f).name

@@ -1,0 +1,87 @@
+sample: 11443 matches, 1201 match days, 95 editions, 2003-2026
+market log-loss: 0.4904 | favourite win rate: 0.764 vs price 0.737
+venue price slopes: {'Australian Open': np.float64(1.277), 'French Open': np.float64(1.206), 'Wimbledon': np.float64(1.229), 'US Open': np.float64(1.124)}
+
+== PRIMARY (d < 0: more random than priced when the variable is high; alpha = 0.0125)
+     test      term     n  n_days       d     se   ci_lo  ci_hi      p  bonferroni_sig
+primary H   app_max 11443    1201 -0.0494 0.0301 -0.1063 0.0095 0.1005           False
+primary W wind_mean 11443    1201  0.0059 0.0240 -0.0402 0.0540 0.8061           False
+primary G  gust_max 11443    1201  0.0035 0.0262 -0.0468 0.0566 0.8926           False
+primary R   rh_mean 11443    1201  0.0494 0.0247  0.0030 0.0992 0.0458           False
+
+== OUT OF SAMPLE (leave one edition out): log-loss gain per match vs recalibrated price (> 0 = weather helps)
+model  gain_per_match    ci_lo    ci_hi
+    H         0.00004 -0.00029  0.00036
+    W        -0.00009 -0.00013 -0.00004
+    G        -0.00009 -0.00013 -0.00005
+    R         0.00009 -0.00029  0.00046
+ all4        -0.00012 -0.00055  0.00032
+
+== BETTING at the quoted odds on held-out editions (1-unit stakes)
+                  model  theta  bets     roi   ci_lo  ci_hi
+                      H   0.00  2022  0.0020 -0.0183 0.0214
+                      H   0.02   282  0.0138 -0.0436 0.0687
+                      H   0.05     1  0.2900  0.2900 0.2900
+                      W   0.00  2053 -0.0072 -0.0286 0.0130
+                      W   0.02   162 -0.0028 -0.0830 0.0721
+                      W   0.05     0     NaN     NaN    NaN
+                      G   0.00  2061 -0.0078 -0.0298 0.0130
+                      G   0.02   164  0.0258 -0.0526 0.1010
+                      G   0.05     0     NaN     NaN    NaN
+                      R   0.00  2136 -0.0006 -0.0198 0.0193
+                      R   0.02   391  0.0206 -0.0269 0.0688
+                      R   0.05     1  0.2900  0.2900 0.2900
+                   all4   0.00  2145 -0.0024 -0.0221 0.0171
+                   all4   0.02   450  0.0066 -0.0388 0.0530
+                   all4   0.05     3  0.3267  0.2900 0.3600
+recalibrated price only   0.00  2046 -0.0067 -0.0277 0.0142
+recalibrated price only   0.02   155  0.0445 -0.0360 0.1206
+recalibrated price only   0.05     0     NaN     NaN    NaN
+
+extreme-heat days (apparent max >= 35 C): 53 days, 449 matches, by venue {'Australian Open': 35, 'US Open': 17, 'Wimbledon': 1}
+
+== SECONDARY / EXPLORATORY (uncorrected)
+                         test               term     n  n_days       d     se   ci_lo   ci_hi      p
+    S1 venue: Australian Open            app_max  2870     308 -0.0092 0.0500 -0.1058  0.0948 0.8547
+    S1 venue: Australian Open          wind_mean  2870     308 -0.0318 0.0430 -0.1150  0.0531 0.4599
+    S1 venue: Australian Open           gust_max  2870     308  0.0089 0.0472 -0.0854  0.0990 0.8497
+    S1 venue: Australian Open            rh_mean  2870     308  0.0386 0.0502 -0.0659  0.1339 0.4418
+        S1 venue: French Open            app_max  2899     309 -0.0268 0.0495 -0.1193  0.0725 0.5885
+        S1 venue: French Open          wind_mean  2899     309 -0.0170 0.0499 -0.1106  0.0811 0.7331
+        S1 venue: French Open           gust_max  2899     309 -0.0192 0.0471 -0.1058  0.0740 0.6845
+        S1 venue: French Open            rh_mean  2899     309  0.0573 0.0516 -0.0387  0.1661 0.2671
+          S1 venue: Wimbledon            app_max  2807     253 -0.1258 0.0445 -0.2039 -0.0245 0.0047
+          S1 venue: Wimbledon          wind_mean  2807     253  0.0728 0.0494 -0.0218  0.1699 0.1408
+          S1 venue: Wimbledon           gust_max  2807     253  0.0769 0.0461 -0.0191  0.1620 0.0952
+          S1 venue: Wimbledon            rh_mean  2807     253  0.1036 0.0501 -0.0028  0.1989 0.0388
+            S1 venue: US Open            app_max  2867     331 -0.0035 0.0452 -0.0877  0.0852 0.9383
+            S1 venue: US Open          wind_mean  2867     331 -0.0067 0.0390 -0.0800  0.0782 0.8629
+            S1 venue: US Open           gust_max  2867     331 -0.0542 0.0402 -0.1192  0.0372 0.1780
+            S1 venue: US Open            rh_mean  2867     331  0.0053 0.0412 -0.0727  0.0882 0.8980
+              S3 extreme heat      app_max >= 35 11443    1201 -0.0479 0.1444 -0.2819  0.2669 0.7402
+              S4 heat x round       heat x R1-R2 11443    1201 -0.0465 0.0330 -0.1074  0.0226 0.1586
+              S4 heat x round         heat x R3+ 11443    1201 -0.0605 0.0508 -0.1643  0.0373 0.2334
+S5 heat x roof era (excl. AO) heat, no main roof  8573     893 -0.0560 0.0402 -0.1319  0.0289 0.1639
+S5 heat x roof era (excl. AO)    heat, main roof  8573     893 -0.0771 0.0491 -0.1666  0.0253 0.1168
+                      S6 rain        rain > 1 mm 11443    1201  0.0400 0.0616 -0.0772  0.1654 0.5163
+             S7 trend app_max    app_max 2003-10 11443    1201 -0.0497 0.0406 -0.1251  0.0311 0.2208
+             S7 trend app_max    app_max 2011-18 11443    1201 -0.0326 0.0457 -0.1225  0.0604 0.4759
+             S7 trend app_max    app_max 2019-26 11443    1201 -0.0694 0.0466 -0.1572  0.0216 0.1362
+           S7 trend wind_mean  wind_mean 2003-10 11443    1201  0.0101 0.0393 -0.0674  0.0833 0.7978
+           S7 trend wind_mean  wind_mean 2011-18 11443    1201 -0.0142 0.0424 -0.0933  0.0698 0.7385
+           S7 trend wind_mean  wind_mean 2019-26 11443    1201  0.0220 0.0436 -0.0585  0.1149 0.6145
+
+== S2 favourite's win rate minus price, by within-venue tercile
+  weather tercile    n  mean_value  fav_price  fav_win  win_minus_price  ci_lo  ci_hi
+  app_max     low 3799      18.251      0.737    0.770            0.032  0.019  0.045
+  app_max     mid 3851      23.381      0.738    0.764            0.026  0.014  0.038
+  app_max    high 3793      29.923      0.737    0.759            0.022  0.009  0.035
+wind_mean     low 3821       8.424      0.738    0.773            0.035  0.023  0.048
+wind_mean     mid 3776      13.221      0.736    0.759            0.023  0.011  0.035
+wind_mean    high 3846      19.527      0.738    0.760            0.022  0.008  0.036
+ gust_max     low 3810      27.771      0.738    0.775            0.038  0.025  0.050
+ gust_max     mid 3811      36.598      0.738    0.760            0.022  0.010  0.034
+ gust_max    high 3822      49.249      0.736    0.757            0.021  0.008  0.034
+  rh_mean     low 3809      41.687      0.736    0.753            0.017  0.003  0.030
+  rh_mean     mid 3813      56.271      0.737    0.774            0.036  0.023  0.048
+  rh_mean    high 3821      70.493      0.738    0.766            0.028  0.015  0.039

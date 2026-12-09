@@ -1,0 +1,46 @@
+(80098, 113) 2017-12-28 00:00:00 2026-11-09 00:00:00
+C:\Users\emmat\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\__init__.py:82: UserWarning: A NumPy version >=1.23.5 and <2.3.0 is required for this version of SciPy (detected version 2.5.3)
+  import scipy.linalg  # noqa
+C:\Users\emmat\AppData\Local\Programs\Python\Python312\Lib\site-packages\joblib\externals\loky\backend\context.py:136: UserWarning: Could not find the number of physical cores for the following reason:
+[WinError 2] The system cannot find the file specified
+Returning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.
+  warnings.warn(
+  File "C:\Users\emmat\AppData\Local\Programs\Python\Python312\Lib\site-packages\joblib\externals\loky\backend\context.py", line 257, in _count_physical_cores
+    cpu_info = subprocess.run(
+               ^^^^^^^^^^^^^^^
+  File "C:\Users\emmat\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\emmat\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\emmat\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[   45s] block 2025-06-01 00:00:00..2025-07-01 00:00:00: train 62935, test 114
+[   72s] block 2025-07-01 00:00:00..2025-08-01 00:00:00: train 63783, test 334
+[   99s] block 2025-08-01 00:00:00..2025-09-01 00:00:00: train 64896, test 276
+[  123s] block 2025-09-01 00:00:00..2025-10-01 00:00:00: train 65907, test 124
+[  140s] block 2025-10-01 00:00:00..2025-11-01 00:00:00: train 66870, test 294
+[  162s] block 2025-11-01 00:00:00..2025-12-01 00:00:00: train 68000, test 80
+[  187s] block 2025-12-01 00:00:00..2026-01-01 00:00:00: train 68907, test 14
+[  211s] block 2026-01-01 00:00:00..2026-02-01 00:00:00: train 69176, test 367
+[  240s] block 2026-02-01 00:00:00..2026-03-01 00:00:00: train 69951, test 395
+[  283s] block 2026-03-01 00:00:00..2026-04-01 00:00:00: train 71013, test 313
+[  315s] block 2026-04-01 00:00:00..2026-05-01 00:00:00: train 71915, test 333
+[  343s] block 2026-05-01 00:00:00..2026-06-01 00:00:00: train 73073, test 398
+[  364s] block 2026-06-01 00:00:00..2026-07-01 00:00:00: train 74160, test 342
+[  390s] block 2026-07-01 00:00:00..2026-08-01 00:00:00: train 75156, test 332
+[  412s] block 2026-08-01 00:00:00..2026-09-01 00:00:00: train 76388, test 439
+[  440s] block 2026-09-01 00:00:00..2026-10-01 00:00:00: train 77474, test 197
+[  470s] block 2026-10-01 00:00:00..2026-11-01 00:00:00: train 78504, test 389
+[  534s] block 2026-11-01 00:00:00..2026-12-01 00:00:00: train 79616, test 112
+                    count      mean  ...       75%       max
+p_elo              4853.0  0.501516  ...  0.622683  0.958819
+p_markov           4853.0  0.496625  ...  0.743697  0.999998
+p_elo_rank_markov  4853.0  0.501912  ...  0.636656  0.985461
+p_logistic_full    4853.0  0.501416  ...  0.647368  0.987984
+p_gbm              4853.0  0.501328  ...  0.651151  0.960776
+p_mlp              4853.0  0.501955  ...  0.659353  0.992228
+p_ensemble         4853.0  0.501566  ...  0.652374  0.980329
+
+[7 rows x 8 columns]

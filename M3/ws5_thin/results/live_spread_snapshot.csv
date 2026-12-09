@@ -1,0 +1,725 @@
+title,bid,ask,vol,gs,spread,tier,chall
+UTR: Henry Lessard vs. Charlie Robin,0.41,0.59,0.0,2026-12-07 14:00:00.000+00:00,0.18,other,False
+UTR: Nikola Parichkov vs. Mikeal Carpenter,0.04,0.96,0.0,2026-12-07 14:00:00.000+00:00,0.9199999999999999,other,False
+UTR: Pranav Karthik vs. Gandharv Gourav Kothapalli,0.05,0.95,0.0,2026-12-08 03:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Aryan Jit Singh vs. Simon Levy,0.05,0.95,0.0,2026-12-07 04:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Kaushik Arunkumar vs. Mannan Agarwal,0.05,0.95,0.0,2026-12-08 03:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Kaushik Arunkumar vs. Siddharth Arya,0.05,0.95,0.0,2026-12-08 03:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Baltazar Wiger Nordas vs. Sajal Kesarwani,0.05,0.95,0.0,2026-12-08 03:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Siddharth Arya vs. Mannan Agarwal,0.05,0.95,0.0,2026-12-08 03:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Deepak Anantharamu vs. Suraj R Prabodh,0.05,0.95,0.0,2026-12-08 03:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Gandharv Gourav Kothapalli vs. Keerthivassan Suresh,0.05,0.75,0.0,2026-12-07 05:00:00.000+00:00,0.7,other,False
+UTR: Aditya Vishal Balsekar vs. Siddharth Arya,0.05,0.95,0.0,2026-12-08 03:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Siddharth Arya vs. Raghav Jaisinghani,0.05,0.95,0.0,2026-12-08 03:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Yash Chaurasia vs. Deepak Anantharamu,0.3,0.95,0.0,2026-12-07 05:00:00.000+00:00,0.6499999999999999,other,False
+UTR: Aditya Vishal Balsekar vs. Kaushik Arunkumar,0.49,0.95,0.0,2026-12-07 03:30:00.000+00:00,0.45999999999999996,other,False
+UTR: Deepak Anantharamu vs. Anup Bangargi,0.05,0.95,0.0,2026-12-08 03:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Suraj R Prabodh vs. Debasis Sahoo,0.05,0.95,0.0,2026-12-08 03:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Aditya Vishal Balsekar vs. Mannan Agarwal,0.05,0.95,0.0,2026-12-08 03:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Anup Bangargi vs. Debasis Sahoo,0.05,0.55,0.0,2026-12-07 06:30:00.000+00:00,0.5,other,False
+UTR: Aryan Jit Singh vs. Sajal Kesarwani,0.05,0.95,0.0,2026-12-08 03:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Julappagari Anurag Reddy vs. Gandharv Gourav Kothapalli,0.05,0.95,0.0,2026-12-08 03:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Yash Chaurasia vs. Debasis Sahoo,0.03,0.97,0.0,2026-12-08 03:30:00.000+00:00,0.94,other,False
+UTR: Aryan Jit Singh vs. Baltazar Wiger Nordas,0.03,0.97,0.0,2026-12-07 05:00:00.000+00:00,0.94,other,False
+UTR: Yash Chaurasia vs. Suraj R Prabodh,0.05,0.95,0.0,2026-12-08 03:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Ronin Lotlikar vs. Gandharv Gourav Kothapalli,0.05,0.95,0.0,2026-12-08 03:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Sajal Kesarwani vs. Saheb Sodhi,0.05,0.95,0.0,2026-12-08 03:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Kaushik Arunkumar vs. Raghav Jaisinghani,0.05,0.95,0.0,2026-12-08 03:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Raghav Jaisinghani vs. Mannan Agarwal,0.05,0.95,0.0,2026-12-07 03:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Baltazar Wiger Nordas vs. Simon Levy,0.05,0.95,0.0,2026-12-07 04:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Baltazar Wiger Nordas vs. Saheb Sodhi,0.05,0.95,0.0,2026-12-08 03:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Saheb Sodhi vs. Simon Levy,0.05,0.95,0.0,2026-12-07 04:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Deepak Anantharamu vs. Debasis Sahoo,0.05,0.95,0.0,2026-12-08 03:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Julappagari Anurag Reddy vs. Pranav Karthik,0.05,0.95,0.0,2026-12-08 03:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Ronin Lotlikar vs. Pranav Karthik,0.05,0.95,0.0,2026-12-08 03:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Sajal Kesarwani vs. Simon Levy,0.05,0.95,0.0,2026-12-07 04:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Aditya Vishal Balsekar vs. Raghav Jaisinghani,0.05,0.95,0.0,2026-12-08 03:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Aryan Jit Singh vs. Saheb Sodhi,0.05,0.95,0.0,2026-12-08 03:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Yash Chaurasia vs. Anup Bangargi,0.05,0.95,0.0,2026-12-08 03:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Pranav Karthik vs. Keerthivassan Suresh,0.05,0.95,0.0,2026-12-08 03:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Suraj R Prabodh vs. Anup Bangargi,0.05,0.95,0.0,2026-12-08 03:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Ronin Lotlikar vs. Keerthivassan Suresh,0.05,0.95,0.0,2026-12-08 03:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Julappagari Anurag Reddy vs. Keerthivassan Suresh,0.05,0.95,0.0,2026-12-08 03:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Ronin Lotlikar vs. Julappagari Anurag Reddy,0.05,0.7,0.0,2026-12-07 03:30:00.000+00:00,0.6499999999999999,other,False
+UTR: Malo Poulesquen vs. Jake Dembo,0.05,0.95,0.0,2026-12-08 02:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Ha Minh Duc Vu vs. Jake Dembo,0.05,0.95,0.0,2026-12-08 02:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Neeraj Yashpaul vs. Abdoulaziz Bationo,0.05,0.95,0.0,2026-12-08 02:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Dorian Kos vs. Mats Bredschneijder,0.05,0.51,0.0,2026-12-07 05:00:00.000+00:00,0.46,other,False
+UTR: Simon Knezevic vs. Jesse de Jager,0.05,0.95,0.0,2026-12-08 02:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Jesse de Jager vs. Jheng-Min Huang,0.49,0.95,0.0,2026-12-07 03:30:00.000+00:00,0.45999999999999996,other,False
+UTR: Sehaj Singh Pawar vs. Abdoulaziz Bationo,0.05,0.95,0.0,2026-12-08 02:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Piotr Galus vs. Jesse de Jager,0.05,0.95,0.0,2026-12-08 02:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Piotr Galus vs. Thanh Minh Truong,0.05,0.95,0.0,2026-12-08 02:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Sehaj Singh Pawar vs. Milos Mikovic,0.05,0.95,0.0,2026-12-08 02:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Dorian Kos vs. Soren Grandke,0.05,0.95,0.0,2026-12-08 02:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Kotaro Mochizuki vs. Jules Melot,0.05,0.95,0.0,2026-12-08 02:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Abdoulaziz Bationo vs. Michael (2007) Smith,0.05,0.95,0.0,2026-12-08 02:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Milos Mikovic vs. Michael (2007) Smith,0.3,0.95,0.0,2026-12-07 03:30:00.000+00:00,0.6499999999999999,other,False
+UTR: Piotr Galus vs. Simon Knezevic,0.35,0.95,0.0,2026-12-07 02:00:00.000+00:00,0.6,other,False
+UTR: Abdoulaziz Bationo vs. Milos Mikovic,0.05,0.95,0.0,2026-12-08 02:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Kotaro Mochizuki vs. Soren Grandke,0.05,0.95,0.0,2026-12-08 02:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Sehaj Singh Pawar vs. Michael (2007) Smith,0.05,0.95,0.0,2026-12-08 02:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Mats Bredschneijder vs. Jules Melot,0.05,0.95,0.0,2026-12-08 02:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Simon Knezevic vs. Jheng-Min Huang,0.05,0.95,0.0,2026-12-08 02:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Malo Poulesquen vs. Ha Minh Duc Vu,0.05,0.55,0.0,2026-12-07 02:00:00.000+00:00,0.5,other,False
+UTR: Thanh Minh Truong vs. Jheng-Min Huang,0.05,0.95,0.0,2026-12-08 02:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Ha Minh Duc Vu vs. Mathieu Perchicot,0.05,0.95,0.0,2026-12-08 02:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Sehaj Singh Pawar vs. Neeraj Yashpaul,0.25,0.95,0.0,2026-12-07 02:00:00.000+00:00,0.7,other,False
+UTR: Jules Melot vs. Soren Grandke,0.05,0.51,0.0,2026-12-07 05:00:00.000+00:00,0.46,other,False
+UTR: Jake Dembo vs. Mathieu Perchicot,0.05,0.51,0.0,2026-12-07 03:30:00.000+00:00,0.46,other,False
+UTR: Mats Bredschneijder vs. Kotaro Mochizuki,0.05,0.95,0.0,2026-12-08 02:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Neeraj Yashpaul vs. Michael (2007) Smith,0.05,0.95,0.0,2026-12-08 02:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Dorian Kos vs. Kotaro Mochizuki,0.05,0.95,0.0,2026-12-08 02:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Mats Bredschneijder vs. Soren Grandke,0.05,0.95,0.0,2026-12-08 02:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Malo Poulesquen vs. Mathieu Perchicot,0.05,0.95,0.0,2026-12-08 02:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Thanh Minh Truong vs. Jesse de Jager,0.05,0.95,0.0,2026-12-08 02:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Dorian Kos vs. Jules Melot,0.05,0.95,0.0,2026-12-08 02:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Simon Knezevic vs. Thanh Minh Truong,0.05,0.95,0.0,2026-12-08 02:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Neeraj Yashpaul vs. Milos Mikovic,0.05,0.77,0.0,2026-12-08 02:00:00.000+00:00,0.72,other,False
+UTR: Piotr Galus vs. Jheng-Min Huang,0.05,0.95,0.0,2026-12-08 02:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Polina Sleptsova vs. Francesca Franchi,0.05,0.95,0.0,2026-12-08 02:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Denise Hrdinkova vs. Ayaka Ozeki,0.05,0.95,0.0,2026-12-08 02:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Nina Zabrdac vs. Amina Salibayeva,0.05,0.95,0.0,2026-12-08 02:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Sara Gvozdenovic vs. Izabela Heinzova,0.05,0.95,0.0,2026-12-08 02:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Anastasiya Kuparev vs. Amina Salibayeva,0.05,0.95,0.0,2026-12-08 02:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Ayaka Ozeki vs. Amina Salibayeva,0.05,0.95,0.0,2026-12-07 02:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Honami Sodeyama vs. Francesca Franchi,0.05,0.95,0.0,2026-12-08 02:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Sara Gvozdenovic vs. Natasha Tran Tchouassi Louise,0.05,0.95,0.0,2026-12-08 02:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Anastasiya Kuparev vs. Ayaka Ozeki,0.05,0.95,0.0,2026-12-08 02:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Sara Gvozdenovic vs. Laura Svatikova,0.05,0.95,0.0,2026-12-07 03:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Izabela Heinzova vs. Natasha Tran Tchouassi Louise,0.05,0.95,0.0,2026-12-07 03:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Laura Svatikova vs. Izabela Heinzova,0.05,0.95,0.0,2026-12-08 02:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Denise Hrdinkova vs. Anastasiya Kuparev,0.05,0.95,0.0,2026-12-08 02:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Nina Zabrdac vs. Ayaka Ozeki,0.05,0.95,0.0,2026-12-08 02:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Nina Zabrdac vs. Denise Hrdinkova,0.05,0.95,0.0,2026-12-07 02:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Denise Hrdinkova vs. Amina Salibayeva,0.05,0.95,0.0,2026-12-08 02:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Honami Sodeyama vs. Polina Sleptsova,0.05,0.95,0.0,2026-12-07 02:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Nina Zabrdac vs. Anastasiya Kuparev,0.05,0.95,0.0,2026-12-08 02:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Honami Sodeyama vs. Arina Gabriela Vasilescu,0.05,0.95,0.0,2026-12-08 02:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Laura Svatikova vs. Natasha Tran Tchouassi Louise,0.05,0.95,0.0,2026-12-08 02:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Arina Gabriela Vasilescu vs. Francesca Franchi,0.05,0.95,0.0,2026-12-08 02:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Polina Sleptsova vs. Arina Gabriela Vasilescu,0.05,0.95,0.0,2026-12-08 02:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Helena Muzinic vs. Klara Veldman,0.05,0.95,0.0,2026-12-08 02:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Klara Veldman vs. Aleksandra Djokic,0.49,0.95,0.0,2026-12-07 05:00:00.000+00:00,0.45999999999999996,other,False
+UTR: Helena Muzinic vs. Aleksandra Djokic,0.03,0.97,0.0,2026-12-08 02:00:00.000+00:00,0.94,other,False
+UTR: Cian McDonnell vs. Jan Klimas,0.04,0.96,0.0,2026-12-08 07:30:00.000+00:00,0.9199999999999999,other,False
+UTR: Dominik Vagner vs. Lautaro Agustin Corthey,0.05,0.95,0.0,2026-12-07 07:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Cian McDonnell vs. Petr Michnev,0.05,0.95,0.0,2026-12-07 07:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Cian McDonnell vs. Dominik Vagner,0.05,0.95,0.0,2026-12-08 07:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Petr Michnev vs. Dominik Vagner,0.05,0.95,0.0,2026-12-08 07:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Cian McDonnell vs. Lautaro Agustin Corthey,0.05,0.95,0.0,2026-12-08 07:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Petr Michnev vs. Lautaro Agustin Corthey,0.05,0.95,0.0,2026-12-08 07:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Tobias Cank vs. David Knesl,0.05,0.95,0.0,2026-12-08 07:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Jan Klimas vs. Lautaro Agustin Corthey,0.05,0.95,0.0,2026-12-08 07:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Jan Klimas vs. Dominik Vagner,0.05,0.95,0.0,2026-12-08 07:30:00.000+00:00,0.8999999999999999,other,False
+UTR: David Knesl vs. Filip Kosinski,0.05,0.95,0.0,2026-12-07 11:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Jaroslav Pospisil vs. Jiri Cizek,0.05,0.95,0.0,2026-12-08 07:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Tobias Cank vs. Jiri Cizek,0.05,0.95,0.0,2026-12-08 07:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Petr Michnev vs. Jan Klimas,0.05,0.95,0.0,2026-12-08 07:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Niels Lootsma vs. Simon Malis,0.05,0.95,0.0,2026-12-08 07:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Simon Malis vs. Jakub Prachar,0.05,0.95,0.0,2026-12-08 07:30:00.000+00:00,0.8999999999999999,other,False
+UTR: James McGloughlin vs. Simon Malis,0.05,0.95,0.0,2026-12-08 07:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Robert Rumler vs. Jakub Prachar,0.05,0.95,0.0,2026-12-07 10:00:00.000+00:00,0.8999999999999999,other,False
+UTR: James McGloughlin vs. Jakub Prachar,0.05,0.95,0.0,2026-12-08 07:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Niels Lootsma vs. Jakub Prachar,0.05,0.95,0.0,2026-12-08 07:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Tobias Cank vs. Filip Kosinski,0.05,0.95,0.0,2026-12-08 07:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Jiri Cizek vs. David Knesl,0.05,0.95,0.0,2026-12-08 07:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Jaroslav Pospisil vs. Filip Kosinski,0.05,0.95,0.0,2026-12-08 07:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Jiri Cizek vs. Filip Kosinski,0.05,0.95,0.0,2026-12-08 07:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Tobias Cank vs. Jaroslav Pospisil,0.05,0.7,0.0,2026-12-07 08:40:00.000+00:00,0.6499999999999999,other,False
+UTR: Jaroslav Pospisil vs. David Knesl,0.05,0.95,0.0,2026-12-08 07:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Simon Malis vs. Robert Rumler,0.05,0.95,0.0,2026-12-08 07:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Stepan Mruzek vs. Filip Paroulek,0.05,0.95,0.0,2026-12-08 07:30:00.000+00:00,0.8999999999999999,other,False
+UTR: James McGloughlin vs. Robert Rumler,0.05,0.95,0.0,2026-12-08 07:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Niels Lootsma vs. Robert Rumler,0.05,0.95,0.0,2026-12-08 07:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Filip Paroulek vs. Patrik Homola,0.05,0.95,0.0,2026-12-08 07:30:00.000+00:00,0.8999999999999999,other,False
+UTR: David Kovarik vs. Patrik Homola,0.05,0.51,0.0,2026-12-07 11:30:00.000+00:00,0.46,other,False
+UTR: James McGloughlin vs. Niels Lootsma,0.05,0.95,0.0,2026-12-07 10:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Jiri Jindacek vs. Filip Paroulek,0.05,0.95,0.0,2026-12-08 07:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Jiri Jindacek vs. David Kovarik,0.05,0.95,0.0,2026-12-08 07:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Jiri Jindacek vs. Patrik Homola,0.05,0.95,0.0,2026-12-08 07:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Stepan Mruzek vs. Patrik Homola,0.05,0.95,0.0,2026-12-08 07:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Stepan Mruzek vs. David Kovarik,0.05,0.95,0.0,2026-12-08 07:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Stepan Mruzek vs. Jiri Jindacek,0.05,0.95,0.0,2026-12-07 08:40:00.000+00:00,0.8999999999999999,other,False
+UTR: Filip Paroulek vs. David Kovarik,0.05,0.95,0.0,2026-12-08 07:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Nathan Mansfield vs. Hrvoje Jutresa,0.05,0.95,0.0,2026-12-08 08:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Cadence Benchetrit vs. Adam Novotny,0.05,0.95,0.0,2026-12-08 08:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Cadence Benchetrit vs. Sebastian Bozemoj,0.05,0.95,0.0,2026-12-08 08:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Rein Koenders vs. Noah Held,0.05,0.95,0.0,2026-12-07 10:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Dominik Kellovsky vs. Pepijn Van Leeuwen,0.05,0.95,0.0,2026-12-08 08:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Cadence Benchetrit vs. Miko Wassermann,0.05,0.95,0.0,2026-12-08 08:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Luka Plosnic vs. Juliusz Bienkiewicz,0.05,0.95,0.0,2026-12-08 08:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Rafael Kis Balazs vs. Jasza Szajrych,0.05,0.55,0.0,2026-12-07 09:10:00.000+00:00,0.5,other,False
+UTR: Luka Plosnic vs. Rein Koenders,0.05,0.95,0.0,2026-12-08 08:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Dawid Wisniewski vs. Martijn Molenkamp,0.05,0.95,0.0,2026-12-08 08:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Jan Skrzynski vs. Juliusz Bienkiewicz,0.05,0.95,0.0,2026-12-08 08:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Dominik Kellovsky vs. Bartosz Wojnar,0.05,0.95,0.0,2026-12-08 08:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Jan Skrzynski vs. Rein Koenders,0.05,0.95,0.0,2026-12-08 08:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Pepijn Van Leeuwen vs. Hrvoje Jutresa,0.05,0.95,0.0,2026-12-08 08:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Dawid Wisniewski vs. Rafael Kis Balazs,0.05,0.95,0.0,2026-12-08 08:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Juliusz Bienkiewicz vs. Rein Koenders,0.05,0.95,0.0,2026-12-08 08:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Szymon Malecki vs. Rafael Kis Balazs,0.05,0.95,0.0,2026-12-08 08:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Hrvoje Jutresa vs. Bartosz Wojnar,0.35,0.97,0.0,2026-12-07 09:10:00.000+00:00,0.62,other,False
+UTR: Szymon Malecki vs. Jasza Szajrych,0.05,0.95,0.0,2026-12-08 08:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Nathan Mansfield vs. Dominik Kellovsky,0.05,0.59,0.0,2026-12-07 08:00:00.000+00:00,0.5399999999999999,other,False
+UTR: Szymon Malecki vs. Dawid Wisniewski,0.41,0.95,0.0,2026-12-07 09:10:00.000+00:00,0.54,other,False
+UTR: Pepijn Van Leeuwen vs. Bartosz Wojnar,0.05,0.95,0.0,2026-12-08 08:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Nathan Mansfield vs. Bartosz Wojnar,0.05,0.95,0.0,2026-12-08 08:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Miko Wassermann vs. Sebastian Bozemoj,0.05,0.95,0.0,2026-12-08 08:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Szymon Malecki vs. Martijn Molenkamp,0.05,0.95,0.0,2026-12-08 08:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Martijn Molenkamp vs. Rafael Kis Balazs,0.05,0.95,0.0,2026-12-08 08:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Luka Plosnic vs. Jan Skrzynski,0.05,0.95,0.0,2026-12-07 10:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Juliusz Bienkiewicz vs. Noah Held,0.05,0.95,0.0,2026-12-08 08:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Dominik Kellovsky vs. Hrvoje Jutresa,0.05,0.95,0.0,2026-12-08 08:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Nathan Mansfield vs. Pepijn Van Leeuwen,0.05,0.95,0.0,2026-12-08 08:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Miko Wassermann vs. Adam Novotny,0.05,0.95,0.0,2026-12-08 08:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Adam Novotny vs. Sebastian Bozemoj,0.05,0.95,0.0,2026-12-07 08:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Jan Skrzynski vs. Noah Held,0.05,0.95,0.0,2026-12-08 08:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Luka Plosnic vs. Noah Held,0.05,0.95,0.0,2026-12-08 08:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Dawid Wisniewski vs. Jasza Szajrych,0.05,0.95,0.0,2026-12-08 08:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Martijn Molenkamp vs. Jasza Szajrych,0.05,0.95,0.0,2026-12-08 08:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Theo Coats vs. Deni Zmak,0.05,0.51,0.0,2026-12-07 12:00:00.000+00:00,0.46,other,False
+UTR: Thomas Drayton vs. Deni Zmak,0.05,0.95,0.0,2026-12-08 09:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Aleksa Ciric vs. Ander Tarrio Ponte,0.05,0.95,0.0,2026-12-08 09:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Tomas Curras Abasolo vs. Stefan Ilie Bogdan Petre,0.05,0.95,0.0,2026-12-08 09:00:00.000+00:00,0.8999999999999999,other,False
+UTR: James Pikkaart vs. Tiago Cacao,0.05,0.95,0.0,2026-12-08 09:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Tomas Curras Abasolo vs. Asier Ayllon Prado,0.05,0.95,0.0,2026-12-08 09:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Mihai Alexandru Coman vs. Tomas Curras Abasolo,0.05,0.95,0.0,2026-12-07 09:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Dylan Davies vs. Tiago Cacao,0.05,0.95,0.0,2026-12-08 09:00:00.000+00:00,0.8999999999999999,other,False
+UTR: James Pikkaart vs. Dylan Davies,0.05,0.95,0.0,2026-12-07 12:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Asier Ayllon Prado vs. Stefan Ilie Bogdan Petre,0.05,0.95,0.0,2026-12-08 09:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Taymur Muhammad vs. Theo Coats,0.05,0.95,0.0,2026-12-08 09:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Peter Hatton vs. Aleksa Ciric,0.05,0.95,0.0,2026-12-08 09:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Marcel Volz vs. Peter Hatton,0.05,0.95,0.0,2026-12-07 10:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Taymur Muhammad vs. Deni Zmak,0.05,0.95,0.0,2026-12-08 09:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Maties Torres Ramis vs. Theo Coats,0.05,0.95,0.0,2026-12-08 09:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Taymur Muhammad vs. Maties Torres Ramis,0.05,0.95,0.0,2026-12-07 13:10:00.000+00:00,0.8999999999999999,other,False
+UTR: Marcel Volz vs. Ander Tarrio Ponte,0.05,0.95,0.0,2026-12-08 09:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Dylan Davies vs. Clement Mayoral,0.05,0.95,0.0,2026-12-08 09:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Peter Hatton vs. Ander Tarrio Ponte,0.05,0.95,0.0,2026-12-08 09:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Maties Torres Ramis vs. Deni Zmak,0.05,0.95,0.0,2026-12-08 09:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Taymur Muhammad vs. Thomas Drayton,0.05,0.95,0.0,2026-12-08 09:00:00.000+00:00,0.8999999999999999,other,False
+UTR: James Pikkaart vs. Clement Mayoral,0.05,0.95,0.0,2026-12-08 09:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Mihai Alexandru Coman vs. Stefan Ilie Bogdan Petre,0.05,0.95,0.0,2026-12-08 09:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Marcel Volz vs. Aleksa Ciric,0.05,0.95,0.0,2026-12-08 09:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Mihai Alexandru Coman vs. Asier Ayllon Prado,0.05,0.95,0.0,2026-12-08 09:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Thomas Drayton vs. Theo Coats,0.05,0.95,0.0,2026-12-08 09:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Maties Torres Ramis vs. Thomas Drayton,0.05,0.95,0.0,2026-12-08 09:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Tiago Cacao vs. Clement Mayoral,0.45,0.95,0.0,2026-12-07 13:10:00.000+00:00,0.49999999999999994,other,False
+UTR: Leticia Romanova vs. Leandra Nizetic,0.05,0.95,0.0,2026-12-08 09:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Leticia Romanova vs. Natalija Senic,0.05,0.95,0.0,2026-12-08 09:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Maria Oliver Sanchez vs. Aurora Urso,0.05,0.95,0.0,2026-12-07 10:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Elza Tomase vs. Aurora Urso,0.05,0.95,0.0,2026-12-07 10:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Elza Tomase vs. Maria Oliver Sanchez,0.03,0.97,0.0,2026-12-08 09:00:00.000+00:00,0.94,other,False
+UTR: Ela Plosnik vs. Mia Chudejova,0.03,0.97,0.0,2026-12-08 09:00:00.000+00:00,0.94,other,False
+UTR: Leandra Nizetic vs. Mia Wainwright,0.05,0.95,0.0,2026-12-08 09:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Elza Tomase vs. Mariia Hlahola,0.05,0.95,0.0,2026-12-07 10:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Ela Plosnik vs. Nao Phang Ziyi,0.05,0.95,0.0,2026-12-08 09:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Malkia Ngounoue vs. Nao Phang Ziyi,0.05,0.95,0.0,2026-12-08 09:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Linda Salvi vs. Aurora Urso,0.05,0.95,0.0,2026-12-07 10:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Linda Salvi vs. Maria Oliver Sanchez,0.05,0.95,0.0,2026-12-08 09:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Elza Tomase vs. Linda Salvi,0.05,0.95,0.0,2026-12-08 09:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Leandra Nizetic vs. Natalija Senic,0.05,0.95,0.0,2026-12-08 09:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Mariia Hlahola vs. Maria Oliver Sanchez,0.05,0.95,0.0,2026-12-08 09:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Elizabeth Jurna vs. Madalena Matias,0.05,0.95,0.0,2026-12-07 10:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Mariia Hlahola vs. Linda Salvi,0.05,0.95,0.0,2026-12-08 09:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Malkia Ngounoue vs. Mia Chudejova,0.05,0.95,0.0,2026-12-08 09:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Mirjana Jovanovic vs. Madalena Matias,0.05,0.95,0.0,2026-12-08 09:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Mia Chudejova vs. Nao Phang Ziyi,0.05,0.95,0.0,2026-12-07 12:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Malkia Ngounoue vs. Ela Plosnik,0.05,0.95,0.0,2026-12-07 12:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Mariia Hlahola vs. Aurora Urso,0.05,0.95,0.0,2026-12-07 10:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Elizabeth Jurna vs. Mirjana Jovanovic,0.05,0.95,0.0,2026-12-07 10:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Mia Wainwright vs. Natalija Senic,0.05,0.95,0.0,2026-12-07 09:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Leticia Romanova vs. Mia Wainwright,0.05,0.95,0.0,2026-12-08 09:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Raegan Farm vs. Sofiia Mykhailets,0.05,0.65,0.0,2026-12-07 19:00:00.000+00:00,0.6,other,False
+UTR: Emily Morgan vs. Flora Farkaslaki Hints,0.49,0.94,0.0,2026-12-07 19:00:00.000+00:00,0.44999999999999996,other,False
+UTR: Gabia Paskauskas vs. Maya Drozd,0.05,0.95,0.0,2026-12-07 20:10:00.000+00:00,0.8999999999999999,other,False
+UTR: Esther Lovato vs. Rhiann Newborn,0.2,0.93,0.0,2026-12-07 20:10:00.000+00:00,0.73,other,False
+UTR: Emily Golovanov vs. Kori Montoya,0.05,0.95,0.0,2026-12-07 22:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Georgia Cranford vs. Letizia Corsini,0.05,0.95,0.0,2026-12-07 23:10:00.000+00:00,0.8999999999999999,other,False
+UTR: Elena Mireles vs. Natalie Salkova,0.41,0.93,0.0,2026-12-07 23:10:00.000+00:00,0.52,other,False
+UTR: Raegan Farm vs. Gabia Paskauskas,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Sofiia Mykhailets vs. Maya Drozd,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Georgia Cranford vs. Kori Montoya,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Esther Lovato vs. Raquel Caballero Chica,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Rachel Wu vs. Gabia Paskauskas,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Rhiann Newborn vs. Raquel Caballero Chica,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Letizia Corsini vs. Emily Golovanov,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Esther Lovato vs. Emily Morgan,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Letizia Corsini vs. Kori Montoya,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Georgia Cranford vs. Kayla Brianne Moore,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Raquel Caballero Chica vs. Flora Farkaslaki Hints,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Sofiia Mykhailets vs. Gabia Paskauskas,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Raquel Caballero Chica vs. Emily Morgan,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Natalie Salkova vs. Lauren Nolan,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Esther Lovato vs. Flora Farkaslaki Hints,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Letizia Corsini vs. Kayla Brianne Moore,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Raegan Farm vs. Rachel Wu,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Rhiann Newborn vs. Flora Farkaslaki Hints,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Sofiia Mykhailets vs. Rachel Wu,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Raegan Farm vs. Maya Drozd,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Elena Mireles vs. Lauren Nolan,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Rachel Wu vs. Maya Drozd,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Rhiann Newborn vs. Emily Morgan,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Kayla Brianne Moore vs. Kori Montoya,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Kayla Brianne Moore vs. Emily Golovanov,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Georgia Cranford vs. Emily Golovanov,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Wesley Cotton vs. Dylan Chou,0.3,0.95,0.0,2026-12-07 19:00:00.000+00:00,0.6499999999999999,other,False
+UTR: Rafael Botran Neutze vs. Tristan Ascenzo,0.05,0.95,0.0,2026-12-07 20:10:00.000+00:00,0.8999999999999999,other,False
+UTR: AJ Deem vs. Yazid Lahjomri,0.05,0.7,0.0,2026-12-07 20:10:00.000+00:00,0.6499999999999999,other,False
+UTR: Cody Benton vs. Vincent Weaver,0.41,0.95,0.0,2026-12-07 22:00:00.000+00:00,0.54,other,False
+UTR: Emmett Potter vs. Meethre Barot,0.45,0.95,0.0,2026-12-07 22:00:00.000+00:00,0.49999999999999994,other,False
+UTR: Prathinav Chunduru vs. Alexander Kotarski,0.05,0.7,0.0,2026-12-07 23:10:00.000+00:00,0.6499999999999999,other,False
+UTR: Tomas Quesada Perez vs. Seifelden Mostafa Samih,0.3,0.95,0.0,2026-12-07 23:10:00.000+00:00,0.6499999999999999,other,False
+UTR: Wesley Cotton vs. Aaron Beduhn,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Emmett Potter vs. Vincent Weaver,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Rafael Botran Neutze vs. Yazid Lahjomri,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Emmett Potter vs. Cody Benton,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Dylan Chou vs. Aaron Beduhn,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Tristan Ascenzo vs. Yazid Lahjomri,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Prathinav Chunduru vs. Seifelden Mostafa Samih,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Prathinav Chunduru vs. Tomas Quesada Perez,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Tristan Ascenzo vs. AJ Deem,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Rafael Botran Neutze vs. AJ Deem,0.03,0.97,0.0,2026-12-08 19:00:00.000+00:00,0.94,other,False
+UTR: Alexander Kotarski vs. Seifelden Mostafa Samih,0.03,0.97,0.0,2026-12-08 19:00:00.000+00:00,0.94,other,False
+UTR: Meethre Barot vs. Vincent Weaver,0.03,0.97,0.0,2026-12-08 19:00:00.000+00:00,0.94,other,False
+UTR: Alexander Kotarski vs. Tomas Quesada Perez,0.03,0.97,0.0,2026-12-08 19:00:00.000+00:00,0.94,other,False
+UTR: Meethre Barot vs. Cody Benton,0.03,0.97,0.0,2026-12-08 19:00:00.000+00:00,0.94,other,False
+UTR: Preston Stearns vs. Mason Taube,0.05,0.95,0.0,2026-12-08 17:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Alejandro Moreno vs. Mason Taube,0.05,0.95,0.0,2026-12-08 17:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Piotr Andrzejewski vs. Douglas Yaffa,0.05,0.95,0.0,2026-12-07 17:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Alex Fuchs vs. Henry Lessard,0.49,0.95,0.0,2026-12-07 18:40:00.000+00:00,0.45999999999999996,other,False
+UTR: Tyler Stice vs. Brandon Carpico,0.05,0.95,0.0,2026-12-07 15:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Piotr Andrzejewski vs. Alex Fuchs,0.05,0.95,0.0,2026-12-08 17:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Preston Stearns vs. Alejandro Moreno,0.49,0.59,200.0,2026-12-07 20:30:00.000+00:00,0.09999999999999998,other,False
+UTR: Tyler Stice vs. Esunge Ndumbe,0.05,0.95,0.0,2026-12-07 15:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Maddox Lundell vs. Mikkel Zinder,0.05,0.55,0.0,2026-12-07 18:40:00.000+00:00,0.5,other,False
+UTR: Lincoln Battle vs. Mason Taube,0.05,0.75,0.0,2026-12-07 21:40:00.000+00:00,0.7,other,False
+UTR: Ilija Palavestra vs. Maddox Lundell,0.05,0.95,0.0,2026-12-08 17:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Douglas Yaffa vs. Henry Lessard,0.05,0.95,0.0,2026-12-08 17:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Cody Benton vs. Maddox Lundell,0.05,0.95,0.0,2026-12-07 15:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Ilija Palavestra vs. Mikkel Zinder,0.05,0.95,0.0,2026-12-08 17:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Cody Benton vs. Mikkel Zinder,0.05,0.95,0.0,2026-12-07 15:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Preston Stearns vs. Lincoln Battle,0.05,0.95,0.0,2026-12-08 17:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Douglas Yaffa vs. Alex Fuchs,0.05,0.95,0.0,2026-12-08 17:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Piotr Andrzejewski vs. Henry Lessard,0.05,0.95,0.0,2026-12-08 17:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Alejandro Moreno vs. Lincoln Battle,0.05,0.95,0.0,2026-12-08 17:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Brandon Carpico vs. Esunge Ndumbe,0.06,0.97,200.0,2026-12-07 19:45:00.000+00:00,0.9099999999999999,other,False
+UTR: Tyler Stice vs. Owen Megargee,0.05,0.95,0.0,2026-12-07 15:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Owen Megargee vs. Brandon Carpico,0.05,0.95,0.0,2026-12-08 17:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Ilija Palavestra vs. Cody Benton,0.05,0.95,0.0,2026-12-07 15:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Owen Megargee vs. Esunge Ndumbe,0.05,0.95,0.0,2026-12-08 17:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Olivia Dartawan vs. Karlin Schock,0.05,0.95,0.0,2026-12-08 17:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Anna Bennett vs. Nao Nishino,0.05,0.95,0.0,2026-12-07 15:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Anna Bennett vs. Olivia Dartawan,0.05,0.95,0.0,2026-12-07 21:40:00.000+00:00,0.8999999999999999,other,False
+UTR: Chukwunoneeru Smarty vs. Audrey Spencer,0.05,0.95,0.0,2026-12-07 17:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Sophia Cisse-Ignatiev vs. Marie Krymlova,0.05,0.95,0.0,2026-12-07 20:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Sadira Ouyang vs. Chukwunoneeru Smarty,0.05,0.95,0.0,2026-12-08 17:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Hephzibah Oluwadare vs. Audrey Spencer,0.05,0.95,0.0,2026-12-08 17:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Flora Johnson vs. Sophia Cisse-Ignatiev,0.05,0.95,0.0,2026-12-08 17:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Flora Johnson vs. Kasia Chen,0.05,0.95,0.0,2026-12-07 18:40:00.000+00:00,0.8999999999999999,other,False
+UTR: Hephzibah Oluwadare vs. Chukwunoneeru Smarty,0.05,0.95,0.0,2026-12-08 17:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Kasia Chen vs. Sophia Cisse-Ignatiev,0.05,0.95,0.0,2026-12-08 17:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Karlin Schock vs. Nao Nishino,0.05,0.95,0.0,2026-12-07 15:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Olivia Dartawan vs. Nao Nishino,0.05,0.95,0.0,2026-12-07 15:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Kasia Chen vs. Marie Krymlova,0.05,0.95,0.0,2026-12-08 17:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Sadira Ouyang vs. Audrey Spencer,0.05,0.95,0.0,2026-12-08 17:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Hephzibah Oluwadare vs. Sadira Ouyang,0.05,0.95,0.0,2026-12-07 17:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Anna Bennett vs. Karlin Schock,0.05,0.95,0.0,2026-12-08 17:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Flora Johnson vs. Marie Krymlova,0.05,0.95,0.0,2026-12-08 17:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Alessia Cau vs. Amara Brahmbhatt,0.05,0.95,0.0,2026-12-08 17:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Alessia Cau vs. Lucy Oyebog,0.05,0.95,0.0,2026-12-08 17:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Alessia Cau vs. Natalie Outcalt,0.49,0.93,0.0,2026-12-07 18:40:00.000+00:00,0.44000000000000006,other,False
+UTR: Natalie Outcalt vs. Lucy Oyebog,0.05,0.95,0.0,2026-12-08 17:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Natalie Outcalt vs. Amara Brahmbhatt,0.05,0.95,0.0,2026-12-08 17:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Amara Brahmbhatt vs. Lucy Oyebog,0.05,0.65,0.0,2026-12-07 20:30:00.000+00:00,0.6,other,False
+UTR: Carson Lee vs. Alexander Guajardo,0.45,0.95,0.0,2026-12-07 19:00:00.000+00:00,0.49999999999999994,other,False
+UTR: Tarek Erlewein vs. Mattias Southcombe,0.35,0.95,0.0,2026-12-07 19:00:00.000+00:00,0.6,other,False
+UTR: Holland Snell vs. Heremana Courte,0.45,0.95,0.0,2026-12-07 19:00:00.000+00:00,0.49999999999999994,other,False
+UTR: Adam Chodur vs. George Hakopian,0.05,0.95,0.0,2026-12-07 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Daniel Bien vs. Miles Clark,0.05,0.95,0.0,2026-12-08 02:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Adrien Jonah Abarca vs. Lawee Sherif,0.05,0.65,0.0,2026-12-08 02:30:00.000+00:00,0.6,other,False
+UTR: Carson Lee vs. Tarek Erlewein,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Miles Clark vs. Charles Frey,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Lawee Sherif vs. Siddharth Bharadwaj,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Alexander Guajardo vs. Mattias Southcombe,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Alexander Guajardo vs. Tarek Erlewein,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: George Hakopian vs. Holland Snell,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Nicolas Calixto vs. Mattias Southcombe,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Siddharth Bharadwaj vs. Zoran Ludoski,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Daniel Bien vs. Charles Frey,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Adam Chodur vs. Heremana Courte,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Miles Clark vs. Yashwin Krishnakumar,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Alexander Guajardo vs. Nicolas Calixto,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Charles Frey vs. Yashwin Krishnakumar,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Adrien Jonah Abarca vs. Zoran Ludoski,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Daniel Bien vs. Yashwin Krishnakumar,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Adam Chodur vs. Holland Snell,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Adrien Jonah Abarca vs. Siddharth Bharadwaj,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: George Hakopian vs. Heremana Courte,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Carson Lee vs. Nicolas Calixto,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Carson Lee vs. Mattias Southcombe,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Lawee Sherif vs. Zoran Ludoski,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Nicolas Calixto vs. Tarek Erlewein,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Mariia Hlahola vs. Elizabeth Jurna,0.05,0.95,0.0,2026-12-08 09:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Maria Oliver Sanchez vs. Elizabeth Jurna,0.05,0.95,0.0,2026-12-07 10:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Linda Salvi vs. Elizabeth Jurna,0.05,0.95,0.0,2026-12-08 09:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Elza Tomase vs. Elizabeth Jurna,0.05,0.95,0.0,2026-12-08 09:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Aurora Urso vs. Mirjana Jovanovic,0.05,0.95,0.0,2026-12-08 09:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Aurora Urso vs. Madalena Matias,0.05,0.95,0.0,2026-12-08 09:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Ilija Palavestra vs. Jake Cohen,0.06,0.97,200.0,2026-12-07 20:30:00.000+00:00,0.9099999999999999,other,False
+UTR: Jake Cohen vs. Mikkel Zinder,0.05,0.95,0.0,2026-12-08 17:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Jake Cohen vs. Maddox Lundell,0.05,0.95,0.0,2026-12-08 17:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Kaiden Greer vs. Alice Otis,0.49,0.51,0.0,2026-12-07 14:00:00.000+00:00,0.020000000000000018,other,False
+UTR: Charlie Camus vs. Tyler Stice,0.04,0.96,0.0,2026-12-07 14:00:00.000+00:00,0.9199999999999999,other,False
+UTR: Charlie Robin vs. Alexander Kotarski,0.04,0.96,0.0,2026-12-07 14:00:00.000+00:00,0.9199999999999999,other,False
+UTR: Amy Shen vs. Violetta Mamina,0.05,0.95,0.0,2026-12-07 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Marley Lambert vs. Montana Parkinson-Lubold,0.3,0.93,0.0,2026-12-07 19:00:00.000+00:00,0.6300000000000001,other,False
+UTR: Kelly Keller vs. Anastasia Grechkina,0.05,0.95,0.0,2026-12-08 02:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Sophia Graver vs. Mingyue Deng,0.05,0.77,0.0,2026-12-08 02:30:00.000+00:00,0.72,other,False
+UTR: Isabelle Nguyen vs. Anne Christine Lutkemeyer Obregon,0.05,0.95,0.0,2026-12-08 02:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Zoe Olmos vs. Charlotte Keitel,0.08,0.93,0.0,2026-12-08 02:30:00.000+00:00,0.8500000000000001,other,False
+UTR: Charlotte Keitel vs. Anjani Haripriya Vickneswaran,0.04,0.96,0.0,2026-12-08 19:00:00.000+00:00,0.9199999999999999,other,False
+UTR: Midori Castillo Meza vs. Shakhnoza Khatamova,0.04,0.96,0.0,2026-12-08 19:00:00.000+00:00,0.9199999999999999,other,False
+UTR: Montana Parkinson-Lubold vs. Shakhnoza Khatamova,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Sophia Dumitrascu vs. Violetta Mamina,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Mingyue Deng vs. Kelly Keller,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Anjani Haripriya Vickneswaran vs. Isabelle Nguyen,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Anna Linn Moll vs. Violetta Mamina,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Sophia Graver vs. Kelly Keller,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Marley Lambert vs. Shakhnoza Khatamova,0.05,0.77,0.0,2026-12-08 19:00:00.000+00:00,0.72,other,False
+UTR: Stefania Rogozinska Dzik vs. Kelly Keller,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Zoe Olmos vs. Anne Christine Lutkemeyer Obregon,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Sophia Graver vs. Stefania Rogozinska Dzik,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Zoe Olmos vs. Isabelle Nguyen,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Mingyue Deng vs. Anastasia Grechkina,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Stefania Rogozinska Dzik vs. Anastasia Grechkina,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Anna Linn Moll vs. Amy Shen,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Montana Parkinson-Lubold vs. Midori Castillo Meza,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Anjani Haripriya Vickneswaran vs. Anne Christine Lutkemeyer Obregon,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Charlotte Keitel vs. Isabelle Nguyen,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Sophia Dumitrascu vs. Amy Shen,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Sophia Graver vs. Anastasia Grechkina,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Marley Lambert vs. Midori Castillo Meza,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Anna Linn Moll vs. Sophia Dumitrascu,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Charlotte Keitel vs. Anne Christine Lutkemeyer Obregon,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Zoe Olmos vs. Anjani Haripriya Vickneswaran,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Mingyue Deng vs. Stefania Rogozinska Dzik,0.05,0.95,0.0,2026-12-08 19:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Anna Bennett vs. Marina Fuduric,0.05,0.95,0.0,2026-12-08 17:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Karlin Schock vs. Marina Fuduric,0.05,0.95,0.0,2026-12-07 21:40:00.000+00:00,0.8999999999999999,other,False
+UTR: Olivia Dartawan vs. Marina Fuduric,0.05,0.95,0.0,2026-12-08 17:30:00.000+00:00,0.8999999999999999,other,False
+M15 Hamilton: Damian Tairi-Barros vs Aleksandar Govedarica,0.06,0.2,41.99926,2026-12-06 21:30:00.000+00:00,0.14,M15,False
+M15 Hamilton: Ryuichiro Nakano vs Thando Thebe,0.85,0.97,6.8,2026-12-06 21:00:00.000+00:00,0.12,M15,False
+M15 Hamilton: Matthew Browning vs Kevin Li,0.36,0.95,428.067647,2026-12-06 21:30:00.000+00:00,0.59,M15,False
+M15 Hamilton: Harry Pugh vs Oliver Wilcox,0.23,0.95,31.075257,2026-12-06 21:30:00.000+00:00,0.72,M15,False
+UTR: Saheb Sodhi vs. Srikar Doni,0.49,0.95,0.0,2026-12-07 06:30:00.000+00:00,0.45999999999999996,other,False
+UTR: Aryan Jit Singh vs. Srikar Doni,0.05,0.95,0.0,2026-12-08 03:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Sajal Kesarwani vs. Srikar Doni,0.05,0.95,0.0,2026-12-08 03:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Baltazar Wiger Nordas vs. Srikar Doni,0.05,0.95,0.0,2026-12-08 03:30:00.000+00:00,0.8999999999999999,other,False
+Nonthaburi 3: Matthew Dellavedova vs Amit Vales,0.7,0.72,947.1990470000001,2026-12-08 03:00:00.000+00:00,0.020000000000000018,other,False
+Nonthaburi 3: Pierre Delage vs James van Herzeele,0.57,0.65,86.892997,2026-12-07 07:30:00.000+00:00,0.08000000000000007,other,False
+Nonthaburi 3: Karan Singh vs Moerani Bouzige,0.51,0.56,155.13674500000002,2026-12-07 06:00:00.000+00:00,0.050000000000000044,other,False
+Nonthaburi 3: Ognjen Milic vs Robert Strombachs,0.56,0.57,686.452488,2026-12-07 06:00:00.000+00:00,0.009999999999999898,other,False
+Nonthaburi 3: Kasidit Samrej vs Luca Castelnuovo,0.56,0.63,202.719708,2026-12-08 03:00:00.000+00:00,0.06999999999999995,other,False
+Nonthaburi 3: Naoya Honda vs Koki Matsuda,0.54,0.56,104.781817,2026-12-08 03:00:00.000+00:00,0.020000000000000018,other,False
+Nonthaburi 3: Thijs Boogaard vs Maximus Jones,0.4,0.46,337.669378,2026-12-07 07:30:00.000+00:00,0.06,other,False
+Nonthaburi 3: Markus Malaszszak vs Yasutaka Uchiyama,0.37,0.43,53.656563,2026-12-07 06:00:00.000+00:00,0.06,other,False
+Nonthaburi 3: Hiroki Moriya vs Florent Bax,0.55,0.57,1024.850382,2026-12-08 03:00:00.000+00:00,0.019999999999999907,other,False
+Nonthaburi 3: Spencer Johnson vs Marat Sharipov,0.39,0.41,669.176686,2026-12-08 03:00:00.000+00:00,0.019999999999999962,other,False
+UTR: Rodrigo Leal vs. Clement Mayoral,0.05,0.95,0.0,2026-12-08 09:00:00.000+00:00,0.8999999999999999,other,False
+UTR: James Pikkaart vs. Rodrigo Leal,0.05,0.95,0.0,2026-12-08 09:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Rodrigo Leal vs. Tiago Cacao,0.05,0.95,0.0,2026-12-08 09:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Dylan Davies vs. Rodrigo Leal,0.05,0.95,0.0,2026-12-08 09:00:00.000+00:00,0.8999999999999999,other,False
+UTR: Maksim Tikhomirov vs. Owen Megargee,0.05,0.65,0.0,2026-12-07 17:30:00.000+00:00,0.6,other,False
+UTR: Maksim Tikhomirov vs. Brandon Carpico,0.05,0.51,0.0,2026-12-08 17:30:00.000+00:00,0.46,other,False
+UTR: Maksim Tikhomirov vs. Esunge Ndumbe,0.05,0.95,0.0,2026-12-08 17:30:00.000+00:00,0.8999999999999999,other,False
+M15 Sharm ElSheikh: Andrea Cogolo vs Thomas Coppi,0.03,0.92,219.07042,2026-12-06 20:33:05.645+00:00,0.89,M15,False
+M15 Sharm ElSheikh: Daniil Tkachenko vs Ethan Terblanche,0.81,1.0,344.807615,2026-12-06 20:33:05.645+00:00,0.18999999999999995,M15,False
+M15 Sharm ElSheikh: Lapo Fabrizi vs Davit Zogranian,0.16,0.31,74.26054300000001,2026-12-06 20:33:05.645+00:00,0.15,M15,False
+UTR: Richard Biagiotti vs. Charlie Camus,0.38,0.66,0.0,2026-12-07 14:00:00.000+00:00,0.28,other,False
+M15 Sharm ElSheikh: Karim Mabrouk vs Renat Sakhabutdinov,0.04,0.97,0.0,2026-12-06 21:33:05.645+00:00,0.9299999999999999,M15,False
+Trnava 2: Tomas Lanik vs Peter Makk,0.16,0.23,0.0,2026-12-08 09:00:00.000+00:00,0.07,other,False
+Trnava 2: Alastair Gray vs Milos Karol,0.51,0.56,444.598717,2026-12-07 13:00:00.000+00:00,0.050000000000000044,other,False
+Trnava 2: Filip Jeff Planinsek vs Daniel Siniakov,0.4,0.47,0.0,2026-12-07 13:00:00.000+00:00,0.06999999999999995,other,False
+Trnava 2: Ivan Ivanov vs Jack Loge,0.5,0.51,487.438376,2026-12-08 09:00:00.000+00:00,0.010000000000000009,other,False
+Trnava 2: Max Wiskandt vs Vadym Ursu,0.6,0.74,476.33076,2026-12-08 09:00:00.000+00:00,0.14,other,False
+Trnava 2: Andrej Martin vs Gabriel Debru,0.49,0.5,3140.1888259999996,2026-12-08 09:00:00.000+00:00,0.010000000000000009,other,False
+Trnava 2: Lui Maxted vs Tomas Talajka,0.908,0.973,31.83165,2026-12-08 09:00:00.000+00:00,0.06499999999999995,other,False
+Trnava 2: Dusan Obradovic vs Gavin Young,0.12,0.19,1.12359,2026-12-08 09:00:00.000+00:00,0.07,other,False
+Trnava 2: Lukas Pokorny vs Benito Sanchez Martinez,0.4,0.42,43.83671,2026-12-08 09:00:00.000+00:00,0.019999999999999962,other,False
+Monastir 3: Benjamin Willwerth vs Tiago Pereira,0.28,0.3,378.700524,2026-12-07 14:30:00.000+00:00,0.019999999999999962,other,False
+Monastir 3: Petr Bar Biryukov vs Semen Pankin,0.51,0.53,0.0,2026-12-07 13:00:00.000+00:00,0.020000000000000018,other,False
+Monastir 3: Sergi Perez Contri vs John Echeverria,0.42,0.44,2393.004609,2026-12-08 09:00:00.000+00:00,0.020000000000000018,other,False
+Monastir 3: Romain Faucon vs Pavel Lagutin,0.15,0.17,0.0,2026-12-07 13:00:00.000+00:00,0.020000000000000018,other,False
+Monastir 3: Giles Hussey vs Karim Bennani,0.59,0.61,200.59765000000002,2026-12-08 09:00:00.000+00:00,0.020000000000000018,other,False
+Monastir 3: Eliakim Coulibaly vs Duje Ajdukovic,0.41,0.49,0.0,2026-12-08 09:00:00.000+00:00,0.08000000000000002,other,False
+Monastir 3: Ioannis Xilas vs Juan Martin,0.64,0.65,144.176302,2026-12-08 09:00:00.000+00:00,0.010000000000000009,other,False
+Monastir 3: Yannik Kelm vs Roberto Carballes Baena,0.46,0.48,267.408597,2026-12-08 09:00:00.000+00:00,0.019999999999999962,other,False
+Copenhagen: Elmer Moeller vs Olle Wallin,0.28,0.68,72.753622,2026-12-08 09:00:00.000+00:00,0.4,other,True
+Copenhagen: Ivan Marrero vs Jonas Forejtek,0.12,0.19,0.0,2026-12-08 09:00:00.000+00:00,0.07,other,True
+Copenhagen: Buvaysar Gadamauri vs Geoffrey Blancaneaux,0.54,0.55,648.9198530000001,2026-12-08 09:00:00.000+00:00,0.010000000000000009,other,True
+Copenhagen: Oskar Brostroem Poulsen vs Daniel de Jonge,0.36,0.38,421.75119099999995,2026-12-08 09:00:00.000+00:00,0.020000000000000018,other,True
+Copenhagen: Anton Shepp vs Carl Overbeck,0.36,0.38,205.818791,2026-12-07 17:30:00.000+00:00,0.020000000000000018,other,True
+Copenhagen: Matisse Bobichon vs Daniel Rincon,0.25,0.27,209.63333200000002,2026-12-07 13:30:00.000+00:00,0.020000000000000018,other,True
+Copenhagen: Federico Arnaboldi vs Kenta Miyoshi,0.21,0.22,270.836913,2026-12-08 09:00:00.000+00:00,0.010000000000000009,other,True
+Copenhagen: Michael Geerts vs Johannus Monday,0.31,0.33,1188.347835,2026-12-08 09:00:00.000+00:00,0.020000000000000018,other,True
+Copenhagen: Yanaki Milev vs August Holmgren,0.15,0.18,0.0,2026-12-08 09:00:00.000+00:00,0.03,other,True
+Monastir 3: Zangar Nurlanuly vs Jacopo Berrettini,0.24,0.25,370.464445,2026-12-07 13:00:00.000+00:00,0.010000000000000009,other,False
+Monastir 3: Aziz Ouakaa vs Rocco Piatti,0.77,0.79,0.0,2026-12-08 09:00:00.000+00:00,0.020000000000000018,other,False
+Copenhagen: Lewie Lane vs Leonardo Rossi,0.27,0.28,427.46623800000003,2026-12-07 16:00:00.000+00:00,0.010000000000000009,other,True
+Copenhagen: Thomas Faurel vs Paul Inchauspe,0.5,0.51,4815.833476,2026-12-08 09:00:00.000+00:00,0.010000000000000009,other,True
+M15 Santiago: Luis Roble Flores vs Nereo Suarez,0.76,1.0,5.0,2026-12-06 19:44:05.788+00:00,0.24,M15,False
+M15 Santiago: Jorge Abde Celis vs Joseph hernandez,0.24,0.4,0.0,2026-12-06 19:44:05.788+00:00,0.16000000000000003,M15,False
+M15 Santiago: Tomas Pomes vs Arthur Brom,0.47,0.63,5.0,2026-12-06 19:44:05.788+00:00,0.16000000000000003,M15,False
+M15 Santiago: Maxime St-Hilaire vs Felipe Munoz,0.03,0.97,0.0,2026-12-06 20:44:05.788+00:00,0.94,M15,False
+M15 Santiago: Reid Jarvis vs Felipe Ignacio Morales Jimenez,0.63,0.79,0.0,2026-12-06 20:44:05.788+00:00,0.16000000000000003,M15,False
+M15 Santiago: Gabriel Velez vs Lucas Ignacio GATTO,0.6,0.76,5.0,2026-12-06 20:44:05.788+00:00,0.16000000000000003,M15,False
+M15 Santiago: Tobia Grandinetti vs MAXIMO SPINOZZI,0.03,0.97,0.0,2026-12-06 20:44:05.788+00:00,0.94,M15,False
+M15 Santiago: Jose Luis Constantino Zenteno Puentes vs BAUTISTA MARCELLONI,0.11,0.28,0.0,2026-12-06 20:44:05.788+00:00,0.17000000000000004,M15,False
+M15 Santiago: Tomas Agustin Galera vs William Norton,0.45,0.6,0.0,2026-12-06 20:44:05.788+00:00,0.14999999999999997,M15,False
+M15 Santiago: Bruno Zavala vs Mateo Branc,0.52,0.68,5.0,2026-12-06 20:44:05.788+00:00,0.16000000000000003,M15,False
+M15 Santiago: Pedro Santana vs Matias Olivero Vidal,0.03,0.15,0.0,2026-12-06 20:44:05.788+00:00,0.12,M15,False
+M15 Santiago: Vicente Agustin Merino Leyton vs Agustin Fernandez Badia,0.02,0.1,79.244103,2026-12-06 21:44:05.788+00:00,0.08,M15,False
+M15 Santiago: Agustin Ivan Damiano vs Facundo Pereyra,0.03,0.19,33.43357,2026-12-06 21:44:05.788+00:00,0.16,M15,False
+M15 Santiago: Cole Cozens vs Arturo Zuniga,0.69,0.97,0.0,2026-12-06 21:44:05.788+00:00,0.28,M15,False
+M15 Santiago: Cristian Gonzalez vs Lautaro Correa Beguerie,0.03,0.23,0.0,2026-12-06 21:44:05.788+00:00,0.2,M15,False
+M15 Santiago: Valentino De Pellegrin vs Juan Ignacio Cortarello,0.56,0.97,209.07942099999997,2026-12-06 21:44:05.788+00:00,0.4099999999999999,M15,False
+M15 Santiago: Andres Rendon vs Tomas Tischner,0.03,0.97,20.122992,2026-12-06 21:44:05.788+00:00,0.94,M15,False
+M15 Santiago: Darwin Andres Macias Elizalde vs Matias Rojas,0.03,0.97,49.944445,2026-12-06 21:44:05.788+00:00,0.94,M15,False
+M15 Santiago: Joaquin Benoit vs FERNANDO ELIAS INOSTROZA,0.87,0.97,6.8,2026-12-06 21:44:05.788+00:00,0.09999999999999998,M15,False
+M15 Santiago: Thiago Uriel Rey vs Simon Ignacio Flores Leyton,0.21,0.22,216.322891,2026-12-06 22:44:05.788+00:00,0.010000000000000009,M15,False
+M15 Santiago: Valentino Moriamez vs Joel Alan Barreiro,0.03,0.78,100.22283,2026-12-06 22:44:05.788+00:00,0.75,M15,False
+M15 Santiago: Benjamin Perez Mora vs Juan Ignacio Ansaldi,0.71,0.72,176.695764,2026-12-06 22:44:05.788+00:00,0.010000000000000009,M15,False
+M15 Santiago: Thiago Horacio Messa vs Joaquin Leon Macchiavello,0.03,0.97,0.0,2026-12-06 22:44:05.788+00:00,0.94,M15,False
+M15 Santiago: Juan Fernando Mir vs Francisco Duran,0.03,0.43,143.838534,2026-12-06 22:44:05.788+00:00,0.4,M15,False
+M15 Santiago: Valentin Guadagno vs Sebastian Andres Cuevas Urrutia,0.95,0.98,53.9263,2026-12-06 22:44:05.788+00:00,0.030000000000000027,M15,False
+M15 Santiago: Facundo Perlov vs Nicolas Rebolledo Renjifo,0.8,0.96,0.0,2026-12-06 22:44:05.788+00:00,0.15999999999999992,M15,False
+M15 Santiago: Matias Vargas Pallero vs Gabriel Miller,0.2,0.35,0.0,2026-12-06 22:44:05.788+00:00,0.14999999999999997,M15,False
+M25 Punta Cana: Daniel Tazabekov vs Anirudh Rao,0.09,0.979,161.545684,2026-12-06 20:27:09.482+00:00,0.889,M25,False
+M25 Punta Cana: Kenta Kawada vs Michael Alejandro Beltran Rubio,0.08,0.97,128.985913,2026-12-06 20:27:09.482+00:00,0.89,M25,False
+M25 Punta Cana: Miguel Bechtlufft Cardoso vs Tomas Luna,0.021,0.909,100.98881,2026-12-06 20:27:09.482+00:00,0.888,M25,False
+M25 Punta Cana: Joaquin Bianchi vs Alexander Wriedt,0.03,0.97,0.0,2026-12-06 20:27:09.482+00:00,0.94,M25,False
+M25 Punta Cana: Kaipo Marshall vs Joshua Lawrence Jr,0.84,1.0,185.802833,2026-12-06 19:44:09.598+00:00,0.16000000000000003,M25,False
+M25 Punta Cana: Brendan McDonald vs Damian Rossi,0.05,0.91,17.321667,2026-12-06 20:43:11.704+00:00,0.86,M25,False
+M25 Punta Cana: Tyler Mercier vs Charles Dossetter,0.95,0.96,15.75,2026-12-06 19:44:09.598+00:00,0.010000000000000009,M25,False
+M25 Punta Cana: Johan David Hernandez Vargas vs Aydan Gomez Osorio,0.08,0.25,5.0,2026-12-06 20:53:09.592+00:00,0.16999999999999998,M25,False
+M25 Punta Cana: Daniele Augenti vs Renaud Lefevre,0.36,0.43,0.0,2026-12-06 21:18:10.084+00:00,0.07,M25,False
+M25 Punta Cana: Jack McGary vs Gryffin Minor,0.7,0.77,221.74285600000002,2026-12-06 20:40:06.831+00:00,0.07000000000000006,M25,False
+W15 Lima: Andrea Ocampo vs Daisy Maunupau,0.49,0.65,0.0,2026-12-06 21:44:10.114+00:00,0.16000000000000003,W15,False
+W15 Lima: Florencia Massardo Brain vs Masha Alexandra Vrsalovic Gimenez,0.21,0.35,35.727273,2026-12-06 21:44:10.114+00:00,0.13999999999999999,W15,False
+W15 Lima: Haina Franco vs Florencia Mardones,0.03,0.97,0.0,2026-12-06 21:44:10.114+00:00,0.94,W15,False
+W15 Lima: Valentina Garcia Rojas vs Celina Chiara Camarda,0.83,0.97,0.0,2026-12-06 21:44:10.114+00:00,0.14,W15,False
+W15 Lima: stephanie pumar vs Clarice Ouvarova,0.52,0.66,0.0,2026-12-06 21:44:10.114+00:00,0.14,W15,False
+W15 Lima: Sydney-Nicole Clarke vs Bianca Jolie Fernandez,0.04,0.2,0.0,2026-12-06 22:44:10.114+00:00,0.16,W15,False
+W15 Lima: Triana Tocon vs Ariadna Perez Lerchundi,0.36,0.51,17.615385,2026-12-06 22:44:10.114+00:00,0.15000000000000002,W15,False
+W15 Lima: Mariya Zharkikh vs Sarai Gabrielle Clarke,0.83,0.95,0.0,2026-12-06 22:44:10.114+00:00,0.12,W15,False
+W15 Lima: Sabrina Matthews Bellido vs Blanca Figueroa Carrasco,0.04,0.15,0.0,2026-12-06 22:44:10.114+00:00,0.10999999999999999,W15,False
+W15 Lima: Tania Sfilio vs Sarah Stoyanov,0.09,0.18,0.0,2026-12-06 22:44:10.114+00:00,0.09,W15,False
+W15 Lima: Natalia Fehr vs Leticia Yamila Rojas Vega,0.56,0.7,0.0,2026-12-06 22:44:10.114+00:00,0.1399999999999999,W15,False
+W15 Lima: Melissa Holmberg vs Ewa Duda,0.04,0.17,0.0,2026-12-06 22:44:10.114+00:00,0.13,W15,False
+W15 Lima: Angela Portoman vs Guisella Insfran,0.91,0.96,0.0,2026-12-06 23:44:10.114+00:00,0.04999999999999993,W15,False
+W15 Lima: Michela Montori vs Brunella Noriega Solis,0.78,0.93,0.0,2026-12-06 23:44:10.114+00:00,0.15000000000000002,W15,False
+W15 Lima: Domenica Baronio vs Daphne Belen Marquez,0.08,0.2,0.0,2026-12-06 20:42:06.591+00:00,0.12000000000000001,W15,False
+W50 Punta Cana: Julia Garcia vs Nalah Kaler,0.94,0.96,8.191483,2026-12-06 21:53:09.592+00:00,0.020000000000000018,W50,False
+W50 Punta Cana: Kate Sharabura vs Rebeca Pereira,0.57,0.62,163.783332,2026-12-06 22:18:10.084+00:00,0.050000000000000044,W50,False
+W50 Punta Cana: Havah Kaur Kaler vs McKenna Schaefbauer,0.03,0.05,0.0,2026-12-06 20:42:05.788+00:00,0.020000000000000004,W50,False
+W50 Punta Cana: Victoria Gomez O'Hayon vs Angelina Wirges,0.47,0.51,398.3,2026-12-06 22:09:11.055+00:00,0.040000000000000036,W50,False
+W50 Punta Cana: Thaisa Grana Pedretti vs Freya Peet,0.89,0.9,9.36,2026-12-06 21:43:11.704+00:00,0.010000000000000009,W50,False
+La Paz: Valerio Aboian vs Murkel Dellien,0.56,0.69,0.0,2026-12-08 14:00:00.000+00:00,0.1299999999999999,other,True
+La Paz: Federico Zeballos vs Mateus Cardoso Alves,0.14,0.32,33.894113000000004,2026-12-08 14:00:00.000+00:00,0.18,other,True
+La Paz: Luis Carlos Alvarez vs Radu David Turcanu,0.57,0.68,451.075128,2026-12-07 18:00:00.000+00:00,0.1100000000000001,other,True
+La Paz: Samuel Heredia vs Juan Sebastian Osorio,0.53,0.59,0.0,2026-12-07 19:30:00.000+00:00,0.05999999999999994,other,True
+La Paz: Ryan Dickerson vs Franco Agamenone,0.16,0.2,320.075479,2026-12-08 14:00:00.000+00:00,0.04000000000000001,other,True
+La Paz: Lucas Da Silva vs Agustin Eduardo Cuellar,0.84,0.9,208.046507,2026-12-08 14:00:00.000+00:00,0.06000000000000005,other,True
+La Paz: Matteo Covato vs Andrey Chepelev,0.21,0.22,258.139705,2026-12-07 18:00:00.000+00:00,0.010000000000000009,other,True
+La Paz: Alan Magadan vs Juan Sebastian Gomez,0.74,0.81,0.0,2026-12-08 14:00:00.000+00:00,0.07000000000000006,other,True
+La Paz: Nicolas Jarry vs Lorenzo Claverie,0.76,0.85,0.0,2026-12-08 14:00:00.000+00:00,0.08999999999999997,other,True
+La Paz: Keshav Chopra vs Boris Arias,0.64,0.67,183.070397,2026-12-08 14:00:00.000+00:00,0.030000000000000027,other,True
+La Paz: Alex Hernandez vs Luciano Emanuel Ambrogi,0.17,0.46,451.41956,2026-12-08 14:00:00.000+00:00,0.29000000000000004,other,True
+M15 Lima: Stefano Chappuis vs Juan Cruz Alcon,0.67,0.83,13.363634,2026-12-06 19:44:10.114+00:00,0.15999999999999992,M15,False
+M15 Lima: Ignacio Mendoza vs Louis Drapeau,0.27,0.42,0.0,2026-12-06 19:44:10.114+00:00,0.14999999999999997,M15,False
+M15 Lima: Nicolas Eduardo Barros Corredor vs Joao Jardim Nogueira,0.8,1.0,0.0,2026-12-06 19:44:10.114+00:00,0.19999999999999996,M15,False
+M15 Lima: Juan Esteban Trujillo Hernandez vs Nahuel Hernando,0.76,0.97,0.0,2026-12-06 20:44:10.114+00:00,0.20999999999999996,M15,False
+M15 Lima: Sergio Monges vs Valentino Leonell Mejia Deza,0.78,0.97,0.0,2026-12-06 20:44:10.114+00:00,0.18999999999999995,M15,False
+M15 Lima: Julian Borda vs Carlos Daniel Monrroy Ollague,0.03,0.97,0.0,2026-12-06 20:44:10.114+00:00,0.94,M15,False
+M15 Lima: JOAQUIN RODRIGUEZ vs Andre Baltazar,0.44,0.59,0.0,2026-12-06 20:44:10.114+00:00,0.14999999999999997,M15,False
+M15 Lima: Juan Ignacio Lombisano vs Ezequiel Fagotti,0.57,0.73,0.0,2026-12-06 20:44:10.114+00:00,0.16000000000000003,M15,False
+M15 Lima: Gabriel Aguirre vs Rodrigo Vargas,0.73,0.9,0.0,2026-12-06 20:44:10.114+00:00,0.17000000000000004,M15,False
+M15 Lima: Jacob Israel Ramos Vasquez vs Gianfranco Kuong Botto,0.882,0.979,32.49472,2026-12-06 20:44:10.114+00:00,0.09699999999999998,M15,False
+M15 Lima: Tomas Elias Zimmermann vs Diego Ignacio Gomez Pajares,0.03,0.92,261.048715,2026-12-06 21:44:10.114+00:00,0.89,M15,False
+M15 Lima: Franco Davila Blotte vs Carlos Felipe Rizo Patron Carulla,0.88,0.97,36.23935,2026-12-06 21:44:10.114+00:00,0.08999999999999997,M15,False
+Rio de Janeiro: Enrique Bogo vs Julian Cundom,0.16,0.17,297.254128,2026-12-07 13:00:00.000+00:00,0.010000000000000009,other,False
+Rio de Janeiro: Bruno Malacarne vs Federico Aguilar Cardozo,0.08,0.09,712.449091,2026-12-07 13:00:00.000+00:00,0.009999999999999995,other,False
+Rio de Janeiro: Fermin Tenti vs Tsz Fu Wong,0.82,0.84,648.823181,2026-12-07 13:00:00.000+00:00,0.020000000000000018,other,False
+La Paz: Lorenzo Sverzut Corsini vs Nicolas Hollender,0.48,0.5,855.7619820000001,2026-12-06 20:50:00.000+00:00,0.020000000000000018,other,True
+Rio de Janeiro: Oriol Roca Batalla vs Daniel Dutra da Silva,0.83,0.85,10.62,2026-12-07 13:00:00.000+00:00,0.020000000000000018,other,False
+Rio de Janeiro: Carlos Eduardo vs Nicolas Kicker,0.06,0.74,0.0,2026-12-07 13:00:00.000+00:00,0.6799999999999999,other,False
+Rio de Janeiro: Pedro Boscardin Dias vs Leonardo Storck,0.79,0.8,28.415914,2026-12-07 13:00:00.000+00:00,0.010000000000000009,other,False
+Rio de Janeiro: Nicolas Zanellato vs Maxime Janvier,0.42,0.46,198.977273,2026-12-07 13:00:00.000+00:00,0.040000000000000036,other,False
+Rio de Janeiro: Lorenzo Joaquin Rodriguez vs Federico Coria,0.35,0.46,837.012989,2026-12-07 13:00:00.000+00:00,0.11000000000000004,other,False
+Rio de Janeiro: Miguel Damas vs Pedro Sakamoto,0.55,0.56,877.7944150000001,2026-12-07 13:00:00.000+00:00,0.010000000000000009,other,False
+Rio de Janeiro: Wilson Leite vs Paulo Dos Santos,0.25,0.49,397.543135,2026-12-07 13:00:00.000+00:00,0.24,other,False
+Rio de Janeiro: Conner Huertas Del Pino vs Gonzalo Villanueva,0.21,0.26,278.525303,2026-12-07 13:00:00.000+00:00,0.05000000000000002,other,False
+Rio de Janeiro: Federico Agustin Gomez vs Thiago Cigarran,0.74,0.76,1463.9210400000002,2026-12-07 13:00:00.000+00:00,0.020000000000000018,other,False
+Rio de Janeiro: Vladyslav Orlov vs Franco Ribero,0.72,0.73,27.200396,2026-12-07 13:00:00.000+00:00,0.010000000000000009,other,False
+Rio de Janeiro: Javier Barranco Cosano vs Joaquin Aguilar,0.31,0.44,0.0,2026-12-07 13:00:00.000+00:00,0.13,other,False
+UTR: Colin McPeek vs. Alejandro Moreno,0.05,0.95,0.0,2026-12-07 20:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Colin McPeek vs. Mason Taube,0.05,0.95,0.0,2026-12-08 17:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Colin McPeek vs. Lincoln Battle,0.05,0.95,0.0,2026-12-08 17:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Dylan Jaen vs. Esunge Ndumbe,0.05,0.65,0.0,2026-12-07 21:40:00.000+00:00,0.6,other,False
+UTR: Nicholas Meyers vs. Jake Cohen,0.05,0.75,0.0,2026-12-07 20:30:00.000+00:00,0.7,other,False
+UTR: Maksim Tikhomirov vs. Dylan Jaen,0.05,0.95,0.0,2026-12-08 17:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Owen Megargee vs. Dylan Jaen,0.05,0.95,0.0,2026-12-08 17:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Nicholas Meyers vs. Mikkel Zinder,0.05,0.95,0.0,2026-12-08 17:30:00.000+00:00,0.8999999999999999,other,False
+UTR: Nicholas Meyers vs. Maddox Lundell,0.05,0.95,0.0,2026-12-08 17:30:00.000+00:00,0.8999999999999999,other,False
+M15 Hamilton: Darcy Nicholls vs Luke McMillan,0.84,0.88,141.92015,2026-12-06 22:30:00.000+00:00,0.040000000000000036,M15,False
+M15 Hamilton: Hong-Lin Fu vs Riley Breen,0.95,0.979,139.514007,2026-12-06 22:30:00.000+00:00,0.029000000000000026,M15,False
+M15 Hamilton: Haruto Ishikawa vs Leo HSU,0.9,0.96,44.01,2026-12-06 22:30:00.000+00:00,0.05999999999999994,M15,False
+W15 Hamilton: Angela Cui vs Zayah Baker,0.4,0.43,20.827585,2026-12-06 21:30:00.000+00:00,0.02999999999999997,W15,False
+W15 Hamilton: Jessica Marmorstein vs Ameerah Khan,0.44,0.45,16.375,2026-12-06 21:30:00.000+00:00,0.010000000000000009,W15,False
+W15 Hamilton: Kanako Osafune vs Elena Tiutrina,0.84,0.88,40.0,2026-12-06 22:30:00.000+00:00,0.040000000000000036,W15,False
+W15 Hamilton: Caitlin Baker vs Tess Caldicott,0.83,0.9,14.089551,2026-12-06 22:30:00.000+00:00,0.07000000000000006,W15,False
+W15 Hamilton: Joellah Wan vs Chloe Schwarz,0.1,0.15,9.19,2026-12-06 22:30:00.000+00:00,0.04999999999999999,W15,False
+W15 Hamilton: Una Misic vs Eva Lozitskaya,0.88,0.89,0.0,2026-12-07 00:00:00.000+00:00,0.010000000000000009,W15,False
+Nonthaburi 3: S D Prajwal Dev vs Veerawit Kamput,0.83,0.85,31.513463,2026-12-07 03:00:00.000+00:00,0.020000000000000018,other,False
+Nonthaburi 3: Seong-Chan Hong vs Corban Crowther,0.92,0.94,292.437619,2026-12-07 03:00:00.000+00:00,0.019999999999999907,other,False
+Nonthaburi 3: Josip Simundza vs Yan Cheng Chen,0.79,0.81,364.153751,2026-12-07 03:00:00.000+00:00,0.020000000000000018,other,False
+Nonthaburi 3: Tai Leonard Sach vs Courtney John Lock,0.9,0.91,33.977774,2026-12-07 04:10:00.000+00:00,0.010000000000000009,other,False
+M25 Singapore: Rafalentino Ali Da Costa vs Ashwin Ryan Sharma,0.77,0.8,0.0,2026-12-07 01:30:00.000+00:00,0.030000000000000027,M25,False
+M25 Singapore: Ryo Minakata vs Daniil Savelev,0.71,0.79,12.0,2026-12-07 02:30:00.000+00:00,0.08000000000000007,M25,False
+M25 Singapore: Kazuki Nakajima vs Kamonpanyakorn Thadpong,0.82,0.91,0.0,2026-12-07 02:30:00.000+00:00,0.09000000000000008,M25,False
+M25 Singapore: Imran Daniel Abdul Hazli vs Wenze Li,0.67,0.93,51.532435,2026-12-07 02:30:00.000+00:00,0.26,M25,False
+M25 Singapore: Duckhee Lee vs Adithya SURESH,0.92,0.95,50.488993,2026-12-07 02:30:00.000+00:00,0.029999999999999916,M25,False
+M25 Singapore: Yua Taka vs Muyou Zou,0.941,0.977,29.921664,2026-12-07 04:00:00.000+00:00,0.03600000000000003,M25,False
+M25 Singapore: Deni Hadzialijagic vs Robert Dolya,0.24,0.9,288.13015799999994,2026-12-07 04:00:00.000+00:00,0.66,M25,False
+M25 Singapore: Yeongseok Jeong vs Ethan David Zapp,0.57,0.68,0.0,2026-12-07 04:00:00.000+00:00,0.1100000000000001,M25,False
+W15 Hua Hin: Eunji Lee vs Tarita Hongsyok,0.91,0.94,17.181816,2026-12-07 03:00:00.000+00:00,0.029999999999999916,W15,False
+W15 Hua Hin: Yashaswini Panwar vs Xiran Lan,0.17,0.19,0.0,2026-12-07 03:00:00.000+00:00,0.01999999999999999,W15,False
+W15 Hua Hin: Florentine Dekkers vs Ekaterina Kuznetsova,0.58,0.61,14.991579,2026-12-07 03:00:00.000+00:00,0.030000000000000027,W15,False
+W15 Hua Hin: Teodora Vlajic vs Remi Iuchi,0.9,0.97,30.0,2026-12-07 04:00:00.000+00:00,0.06999999999999995,W15,False
+W15 Hua Hin: Ha Yoon Son vs Yuka Matsumoto,0.49,0.54,7.55,2026-12-07 04:00:00.000+00:00,0.050000000000000044,W15,False
+W15 Hua Hin: Sun Min Ha vs Lunda Kumhom,0.76,0.82,0.0,2026-12-07 04:00:00.000+00:00,0.05999999999999994,W15,False
+W35 Singapore: Tia Messerli vs Yuka Hosoki,0.31,0.37,0.0,2026-12-07 01:30:00.000+00:00,0.06,W35,False
+W35 Singapore: Olga Danilova vs YU-CHING WANG,0.84,0.85,25.0,2026-12-07 01:30:00.000+00:00,0.010000000000000009,W35,False
+W35 Singapore: Yeri Hong vs Niyati Hiranandani Bhandari,0.94,0.96,5.0,2026-12-07 01:30:00.000+00:00,0.020000000000000018,W35,False
+W15 Hua Hin: Sara Yoshida vs Honori Koyama,0.72,0.8,0.0,2026-12-07 04:00:00.000+00:00,0.08000000000000007,W15,False
+W15 Hua Hin: Nana Onozawa vs Yatawee Chimcham,0.73,0.77,0.0,2026-12-07 03:00:00.000+00:00,0.040000000000000036,W15,False
+W35 Singapore: Violet Apisah vs Pei-Chi Lee,0.72,0.83,0.0,2026-12-07 01:30:00.000+00:00,0.10999999999999999,W35,False
+W35 Singapore: Mu Jie Tzeng vs Jinyu Zhou,0.76,0.8,216.17974,2026-12-07 02:30:00.000+00:00,0.040000000000000036,W35,False
+W35 Singapore: Yingqun Sun vs Jiho Shin,0.79,0.82,35.0,2026-12-07 04:00:00.000+00:00,0.029999999999999916,W35,False
+W35 Singapore: Nanari Katsumi vs Sreemanya Reddy Anugonda,0.88,0.93,228.988997,2026-12-07 04:00:00.000+00:00,0.050000000000000044,W35,False
+W35 Singapore: Heerae Im vs Na Hyun Kang,0.68,0.76,0.0,2026-12-07 04:00:00.000+00:00,0.07999999999999996,W35,False
+Nonthaburi 3: Max Purcell vs Jesse Delaney,0.93,0.957,676.980227,2026-12-07 04:10:00.000+00:00,0.026999999999999913,other,False
+Nonthaburi 3: Filip Peliwo vs Baoluo Zheng,0.93,0.96,374.468166,2026-12-07 04:10:00.000+00:00,0.029999999999999916,other,False
+Trnava 2: Janos Fekete vs Michal Krajci,0.08,0.18,17.995883,2026-12-07 10:00:00.000+00:00,0.09999999999999999,other,False
+Copenhagen: Arthur Cazaux vs Tanguy Genier,0.57,0.94,0.0,2026-12-07 09:00:00.000+00:00,0.37,other,True
+Rio de Janeiro: Victor Hugo Remondy Pagotto vs Marcelo Zormann,0.62,0.66,504.693658,2026-12-07 13:00:00.000+00:00,0.040000000000000036,other,False
+M15 Antalya: Drazen Petrovic vs Evan Galea,0.84,0.88,104.8075,2026-12-07 07:00:00.000+00:00,0.040000000000000036,M15,False
+M15 Antalya: Reiya Komagata vs Caspar Schuetze,0.87,0.96,8.0,2026-12-07 08:00:00.000+00:00,0.08999999999999997,M15,False
+M15 Antalya: Gregor Hausberger vs Luka Todorovic,0.84,0.94,0.0,2026-12-07 07:00:00.000+00:00,0.09999999999999998,M15,False
+M15 Antalya: Pavel Savelov vs Piet Luis Pinter,0.05,0.16,0.0,2026-12-07 08:00:00.000+00:00,0.11,M15,False
+M15 Antalya: Radovan Michalik vs Kostiantyn Mantach,0.65,0.8,0.0,2026-12-07 08:00:00.000+00:00,0.15000000000000002,M15,False
+M15 Antalya: Matteo Vavassori vs Sergio Paulo Bastos Sousa Betanzos,0.88,0.96,0.0,2026-12-07 08:00:00.000+00:00,0.07999999999999996,M15,False
+M15 Antalya: Mak Mikovic vs Mihai David Haita,0.84,0.96,0.0,2026-12-07 08:00:00.000+00:00,0.12,M15,False
+M15 Antalya: Davide Profili vs Federico Valle,0.46,0.61,0.0,2026-12-07 08:00:00.000+00:00,0.14999999999999997,M15,False
+M15 Antalya: Carlo Cataldi vs Enrico Baldisserri,0.19,0.34,0.0,2026-12-07 09:00:00.000+00:00,0.15000000000000002,M15,False
+M15 Antalya: Maurice-Noel Kaserer vs Airik Abedinzadeh,0.82,0.88,6.0,2026-12-07 09:00:00.000+00:00,0.06000000000000005,M15,False
+M15 Antalya: Alessandro Spadola vs Aleix Galindo Puig,0.65,0.86,0.0,2026-12-07 09:00:00.000+00:00,0.20999999999999996,M15,False
+M15 Antalya: Alvaro Lago Furio vs Gokberk Saritas,0.13,0.33,0.0,2026-12-07 09:00:00.000+00:00,0.2,M15,False
+M15 Antalya: Moritz Kolbe vs Adrian Penzkofer,0.05,0.95,0.0,2026-12-07 10:00:00.000+00:00,0.8999999999999999,M15,False
+M15 Antalya: Timo Rosenkranz Koenig vs LORENZO ELIA,0.71,0.85,0.0,2026-12-07 10:00:00.000+00:00,0.14,M15,False
+M15 Antalya: Aleksandar Zikic vs Valentin Vanta,0.04,0.11,0.0,2026-12-07 10:00:00.000+00:00,0.07,M15,False
+M15 Antalya: Raffael Gasanov vs Cagan Efe Tufekci,0.54,0.69,0.0,2026-12-07 10:00:00.000+00:00,0.1499999999999999,M15,False
+Copenhagen: Alec Deckers vs Nikola Slavic,0.54,0.71,0.0,2026-12-07 09:00:00.000+00:00,0.16999999999999993,other,True
+Monastir 3: Giorgio Tabacco vs Grigory Shebekin,0.82,0.86,35.116278,2026-12-07 10:00:00.000+00:00,0.040000000000000036,other,False
+W15 Antalya: Sofia Pyzhyanova vs Siyun Xiao,0.15,0.37,0.0,2026-12-07 07:00:00.000+00:00,0.22,W15,False
+W15 Antalya: Stefanie Auer vs Alice Ferreira Abrahao Monteiro De Miranda,0.81,0.93,0.0,2026-12-07 07:00:00.000+00:00,0.12,W15,False
+W15 Antalya: Yevheniia Zelenska vs Ines Delaloye,0.34,0.48,0.0,2026-12-07 07:00:00.000+00:00,0.13999999999999996,W15,False
+W15 Antalya: Jaimee Collinson vs Josephine Pasiut,0.8,0.83,0.0,2026-12-07 07:00:00.000+00:00,0.029999999999999916,W15,False
+W15 Antalya: Silvia Alletti vs Anastaciya Kotovska,0.61,0.83,0.0,2026-12-07 07:00:00.000+00:00,0.21999999999999997,W15,False
+W15 Antalya: Shangran Cai vs Maria Azizyan,0.66,0.7,0.0,2026-12-07 07:00:00.000+00:00,0.039999999999999925,W15,False
+W15 Antalya: Galena Krastenova vs Ginevra De Angelis,0.68,0.81,0.0,2026-12-07 08:00:00.000+00:00,0.13,W15,False
+W15 Antalya: Theresa Stabauer vs Tomiris Nurzhan,0.64,0.85,0.0,2026-12-07 08:00:00.000+00:00,0.20999999999999996,W15,False
+W15 Antalya: EYLUL ASYA YILMAZ vs Fabiola Marino,0.04,0.13,0.0,2026-12-07 09:00:00.000+00:00,0.09,W15,False
+W15 Antalya: Scarlett Dattoli vs Sabina Shaydullina,0.57,0.82,0.0,2026-12-07 09:00:00.000+00:00,0.25,W15,False
+W15 Antalya: Galatea Ferro vs Monika Gospodinova,0.86,0.95,0.0,2026-12-07 09:00:00.000+00:00,0.08999999999999997,W15,False
+W15 Antalya: Alice Soulie vs Anna Zyryanova,0.5,0.59,0.0,2026-12-07 09:00:00.000+00:00,0.08999999999999997,W15,False
+W15 Antalya: Klara Vaja vs Melanie Stoichkova,0.73,0.9,0.0,2026-12-07 10:00:00.000+00:00,0.17000000000000004,W15,False
+W15 Antalya: Yaroslava Sribna vs Hana Shabanpour,0.19,0.45,0.0,2026-12-07 10:00:00.000+00:00,0.26,W15,False
+W15 Antalya: Alisa Kodzhebash vs Andzhelina Kostova,0.08,0.22,5.0,2026-12-07 10:00:00.000+00:00,0.14,W15,False
+W15 Antalya: Alisa Axyanova vs Julia Ehrenberger,0.35,0.65,0.0,2026-12-07 10:00:00.000+00:00,0.30000000000000004,W15,False
+M25 Islamabad: Sukhrob Saidov vs Makar Elesin,0.16,0.31,0.0,2026-12-07 04:30:00.000+00:00,0.15,M25,False
+M25 Islamabad: Pascal Tylek vs Siu Chi Nicholas Cheng,0.06,0.2,0.0,2026-12-07 04:30:00.000+00:00,0.14,M25,False
+M25 Islamabad: Abraham Asaba vs Radimir Lutkovskii,0.38,0.52,0.0,2026-12-07 04:30:00.000+00:00,0.14,M25,False
+M25 Islamabad: Akhmadjon Toshmukhamedov vs Ivan Matveev,0.88,0.97,0.0,2026-12-07 04:30:00.000+00:00,0.08999999999999997,M25,False
+M25 Islamabad: Artem Bogomolov vs Muhammad Hamza AASIM,0.87,0.97,0.0,2026-12-07 04:30:00.000+00:00,0.09999999999999998,M25,False
+M25 Islamabad: Darrshan Suresh vs Niels Villard,0.08,0.23,0.0,2026-12-07 05:30:00.000+00:00,0.15000000000000002,M25,False
+M25 Islamabad: Jan Wygona vs Abdaar Ali,0.03,0.97,0.0,2026-12-07 05:30:00.000+00:00,0.94,M25,False
+M25 Islamabad: Tugra Duran vs Sena Okabe,0.43,0.57,0.0,2026-12-07 05:30:00.000+00:00,0.13999999999999996,M25,False
+M25 Islamabad: Eduardo Ecker vs Mousa Alkotop,0.03,0.1,0.0,2026-12-07 05:30:00.000+00:00,0.07,M25,False
+M25 Islamabad: Ahmet Atabay vs Adam Bajurko,0.16,0.31,0.0,2026-12-07 06:30:00.000+00:00,0.15,M25,False
+M25 Islamabad: Abhishek Bastola vs Muhammad Huzaifa Khan,0.69,0.83,0.0,2026-12-07 06:30:00.000+00:00,0.14,M25,False
+M25 Islamabad: Ali Alshati vs Issah Ali,0.28,0.42,0.0,2026-12-07 06:30:00.000+00:00,0.13999999999999996,M25,False
+M25 Islamabad: Samuel Nicholson vs Shao Zhang,0.83,0.95,0.0,2026-12-07 06:30:00.000+00:00,0.12,M25,False
+M25 Islamabad: Bogdan Seleznev vs Nadir Mirza,0.52,0.66,0.0,2026-12-07 07:30:00.000+00:00,0.14,M25,False
+Trnava 2: Nikolai Barsukov vs Dominik Recek,0.42,0.46,50.482143,2026-12-07 10:00:00.000+00:00,0.040000000000000036,other,False
+Monastir 3: Lorenzo Carboni vs Toufik Sahtali,0.73,0.78,157.9863,2026-12-07 10:00:00.000+00:00,0.050000000000000044,other,False
+Trnava 2: Nino Ehrenschneider vs Iiro Vasa,0.56,0.66,0.0,2026-12-07 10:00:00.000+00:00,0.09999999999999998,other,False
+Monastir 3: Oleksandr Ovcharenko vs Amir Omarkhanov,0.66,0.82,0.0,2026-12-07 10:00:00.000+00:00,0.15999999999999992,other,False
+M25 Islamabad: Hamza Roman vs Mehluli Don Ayanda Sibanda,0.06,0.2,0.0,2026-12-07 05:30:00.000+00:00,0.14,M25,False
+M25 Islamabad: Mohammad Alkotop vs Barney Fitzpatrick,0.81,0.95,0.0,2026-12-07 06:30:00.000+00:00,0.1399999999999999,M25,False
+W35 Sharm ElSheikh: Ulyana Hrabavets vs Kiara Nina Kucikova,0.71,0.82,0.0,2026-12-07 08:00:00.000+00:00,0.10999999999999999,W35,False
+W35 Sharm ElSheikh: Lisa Claeys vs Aglaya Fedorova,0.55,0.59,0.0,2026-12-07 08:00:00.000+00:00,0.039999999999999925,W35,False
+W35 Sharm ElSheikh: Greta Petrillo vs Hanna Bougouffa,0.3,0.36,25.351352,2026-12-07 08:00:00.000+00:00,0.06,W35,False
+W35 Sharm ElSheikh: Alisa Ziatdinova vs Anastasia Efremova,0.26,0.35,0.0,2026-12-07 08:00:00.000+00:00,0.08999999999999997,W35,False
+W35 Sharm ElSheikh: Jian Ibrahim vs Iva Ivanovic,0.1,0.46,6.0,2026-12-07 09:00:00.000+00:00,0.36,W35,False
+W35 Sharm ElSheikh: Ylenia Zocco vs Liel Marlies Rothensteiner,0.36,0.94,0.0,2026-12-07 09:00:00.000+00:00,0.58,W35,False
+W35 Sharm ElSheikh: Aya El Sayed vs Daria Shadchneva,0.46,0.76,0.0,2026-12-07 09:00:00.000+00:00,0.3,W35,False
+W35 Sharm ElSheikh: Saida Ismail vs Hania Abouelsaad,0.04,0.32,0.0,2026-12-07 09:00:00.000+00:00,0.28,W35,False
+W35 Sharm ElSheikh: Habiba Habib vs Ava Schueller,0.08,0.95,8.73,2026-12-07 10:00:00.000+00:00,0.87,W35,False
+W35 Sharm ElSheikh: Vasilisa Kochkadaeva vs Anja Wildgruber,0.04,0.15,0.0,2026-12-07 10:00:00.000+00:00,0.10999999999999999,W35,False
+W35 Sharm ElSheikh: Anna Sedysheva vs Matilde Magrini,0.78,0.84,0.0,2026-12-07 10:00:00.000+00:00,0.05999999999999994,W35,False
+W35 Sharm ElSheikh: Sofia Avataneo vs Anna Kartseva,0.13,0.31,0.0,2026-12-07 10:00:00.000+00:00,0.18,W35,False
+W35 Sharm ElSheikh: Kaja Najzer vs Anna Pushkareva,0.06,0.83,0.0,2026-12-07 11:00:00.000+00:00,0.77,W35,False
+W35 Sharm ElSheikh: Riko Kikawada vs Maria Simonenko,0.06,0.95,0.0,2026-12-07 11:00:00.000+00:00,0.8899999999999999,W35,False
+W35 Sharm ElSheikh: Katarina Kujovic vs Giulia Russo,0.16,0.83,0.0,2026-12-07 11:00:00.000+00:00,0.6699999999999999,W35,False
+Copenhagen: Hunter Heck vs Rares Teodor Pieleanu,0.47,0.65,0.0,2026-12-07 10:10:00.000+00:00,0.18000000000000005,other,True
+Trnava 2: Oskari Paldanius vs Aidan McHugh,0.46,0.5,139.791756,2026-12-07 11:10:00.000+00:00,0.03999999999999998,other,False
+Copenhagen: Oliver Okonkwo vs Joshua Charlton,0.51,0.68,0.0,2026-12-07 10:10:00.000+00:00,0.17000000000000004,other,True
+M15 Monastir: Diogo Morais vs Lukas Rohseano,0.9,0.96,0.0,2026-12-07 08:30:00.000+00:00,0.05999999999999994,M15,False
+M15 Monastir: Ammar Elamin vs Sebastian Huggins,0.9,0.96,0.0,2026-12-07 08:30:00.000+00:00,0.05999999999999994,M15,False
+M15 Monastir: Alessandro Maina vs Lenny Petit,0.23,0.38,0.0,2026-12-07 08:30:00.000+00:00,0.15,M15,False
+M15 Monastir: Arseni Litovtsenko vs Alberto Morolli,0.2,0.35,0.0,2026-12-07 08:30:00.000+00:00,0.14999999999999997,M15,False
+M15 Monastir: Sidane Pontjodikromo vs Moritz Glauser,0.84,0.96,0.0,2026-12-07 08:30:00.000+00:00,0.12,M15,False
+M15 Monastir: Ioan Alexandru Teglas vs Fnu Nidunjianzan,0.04,0.13,0.0,2026-12-07 09:30:00.000+00:00,0.09,M15,False
+M15 Monastir: Martin Riu vs Oliwier Sterniczuk,0.04,0.96,0.0,2026-12-07 09:30:00.000+00:00,0.9199999999999999,M15,False
+M15 Monastir: Diogo Marques vs Shawn Posca,0.04,0.96,0.0,2026-12-07 09:30:00.000+00:00,0.9199999999999999,M15,False
+M15 Monastir: Loan Lestir vs Kristijonas Milasauskas,0.04,0.96,0.0,2026-12-07 09:30:00.000+00:00,0.9199999999999999,M15,False
+M15 Monastir: Facundo Grasso vs Ari Lewis-Kelly,0.04,0.96,0.0,2026-12-07 09:30:00.000+00:00,0.9199999999999999,M15,False
+M15 Monastir: Pranav Korade vs Sebastian Heinrich,0.04,0.11,0.0,2026-12-07 09:30:00.000+00:00,0.07,M15,False
+M15 Monastir: Aristotelis Bezianis vs Richard Antoni,0.04,0.96,0.0,2026-12-07 10:30:00.000+00:00,0.9199999999999999,M15,False
+M15 Monastir: Jason Pimenta vs Marko Retelj,0.04,0.96,0.0,2026-12-07 10:30:00.000+00:00,0.9199999999999999,M15,False
+M15 Monastir: Jip Van Assendelft vs William Repakis,0.04,0.96,0.0,2026-12-07 10:30:00.000+00:00,0.9199999999999999,M15,False
+M15 Monastir: Pavel Skvortcov vs Justas Trainauskas,0.04,0.96,0.0,2026-12-07 10:30:00.000+00:00,0.9199999999999999,M15,False
+W15 Monastir: Capucine Cedillo- Vayson de Pradenne vs Fabienne Gettwart,0.35,0.49,0.0,2026-12-07 08:30:00.000+00:00,0.14,W15,False
+W15 Monastir: Ninon Carpentier vs Nehir Tuna,0.66,0.8,0.0,2026-12-07 08:30:00.000+00:00,0.14,W15,False
+W15 Monastir: Abigayel Vosloo vs Dominika Kokotuha,0.33,0.48,0.0,2026-12-07 08:30:00.000+00:00,0.14999999999999997,W15,False
+W15 Monastir: Anna Dvorackova vs Jasmine Morici,0.04,0.96,0.0,2026-12-07 09:30:00.000+00:00,0.9199999999999999,W15,False
+W15 Monastir: Elisa Andrea Camerano vs Sveva Pieroni,0.04,0.18,0.0,2026-12-07 09:30:00.000+00:00,0.13999999999999999,W15,False
+W15 Monastir: Karyna Fiadosik vs Carolina Gasparini,0.04,0.12,0.0,2026-12-07 10:30:00.000+00:00,0.07999999999999999,W15,False
+W15 Monastir: Carola Cavelli vs Manon Favier,0.04,0.96,0.0,2026-12-07 10:30:00.000+00:00,0.9199999999999999,W15,False
+W15 Monastir: Daniela Darta Feldmane vs Pauline Gloeckner,0.51,0.66,0.0,2026-12-07 10:30:00.000+00:00,0.15000000000000002,W15,False
+W15 Monastir: Nikoletta Muller vs Nahjime Dho,0.04,0.96,0.0,2026-12-07 10:30:00.000+00:00,0.9199999999999999,W15,False
+W15 Monastir: Vlada Kozak vs Tanisha Kashyap,0.35,0.49,0.0,2026-12-07 11:30:00.000+00:00,0.14,W15,False
+W15 Monastir: Viola Bedini vs Annika Barth,0.65,0.8,0.0,2026-12-07 11:30:00.000+00:00,0.15000000000000002,W15,False
+W15 Monastir: Isabel Pascual Montalvo vs Martyna Srutwa,0.75,0.89,0.0,2026-12-07 11:30:00.000+00:00,0.14,W15,False
+W15 Monastir: Sara Husar vs Kate Bierhoff,0.55,0.69,0.0,2026-12-07 11:30:00.000+00:00,0.1399999999999999,W15,False
+W15 Monastir: Marylee Longpre vs Emira Diabate,0.07,0.22,0.0,2026-12-07 11:30:00.000+00:00,0.15,W15,False
+W15 Monastir: Kristina Belkova vs Kayla Lorrimer,0.58,0.73,0.0,2026-12-07 11:30:00.000+00:00,0.15000000000000002,W15,False
+W15 Monastir: Maxine Sophie Kammerer vs Jiyun Oh,0.04,0.96,0.0,2026-12-07 11:30:00.000+00:00,0.9199999999999999,W15,False
+Trnava 2: John Sperle vs Michael Vrbensky,0.11,0.25,58.980871,2026-12-07 11:10:00.000+00:00,0.14,other,False
+Monastir 3: Daniel Jade vs Stefano D`Agostino,0.66,0.85,0.0,2026-12-07 11:10:00.000+00:00,0.18999999999999995,other,False
+Monastir 3: Federico Iannaccone vs Alberto Barroso Campos,0.61,0.72,0.0,2026-12-07 11:10:00.000+00:00,0.10999999999999999,other,False
+Monastir 3: Luca Potenza vs Billy Blaydes,0.7,0.78,0.0,2026-12-07 11:10:00.000+00:00,0.08000000000000007,other,False
+La Paz: Adhithya Ganesan vs Pedro Liborio,0.52,0.84,0.0,2026-12-07 15:00:00.000+00:00,0.31999999999999995,other,True
+Trnava 2: Jelle Sels vs Lorenzo Rottoli,0.43,0.51,0.0,2026-12-07 11:10:00.000+00:00,0.08000000000000002,other,False

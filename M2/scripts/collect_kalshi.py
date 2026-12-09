@@ -173,6 +173,7 @@ def process(raw, out):
             "tournament": tournament, "round": rnd, "event_title": e.get("title"),
             "open_time": m.get("open_time"), "close_time": m.get("close_time"),
             "expected_expiration_time": m.get("expected_expiration_time"),
+            "occurrence_datetime": m.get("occurrence_datetime"),  # scheduled start (when present)
             "settlement_ts": m.get("settlement_ts"), "result": m.get("result"),
             "settlement_value": _f(m.get("settlement_value_dollars")),
             "volume": _f(m.get("volume_fp")), "status": m.get("status"),

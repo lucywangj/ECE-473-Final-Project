@@ -1,0 +1,26 @@
+== Late-finish confirmation test (pre-registered; one-sided H0: gap >= 0) ==
+                                0                        1                        2                               3
+sample               WTA (Kalshi)  Challenger (Polymarket)  ATP (Kalshi, discovery)  Confirmation: WTA + Challenger
+n_matches                    3763                     5523                     4538                            9286
+n_late                         86                       70                      134                             156
+late_share                 0.0229                   0.0127                   0.0295                          0.0168
+mean_price                 0.4776                   0.4994                    0.468                          0.4874
+win_rate                   0.5233                   0.4857                   0.3731                          0.5064
+gap                        0.0456                  -0.0137                  -0.0949                           0.019
+ci_lo                     -0.0517                  -0.1245                  -0.1674                         -0.0539
+ci_hi                      0.1448                   0.0966                  -0.0181                           0.093
+p_one_sided                 0.821                    0.413                   0.0084                          0.6976
+cluster_ci_lo             -0.0388                    -0.11                  -0.1714                          -0.047
+cluster_ci_hi              0.1353                    0.081                   -0.025                           0.084
+cluster_p_one_sided        0.8448                   0.3908                   0.0038                          0.7154
+n_clusters                     43                       39                       66                              82
+lr_coef                    0.2355                  -0.0708                  -0.4633                          0.0933
+lr_p_two_sided             0.3186                   0.7859                   0.0155                          0.5935
+
+== Pooled confirmation sample by the late-finish player's price ==
+               n  price    won    gap
+pbin                                
+(0.0, 0.35]  46  0.265  0.283  0.018
+(0.35, 0.5]  37  0.420  0.514  0.094
+(0.5, 0.65]  38  0.585  0.579 -0.006
+(0.65, 1.0]  35  0.745  0.714 -0.031

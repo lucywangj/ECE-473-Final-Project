@@ -1,0 +1,2 @@
+forecasts,n,intercept,b_p_market,p_drop_p_market,b_p_ensemble,p_drop_p_ensemble
+p_market+p_ensemble,5524,0.02784454761024094,1.1197516049682819,4.55850176776056e-58,-0.07690165189474948,0.3469690958357464

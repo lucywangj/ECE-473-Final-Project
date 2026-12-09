@@ -1,0 +1,1307 @@
+tourney,lat,lon,tz,source,geocoded_as
+'s-Hertogenbosch,51.69,5.3,Europe/Amsterdam,hand,
+ATP Cup,,,,team (excluded),
+ATP Finals,45.07,7.69,Europe/Rome,hand,
+ATP Tour Finals,51.503,0.003,Europe/London,hand,
+Abidjan,5.35444,-4.00167,Africa/Abidjan,geocoder,"Abidjan, Ivory Coast"
+Abidjan 1,5.35444,-4.00167,Africa/Abidjan,geocoder,"Abidjan, Ivory Coast"
+Abidjan 2,5.35444,-4.00167,Africa/Abidjan,geocoder,"Abidjan, Ivory Coast"
+Acapulco,16.86,-99.88,America/Mexico_City,hand,
+Adelaide,-34.93,138.6,Australia/Adelaide,hand,
+Adelaide 1,-34.93,138.6,Australia/Adelaide,hand (cleaned name),
+Adelaide 2,-34.93,138.6,Australia/Adelaide,hand (cleaned name),
+Adelaide-1,-34.93,138.6,Australia/Adelaide,hand (cleaned name),
+Adelaide-2,-34.93,138.6,Australia/Adelaide,hand (cleaned name),
+Aguascalientes,21.88262,-102.2843,America/Mexico_City,geocoder,"Aguascalientes, Mexico"
+Aix en Provence,43.5283,5.44973,Europe/Paris,geocoder,"Aix-en-Provence, France"
+Aix-en-Provence,43.5283,5.44973,Europe/Paris,geocoder,"Aix-en-Provence, France"
+Alicante,38.34517,-0.48149,Europe/Madrid,geocoder,"Alicante, Spain"
+Almaty,43.238,76.945,Asia/Almaty,hand,
+Alphen,52.12917,4.65546,Europe/Amsterdam,geocoder,"Alphen aan den Rijn, The Netherlands"
+Ambato,-1.24908,-78.61675,America/Guayaquil,geocoder,"Ambato, Ecuador"
+Amersfoort,52.155,5.3875,Europe/Amsterdam,geocoder,"Amersfoort, The Netherlands"
+Andria,41.23117,16.29797,Europe/Rome,geocoder,"Andria, Italy"
+Ankara,39.91987,32.85427,Europe/Istanbul,geocoder,"Ankara, Republic of Türkiye"
+Ann Arbor,42.27756,-83.74088,America/Detroit,geocoder,"Ann Arbor, United States"
+Anning,24.92271,102.48496,Asia/Shanghai,geocoder,"Anning, China"
+Antalya,36.90812,30.69556,Europe/Istanbul,geocoder,"Antalya, Republic of Türkiye"
+Antalya 1,36.90812,30.69556,Europe/Istanbul,geocoder,"Antalya, Republic of Türkiye"
+Antofagasta,-23.65094,-70.39752,America/Santiago,geocoder,"Antofagasta, Chile"
+Antwerp,51.22047,4.40026,Europe/Brussels,geocoder,"Antwerp, Belgium"
+Aptos,36.97717,-121.8994,America/Los_Angeles,geocoder,"Aptos, United States"
+Astana,51.1801,71.44598,Asia/Almaty,geocoder,"Astana, Kazakhstan"
+Astana 2,51.1801,71.44598,Asia/Almaty,geocoder,"Astana, Kazakhstan"
+Asuncion,-25.28646,-57.647,America/Asuncion,geocoder,"Asunción, Paraguay"
+Asuncion 2,-25.28646,-57.647,America/Asuncion,geocoder,"Asunción, Paraguay"
+Athens,37.98,23.73,Europe/Athens,hand,
+Atlanta,33.749,-84.38798,America/New_York,geocoder,"Atlanta, United States"
+Atp Cup,,,,team (excluded),
+Auckland,-36.85,174.76,Pacific/Auckland,hand,
+Augsburg,48.37154,10.89851,Europe/Berlin,geocoder,"Augsburg, Germany"
+Australian Open,-37.8217,144.9784,Australia/Melbourne,hand,
+Bad Waltersdorf,47.1696,16.0087,Europe/Vienna,geocoder,"Bad Waltersdorf, Austria"
+Bangalore,24.8717,67.0839,Asia/Karachi,geocoder,"Bangalore Town, Pakistan"
+Bangkok,13.75398,100.50144,Asia/Bangkok,geocoder,"Bangkok, Thailand"
+Bangkok 1,13.75398,100.50144,Asia/Bangkok,geocoder,"Bangkok, Thailand"
+Banja Luka,44.77879,17.20629,Europe/Sarajevo,geocoder,"Banja Luka, Bosnia and Herzegovina"
+Barcelona,41.392,2.11,Europe/Madrid,hand,
+Bari,8.62064,-70.23105,America/Caracas,geocoder,"Barinas, Venezuela"
+Barletta,41.31429,16.28165,Europe/Rome,geocoder,"Barletta, Italy"
+Barranquilla,10.96854,-74.78132,America/Bogota,geocoder,"Barranquilla, Colombia"
+Basel,47.541,7.619,Europe/Zurich,hand,
+Bastad,56.429,12.852,Europe/Stockholm,hand,
+Baton Rouge,30.44332,-91.18747,America/Chicago,geocoder,"Baton Rouge, United States"
+Beijing,39.992,116.39,Asia/Shanghai,hand,
+Belgrade,44.80401,20.46513,Europe/Belgrade,geocoder,"Belgrade, Serbia"
+Belgrade 1,44.80401,20.46513,Europe/Belgrade,geocoder,"Belgrade, Serbia"
+Belgrade 2,44.80401,20.46513,Europe/Belgrade,geocoder,"Belgrade, Serbia"
+Bendigo,-36.75818,144.28024,Australia/Melbourne,geocoder,"Bendigo, Australia"
+Bendigo 2,-36.75818,144.28024,Australia/Melbourne,geocoder,"Bendigo, Australia"
+Bengaluru,12.97194,77.59369,Asia/Kolkata,geocoder,"Bengaluru, India"
+Bengaluru 2,12.97194,77.59369,Asia/Kolkata,geocoder,"Bengaluru, India"
+Bengaluru 3,12.97194,77.59369,Asia/Kolkata,geocoder,"Bengaluru, India"
+Bergamo,45.69601,9.66721,Europe/Rome,geocoder,"Bergamo, Italy"
+Biel,52.03333,8.53333,Europe/Berlin,geocoder,"Bielefeld, Germany"
+Biella,45.56304,8.05796,Europe/Rome,geocoder,"Biella, Italy"
+Biella 1,45.56304,8.05796,Europe/Rome,geocoder,"Biella, Italy"
+Binghamton,42.09869,-75.91797,America/New_York,geocoder,"Binghamton, United States"
+Birmingham,52.48142,-1.89983,Europe/London,geocoder,"Birmingham, United Kingdom"
+Blois,47.59432,1.32912,Europe/Paris,geocoder,"Blois, France"
+Bloomfield Hills,42.58364,-83.24549,America/Detroit,geocoder,"Bloomfield Hills, United States"
+Blumenau,-26.91944,-49.06611,America/Sao_Paulo,geocoder,"Blumenau, Brazil"
+Bogota,4.60971,-74.08175,America/Bogota,geocoder,"Bogotá, Colombia"
+Bogota (Los Lagartos),4.60971,-74.08175,America/Bogota,geocoder,"Bogotá, Colombia"
+Bonn,50.73438,7.09549,Europe/Berlin,geocoder,"Bonn, Germany"
+Bordeaux,44.84124,-0.58046,Europe/Paris,geocoder,"Bordeaux, France"
+Braga,41.5514,-8.42311,Europe/Lisbon,geocoder,"Braga, Portugal"
+Brasilia,-15.77972,-47.92972,America/Sao_Paulo,geocoder,"Brasília, Brazil"
+Brasov,45.64861,25.60613,Europe/Bucharest,geocoder,"Brasov, Romania"
+Bratislava,48.15,17.11,Europe/Bratislava,hand,
+Bratislava 1,48.15,17.11,Europe/Bratislava,hand (cleaned name),
+Bratislava 2,48.15,17.11,Europe/Bratislava,hand (cleaned name),
+Braunschweig,52.26594,10.52673,Europe/Berlin,geocoder,"Braunschweig, Germany"
+Brazzaville,-4.26613,15.28318,Africa/Brazzaville,geocoder,"Brazzaville, Congo Republic"
+Brescia,45.53558,10.21472,Europe/Rome,geocoder,"Brescia, Italy"
+Brest,52.10894,23.71749,Europe/Minsk,geocoder,"Brest, Belarus"
+Brisbane,-27.47,153.02,Australia/Brisbane,hand,
+Brisbane 1,-27.47,153.02,Australia/Brisbane,hand (cleaned name),
+Brisbane 2,-27.47,153.02,Australia/Brisbane,hand (cleaned name),
+Brisbane 3,-27.47,153.02,Australia/Brisbane,hand (cleaned name),
+Brownsburg,39.84338,-86.39777,America/Indiana/Indianapolis,geocoder,"Brownsburg, United States"
+Brussels,50.85,4.35,Europe/Brussels,hand,
+Bucaramanga,7.125,-73.11895,America/Bogota,geocoder,"Bucaramanga, Colombia"
+Bucharest,44.43,26.1,Europe/Bucharest,hand,
+Budapest,47.49835,19.04045,Europe/Budapest,geocoder,"Budapest, Hungary"
+Buenoa Aires,-34.58,-58.42,America/Argentina/Buenos_Aires,hand,
+Buenos Aires,-34.58,-58.42,America/Argentina/Buenos_Aires,hand,
+Buenos Aires (Argentino),-34.58,-58.42,America/Argentina/Buenos_Aires,hand (cleaned name),
+Buenos Aires (Argentino) 1,-34.58,-58.42,America/Argentina/Buenos_Aires,hand (cleaned name),
+Buenos Aires (Argentino) 2,-34.58,-58.42,America/Argentina/Buenos_Aires,hand (cleaned name),
+Buenos Aires 2,-34.58,-58.42,America/Argentina/Buenos_Aires,hand (cleaned name),
+Bunschoten,52.24304,5.37884,Europe/Amsterdam,geocoder,"Bunschoten, The Netherlands"
+Burnie,-41.05584,145.90375,Australia/Hobart,geocoder,"Burnie, Australia"
+Busan,35.10168,129.03004,Asia/Seoul,geocoder,"Busan, South Korea"
+Cabo San Lucas,22.89088,-109.91238,America/Mazatlan,geocoder,"Cabo San Lucas, Mexico"
+Cagliari,39.23054,9.11917,Europe/Rome,geocoder,"Cagliari, Italy"
+Calgary,51.05011,-114.08529,America/Edmonton,geocoder,"Calgary, Canada"
+Cali,3.43054,-76.5199,America/Bogota,geocoder,"Cali, Colombia"
+Caltanissetta,37.49025,14.06216,Europe/Rome,geocoder,"Caltanissetta, Italy"
+Campinas,-22.90556,-47.06083,America/Sao_Paulo,geocoder,"Campinas, Brazil"
+Canada Masters,,,America/Toronto,hand,
+Canberra,-35.28346,149.12807,Australia/Sydney,geocoder,"Canberra, Australia"
+Canberra (Bendigo 1),-35.28346,149.12807,Australia/Sydney,geocoder,"Canberra, Australia"
+Canberra 2,-35.28346,149.12807,Australia/Sydney,geocoder,"Canberra, Australia"
+Cancun,21.17429,-86.84656,America/Cancun,geocoder,"Cancún, Mexico"
+Cap Cana,43.1959,5.54861,Europe/Paris,geocoder,"Cap Canaille, France"
+Cary,35.79154,-78.78112,America/New_York,geocoder,"Cary, United States"
+Cary 1,35.79154,-78.78112,America/New_York,geocoder,"Cary, United States"
+Casablanca,33.58831,-7.61138,Africa/Casablanca,geocoder,"Casablanca, Morocco"
+Cassis,43.21571,5.53855,Europe/Paris,geocoder,"Cassis, France"
+Catania,37.49223,15.07041,Europe/Rome,geocoder,"Catania, Italy"
+Cattolica,43.96182,12.73631,Europe/Rome,geocoder,"Cattolica, Italy"
+Centurion,-25.85891,28.18577,Africa/Johannesburg,geocoder,"Centurion, South Africa"
+Centurion 2,-25.85891,28.18577,Africa/Johannesburg,geocoder,"Centurion, South Africa"
+Cervia,44.26204,12.34812,Europe/Rome,geocoder,"Cervia, Italy"
+Cesenatico,44.19987,12.3991,Europe/Rome,geocoder,"Cesenatico, Italy"
+Champaign,40.11642,-88.24338,America/Chicago,geocoder,"Champaign, United States"
+Charleston,32.77632,-79.93275,America/New_York,geocoder,"Charleston, United States"
+Charlottesville,38.02931,-78.47668,America/New_York,geocoder,"Charlottesville, United States"
+Chengdu,30.57,104.066,Asia/Shanghai,hand,
+Chennai,13.08784,80.27847,Asia/Kolkata,geocoder,"Chennai, India"
+Cherbourg,49.63984,-1.61636,Europe/Paris,geocoder,"Cherbourg, France"
+Chicago,41.85003,-87.65005,America/Chicago,geocoder,"Chicago, United States"
+Chisinau,47.00902,28.85938,Europe/Chisinau,geocoder,"Chișinău, Moldova"
+Cincinnati Masters,39.348,-84.275,America/New_York,hand,
+Ciutadella,40.00112,3.84144,Europe/Madrid,geocoder,"Ciutadella, Spain"
+Cleveland,41.4995,-81.69541,America/New_York,geocoder,"Cleveland, United States"
+Cologne 1,50.93333,6.95,Europe/Berlin,geocoder,"Cologne, Germany"
+Cologne 2,50.93333,6.95,Europe/Berlin,geocoder,"Cologne, Germany"
+Columbus,39.96118,-82.99879,America/New_York,geocoder,"Columbus, United States"
+Columbus 2,39.96118,-82.99879,America/New_York,geocoder,"Columbus, United States"
+Como,45.808,9.085,Europe/Rome,hand,
+Concepcion,-36.82699,-73.04977,America/Santiago,geocoder,"Concepción, Chile"
+Coquimbo,-29.95332,-71.33947,America/Santiago,geocoder,"Coquimbo, Chile"
+Cordenons,45.9836,12.70038,Europe/Rome,geocoder,"Cordenons, Italy"
+Cordoba,-31.40648,-64.18853,America/Argentina/Cordoba,geocoder,"Córdoba, Argentina"
+Corrientes,-27.46784,-58.8344,America/Argentina/Cordoba,geocoder,"Corrientes, Argentina"
+Cortina,44.87191,9.92475,Europe/Rome,geocoder,"Cortina, Italy"
+Costa do Sauipe,-12.6797,-38.10436,America/Bahia,geocoder,"Costa Do Sauipe, Brazil"
+Cuernavaca,18.9261,-99.23075,America/Mexico_City,geocoder,"Cuernavaca, Mexico"
+Cuernavaca (Morelos),18.9261,-99.23075,America/Mexico_City,geocoder,"Cuernavaca, Mexico"
+Curitiba,-25.42778,-49.27306,America/Sao_Paulo,geocoder,"Curitiba, Brazil"
+Da Nang,16.06778,108.22083,Asia/Ho_Chi_Minh,geocoder,"Da Nang, Vietnam"
+Dallas,32.78,-96.8,America/Chicago,hand,
+Danderyd,59.40398,18.02376,Europe/Stockholm,geocoder,"Danderyd, Sweden"
+Davis Cup Finals F: AUS vs ITA,,,,team (excluded),
+Davis Cup Finals F: CAN vs AUS,,,,team (excluded),
+Davis Cup Finals F: CAN vs ESP,,,,team (excluded),
+Davis Cup Finals F: ITA vs ESP,,,,team (excluded),
+Davis Cup Finals F: ITA vs NED,,,,team (excluded),
+Davis Cup Finals F: RTF vs CRO,,,,team (excluded),
+Davis Cup Finals QF: ARG vs ESP,,,,team (excluded),
+Davis Cup Finals QF: ARG vs GER,,,,team (excluded),
+Davis Cup Finals QF: AUS vs CAN,,,,team (excluded),
+Davis Cup Finals QF: AUS vs NED,,,,team (excluded),
+Davis Cup Finals QF: CAN vs FIN,,,,team (excluded),
+Davis Cup Finals QF: CRO vs ESP,,,,team (excluded),
+Davis Cup Finals QF: CZE vs AUS,,,,team (excluded),
+Davis Cup Finals QF: ESP vs CZE,,,,team (excluded),
+Davis Cup Finals QF: FRA vs BEL,,,,team (excluded),
+Davis Cup Finals QF: GBR vs GER,,,,team (excluded),
+Davis Cup Finals QF: GER vs CAN,,,,team (excluded),
+Davis Cup Finals QF: ITA vs ARG,,,,team (excluded),
+Davis Cup Finals QF: ITA vs AUT,,,,team (excluded),
+Davis Cup Finals QF: ITA vs CRO,,,,team (excluded),
+Davis Cup Finals QF: ITA vs NED,,,,team (excluded),
+Davis Cup Finals QF: ITA vs USA,,,,team (excluded),
+Davis Cup Finals QF: NED vs ESP,,,,team (excluded),
+Davis Cup Finals QF: RTF vs SWE,,,,team (excluded),
+Davis Cup Finals QF: SRB vs GBR,,,,team (excluded),
+Davis Cup Finals QF: SRB vs KAZ,,,,team (excluded),
+Davis Cup Finals QF: SRB vs RUS,,,,team (excluded),
+Davis Cup Finals QF: USA vs AUS,,,,team (excluded),
+Davis Cup Finals RR: ARG vs CHI,,,,team (excluded),
+Davis Cup Finals RR: ARG vs CRO,,,,team (excluded),
+Davis Cup Finals RR: ARG vs GER,,,,team (excluded),
+Davis Cup Finals RR: ARG vs SWE,,,,team (excluded),
+Davis Cup Finals RR: AUS vs BEL,,,,team (excluded),
+Davis Cup Finals RR: AUS vs COL,,,,team (excluded),
+Davis Cup Finals RR: AUS vs CZE,,,,team (excluded),
+Davis Cup Finals RR: AUS vs ESP,,,,team (excluded),
+Davis Cup Finals RR: AUS vs FRA,,,,team (excluded),
+Davis Cup Finals RR: AUS vs GBR,,,,team (excluded),
+Davis Cup Finals RR: AUS vs HUN,,,,team (excluded),
+Davis Cup Finals RR: AUS vs SUI,,,,team (excluded),
+Davis Cup Finals RR: BEL vs AUS,,,,team (excluded),
+Davis Cup Finals RR: BEL vs BRA,,,,team (excluded),
+Davis Cup Finals RR: BEL vs COL,,,,team (excluded),
+Davis Cup Finals RR: CAN vs ARG,,,,team (excluded),
+Davis Cup Finals RR: CAN vs CHI,,,,team (excluded),
+Davis Cup Finals RR: CAN vs FIN,,,,team (excluded),
+Davis Cup Finals RR: CAN vs GBR,,,,team (excluded),
+Davis Cup Finals RR: CAN vs ITA,,,,team (excluded),
+Davis Cup Finals RR: CAN vs KAZ,,,,team (excluded),
+Davis Cup Finals RR: CAN vs SWE,,,,team (excluded),
+Davis Cup Finals RR: CRO vs AUS,,,,team (excluded),
+Davis Cup Finals RR: CRO vs ESP,,,,team (excluded),
+Davis Cup Finals RR: CRO vs FIN,,,,team (excluded),
+Davis Cup Finals RR: CRO vs HUN,,,,team (excluded),
+Davis Cup Finals RR: CRO vs NED,,,,team (excluded),
+Davis Cup Finals RR: CRO vs RUS,,,,team (excluded),
+Davis Cup Finals RR: CRO vs SWE,,,,team (excluded),
+Davis Cup Finals RR: CRO vs USA,,,,team (excluded),
+Davis Cup Finals RR: CZE vs ESP,,,,team (excluded),
+Davis Cup Finals RR: CZE vs FRA,,,,team (excluded),
+Davis Cup Finals RR: CZE vs KOR,,,,team (excluded),
+Davis Cup Finals RR: ESP vs CAN,,,,team (excluded),
+Davis Cup Finals RR: ESP vs CZE,,,,team (excluded),
+Davis Cup Finals RR: ESP vs ECU,,,,team (excluded),
+Davis Cup Finals RR: ESP vs KOR,,,,team (excluded),
+Davis Cup Finals RR: ESP vs RTF,,,,team (excluded),
+Davis Cup Finals RR: ESP vs RUS,,,,team (excluded),
+Davis Cup Finals RR: ESP vs SRB,,,,team (excluded),
+Davis Cup Finals RR: FIN vs ARG,,,,team (excluded),
+Davis Cup Finals RR: FIN vs GBR,,,,team (excluded),
+Davis Cup Finals RR: FRA vs AUS,,,,team (excluded),
+Davis Cup Finals RR: FRA vs BEL,,,,team (excluded),
+Davis Cup Finals RR: FRA vs CZE,,,,team (excluded),
+Davis Cup Finals RR: FRA vs ESP,,,,team (excluded),
+Davis Cup Finals RR: FRA vs GBR,,,,team (excluded),
+Davis Cup Finals RR: FRA vs GER,,,,team (excluded),
+Davis Cup Finals RR: FRA vs JPN,,,,team (excluded),
+Davis Cup Finals RR: FRA vs SRB,,,,team (excluded),
+Davis Cup Finals RR: FRA vs SUI,,,,team (excluded),
+Davis Cup Finals RR: GBR vs ARG,,,,team (excluded),
+Davis Cup Finals RR: GBR vs CZE,,,,team (excluded),
+Davis Cup Finals RR: GBR vs FRA,,,,team (excluded),
+Davis Cup Finals RR: GBR vs KAZ,,,,team (excluded),
+Davis Cup Finals RR: GBR vs NED,,,,team (excluded),
+Davis Cup Finals RR: GBR vs SUI,,,,team (excluded),
+Davis Cup Finals RR: GER vs AUS,,,,team (excluded),
+Davis Cup Finals RR: GER vs AUT,,,,team (excluded),
+Davis Cup Finals RR: GER vs BEL,,,,team (excluded),
+Davis Cup Finals RR: GER vs CHI,,,,team (excluded),
+Davis Cup Finals RR: GER vs SVK,,,,team (excluded),
+Davis Cup Finals RR: GER vs USA,,,,team (excluded),
+Davis Cup Finals RR: ITA vs ARG,,,,team (excluded),
+Davis Cup Finals RR: ITA vs BEL,,,,team (excluded),
+Davis Cup Finals RR: ITA vs BRA,,,,team (excluded),
+Davis Cup Finals RR: ITA vs CAN,,,,team (excluded),
+Davis Cup Finals RR: ITA vs CHI,,,,team (excluded),
+Davis Cup Finals RR: ITA vs COL,,,,team (excluded),
+Davis Cup Finals RR: ITA vs CRO,,,,team (excluded),
+Davis Cup Finals RR: ITA vs NED,,,,team (excluded),
+Davis Cup Finals RR: ITA vs SWE,,,,team (excluded),
+Davis Cup Finals RR: KAZ vs NED,,,,team (excluded),
+Davis Cup Finals RR: KAZ vs SWE,,,,team (excluded),
+Davis Cup Finals RR: KOR vs CAN,,,,team (excluded),
+Davis Cup Finals RR: KOR vs SRB,,,,team (excluded),
+Davis Cup Finals RR: NED vs BEL,,,,team (excluded),
+Davis Cup Finals RR: NED vs BRA,,,,team (excluded),
+Davis Cup Finals RR: NED vs FIN,,,,team (excluded),
+Davis Cup Finals RR: NED vs USA,,,,team (excluded),
+Davis Cup Finals RR: RTF vs ECU,,,,team (excluded),
+Davis Cup Finals RR: SRB vs AUT,,,,team (excluded),
+Davis Cup Finals RR: SRB vs CAN,,,,team (excluded),
+Davis Cup Finals RR: SRB vs CZE,,,,team (excluded),
+Davis Cup Finals RR: SRB vs GER,,,,team (excluded),
+Davis Cup Finals RR: SRB vs JPN,,,,team (excluded),
+Davis Cup Finals RR: SRB vs KOR,,,,team (excluded),
+Davis Cup Finals RR: SVK vs CHI,,,,team (excluded),
+Davis Cup Finals RR: SWE vs CHI,,,,team (excluded),
+Davis Cup Finals RR: USA vs CAN,,,,team (excluded),
+Davis Cup Finals RR: USA vs CHI,,,,team (excluded),
+Davis Cup Finals RR: USA vs COL,,,,team (excluded),
+Davis Cup Finals RR: USA vs FIN,,,,team (excluded),
+Davis Cup Finals RR: USA vs GBR,,,,team (excluded),
+Davis Cup Finals RR: USA vs ITA,,,,team (excluded),
+Davis Cup Finals RR: USA vs KAZ,,,,team (excluded),
+Davis Cup Finals RR: USA vs NED,,,,team (excluded),
+Davis Cup Finals RR: USA vs SVK,,,,team (excluded),
+Davis Cup Finals SF: AUS vs CRO,,,,team (excluded),
+Davis Cup Finals SF: CRO vs SRB,,,,team (excluded),
+Davis Cup Finals SF: ESP vs GER,,,,team (excluded),
+Davis Cup Finals SF: FIN vs AUS,,,,team (excluded),
+Davis Cup Finals SF: GBR vs ESP,,,,team (excluded),
+Davis Cup Finals SF: GER vs NED,,,,team (excluded),
+Davis Cup Finals SF: ITA vs AUS,,,,team (excluded),
+Davis Cup Finals SF: ITA vs BEL,,,,team (excluded),
+Davis Cup Finals SF: ITA vs CAN,,,,team (excluded),
+Davis Cup Finals SF: ITA vs SRB,,,,team (excluded),
+Davis Cup Finals SF: RTF vs GER,,,,team (excluded),
+Davis Cup Finals SF: RUS vs CAN,,,,team (excluded),
+Davis Cup G1 R1: AUT vs BLR,,,,team (excluded),
+Davis Cup G1 R1: AUT vs FIN,,,,team (excluded),
+Davis Cup G1 R1: BAR vs ECU,,,,team (excluded),
+Davis Cup G1 R1: BRA vs BAR,,,,team (excluded),
+Davis Cup G1 R1: CHI vs DOM,,,,team (excluded),
+Davis Cup G1 R1: CHI vs ECU,,,,team (excluded),
+Davis Cup G1 R1: CHN vs KOR,,,,team (excluded),
+Davis Cup G1 R1: CHN vs NZL,,,,team (excluded),
+Davis Cup G1 R1: COL vs BAR,,,,team (excluded),
+Davis Cup G1 R1: CZE vs BIH,,,,team (excluded),
+Davis Cup G1 R1: DOM vs BRA,,,,team (excluded),
+Davis Cup G1 R1: DOM vs CHI,,,,team (excluded),
+Davis Cup G1 R1: DOM vs URU,,,,team (excluded),
+Davis Cup G1 R1: ECU vs VEN,,,,team (excluded),
+Davis Cup G1 R1: HUN vs ISR,,,,team (excluded),
+Davis Cup G1 R1: HUN vs UKR,,,,team (excluded),
+Davis Cup G1 R1: ISR vs POR,,,,team (excluded),
+Davis Cup G1 R1: KOR vs PAK,,,,team (excluded),
+Davis Cup G1 R1: NZL vs IND,,,,team (excluded),
+Davis Cup G1 R1: NZL vs KOR,,,,team (excluded),
+Davis Cup G1 R1: PAK vs CHN,,,,team (excluded),
+Davis Cup G1 R1: PER vs ECU,,,,team (excluded),
+Davis Cup G1 R1: POL vs BIH,,,,team (excluded),
+Davis Cup G1 R1: POR vs AUT,,,,team (excluded),
+Davis Cup G1 R1: POR vs BLR,,,,team (excluded),
+Davis Cup G1 R1: ROU vs BLR,,,,team (excluded),
+Davis Cup G1 R1: ROU vs SLO,,,,team (excluded),
+Davis Cup G1 R1: RSA vs ISR,,,,team (excluded),
+Davis Cup G1 R1: RUS vs SWE,,,,team (excluded),
+Davis Cup G1 R1: SUI vs SVK,,,,team (excluded),
+Davis Cup G1 R1: SWE vs ISR,,,,team (excluded),
+Davis Cup G1 R1: TPE vs CHN,,,,team (excluded),
+Davis Cup G1 R1: UKR vs SWE,,,,team (excluded),
+Davis Cup G1 R1: UZB vs KOR,,,,team (excluded),
+Davis Cup G1 R1: UZB vs LBN,,,,team (excluded),
+Davis Cup G1 R2: ARG vs CHI,,,,team (excluded),
+Davis Cup G1 R2: AUT vs ROU,,,,team (excluded),
+Davis Cup G1 R2: AUT vs RUS,,,,team (excluded),
+Davis Cup G1 R2: BAR vs ECU,,,,team (excluded),
+Davis Cup G1 R2: BIH vs SVK,,,,team (excluded),
+Davis Cup G1 R2: BLR vs AUT,,,,team (excluded),
+Davis Cup G1 R2: BRA vs ECU,,,,team (excluded),
+Davis Cup G1 R2: CHI vs COL,,,,team (excluded),
+Davis Cup G1 R2: CHN vs UZB,,,,team (excluded),
+Davis Cup G1 R2: COL vs BRA,,,,team (excluded),
+Davis Cup G1 R2: COL vs DOM,,,,team (excluded),
+Davis Cup G1 R2: CZE vs ISR,,,,team (excluded),
+Davis Cup G1 R2: DOM vs PER,,,,team (excluded),
+Davis Cup G1 R2: ESP vs ROU,,,,team (excluded),
+Davis Cup G1 R2: HUN vs SVK,,,,team (excluded),
+Davis Cup G1 R2: IND vs CHN,,,,team (excluded),
+Davis Cup G1 R2: IND vs KOR,,,,team (excluded),
+Davis Cup G1 R2: KAZ vs CHN,,,,team (excluded),
+Davis Cup G1 R2: KOR vs NZL,,,,team (excluded),
+Davis Cup G1 R2: KOR vs TPE,,,,team (excluded),
+Davis Cup G1 R2: NED vs BIH,,,,team (excluded),
+Davis Cup G1 R2: NED vs SWE,,,,team (excluded),
+Davis Cup G1 R2: PAK vs NZL,,,,team (excluded),
+Davis Cup G1 R2: PAK vs UZB,,,,team (excluded),
+Davis Cup G1 R2: POR vs SWE,,,,team (excluded),
+Davis Cup G1 R2: POR vs UKR,,,,team (excluded),
+Davis Cup G1 R2: RUS vs BLR,,,,team (excluded),
+Davis Cup G1 R2: RUS vs NED,,,,team (excluded),
+Davis Cup G1 R2: SVK vs HUN,,,,team (excluded),
+Davis Cup G1 R2: UKR vs AUT,,,,team (excluded),
+Davis Cup G1 R2: UKR vs ISR,,,,team (excluded),
+Davis Cup G1 R2: UKR vs POR,,,,team (excluded),
+Davis Cup G1 R2: UZB vs IND,,,,team (excluded),
+Davis Cup G2 GEO vs EST,,,,team (excluded),
+Davis Cup G2 ITA vs KOR,,,,team (excluded),
+Davis Cup G2 PO: GEO vs ZIM,,,,team (excluded),
+Davis Cup G2 PO: LUX vs GEO,,,,team (excluded),
+Davis Cup G2 PO: LUX vs NOR,,,,team (excluded),
+Davis Cup G2 PO: MON vs EGY,,,,team (excluded),
+Davis Cup G2 PO: NOR vs IRL,,,,team (excluded),
+Davis Cup G2 PO: SLO vs TUR,,,,team (excluded),
+Davis Cup G2 PO: TUN vs BUL,,,,team (excluded),
+Davis Cup G2 PO: TUN vs EST,,,,team (excluded),
+Davis Cup G2 R1: BAH vs VEN,,,,team (excluded),
+Davis Cup G2 R1: BAR vs PAR,,,,team (excluded),
+Davis Cup G2 R1: BIH vs TUN,,,,team (excluded),
+Davis Cup G2 R1: BOL vs ESA,,,,team (excluded),
+Davis Cup G2 R1: BOL vs PER,,,,team (excluded),
+Davis Cup G2 R1: BUL vs TUR,,,,team (excluded),
+Davis Cup G2 R1: DEN vs TUR,,,,team (excluded),
+Davis Cup G2 R1: EGY vs BLR,,,,team (excluded),
+Davis Cup G2 R1: EGY vs NOR,,,,team (excluded),
+Davis Cup G2 R1: EGY vs SLO,,,,team (excluded),
+Davis Cup G2 R1: ESA vs URU,,,,team (excluded),
+Davis Cup G2 R1: EST vs LTU,,,,team (excluded),
+Davis Cup G2 R1: EST vs RSA,,,,team (excluded),
+Davis Cup G2 R1: FIN vs GEO,,,,team (excluded),
+Davis Cup G2 R1: GEO vs DEN,,,,team (excluded),
+Davis Cup G2 R1: GEO vs MAR,,,,team (excluded),
+Davis Cup G2 R1: GUA vs BOL,,,,team (excluded),
+Davis Cup G2 R1: INA vs PHI,,,,team (excluded),
+Davis Cup G2 R1: IRI vs HKG,,,,team (excluded),
+Davis Cup G2 R1: IRL vs DEN,,,,team (excluded),
+Davis Cup G2 R1: KUW vs THA,,,,team (excluded),
+Davis Cup G2 R1: LBN vs TPE,,,,team (excluded),
+Davis Cup G2 R1: LTU vs MAD,,,,team (excluded),
+Davis Cup G2 R1: LTU vs MAR,,,,team (excluded),
+Davis Cup G2 R1: LTU vs NOR,,,,team (excluded),
+Davis Cup G2 R1: MAR vs DEN,,,,team (excluded),
+Davis Cup G2 R1: MEX vs GUA,,,,team (excluded),
+Davis Cup G2 R1: MEX vs PAR,,,,team (excluded),
+Davis Cup G2 R1: MON vs LAT,,,,team (excluded),
+Davis Cup G2 R1: MON vs SLO,,,,team (excluded),
+Davis Cup G2 R1: NOR vs GEO,,,,team (excluded),
+Davis Cup G2 R1: NOR vs LAT,,,,team (excluded),
+Davis Cup G2 R1: NZL vs INA,,,,team (excluded),
+Davis Cup G2 R1: PAK vs IRI,,,,team (excluded),
+Davis Cup G2 R1: PAR vs VEN,,,,team (excluded),
+Davis Cup G2 R1: PER vs ESA,,,,team (excluded),
+Davis Cup G2 R1: PHI vs INA,,,,team (excluded),
+Davis Cup G2 R1: PHI vs KUW,,,,team (excluded),
+Davis Cup G2 R1: PUR vs ESA,,,,team (excluded),
+Davis Cup G2 R1: PUR vs MEX,,,,team (excluded),
+Davis Cup G2 R1: ROU vs LUX,,,,team (excluded),
+Davis Cup G2 R1: ROU vs ZIM,,,,team (excluded),
+Davis Cup G2 R1: RSA vs BUL,,,,team (excluded),
+Davis Cup G2 R1: RSA vs LUX,,,,team (excluded),
+Davis Cup G2 R1: SLO vs POL,,,,team (excluded),
+Davis Cup G2 R1: SRI vs THA,,,,team (excluded),
+Davis Cup G2 R1: SWE vs TUN,,,,team (excluded),
+Davis Cup G2 R1: THA vs PHI,,,,team (excluded),
+Davis Cup G2 R1: THA vs SRI,,,,team (excluded),
+Davis Cup G2 R1: TPE vs HKG,,,,team (excluded),
+Davis Cup G2 R1: TPE vs MAS,,,,team (excluded),
+Davis Cup G2 R1: TUN vs FIN,,,,team (excluded),
+Davis Cup G2 R1: TUR vs CYP,,,,team (excluded),
+Davis Cup G2 R1: TUR vs ZIM,,,,team (excluded),
+Davis Cup G2 R1: URU vs PER,,,,team (excluded),
+Davis Cup G2 R1: VEN vs GUA,,,,team (excluded),
+Davis Cup G2 R1: VIE vs HKG,,,,team (excluded),
+Davis Cup G2 R1: VIE vs INA,,,,team (excluded),
+Davis Cup G2 R1: ZIM vs FIN,,,,team (excluded),
+Davis Cup G2 R2: BAR vs GUA,,,,team (excluded),
+Davis Cup G2 R2: EGY vs DEN,,,,team (excluded),
+Davis Cup G2 R2: ESA vs VEN,,,,team (excluded),
+Davis Cup G2 R2: FIN vs DEN,,,,team (excluded),
+Davis Cup G2 R2: FIN vs LTU,,,,team (excluded),
+Davis Cup G2 R2: HKG vs LBN,,,,team (excluded),
+Davis Cup G2 R2: LAT vs BLR,,,,team (excluded),
+Davis Cup G2 R2: LTU vs GEO,,,,team (excluded),
+Davis Cup G2 R2: LTU vs RSA,,,,team (excluded),
+Davis Cup G2 R2: MEX vs PER,,,,team (excluded),
+Davis Cup G2 R2: NOR vs DEN,,,,team (excluded),
+Davis Cup G2 R2: PER vs MEX,,,,team (excluded),
+Davis Cup G2 R2: PHI vs THA,,,,team (excluded),
+Davis Cup G2 R2: POL vs ZIM,,,,team (excluded),
+Davis Cup G2 R2: ROU vs MAR,,,,team (excluded),
+Davis Cup G2 R2: RSA vs SLO,,,,team (excluded),
+Davis Cup G2 R2: SWE vs TUR,,,,team (excluded),
+Davis Cup G2 R2: THA vs PHI,,,,team (excluded),
+Davis Cup G2 R2: TPE vs PHI,,,,team (excluded),
+Davis Cup G2 R2: TUR vs BIH,,,,team (excluded),
+Davis Cup G2 R2: VEN vs URU,,,,team (excluded),
+Davis Cup G2 R2: VIE vs THA,,,,team (excluded),
+Davis Cup G2 R3: BAR vs VEN,,,,team (excluded),
+Davis Cup G2 R3: BLR vs DEN,,,,team (excluded),
+Davis Cup G2 R3: DEN vs RSA,,,,team (excluded),
+Davis Cup G2 R3: EGY vs FIN,,,,team (excluded),
+Davis Cup G2 R3: LTU vs BIH,,,,team (excluded),
+Davis Cup G2 R3: PAK vs THA,,,,team (excluded),
+Davis Cup G2 R3: PER vs VEN,,,,team (excluded),
+Davis Cup G2 R3: ROU vs POL,,,,team (excluded),
+Davis Cup G2 R3: SWE vs LTU,,,,team (excluded),
+Davis Cup G2 R3: THA vs LBN,,,,team (excluded),
+Davis Cup G2 R3: TPE vs THA,,,,team (excluded),
+Davis Cup G2 R3: URU vs MEX,,,,team (excluded),
+Davis Cup G2 REL: TUN vs CYP,,,,team (excluded),
+Davis Cup GEO vs ZIM EAGII,,,,team (excluded),
+Davis Cup QLS R1: ARG vs COL,,,,team (excluded),
+Davis Cup QLS R1: ARG vs CZE,,,,team (excluded),
+Davis Cup QLS R1: ARG vs FIN,,,,team (excluded),
+Davis Cup QLS R1: ARG vs KAZ,,,,team (excluded),
+Davis Cup QLS R1: AUS vs BIH,,,,team (excluded),
+Davis Cup QLS R1: AUS vs BRA,,,,team (excluded),
+Davis Cup QLS R1: AUS vs HUN,,,,team (excluded),
+Davis Cup QLS R1: AUT vs CHI,,,,team (excluded),
+Davis Cup QLS R1: AUT vs FIN,,,,team (excluded),
+Davis Cup QLS R1: AUT vs KOR,,,,team (excluded),
+Davis Cup QLS R1: AUT vs URU,,,,team (excluded),
+Davis Cup QLS R1: BEL vs BRA,,,,team (excluded),
+Davis Cup QLS R1: BEL vs CHI,,,,team (excluded),
+Davis Cup QLS R1: BEL vs FIN,,,,team (excluded),
+Davis Cup QLS R1: BEL vs HUN,,,,team (excluded),
+Davis Cup QLS R1: BEL vs KOR,,,,team (excluded),
+Davis Cup QLS R1: BUL vs BEL,,,,team (excluded),
+Davis Cup QLS R1: CAN vs BRA,,,,team (excluded),
+Davis Cup QLS R1: CAN vs HUN,,,,team (excluded),
+Davis Cup QLS R1: CAN vs KOR,,,,team (excluded),
+Davis Cup QLS R1: CAN vs NED,,,,team (excluded),
+Davis Cup QLS R1: CAN vs SVK,,,,team (excluded),
+Davis Cup QLS R1: CHI vs PER,,,,team (excluded),
+Davis Cup QLS R1: CHI vs SRB,,,,team (excluded),
+Davis Cup QLS R1: CRO vs AUT,,,,team (excluded),
+Davis Cup QLS R1: CRO vs BEL,,,,team (excluded),
+Davis Cup QLS R1: CRO vs DEN,,,,team (excluded),
+Davis Cup QLS R1: CRO vs IND,,,,team (excluded),
+Davis Cup QLS R1: CRO vs SVK,,,,team (excluded),
+Davis Cup QLS R1: CZE vs ISR,,,,team (excluded),
+Davis Cup QLS R1: CZE vs KOR,,,,team (excluded),
+Davis Cup QLS R1: CZE vs NED,,,,team (excluded),
+Davis Cup QLS R1: CZE vs POR,,,,team (excluded),
+Davis Cup QLS R1: CZE vs SVK,,,,team (excluded),
+Davis Cup QLS R1: CZE vs SWE,,,,team (excluded),
+Davis Cup QLS R1: DEN vs SRB,,,,team (excluded),
+Davis Cup QLS R1: ECU vs AUS,,,,team (excluded),
+Davis Cup QLS R1: ESP vs ROU,,,,team (excluded),
+Davis Cup QLS R1: ESP vs SUI,,,,team (excluded),
+Davis Cup QLS R1: FIN vs POR,,,,team (excluded),
+Davis Cup QLS R1: FRA vs BRA,,,,team (excluded),
+Davis Cup QLS R1: FRA vs ECU,,,,team (excluded),
+Davis Cup QLS R1: FRA vs HUN,,,,team (excluded),
+Davis Cup QLS R1: FRA vs SVK,,,,team (excluded),
+Davis Cup QLS R1: GBR vs COL,,,,team (excluded),
+Davis Cup QLS R1: GER vs BLR,,,,team (excluded),
+Davis Cup QLS R1: GER vs BRA,,,,team (excluded),
+Davis Cup QLS R1: GER vs HUN,,,,team (excluded),
+Davis Cup QLS R1: GER vs PER,,,,team (excluded),
+Davis Cup QLS R1: GER vs SUI,,,,team (excluded),
+Davis Cup QLS R1: HUN vs GER,,,,team (excluded),
+Davis Cup QLS R1: HUN vs USA,,,,team (excluded),
+Davis Cup QLS R1: IND vs NED,,,,team (excluded),
+Davis Cup QLS R1: ISR vs GER,,,,team (excluded),
+Davis Cup QLS R1: ITA vs IND,,,,team (excluded),
+Davis Cup QLS R1: ITA vs SVK,,,,team (excluded),
+Davis Cup QLS R1: JPN vs AUT,,,,team (excluded),
+Davis Cup QLS R1: JPN vs CHN,,,,team (excluded),
+Davis Cup QLS R1: JPN vs ECU,,,,team (excluded),
+Davis Cup QLS R1: JPN vs GBR,,,,team (excluded),
+Davis Cup QLS R1: KAZ vs CHI,,,,team (excluded),
+Davis Cup QLS R1: KAZ vs NED,,,,team (excluded),
+Davis Cup QLS R1: KAZ vs NOR,,,,team (excluded),
+Davis Cup QLS R1: KAZ vs POR,,,,team (excluded),
+Davis Cup QLS R1: KOR vs ARG,,,,team (excluded),
+Davis Cup QLS R1: NED vs SUI,,,,team (excluded),
+Davis Cup QLS R1: NED vs SVK,,,,team (excluded),
+Davis Cup QLS R1: NOR vs ARG,,,,team (excluded),
+Davis Cup QLS R1: NOR vs GBR,,,,team (excluded),
+Davis Cup QLS R1: SRB vs NOR,,,,team (excluded),
+Davis Cup QLS R1: SRB vs SVK,,,,team (excluded),
+Davis Cup QLS R1: SRB vs UZB,,,,team (excluded),
+Davis Cup QLS R1: SUI vs RUS,,,,team (excluded),
+Davis Cup QLS R1: SWE vs AUS,,,,team (excluded),
+Davis Cup QLS R1: SWE vs BIH,,,,team (excluded),
+Davis Cup QLS R1: SWE vs BRA,,,,team (excluded),
+Davis Cup QLS R1: SWE vs CHI,,,,team (excluded),
+Davis Cup QLS R1: SWE vs COL,,,,team (excluded),
+Davis Cup QLS R1: SWE vs JPN,,,,team (excluded),
+Davis Cup QLS R1: TPE vs FRA,,,,team (excluded),
+Davis Cup QLS R1: TPE vs USA,,,,team (excluded),
+Davis Cup QLS R1: UKR vs USA,,,,team (excluded),
+Davis Cup QLS R1: USA vs COL,,,,team (excluded),
+Davis Cup QLS R1: USA vs UZB,,,,team (excluded),
+Davis Cup QLS R2: AUS vs BEL,,,,team (excluded),
+Davis Cup QLS R2: AUT vs BEL,,,,team (excluded),
+Davis Cup QLS R2: CAN vs FRA,,,,team (excluded),
+Davis Cup QLS R2: CHI vs ESP,,,,team (excluded),
+Davis Cup QLS R2: CRO vs FRA,,,,team (excluded),
+Davis Cup QLS R2: CZE vs USA,,,,team (excluded),
+Davis Cup QLS R2: ESP vs DEN,,,,team (excluded),
+Davis Cup QLS R2: GBR vs ECU,,,,team (excluded),
+Davis Cup QLS R2: GER vs CRO,,,,team (excluded),
+Davis Cup QLS R2: HUN vs AUT,,,,team (excluded),
+Davis Cup QLS R2: JPN vs GER,,,,team (excluded),
+Davis Cup QLS R2: KOR vs IND,,,,team (excluded),
+Davis Cup QLS R2: NED vs ARG,,,,team (excluded),
+Davis Cup QLS R2: USA vs CZE,,,,team (excluded),
+Davis Cup WG F: ARG vs CRO,,,,team (excluded),
+Davis Cup WG F: BEL vs FRA,,,,team (excluded),
+Davis Cup WG F: FRA vs CRO,,,,team (excluded),
+Davis Cup WG PO: ARG vs COL,,,,team (excluded),
+Davis Cup WG PO: ARG vs KAZ,,,,team (excluded),
+Davis Cup WG PO: AUS vs SVK,,,,team (excluded),
+Davis Cup WG PO: AUT vs AUS,,,,team (excluded),
+Davis Cup WG PO: BEL vs BRA,,,,team (excluded),
+Davis Cup WG PO: CAN vs CHI,,,,team (excluded),
+Davis Cup WG PO: CAN vs IND,,,,team (excluded),
+Davis Cup WG PO: CAN vs NED,,,,team (excluded),
+Davis Cup WG PO: CRO vs COL,,,,team (excluded),
+Davis Cup WG PO: CZE vs NED,,,,team (excluded),
+Davis Cup WG PO: ESP vs IND,,,,team (excluded),
+Davis Cup WG PO: GBR vs UZB,,,,team (excluded),
+Davis Cup WG PO: GER vs POL,,,,team (excluded),
+Davis Cup WG PO: GER vs POR,,,,team (excluded),
+Davis Cup WG PO: HUN vs CZE,,,,team (excluded),
+Davis Cup WG PO: JPN vs BIH,,,,team (excluded),
+Davis Cup WG PO: JPN vs BRA,,,,team (excluded),
+Davis Cup WG PO: JPN vs UKR,,,,team (excluded),
+Davis Cup WG PO: KAZ vs RUS,,,,team (excluded),
+Davis Cup WG PO: RUS vs HUN,,,,team (excluded),
+Davis Cup WG PO: SRB vs IND,,,,team (excluded),
+Davis Cup WG PO: SUI vs BLR,,,,team (excluded),
+Davis Cup WG PO: SUI vs SWE,,,,team (excluded),
+Davis Cup WG PO: SUI vs UZB,,,,team (excluded),
+Davis Cup WG QF: AUS vs USA,,,,team (excluded),
+Davis Cup WG QF: ESP vs GER,,,,team (excluded),
+Davis Cup WG QF: FRA vs CZE,,,,team (excluded),
+Davis Cup WG QF: FRA vs GBR,,,,team (excluded),
+Davis Cup WG QF: FRA vs ITA,,,,team (excluded),
+Davis Cup WG QF: GBR vs SRB,,,,team (excluded),
+Davis Cup WG QF: ITA vs ARG,,,,team (excluded),
+Davis Cup WG QF: ITA vs BEL,,,,team (excluded),
+Davis Cup WG QF: KAZ vs CRO,,,,team (excluded),
+Davis Cup WG QF: SRB vs ESP,,,,team (excluded),
+Davis Cup WG QF: USA vs BEL,,,,team (excluded),
+Davis Cup WG QF: USA vs CRO,,,,team (excluded),
+Davis Cup WG R1: ARG vs ITA,,,,team (excluded),
+Davis Cup WG R1: ARG vs POL,,,,team (excluded),
+Davis Cup WG R1: AUS vs GER,,,,team (excluded),
+Davis Cup WG R1: BEL vs GER,,,,team (excluded),
+Davis Cup WG R1: CAN vs CRO,,,,team (excluded),
+Davis Cup WG R1: CAN vs FRA,,,,team (excluded),
+Davis Cup WG R1: CAN vs GBR,,,,team (excluded),
+Davis Cup WG R1: CRO vs BEL,,,,team (excluded),
+Davis Cup WG R1: CZE vs AUS,,,,team (excluded),
+Davis Cup WG R1: ESP vs CRO,,,,team (excluded),
+Davis Cup WG R1: FRA vs NED,,,,team (excluded),
+Davis Cup WG R1: GBR vs ESP,,,,team (excluded),
+Davis Cup WG R1: GBR vs JPN,,,,team (excluded),
+Davis Cup WG R1: GER vs CZE,,,,team (excluded),
+Davis Cup WG R1: HUN vs BEL,,,,team (excluded),
+Davis Cup WG R1: ITA vs JPN,,,,team (excluded),
+Davis Cup WG R1: JPN vs FRA,,,,team (excluded),
+Davis Cup WG R1: KAZ vs SUI,,,,team (excluded),
+Davis Cup WG R1: RUS vs SRB,,,,team (excluded),
+Davis Cup WG R1: SRB vs KAZ,,,,team (excluded),
+Davis Cup WG R1: SUI vs ITA,,,,team (excluded),
+Davis Cup WG R1: SUI vs USA,,,,team (excluded),
+Davis Cup WG R1: USA vs AUS,,,,team (excluded),
+Davis Cup WG R1: USA vs SRB,,,,team (excluded),
+Davis Cup WG SF: BEL vs AUS,,,,team (excluded),
+Davis Cup WG SF: CRO vs USA,,,,team (excluded),
+Davis Cup WG SF: FRA vs CRO,,,,team (excluded),
+Davis Cup WG SF: FRA vs ESP,,,,team (excluded),
+Davis Cup WG SF: FRA vs SRB,,,,team (excluded),
+Davis Cup WG SF: GBR vs ARG,,,,team (excluded),
+Davis Cup WG1 PO: BIH vs RSA,,,,team (excluded),
+Davis Cup WG1 PO: BOL vs DOM,,,,team (excluded),
+Davis Cup WG1 PO: BRA vs CHN,,,,team (excluded),
+Davis Cup WG1 PO: BUL vs BIH,,,,team (excluded),
+Davis Cup WG1 PO: CHI vs SLO,,,,team (excluded),
+Davis Cup WG1 PO: CHN vs POR,,,,team (excluded),
+Davis Cup WG1 PO: COL vs BRB,,,,team (excluded),
+Davis Cup WG1 PO: COL vs LUX,,,,team (excluded),
+Davis Cup WG1 PO: ECU vs URU,,,,team (excluded),
+Davis Cup WG1 PO: EGY vs ECU,,,,team (excluded),
+Davis Cup WG1 PO: EGY vs POL,,,,team (excluded),
+Davis Cup WG1 PO: FIN vs HKG,,,,team (excluded),
+Davis Cup WG1 PO: GEO vs POL,,,,team (excluded),
+Davis Cup WG1 PO: GRE vs ECU,,,,team (excluded),
+Davis Cup WG1 PO: GRE vs EGY,,,,team (excluded),
+Davis Cup WG1 PO: GRE vs MEX,,,,team (excluded),
+Davis Cup WG1 PO: GRE vs ROU,,,,team (excluded),
+Davis Cup WG1 PO: IND vs DEN,,,,team (excluded),
+Davis Cup WG1 PO: IND vs TOG,,,,team (excluded),
+Davis Cup WG1 PO: IRL vs AUT,,,,team (excluded),
+Davis Cup WG1 PO: ISR vs LAT,,,,team (excluded),
+Davis Cup WG1 PO: ISR vs LTU,,,,team (excluded),
+Davis Cup WG1 PO: KAZ vs MON,,,,team (excluded),
+Davis Cup WG1 PO: KAZ vs PAK,,,,team (excluded),
+Davis Cup WG1 PO: LBN vs JPN,,,,team (excluded),
+Davis Cup WG1 PO: LBN vs PER,,,,team (excluded),
+Davis Cup WG1 PO: LBN vs THA,,,,team (excluded),
+Davis Cup WG1 PO: LTU vs GEO,,,,team (excluded),
+Davis Cup WG1 PO: LTU vs POR,,,,team (excluded),
+Davis Cup WG1 PO: LUX vs LTU,,,,team (excluded),
+Davis Cup WG1 PO: LUX vs UKR,,,,team (excluded),
+Davis Cup WG1 PO: MAR vs COL,,,,team (excluded),
+Davis Cup WG1 PO: MEX vs DEN,,,,team (excluded),
+Davis Cup WG1 PO: MEX vs FIN,,,,team (excluded),
+Davis Cup WG1 PO: MON vs POR,,,,team (excluded),
+Davis Cup WG1 PO: NOR vs BAR,,,,team (excluded),
+Davis Cup WG1 PO: NOR vs LAT,,,,team (excluded),
+Davis Cup WG1 PO: NZL vs BIH,,,,team (excluded),
+Davis Cup WG1 PO: NZL vs TUR,,,,team (excluded),
+Davis Cup WG1 PO: PAK vs IND,,,,team (excluded),
+Davis Cup WG1 PO: PAK vs LTU,,,,team (excluded),
+Davis Cup WG1 PO: PAK vs SLO,,,,team (excluded),
+Davis Cup WG1 PO: PAR vs ROU,,,,team (excluded),
+Davis Cup WG1 PO: PER vs IRL,,,,team (excluded),
+Davis Cup WG1 PO: PER vs SUI,,,,team (excluded),
+Davis Cup WG1 PO: ROU vs BUL,,,,team (excluded),
+Davis Cup WG1 PO: ROU vs THA,,,,team (excluded),
+Davis Cup WG1 PO: SLO vs TUR,,,,team (excluded),
+Davis Cup WG1 PO: SUI vs TUN,,,,team (excluded),
+Davis Cup WG1 PO: TPE vs LBN,,,,team (excluded),
+Davis Cup WG1 PO: TUN vs UKR,,,,team (excluded),
+Davis Cup WG1 PO: TUR vs ISR,,,,team (excluded),
+Davis Cup WG1 PO: TUR vs MEX,,,,team (excluded),
+Davis Cup WG1 PO: TUR vs SLO,,,,team (excluded),
+Davis Cup WG1 PO: UKR vs LBN,,,,team (excluded),
+Davis Cup WG1 PO: UKR vs NOR,,,,team (excluded),
+Davis Cup WG1 PO: UKR vs TPE,,,,team (excluded),
+Davis Cup WG1 PO: UZB vs BIH,,,,team (excluded),
+Davis Cup WG1 PO: UZB vs POL,,,,team (excluded),
+Davis Cup WG1 PO: UZB vs TUR,,,,team (excluded),
+Davis Cup WG1 PO: VEN vs NZL,,,,team (excluded),
+Davis Cup WG1 R1: ARG vs BLR,,,,team (excluded),
+Davis Cup WG1 R1: ARG vs LTU,,,,team (excluded),
+Davis Cup WG1 R1: ARG vs TUR,,,,team (excluded),
+Davis Cup WG1 R1: AUS vs POL,,,,team (excluded),
+Davis Cup WG1 R1: AUT vs PAK,,,,team (excluded),
+Davis Cup WG1 R1: AUT vs POR,,,,team (excluded),
+Davis Cup WG1 R1: AUT vs TUR,,,,team (excluded),
+Davis Cup WG1 R1: BEL vs BOL,,,,team (excluded),
+Davis Cup WG1 R1: BIH vs GER,,,,team (excluded),
+Davis Cup WG1 R1: BIH vs MEX,,,,team (excluded),
+Davis Cup WG1 R1: BIH vs PER,,,,team (excluded),
+Davis Cup WG1 R1: BRA vs LBN,,,,team (excluded),
+Davis Cup WG1 R1: BRA vs POR,,,,team (excluded),
+Davis Cup WG1 R1: BRA vs SUI,,,,team (excluded),
+Davis Cup WG1 R1: BUL vs FIN,,,,team (excluded),
+Davis Cup WG1 R1: BUL vs KAZ,,,,team (excluded),
+Davis Cup WG1 R1: CHI vs LUX,,,,team (excluded),
+Davis Cup WG1 R1: CHI vs PER,,,,team (excluded),
+Davis Cup WG1 R1: CHI vs SVK,,,,team (excluded),
+Davis Cup WG1 R1: COL vs TUR,,,,team (excluded),
+Davis Cup WG1 R1: CRO vs LTU,,,,team (excluded),
+Davis Cup WG1 R1: CZE vs ISR,,,,team (excluded),
+Davis Cup WG1 R1: DEN vs BRA,,,,team (excluded),
+Davis Cup WG1 R1: DEN vs BUL,,,,team (excluded),
+Davis Cup WG1 R1: ECU vs BIH,,,,team (excluded),
+Davis Cup WG1 R1: ECU vs SUI,,,,team (excluded),
+Davis Cup WG1 R1: EGY vs HUN,,,,team (excluded),
+Davis Cup WG1 R1: FIN vs MON,,,,team (excluded),
+Davis Cup WG1 R1: FIN vs NZL,,,,team (excluded),
+Davis Cup WG1 R1: GRE vs BRA,,,,team (excluded),
+Davis Cup WG1 R1: GRE vs SVK,,,,team (excluded),
+Davis Cup WG1 R1: HUN vs UKR,,,,team (excluded),
+Davis Cup WG1 R1: IND vs FIN,,,,team (excluded),
+Davis Cup WG1 R1: IND vs NOR,,,,team (excluded),
+Davis Cup WG1 R1: ISR vs CAN,,,,team (excluded),
+Davis Cup WG1 R1: ISR vs JPN,,,,team (excluded),
+Davis Cup WG1 R1: ISR vs UKR,,,,team (excluded),
+Davis Cup WG1 R1: JPN vs COL,,,,team (excluded),
+Davis Cup WG1 R1: JPN vs PAK,,,,team (excluded),
+Davis Cup WG1 R1: JPN vs UZB,,,,team (excluded),
+Davis Cup WG1 R1: KAZ vs DEN,,,,team (excluded),
+Davis Cup WG1 R1: KOR vs KAZ,,,,team (excluded),
+Davis Cup WG1 R1: KOR vs NZL,,,,team (excluded),
+Davis Cup WG1 R1: LUX vs HUN,,,,team (excluded),
+Davis Cup WG1 R1: NED vs COL,,,,team (excluded),
+Davis Cup WG1 R1: NED vs URU,,,,team (excluded),
+Davis Cup WG1 R1: NOR vs CHN,,,,team (excluded),
+Davis Cup WG1 R1: NOR vs POR,,,,team (excluded),
+Davis Cup WG1 R1: NZL vs JPN,,,,team (excluded),
+Davis Cup WG1 R1: PER vs NOR,,,,team (excluded),
+Davis Cup WG1 R1: PER vs PAR,,,,team (excluded),
+Davis Cup WG1 R1: PER vs POR,,,,team (excluded),
+Davis Cup WG1 R1: POL vs GBR,,,,team (excluded),
+Davis Cup WG1 R1: POL vs KOR,,,,team (excluded),
+Davis Cup WG1 R1: POR vs ROU,,,,team (excluded),
+Davis Cup WG1 R1: SRB vs GRE,,,,team (excluded),
+Davis Cup WG1 R1: SRB vs LTU,,,,team (excluded),
+Davis Cup WG1 R1: SRB vs TUR,,,,team (excluded),
+Davis Cup WG1 R1: SUI vs IND,,,,team (excluded),
+Davis Cup WG1 R1: SUI vs PER,,,,team (excluded),
+Davis Cup WG1 R1: SVK vs COL,,,,team (excluded),
+Davis Cup WG1 R1: SVK vs GRE,,,,team (excluded),
+Davis Cup WG1 R1: SVK vs ROU,,,,team (excluded),
+Davis Cup WG1 R1: SWE vs IND,,,,team (excluded),
+Davis Cup WG1 R1: SWE vs TUN,,,,team (excluded),
+Davis Cup WG1 R1: TPE vs BIH,,,,team (excluded),
+Davis Cup WG1 R1: TPE vs NOR,,,,team (excluded),
+Davis Cup WG1 R1: TPE vs SWE,,,,team (excluded),
+Davis Cup WG1 R1: UKR vs COL,,,,team (excluded),
+Davis Cup WG1 R1: UZB vs NOR,,,,team (excluded),
+Davis Cup WG2 PO: BAR vs POC,,,,team (excluded),
+Davis Cup WG2 PO: BEN vs LAT,,,,team (excluded),
+Davis Cup WG2 PO: BOL vs GEO,,,,team (excluded),
+Davis Cup WG2 PO: BOL vs THA,,,,team (excluded),
+Davis Cup WG2 PO: CHN vs MNE,,,,team (excluded),
+Davis Cup WG2 PO: CHN vs SLO,,,,team (excluded),
+Davis Cup WG2 PO: CRC vs BUL,,,,team (excluded),
+Davis Cup WG2 PO: CYP vs MAR,,,,team (excluded),
+Davis Cup WG2 PO: CYP vs THA,,,,team (excluded),
+Davis Cup WG2 PO: DEN vs PUR,,,,team (excluded),
+Davis Cup WG2 PO: DOM vs BOL,,,,team (excluded),
+Davis Cup WG2 PO: EGY vs CYP,,,,team (excluded),
+Davis Cup WG2 PO: EGY vs PAR,,,,team (excluded),
+Davis Cup WG2 PO: ESA vs JAM,,,,team (excluded),
+Davis Cup WG2 PO: ESA vs JOR,,,,team (excluded),
+Davis Cup WG2 PO: ESA vs MDA,,,,team (excluded),
+Davis Cup WG2 PO: ESA vs POC,,,,team (excluded),
+Davis Cup WG2 PO: EST vs JAM,,,,team (excluded),
+Davis Cup WG2 PO: EST vs VEN,,,,team (excluded),
+Davis Cup WG2 PO: GEO vs EST,,,,team (excluded),
+Davis Cup WG2 PO: GRE vs JAM,,,,team (excluded),
+Davis Cup WG2 PO: GUA vs TUN,,,,team (excluded),
+Davis Cup WG2 PO: HKG vs BEN,,,,team (excluded),
+Davis Cup WG2 PO: HKG vs ZIM,,,,team (excluded),
+Davis Cup WG2 PO: INA vs KEN,,,,team (excluded),
+Davis Cup WG2 PO: INA vs VIE,,,,team (excluded),
+Davis Cup WG2 PO: IRI vs EST,,,,team (excluded),
+Davis Cup WG2 PO: IRL vs KSA,,,,team (excluded),
+Davis Cup WG2 PO: JAM vs BAR,,,,team (excluded),
+Davis Cup WG2 PO: JAM vs NZL,,,,team (excluded),
+Davis Cup WG2 PO: LAT vs EGY,,,,team (excluded),
+Davis Cup WG2 PO: MAR vs VIE,,,,team (excluded),
+Davis Cup WG2 PO: MAR vs ZIM,,,,team (excluded),
+Davis Cup WG2 PO: NAM vs HKG,,,,team (excluded),
+Davis Cup WG2 PO: PAR vs MON,,,,team (excluded),
+Davis Cup WG2 PO: PAR vs SRI,,,,team (excluded),
+Davis Cup WG2 PO: PHI vs GRE,,,,team (excluded),
+Davis Cup WG2 PO: POL vs HKG,,,,team (excluded),
+Davis Cup WG2 PO: RSA vs LUX,,,,team (excluded),
+Davis Cup WG2 PO: RSA vs NGR,,,,team (excluded),
+Davis Cup WG2 PO: SLO vs INA,,,,team (excluded),
+Davis Cup WG2 PO: SYR vs ZIM,,,,team (excluded),
+Davis Cup WG2 PO: TOG vs INA,,,,team (excluded),
+Davis Cup WG2 PO: TUN vs CRC,,,,team (excluded),
+Davis Cup WG2 PO: TUN vs CYP,,,,team (excluded),
+Davis Cup WG2 PO: TUN vs ZIM,,,,team (excluded),
+Davis Cup WG2 PO: URU vs MDA,,,,team (excluded),
+Davis Cup WG2 PO: VIE vs RSA,,,,team (excluded),
+Davis Cup WG2 R1: BAR vs INA,,,,team (excluded),
+Davis Cup WG2 R1: BAR vs IRL,,,,team (excluded),
+Davis Cup WG2 R1: BAR vs PAK,,,,team (excluded),
+Davis Cup WG2 R1: BER vs MEX,,,,team (excluded),
+Davis Cup WG2 R1: BOL vs HKG,,,,team (excluded),
+Davis Cup WG2 R1: BOL vs THA,,,,team (excluded),
+Davis Cup WG2 R1: BOL vs URU,,,,team (excluded),
+Davis Cup WG2 R1: BUL vs ESA,,,,team (excluded),
+Davis Cup WG2 R1: CYP vs MON,,,,team (excluded),
+Davis Cup WG2 R1: CYP vs UKR,,,,team (excluded),
+Davis Cup WG2 R1: DEN vs ESA,,,,team (excluded),
+Davis Cup WG2 R1: DOM vs EGY,,,,team (excluded),
+Davis Cup WG2 R1: DOM vs LAT,,,,team (excluded),
+Davis Cup WG2 R1: DOM vs TUN,,,,team (excluded),
+Davis Cup WG2 R1: ESA vs IRL,,,,team (excluded),
+Davis Cup WG2 R1: ESA vs POR,,,,team (excluded),
+Davis Cup WG2 R1: ESA vs ROU,,,,team (excluded),
+Davis Cup WG2 R1: EST vs MEX,,,,team (excluded),
+Davis Cup WG2 R1: GEO vs MEX,,,,team (excluded),
+Davis Cup WG2 R1: HKG vs ECU,,,,team (excluded),
+Davis Cup WG2 R1: HKG vs LAT,,,,team (excluded),
+Davis Cup WG2 R1: HKG vs UZB,,,,team (excluded),
+Davis Cup WG2 R1: INA vs ROU,,,,team (excluded),
+Davis Cup WG2 R1: IND vs MAR,,,,team (excluded),
+Davis Cup WG2 R1: IRL vs CHN,,,,team (excluded),
+Davis Cup WG2 R1: KAZ vs THA,,,,team (excluded),
+Davis Cup WG2 R1: LBN vs BAR,,,,team (excluded),
+Davis Cup WG2 R1: LBN vs JAM,,,,team (excluded),
+Davis Cup WG2 R1: LBN vs MON,,,,team (excluded),
+Davis Cup WG2 R1: LBN vs RSA,,,,team (excluded),
+Davis Cup WG2 R1: LTU vs BEN,,,,team (excluded),
+Davis Cup WG2 R1: LTU vs EGY,,,,team (excluded),
+Davis Cup WG2 R1: LTU vs GRE,,,,team (excluded),
+Davis Cup WG2 R1: MAR vs MON,,,,team (excluded),
+Davis Cup WG2 R1: MAR vs NGR,,,,team (excluded),
+Davis Cup WG2 R1: MEX vs BUL,,,,team (excluded),
+Davis Cup WG2 R1: MEX vs CHN,,,,team (excluded),
+Davis Cup WG2 R1: MON vs ECU,,,,team (excluded),
+Davis Cup WG2 R1: NZL vs GEO,,,,team (excluded),
+Davis Cup WG2 R1: NZL vs LUX,,,,team (excluded),
+Davis Cup WG2 R1: PAK vs INA,,,,team (excluded),
+Davis Cup WG2 R1: PAR vs PAK,,,,team (excluded),
+Davis Cup WG2 R1: POL vs ESA,,,,team (excluded),
+Davis Cup WG2 R1: POL vs INA,,,,team (excluded),
+Davis Cup WG2 R1: ROU vs CHN,,,,team (excluded),
+Davis Cup WG2 R1: RSA vs BIH,,,,team (excluded),
+Davis Cup WG2 R1: RSA vs BUL,,,,team (excluded),
+Davis Cup WG2 R1: RSA vs MAR,,,,team (excluded),
+Davis Cup WG2 R1: RSA vs VEN,,,,team (excluded),
+Davis Cup WG2 R1: SLO vs EST,,,,team (excluded),
+Davis Cup WG2 R1: SLO vs ISR,,,,team (excluded),
+Davis Cup WG2 R1: SLO vs LUX,,,,team (excluded),
+Davis Cup WG2 R1: SLO vs PAR,,,,team (excluded),
+Davis Cup WG2 R1: SLO vs URU,,,,team (excluded),
+Davis Cup WG2 R1: SUI vs EST,,,,team (excluded),
+Davis Cup WG2 R1: THA vs DEN,,,,team (excluded),
+Davis Cup WG2 R1: TOG vs EGY,,,,team (excluded),
+Davis Cup WG2 R1: TOG vs LAT,,,,team (excluded),
+Davis Cup WG2 R1: TPE vs HKG,,,,team (excluded),
+Davis Cup WG2 R1: TUN vs GRE,,,,team (excluded),
+Davis Cup WG2 R1: TUN vs IRL,,,,team (excluded),
+Davis Cup WG2 R1: TUN vs PAK,,,,team (excluded),
+Davis Cup WG2 R1: TUR vs LAT,,,,team (excluded),
+Davis Cup WG2 R1: UKR vs DOM,,,,team (excluded),
+Davis Cup WG2 R1: URU vs CHN,,,,team (excluded),
+Davis Cup WG2 R1: URU vs EGY,,,,team (excluded),
+Davis Cup WG2 R1: URU vs EST,,,,team (excluded),
+Davis Cup WG2 R1: UZB vs EST,,,,team (excluded),
+Delray Beach,26.46,-80.07,America/New_York,hand,
+Dobrich 1,43.56491,27.83138,Europe/Sofia,geocoder,"Dobrich, Bulgaria"
+Doha,25.29,51.53,Asia/Qatar,hand,
+Drummondville,45.88336,-72.48241,America/Toronto,geocoder,"Drummondville, Canada"
+Dubai,25.25,55.36,Asia/Dubai,hand,
+Dublin,53.33306,-6.24889,Europe/Dublin,geocoder,"Dublin, Ireland"
+Eastbourne,50.768,0.284,Europe/London,hand,
+Eckental,49.59,11.22,Europe/Berlin,hand,
+Estoril,38.7,-9.4,Europe/Lisbon,hand,
+Fairfield,38.24936,-122.03997,America/Los_Angeles,geocoder,"Fairfield, United States"
+Fano,43.84052,13.01665,Europe/Rome,geocoder,"Fano, Italy"
+Fergana,40.38421,71.78432,Asia/Tashkent,geocoder,"Fergana, Uzbekistan"
+Florence,43.77925,11.24626,Europe/Rome,geocoder,"Florence, Italy"
+Florianopolis,-27.59667,-48.54917,America/Sao_Paulo,geocoder,"Florianópolis, Brazil"
+Floridablanca,7.06222,-73.08644,America/Bogota,geocoder,"Floridablanca, Colombia"
+Forli,44.22177,12.04144,Europe/Rome,geocoder,"Forlì, Italy"
+Forli 1,44.22177,12.04144,Europe/Rome,geocoder,"Forlì, Italy"
+Fort Worth,32.72541,-97.32085,America/Chicago,geocoder,"Fort Worth, United States"
+Francavilla,40.08142,16.20417,Europe/Rome,geocoder,"Francavilla in Sinni, Italy"
+Francavilla al Mare,42.42158,14.28217,Europe/Rome,geocoder,"Francavilla al Mare, Italy"
+Furth,49.47593,10.98856,Europe/Berlin,geocoder,"Fürth, Germany"
+Gatineau,45.47723,-75.70164,America/Toronto,geocoder,"Gatineau, Canada"
+Geneva,46.2,6.15,Europe/Zurich,hand,
+Genoa,44.40478,8.94439,Europe/Rome,geocoder,"Genoa, Italy"
+Genoa 2,44.40478,8.94439,Europe/Rome,geocoder,"Genoa, Italy"
+Genova,4.31667,-75.76667,America/Bogota,geocoder,"Génova, Colombia"
+Gijon,43.53573,-5.66152,Europe/Madrid,geocoder,"Gijón, Spain"
+Gimcheon,36.12176,128.11981,Asia/Seoul,geocoder,"Gimcheon, South Korea"
+Girona,41.98311,2.82493,Europe/Madrid,geocoder,"Girona, Spain"
+Glasgow,55.86515,-4.25763,Europe/London,geocoder,"Glasgow, United Kingdom"
+Gran Canaria,27.97257,-15.58685,Atlantic/Canary,geocoder,"Gran Canaria, Spain"
+Gran Canaria 1,27.97257,-15.58685,Atlantic/Canary,geocoder,"Gran Canaria, Spain"
+Granby,45.40008,-72.73243,America/Toronto,geocoder,"Granby, Canada"
+Great Ocean Road Open,-37.8217,144.9784,Australia/Melbourne,hand,
+Grodzisk Mazowiecki,52.10387,20.6337,Europe/Warsaw,geocoder,"Grodzisk Mazowiecki, Poland"
+Gstaad,46.475,7.286,Europe/Zurich,hand,
+Guadalajara,20.67738,-103.34749,America/Mexico_City,geocoder,"Guadalajara, Mexico"
+Guangzhou,23.11667,113.25,Asia/Shanghai,geocoder,"Guangzhou, China"
+Guangzhou (Huangpu),23.11667,113.25,Asia/Shanghai,geocoder,"Guangzhou, China"
+Guangzhou 2,23.11667,113.25,Asia/Shanghai,geocoder,"Guangzhou, China"
+Guayaquil,-2.19616,-79.88621,America/Guayaquil,geocoder,"Guayaquil, Ecuador"
+Guia de Isora,28.21154,-16.77947,Atlantic/Canary,geocoder,"Guía de Isora, Spain"
+Guia de Isora 2,28.21154,-16.77947,Atlantic/Canary,geocoder,"Guía de Isora, Spain"
+Gwangju,35.15472,126.91556,Asia/Seoul,geocoder,"Gwangju, South Korea"
+Hagen,51.36081,7.47168,Europe/Berlin,geocoder,"Hagen, Germany"
+Halle,52.06,8.36,Europe/Berlin,hand,
+Hamburg,53.57,9.99,Europe/Berlin,hand,
+Hangzhou,30.274,120.155,Asia/Shanghai,hand,
+Happy Valley,45.44679,-122.53037,America/Los_Angeles,geocoder,"Happy Valley, United States"
+Heilbronn,49.13995,9.22054,Europe/Berlin,geocoder,"Heilbronn, Germany"
+Heilbronn - Bad Rappenau,49.14,9.22,Europe/Berlin,hand,
+Helsinki,60.16952,24.93545,Europe/Helsinki,geocoder,"Helsinki, Finland"
+Hersonissos,35.30777,25.37159,Europe/Athens,geocoder,"Hersonissos, Greece"
+Hersonissos 1,35.30777,25.37159,Europe/Athens,geocoder,"Hersonissos, Greece"
+Hersonissos 2,35.30777,25.37159,Europe/Athens,geocoder,"Hersonissos, Greece"
+Hersonissos 3,35.30777,25.37159,Europe/Athens,geocoder,"Hersonissos, Greece"
+Hersonissos 4,35.30777,25.37159,Europe/Athens,geocoder,"Hersonissos, Greece"
+Hersonissos 5,35.30777,25.37159,Europe/Athens,geocoder,"Hersonissos, Greece"
+Hersonissos 6,35.30777,25.37159,Europe/Athens,geocoder,"Hersonissos, Greece"
+Ho Chi Minh City,10.82302,106.62965,Asia/Ho_Chi_Minh,geocoder,"Ho Chi Minh City, Vietnam"
+Hong Kong,22.28,114.18,Asia/Hong_Kong,hand,
+Houston,29.76,-95.37,America/Chicago,hand,
+Hua Hin,12.57065,99.95876,Asia/Bangkok,geocoder,"Hua Hin, Thailand"
+Iasi,47.16667,27.6,Europe/Bucharest,geocoder,"Iași, Romania"
+Ibague,4.43573,-75.20289,America/Bogota,geocoder,"Ibague, Colombia"
+Ilkley,53.92449,-1.82326,Europe/London,geocoder,"Ilkley, United Kingdom"
+Indian Wells,33.7207,-116.21677,America/Los_Angeles,geocoder,"Indio, United States"
+Indian Wells 1,33.7207,-116.21677,America/Los_Angeles,geocoder,"Indio, United States"
+Indian Wells Masters,33.7238,-116.3053,America/Los_Angeles,hand,
+Indianapolis,39.76838,-86.15804,America/Indiana/Indianapolis,geocoder,"Indianapolis, United States"
+Islamabad,33.72148,73.04329,Asia/Karachi,geocoder,"Islamabad, Pakistan"
+Ismaning,48.23333,11.68333,Europe/Berlin,geocoder,"Ismaning, Germany"
+Istanbul,41.01384,28.94966,Europe/Istanbul,geocoder,"Istanbul, Republic of Türkiye"
+Istanbul 2,41.01384,28.94966,Europe/Istanbul,geocoder,"Istanbul, Republic of Türkiye"
+Istanbul 3,41.01384,28.94966,Europe/Istanbul,geocoder,"Istanbul, Republic of Türkiye"
+Itajai,-26.90778,-48.66194,America/Sao_Paulo,geocoder,"Itajaí, Brazil"
+Izmir,38.41273,27.13838,Europe/Istanbul,geocoder,"Izmir, Republic of Türkiye"
+Jinan,36.66833,116.99722,Asia/Shanghai,geocoder,"Jinan, China"
+Jingshan,31.02,113.1,Asia/Shanghai,hand,
+Jiujiang,29.70475,116.00206,Asia/Shanghai,geocoder,"Jiujiang, China"
+Jonkoping,57.78145,14.15618,Europe/Stockholm,geocoder,"Jönköping, Sweden"
+Kachreti,41.65,45.83,Asia/Tbilisi,hand,
+Kaohsiung,22.61626,120.31333,Asia/Taipei,geocoder,"Kaohsiung City, Taiwan"
+Karlsruhe,49.00937,8.40444,Europe/Berlin,geocoder,"Karlsruhe, Germany"
+Karshi,49.77791,51.41456,Asia/Oral,geocoder,"Karsha, Kazakhstan"
+Kazan,55.78874,49.12214,Europe/Moscow,geocoder,"Kazan’, Russia"
+Kenitra,34.26101,-6.5802,Africa/Casablanca,geocoder,"Kenitra, Morocco"
+Kigali,-1.94995,30.05885,Africa/Kigali,geocoder,"Kigali, Rwanda"
+Kigali 1,-1.94995,30.05885,Africa/Kigali,geocoder,"Kigali, Rwanda"
+Kigali 2,-1.94995,30.05885,Africa/Kigali,geocoder,"Kigali, Rwanda"
+Kingston,17.99702,-76.79358,America/Jamaica,geocoder,"Kingston, Jamaica"
+Kingston 2,17.99702,-76.79358,America/Jamaica,geocoder,"Kingston, Jamaica"
+Kitzbuhel,47.446,12.392,Europe/Vienna,hand,
+Knoxville,35.96064,-83.92074,America/New_York,geocoder,"Knoxville, United States"
+Kobe,34.6913,135.183,Asia/Tokyo,geocoder,"Kobe, Japan"
+Koblenz,50.35357,7.57883,Europe/Berlin,geocoder,"Koblenz, Germany"
+Kosice,48.71441,21.25802,Europe/Bratislava,geocoder,"Košice, Slovakia"
+Kyiv,50.45466,30.5238,Europe/Kyiv,geocoder,"Kyiv, Ukraine"
+Kyoto,35.02107,135.75385,Asia/Tokyo,geocoder,"Kyoto, Japan"
+L'Aquila,42.35055,13.39954,Europe/Rome,geocoder,"L’Aquila, Italy"
+Las Vegas,36.17497,-115.13722,America/Los_Angeles,geocoder,"Las Vegas, United States"
+Launceston,-41.43876,147.13467,Australia/Hobart,geocoder,"Launceston, Australia"
+Laver Cup,,,,team (excluded),
+Le Gosier,16.20618,-61.49306,America/Guadeloupe,geocoder,"Le Gosier, None"
+Leon,21.12183,-101.68253,America/Mexico_City,geocoder,"León, Mexico"
+Les Franqueses del Valles,41.61929,2.29829,Europe/Madrid,geocoder,"Les Franqueses del Vallès, Spain"
+Lexington,37.98869,-84.47772,America/New_York,geocoder,"Lexington, United States"
+Liberec,50.76711,15.05619,Europe/Prague,geocoder,"Liberec, Czechia"
+Liege,50.63373,5.56749,Europe/Brussels,geocoder,"Liège, Belgium"
+Lille,50.63391,3.05512,Europe/Paris,geocoder,"Lille, France"
+Lima,-12.04318,-77.02824,America/Lima,geocoder,"Lima, Peru"
+Lima - Los Inkas,-12.09,-76.97,America/Lima,hand,
+Lima 1,-12.04318,-77.02824,America/Lima,geocoder,"Lima, Peru"
+Lima 2,-12.04318,-77.02824,America/Lima,geocoder,"Lima, Peru"
+Lincoln,40.8,-96.66696,America/Chicago,geocoder,"Lincoln, United States"
+Lisbon,38.72509,-9.1498,Europe/Lisbon,geocoder,"Lisbon, Portugal"
+Little Rock,34.74648,-92.28959,America/Chicago,geocoder,"Little Rock, United States"
+Los Cabos,22.89,-109.91,America/Mazatlan,hand,
+Losinj,44.58611,14.39694,Europe/Zagreb,geocoder,"Lošinj, Croatia"
+Loughborough,52.76667,-1.2,Europe/London,geocoder,"Loughborough, United Kingdom"
+Luedenscheid,51.22,7.63,Europe/Berlin,hand,
+Lugano,46.01008,8.96004,Europe/Zurich,geocoder,"Lugano, Switzerland"
+Lyon,45.76,4.84,Europe/Paris,hand,
+Lyon 2,45.76,4.84,Europe/Paris,hand (cleaned name),
+Madrid,40.4165,-3.70256,Europe/Madrid,geocoder,"Madrid, Spain"
+Madrid Masters,40.37,-3.688,Europe/Madrid,hand,
+Maia,-8.84693,13.23698,Africa/Luanda,geocoder,"Maianga, Angola"
+Malaga,36.72016,-4.42034,Europe/Madrid,geocoder,"Málaga, Spain"
+Mallorca,39.514,2.474,Europe/Madrid,hand,
+Manacor,39.56964,3.20955,Europe/Madrid,geocoder,"Manacor, Spain"
+Manama,26.22787,50.58565,Asia/Bahrain,geocoder,"Manama, Bahrain"
+Manama 2,26.22787,50.58565,Asia/Bahrain,geocoder,"Manama, Bahrain"
+Manchester,53.48095,-2.23743,Europe/London,geocoder,"Manchester, United Kingdom"
+Manerbio,45.3539,10.13803,Europe/Rome,geocoder,"Manerbio, Italy"
+Manila,14.6042,120.9822,Asia/Manila,geocoder,"Manila, Philippines"
+Manzanillo,19.11695,-104.34214,America/Mexico_City,geocoder,"Manzanillo, Mexico"
+Marbella,36.51543,-4.88583,Europe/Madrid,geocoder,"Marbella, Spain"
+Marburg,50.80904,8.77069,Europe/Berlin,geocoder,"Marburg, Germany"
+Marrakech,31.63,-8.01,Africa/Casablanca,hand,
+Marrakesh,31.63,-8.01,Africa/Casablanca,hand,
+Marseille,43.29695,5.38107,Europe/Paris,geocoder,"Marseille, France"
+Maspalomas,27.76056,-15.58602,Atlantic/Canary,geocoder,"Maspalomas, Spain"
+Matsuyama,33.83916,132.76575,Asia/Tokyo,geocoder,"Matsuyama, Japan"
+Maui,20.77024,-156.26816,Pacific/Honolulu,geocoder,"Maui, United States"
+Mauthausen,48.24114,14.51963,Europe/Vienna,geocoder,"Mauthausen, Austria"
+Medellin,6.245,-75.57151,America/Bogota,geocoder,"Medellín, Colombia"
+Meerbusch,51.25268,6.68807,Europe/Berlin,geocoder,"Meerbusch, Germany"
+Meknes,33.89352,-5.54727,Africa/Casablanca,geocoder,"Meknes, Morocco"
+Melbourne,-37.814,144.96332,Australia/Melbourne,geocoder,"Melbourne, Australia"
+Memphis,35.14953,-90.04898,America/Chicago,geocoder,"Memphis, United States"
+Mendoza,-32.88946,-68.84582,America/Argentina/Mendoza,geocoder,"Mendoza, Argentina"
+Merida,20.967,-89.62318,America/Merida,geocoder,"Mérida, Mexico"
+Mestre,45.49167,12.24538,Europe/Rome,geocoder,"Mestre, Italy"
+Metepec,19.25195,-99.60473,America/Mexico_City,geocoder,"Metepec, Mexico"
+Metz,49.12,6.18,Europe/Paris,hand,
+Mexico City,19.42847,-99.12766,America/Mexico_City,geocoder,"Mexico City, Mexico"
+Miami Masters,25.958,-80.239,America/New_York,hand,
+Milan,45.46427,9.18951,Europe/Rome,geocoder,"Milan, Italy"
+Miyazaki,31.91667,131.41667,Asia/Tokyo,geocoder,"Miyazaki, Japan"
+Modena,44.64783,10.92539,Europe/Rome,geocoder,"Modena, Italy"
+Mohammedia,33.68607,-7.38298,Africa/Casablanca,geocoder,"Mohammedia, Morocco"
+Monastir,35.77799,10.82617,Africa/Tunis,geocoder,"Monastir, Tunisia"
+Monastir 2,35.77799,10.82617,Africa/Tunis,geocoder,"Monastir, Tunisia"
+Mons,50.45413,3.95229,Europe/Brussels,geocoder,"Mons, Belgium"
+Monte Carlo,43.751,7.441,Europe/Monaco,hand,
+Monte Carlo Masters,43.751,7.441,Europe/Monaco,hand,
+Montechiarugolo-Parma,44.7,10.42,Europe/Rome,hand,
+Montemar,20.14556,-98.14028,America/Mexico_City,geocoder,"Montemar, Mexico"
+Monterrey,25.68435,-100.31721,America/Monterrey,geocoder,"Monterrey, Mexico"
+Montevideo,-34.90328,-56.18816,America/Montevideo,geocoder,"Montevideo, Uruguay"
+Montpellier,43.61,3.88,Europe/Paris,hand,
+Monza,45.58005,9.27246,Europe/Rome,geocoder,"Monza, Italy"
+Morelia,19.70078,-101.18443,America/Mexico_City,geocoder,"Morelia, Mexico"
+Morelos,19.64889,-101.23889,America/Mexico_City,geocoder,"Morelos, Mexico"
+Moscow,55.75204,37.61781,Europe/Moscow,geocoder,"Moscow, Russia"
+Mouilleron Le Captif,46.72034,-1.45937,Europe/Paris,geocoder,"Mouilleron-le-Captif, France"
+Mouilleron le Captif,46.72034,-1.45937,Europe/Paris,geocoder,"Mouilleron-le-Captif, France"
+Mouilleron-le-Captif,46.72034,-1.45937,Europe/Paris,geocoder,"Mouilleron-le-Captif, France"
+Munich,48.17,11.59,Europe/Berlin,hand,
+Murcia,37.98704,-1.13004,Europe/Madrid,geocoder,"Murcia, Spain"
+Murray River Open,-37.8217,144.9784,Australia/Melbourne,hand,
+Nanchang,28.68396,115.85306,Asia/Shanghai,geocoder,"Nanchang, China"
+Nanjing,32.06167,118.77778,Asia/Shanghai,geocoder,"Nanjing, China"
+Naples,40.85216,14.26811,Europe/Rome,geocoder,"Naples, Italy"
+Napoli,13.18333,-16.18333,Africa/Banjul,geocoder,"Napoli, The Gambia"
+New Delhi,28.62137,77.2148,Asia/Kolkata,geocoder,"New Delhi, India"
+New York,40.71427,-74.00597,America/New_York,geocoder,"New York, United States"
+New York Open,40.723,-73.591,America/New_York,hand,
+Newport,36.98038,-76.42975,America/New_York,geocoder,"Newport News, United States"
+Newport Beach,33.61891,-117.92895,America/Los_Angeles,geocoder,"Newport Beach, United States"
+Next Gen ATP Finals,21.54,39.17,Asia/Riyadh,hand,
+Next Gen Finals,,,,not found,
+NextGen Finals,,,,not found,
+Nice,43.70313,7.26608,Europe/Paris,geocoder,"Nice, France"
+Ningbo,29.87819,121.54945,Asia/Shanghai,geocoder,"Ningbo, China"
+Nonthaburi,13.86075,100.51477,Asia/Bangkok,geocoder,"Nonthaburi, Thailand"
+Nonthaburi 1,13.86075,100.51477,Asia/Bangkok,geocoder,"Nonthaburi, Thailand"
+Nonthaburi 2,13.86075,100.51477,Asia/Bangkok,geocoder,"Nonthaburi, Thailand"
+Nonthaburi 3,13.86075,100.51477,Asia/Bangkok,geocoder,"Nonthaburi, Thailand"
+Nottingham,52.9536,-1.15047,Europe/London,geocoder,"Nottingham, United Kingdom"
+Nottingham 2,52.9536,-1.15047,Europe/London,geocoder,"Nottingham, United Kingdom"
+Nottingham 3,52.9536,-1.15047,Europe/London,geocoder,"Nottingham, United Kingdom"
+Noumea,-22.27407,166.44884,Pacific/Noumea,geocoder,"Noumea, None"
+Nur Sultan,51.169,71.449,Asia/Almaty,hand,
+Nur Sultan 3,51.169,71.449,Asia/Almaty,hand (cleaned name),
+Nur-Sultan,51.169,71.449,Asia/Almaty,hand,
+Nur-Sultan 1,51.169,71.449,Asia/Almaty,hand (cleaned name),
+Oeiras,-7.02528,-42.13111,America/Fortaleza,geocoder,"Oeiras, Brazil"
+Oeiras 1,-7.02528,-42.13111,America/Fortaleza,geocoder,"Oeiras, Brazil"
+Oeiras 2,-7.02528,-42.13111,America/Fortaleza,geocoder,"Oeiras, Brazil"
+Oeiras 3,-7.02528,-42.13111,America/Fortaleza,geocoder,"Oeiras, Brazil"
+Oeiras 4,-7.02528,-42.13111,America/Fortaleza,geocoder,"Oeiras, Brazil"
+Oeiras 5,-7.02528,-42.13111,America/Fortaleza,geocoder,"Oeiras, Brazil"
+Olbia,40.92337,9.49802,Europe/Rome,geocoder,"Olbia, Italy"
+Orlando,28.53834,-81.37924,America/New_York,geocoder,"Orlando, United States"
+Orleans,47.903,1.909,Europe/Paris,hand,
+Ortisei,46.57603,11.67176,Europe/Rome,geocoder,"Urtijëi, Italy"
+Ostrava,49.83465,18.28204,Europe/Prague,geocoder,"Ostrava, Czechia"
+Ottignies-Louvain-la-Neuve,50.66829,4.61443,Europe/Brussels,geocoder,"Louvain-la-Neuve, Belgium"
+Padova,44.38225,11.14261,Europe/Rome,geocoder,"Padova, Italy"
+Palermo,38.1166,13.3636,Europe/Rome,geocoder,"Palermo, Italy"
+Palmas del Mar,18.08191,-65.79794,America/Puerto_Rico,geocoder,"Palmas del Mar, None"
+Panama City,8.9936,-79.51973,America/Panama,geocoder,"Panama City, Panama"
+Paris Masters,48.839,2.379,Europe/Paris,hand,
+Paris Olympics,48.847,2.253,Europe/Paris,hand,
+Parma,44.79935,10.32618,Europe/Rome,geocoder,"Parma, Italy"
+Pau,-7.94083,-34.87306,America/Recife,geocoder,"Paulista, Brazil"
+Pereira,4.81428,-75.69488,America/Bogota,geocoder,"Pereira, Colombia"
+Perugia,43.1122,12.38878,Europe/Rome,geocoder,"Perugia, Italy"
+Phan Thiet,10.92889,108.10208,Asia/Ho_Chi_Minh,geocoder,"Phan Thiết, Vietnam"
+Phan Thiet 2,10.92889,108.10208,Asia/Ho_Chi_Minh,geocoder,"Phan Thiết, Vietnam"
+Phan Thiet 3,10.92889,108.10208,Asia/Ho_Chi_Minh,geocoder,"Phan Thiết, Vietnam"
+Phan Thiet 4,10.92889,108.10208,Asia/Ho_Chi_Minh,geocoder,"Phan Thiết, Vietnam"
+Phoenix,33.44838,-112.07404,America/Phoenix,geocoder,"Phoenix, United States"
+Piracicaba,-22.72528,-47.64917,America/Sao_Paulo,geocoder,"Piracicaba, Brazil"
+Playford,-13.82077,131.83295,Australia/Darwin,geocoder,"Pine Creek, Australia"
+Plovdiv,42.15387,24.75001,Europe/Sofia,geocoder,"Plovdiv, Bulgaria"
+Plovdiv 2,42.15387,24.75001,Europe/Sofia,geocoder,"Plovdiv, Bulgaria"
+Plovdiv 3,42.15387,24.75001,Europe/Sofia,geocoder,"Plovdiv, Bulgaria"
+Plovdiv 4,42.15387,24.75001,Europe/Sofia,geocoder,"Plovdiv, Bulgaria"
+Poprad Tatry,49.07359,20.24114,Europe/Bratislava,geocoder,"Poprad-Tatry Airport, Slovakia"
+Porto,-30.03283,-51.23019,America/Sao_Paulo,geocoder,"Porto Alegre, Brazil"
+Porto 2,-30.03283,-51.23019,America/Sao_Paulo,geocoder,"Porto Alegre, Brazil"
+Porto Alegre,-30.03283,-51.23019,America/Sao_Paulo,geocoder,"Porto Alegre, Brazil"
+Portoroz,45.51429,13.59206,Europe/Ljubljana,geocoder,"Portorož, Slovenia"
+Potchefstroom,-26.71667,27.1,Africa/Johannesburg,geocoder,"Potchefstroom, South Africa"
+Potchefstroom 1,-26.71667,27.1,Africa/Johannesburg,geocoder,"Potchefstroom, South Africa"
+Poznan,52.40692,16.92993,Europe/Warsaw,geocoder,"Poznan, Poland"
+Pozoblanco,38.37906,-4.84827,Europe/Madrid,geocoder,"Pozoblanco, Spain"
+Prague,50.08804,14.42076,Europe/Prague,geocoder,"Prague, Czechia"
+Prague 1,50.08804,14.42076,Europe/Prague,geocoder,"Prague, Czechia"
+Prague 2,50.08804,14.42076,Europe/Prague,geocoder,"Prague, Czechia"
+Prostejov,49.47188,17.11184,Europe/Prague,geocoder,"Prostějov, Czechia"
+Puebla,19.04778,-98.20723,America/Mexico_City,geocoder,"Puebla City, Mexico"
+Puerto Vallarta,20.617,-105.23018,America/Mexico_City,geocoder,"Puerto Vallarta, Mexico"
+Pullach,48.06122,11.52148,Europe/Berlin,geocoder,"Pullach im Isartal, Germany"
+Pune,18.51957,73.85535,Asia/Kolkata,geocoder,"Pune, India"
+Punta del Este,-34.94747,-54.93382,America/Montevideo,geocoder,"Punta del Este, Uruguay"
+Qingdao,36.06488,120.38042,Asia/Shanghai,geocoder,"Qingdao, China"
+Quanzhou,24.91389,118.58583,Asia/Shanghai,geocoder,"Quanzhou, China"
+Quebec City,46.814,-71.208,America/Toronto,hand,
+Queen's Club,51.487,-0.212,Europe/London,hand,
+Quimper,47.99597,-4.09795,Europe/Paris,geocoder,"Quimper, France"
+Quimper 1,47.99597,-4.09795,Europe/Paris,geocoder,"Quimper, France"
+Quito,-0.22985,-78.52495,America/Guayaquil,geocoder,"Quito, Ecuador"
+Qujing,25.48333,103.78333,Asia/Shanghai,geocoder,"Qujing, China"
+Raanana,32.1836,34.87386,Asia/Jerusalem,geocoder,"Raanana, Israel"
+Recanati,43.40381,13.55379,Europe/Rome,geocoder,"Recanati, Italy"
+Rennes,48.11109,-1.67431,Europe/Paris,geocoder,"Rennes, France"
+Rio De Janeiro,-22.90642,-43.18223,America/Sao_Paulo,geocoder,"Rio de Janeiro, Brazil"
+Rio Olympics,-22.97,-43.21,America/Sao_Paulo,hand,
+Rio de  Janeiro,-22.97,-43.21,America/Sao_Paulo,hand,
+Rio de Jainero,-22.97,-43.21,America/Sao_Paulo,hand,
+Rio de Janeiro,-22.97,-43.21,America/Sao_Paulo,hand,
+Roanne,46.03624,4.06802,Europe/Paris,geocoder,"Roanne, France"
+Roehampton,51.45165,-0.24393,Europe/London,geocoder,"Roehampton, United Kingdom"
+Roehampton 2,51.45165,-0.24393,Europe/London,geocoder,"Roehampton, United Kingdom"
+Roland Garros,48.847,2.253,Europe/Paris,hand,
+Rome,41.89193,12.51133,Europe/Rome,geocoder,"Rome, Italy"
+Rome 1,41.89193,12.51133,Europe/Rome,geocoder,"Rome, Italy"
+Rome Masters,41.933,12.456,Europe/Rome,hand,
+"Rome, GA",34.25704,-85.16467,America/New_York,geocoder,"Rome, United States"
+Rosario,-32.94682,-60.63932,America/Argentina/Cordoba,geocoder,"Rosario, Argentina"
+Roseto Degli Abruzzi,42.67164,14.01481,Europe/Rome,geocoder,"Roseto degli Abruzzi, Italy"
+Roseto Degli Abruzzi 1,42.67164,14.01481,Europe/Rome,geocoder,"Roseto degli Abruzzi, Italy"
+Rotterdam,51.92,4.48,Europe/Amsterdam,hand,
+Rovereto,45.8904,11.04053,Europe/Rome,geocoder,"Rovereto, Italy"
+Royan,45.62811,-1.03153,Europe/Paris,geocoder,"Royan, France"
+Saint-Brieuc,48.51513,-2.76838,Europe/Paris,geocoder,"Saint-Brieuc, France"
+Saint-Tropez,43.26764,6.64049,Europe/Paris,geocoder,"Saint-Tropez, France"
+Salinas,36.67774,-121.6555,America/Los_Angeles,geocoder,"Salinas, United States"
+Salvador De Bahia,-12.97,-38.5,America/Bahia,hand,
+Salzburg,47.79941,13.04399,Europe/Vienna,geocoder,"Salzburg, Austria"
+Salzburg-Anif,47.75,13.07,Europe/Vienna,hand,
+Samarkand,39.65456,66.96445,Asia/Samarkand,geocoder,"Samarkand, Uzbekistan"
+Samsun,41.27976,36.3361,Europe/Istanbul,geocoder,"Samsun, Republic of Türkiye"
+San Benedetto,44.13436,9.77757,Europe/Rome,geocoder,"San Benedetto, Italy"
+San Benedetto Del Tronto,42.9568,13.87676,Europe/Rome,geocoder,"San Benedetto del Tronto, Italy"
+San Diego,32.71571,-117.16472,America/Los_Angeles,geocoder,"San Diego, United States"
+San Diego 2,32.71571,-117.16472,America/Los_Angeles,geocoder,"San Diego, United States"
+San Francisco,37.77493,-122.41942,America/Los_Angeles,geocoder,"San Francisco, United States"
+San Luis Potosi,22.15234,-100.97135,America/Monterrey,geocoder,"San Luis Potosí City, Mexico"
+San Marino,34.1214,-118.10646,America/Los_Angeles,geocoder,"San Marino, United States"
+San Miguel de Tucuman,-26.81601,-65.21051,America/Argentina/Tucuman,geocoder,"San Miguel de Tucumán, Argentina"
+San Salvador,13.68935,-89.18718,America/El_Salvador,geocoder,"San Salvador, El Salvador"
+Sanremo,43.81725,7.7772,Europe/Rome,geocoder,"Sanremo, Italy"
+Santa Cruz,-17.78629,-63.18117,America/La_Paz,geocoder,"Santa Cruz de la Sierra, Bolivia"
+Santa Cruz De La Sierra 2,-17.78629,-63.18117,America/La_Paz,geocoder,"Santa Cruz de la Sierra, Bolivia"
+Santa Cruz de la Sierra,-17.78629,-63.18117,America/La_Paz,geocoder,"Santa Cruz de la Sierra, Bolivia"
+Santa Cruz de la Sierra 2,-17.78629,-63.18117,America/La_Paz,geocoder,"Santa Cruz de la Sierra, Bolivia"
+Santa Fe,-31.64881,-60.70868,America/Argentina/Cordoba,geocoder,"Santa Fe, Argentina"
+Santiago,-33.45,-70.67,America/Santiago,hand,
+Santo Domingo,19.0,-70.66667,America/Santo_Domingo,geocoder,"Dominican Republic, Dominican Republic"
+Santos,-23.96083,-46.33361,America/Sao_Paulo,geocoder,"Santos, Brazil"
+Sao Leopoldo,-29.76028,-51.14722,America/Sao_Paulo,geocoder,"São Leopoldo, Brazil"
+Sao Paulo,-23.5475,-46.63611,America/Sao_Paulo,geocoder,"São Paulo, Brazil"
+Sarasota,27.33643,-82.53065,America/New_York,geocoder,"Sarasota, United States"
+Sardinia,40.0,9.0,Europe/Rome,geocoder,"Island Sardinia, Italy"
+Sassuolo,44.5432,10.7848,Europe/Rome,geocoder,"Sassuolo, Italy"
+Savannah,32.08354,-81.09983,America/New_York,geocoder,"Savannah, United States"
+Scheveningen,52.10461,4.27557,Europe/Amsterdam,geocoder,"Scheveningen, The Netherlands"
+Segovia,40.94808,-4.11839,Europe/Madrid,geocoder,"Segovia, Spain"
+Seoul,37.566,126.9784,Asia/Seoul,geocoder,"Seoul, South Korea"
+Serbia,44.81892,20.45998,Europe/Belgrade,geocoder,"Serbia, Serbia"
+Seville,37.38283,-5.97317,Europe/Madrid,geocoder,"Seville, Spain"
+Shanghai,31.04,121.36,Asia/Shanghai,hand,
+Shanghai Masters,31.04,121.36,Asia/Shanghai,hand,
+Shenzhen,22.54554,114.0683,Asia/Shanghai,geocoder,"Shenzhen, China"
+Shenzhen (Futian),22.54554,114.0683,Asia/Shanghai,geocoder,"Shenzhen, China"
+Shenzhen (Longhua),22.54554,114.0683,Asia/Shanghai,geocoder,"Shenzhen, China"
+Shenzhen (Luohu),22.54554,114.0683,Asia/Shanghai,geocoder,"Shenzhen, China"
+Shymkent,42.30988,69.60042,Asia/Almaty,geocoder,"Shymkent, Kazakhstan"
+Shymkent 1,42.30988,69.60042,Asia/Almaty,geocoder,"Shymkent, Kazakhstan"
+Shymkent 2,42.30988,69.60042,Asia/Almaty,geocoder,"Shymkent, Kazakhstan"
+Sibiu,45.8,24.15,Europe/Bucharest,geocoder,"Sibiu, Romania"
+Singapore,1.36667,103.8,Asia/Singapore,geocoder,"Singapore, Singapore"
+Sion,46.22739,7.35559,Europe/Zurich,geocoder,"Sion, Switzerland"
+Sioux Falls,43.54369,-96.72796,America/Chicago,geocoder,"Sioux Falls, United States"
+Skopje,41.99646,21.43141,Europe/Skopje,geocoder,"Skopje, North Macedonia"
+Sofia,42.69751,23.32415,Europe/Sofia,geocoder,"Sofia, Bulgaria"
+Sofia 1,42.69751,23.32415,Europe/Sofia,geocoder,"Sofia, Bulgaria"
+Sofia 2,42.69751,23.32415,Europe/Sofia,geocoder,"Sofia, Bulgaria"
+Soma Bay,26.84758,33.99041,Africa/Cairo,geocoder,"Soma Bay, Egypt"
+Sophia Antipolis,43.62235,7.04721,Europe/Paris,geocoder,"Sophia Antipolis, France"
+Sopot,44.41667,23.5,Europe/Bucharest,geocoder,"Sopot, Romania"
+Split,43.50891,16.43915,Europe/Zagreb,geocoder,"Split, Croatia"
+Split 1,43.50891,16.43915,Europe/Zagreb,geocoder,"Split, Croatia"
+St. Brieuc,48.51,-2.76,Europe/Paris,hand,
+St. Petersburg,27.77086,-82.67927,America/New_York,geocoder,"St. Petersburg, United States"
+St. Petersburg 1,27.77086,-82.67927,America/New_York,geocoder,"St. Petersburg, United States"
+St. Remy,43.79,4.83,Europe/Paris,hand,
+St. Tropez,43.27,6.64,Europe/Paris,hand,
+"Stanford, CA",37.42411,-122.16608,America/Los_Angeles,geocoder,"Stanford, United States"
+Stockholm,59.329,18.069,Europe/Stockholm,hand,
+Stockton,37.9577,-121.29078,America/Los_Angeles,geocoder,"Stockton, United States"
+Stuttgart,48.78,9.18,Europe/Berlin,hand,
+Sumter,33.92044,-80.34147,America/New_York,geocoder,"Sumter, United States"
+Surbiton,51.39148,-0.29825,Europe/London,geocoder,"Surbiton, United Kingdom"
+Suzhou,31.30408,120.59538,Asia/Shanghai,geocoder,"Suzhou, China"
+Sydney,-33.86785,151.20732,Australia/Sydney,geocoder,"Sydney, Australia"
+Szczecin,53.42894,14.55302,Europe/Warsaw,geocoder,"Szczecin, Poland"
+Szekesfehervar,47.18995,18.41034,Europe/Budapest,geocoder,"Székesfehérvár, Hungary"
+Taipei,25.05306,121.52639,Asia/Taipei,geocoder,"Taipei, Taiwan"
+Tallahassee,30.43826,-84.28073,America/New_York,geocoder,"Tallahassee, United States"
+Tampere,61.49911,23.78712,Europe/Helsinki,geocoder,"Tampere, Finland"
+Taranto,40.46438,17.24707,Europe/Rome,geocoder,"Taranto, Italy"
+Targu Mures,46.54245,24.55747,Europe/Bucharest,geocoder,"Târgu Mureş, Romania"
+Targu Mures 2,46.54245,24.55747,Europe/Bucharest,geocoder,"Târgu Mureş, Romania"
+Tashkent,41.26465,69.21627,Asia/Tashkent,geocoder,"Tashkent, Uzbekistan"
+Tbilisi,41.69143,44.83412,Asia/Tbilisi,geocoder,"Tbilisi, Georgia"
+Tel Aviv,32.08088,34.78057,Asia/Jerusalem,geocoder,"Tel Aviv, Israel"
+Tempe,33.41477,-111.90931,America/Phoenix,geocoder,"Tempe, United States"
+Temuco,-38.73628,-72.59738,America/Santiago,geocoder,"Temuco, Chile"
+Tenerife,28.32977,-16.5097,Atlantic/Canary,geocoder,"Tenerife, Spain"
+Tenerife 1,28.32977,-16.5097,Atlantic/Canary,geocoder,"Tenerife, Spain"
+Tenerife 2,28.32977,-16.5097,Atlantic/Canary,geocoder,"Tenerife, Spain"
+Thionville,49.35994,6.16044,Europe/Paris,geocoder,"Thionville, France"
+Tiburon,37.87354,-122.45664,America/Los_Angeles,geocoder,"Tiburon, United States"
+Tigre,-34.42603,-58.57962,America/Argentina/Buenos_Aires,geocoder,"Tigre, Argentina"
+Tigre 1,-34.42603,-58.57962,America/Argentina/Buenos_Aires,geocoder,"Tigre, Argentina"
+Tigre 2,-34.42603,-58.57962,America/Argentina/Buenos_Aires,geocoder,"Tigre, Argentina"
+Todi,42.77881,12.41202,Europe/Rome,geocoder,"Todi, Italy"
+Tokyo,35.634,139.788,Asia/Tokyo,hand,
+Tokyo Olympics,35.634,139.788,Asia/Tokyo,hand,
+Toulouse,43.60426,1.44367,Europe/Paris,geocoder,"Toulouse, France"
+Tour Finals,51.503,0.003,Europe/London,hand,
+Toyota,35.08333,137.15,Asia/Tokyo,geocoder,"Toyota, Japan"
+Traralgon,-38.19528,146.5415,Australia/Melbourne,geocoder,"Traralgon, Australia"
+Trieste,45.64953,13.77678,Europe/Rome,geocoder,"Trieste, Italy"
+Trnava,48.37773,17.58603,Europe/Bratislava,geocoder,"Trnava, Slovakia"
+Troisdorf,50.80901,7.14968,Europe/Berlin,geocoder,"Troisdorf, Germany"
+Troyes,48.30073,4.08524,Europe/Paris,geocoder,"Troyes, France"
+Tulln,48.32829,16.05858,Europe/Vienna,geocoder,"Tulln, Austria"
+Tunis,34.0,9.0,Africa/Tunis,geocoder,"Tunisia, Tunisia"
+Turin,45.07049,7.68682,Europe/Rome,geocoder,"Turin, Italy"
+Tyler,32.35126,-95.30106,America/Chicago,geocoder,"Tyler, United States"
+US Open,40.7498,-73.8458,America/New_York,hand,
+Umag,45.431,13.524,Europe/Zagreb,hand,
+United Cup,,,,team (excluded),
+Valencia,10.16153,-68.00044,America/Caracas,geocoder,"Valencia, Venezuela"
+Vancouver,49.65064,-125.44939,America/Vancouver,geocoder,"Vancouver Island, Canada"
+Verona,45.43854,10.9938,Europe/Rome,geocoder,"Verona, Italy"
+Vicenza,45.54672,11.5475,Europe/Rome,geocoder,"Vicenza, Italy"
+Vienna,48.203,16.336,Europe/Vienna,hand,
+Villa Maria,-32.40751,-63.24016,America/Argentina/Cordoba,geocoder,"Villa María, Argentina"
+Villena,38.6373,-0.86568,Europe/Madrid,geocoder,"Villena, Spain"
+Vilnius,54.68916,25.2798,Europe/Vilnius,geocoder,"Vilnius, Lithuania"
+Vina del Mar,-33.02457,-71.55183,America/Santiago,geocoder,"Viña del Mar, Chile"
+Waco,31.54933,-97.14667,America/Chicago,geocoder,"Waco, United States"
+Warsaw,52.22977,21.01178,Europe/Warsaw,geocoder,"Warsaw, Poland"
+Washington,38.959,-77.038,America/New_York,hand,
+Wimbledon,51.434,-0.214,Europe/London,hand,
+Winnetka,34.21334,-118.57203,America/Los_Angeles,geocoder,"Winnetka, United States"
+Winnipeg,49.8844,-97.14704,America/Winnipeg,geocoder,"Winnipeg, Canada"
+Winston Salem,36.09986,-80.24422,America/New_York,geocoder,"Winston-Salem, United States"
+Winston-Salem,36.0999,-80.2442,America/New_York,hand,
+Wroclaw,51.10286,17.03006,Europe/Warsaw,geocoder,"Wroclaw, Poland"
+Wuning,29.26778,120.22528,Asia/Shanghai,geocoder,"Dongyang, China"
+Wuning 2,29.26778,120.22528,Asia/Shanghai,geocoder,"Dongyang, China"
+Wuning 3,29.26778,120.22528,Asia/Shanghai,geocoder,"Dongyang, China"
+Wuxi,31.56887,120.28857,Asia/Shanghai,geocoder,"Wuxi, China"
+Yokkaichi,34.96667,136.61667,Asia/Tokyo,geocoder,"Yokkaichi, Japan"
+Yokohama,35.43333,139.65,Asia/Tokyo,geocoder,"Yokohama, Japan"
+Zadar,44.11578,15.22514,Europe/Zagreb,geocoder,"Zadar, Croatia"
+Zagreb,45.81444,15.97798,Europe/Zagreb,geocoder,"Zagreb, Croatia"
+Zhangjiagang,31.865,120.53889,Asia/Shanghai,geocoder,"Zhangjiagang, China"
+Zhuhai,22.27694,113.56778,Asia/Shanghai,geocoder,"Zhuhai, China"
+Zug,47.51758,19.10549,Europe/Budapest,geocoder,"Zugló, Hungary"

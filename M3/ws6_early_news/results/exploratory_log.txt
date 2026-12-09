@@ -1,0 +1,16 @@
+== 1. Drift-significant signals: robustness (cents per SD) ==
+d_n_art: all +0.237; train +0.578, test +0.161; shuffle p = 0.000; y - mid(T-6h) on signal -0.01
+d_pos_form: all +0.168; train +0.255, test +0.159; shuffle p = 0.033; y - mid(T-6h) on signal -0.22
+d_bsky_all: all +0.244; train +0.355, test +0.208; shuffle p = 0.002; y - mid(T-6h) on signal -0.10
+scale: median |D6| = 1.00c, sd = 3.78c
+
+== 2. ws3 drift slope vs the spread filter (test events, no-intercept slope as ws3) ==
+all books (ws3): n=1638 slope=0.361
+spread <= 10c at T-24h: n=1536 slope=0.037
+spread  > 10c at T-24h: n=102 slope=1.010
+
+== ws3 early-window MM gain (filter - baseline, test, $/event) by T-24h spread ==
+all               +0.600 [+0.379, +0.821] (n=2782)
+spread <= 10c     +0.356 [+0.084, +0.647] (n=1536)
+spread  > 10c     +1.413 [-0.006, +3.209] (n=102)
+no quote at T-24h +0.856 [+0.506, +1.247] (n=1144)

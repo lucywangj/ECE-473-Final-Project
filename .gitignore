@@ -8,3 +8,5 @@ M2/site/index.html
 M3/ws3_mm/cache/
 .env
 data/bluesky/
+data/weather/
+data/llm_cache/

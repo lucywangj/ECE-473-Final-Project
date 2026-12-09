@@ -1,0 +1,4 @@
+period,events,valid_mid_T24,valid_mid_T24_and_T6,news_any,news_both_sides,bsky_any,bsky_injury_any,llm_pilot_events,llm_items_usable_at_H
+train,1071,383,382,680,386,660,118,0,0
+test,2821,1535,1535,1521,688,1581,258,200,154
+all,3892,1918,1917,2201,1074,2241,376,200,154

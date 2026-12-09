@@ -1,0 +1,67 @@
+events 3892; valid mid at T-24h 1918; with T-6h 1917
+
+== (a) drift: b2 in cents per SD [95% CI], HC1 p; Bonferroni alpha = 0.05/9 ==
+           endpoint       signal    n  n_nonzero  model_slope  b_signal_cents_per_sd   ci_lo  ci_hi  p_value  bonferroni_sig
+D6 (T-24h -> T-6h)      d_n_art 1917       1115       0.0701                 0.2368  0.0836 0.3817   0.0023            True
+D6 (T-24h -> T-6h)     d_injury 1917        381       0.0666                 0.0584 -0.0413 0.1539   0.2493           False
+D6 (T-24h -> T-6h) d_withdrawal 1917        186       0.0663                 0.0486 -0.0570 0.1539   0.3733           False
+D6 (T-24h -> T-6h)    d_fatigue 1917        203       0.0647                -0.1439 -0.3205 0.0145   0.0934           False
+D6 (T-24h -> T-6h)   d_pos_form 1917        380       0.0679                 0.1681  0.0816 0.2553   0.0002            True
+D6 (T-24h -> T-6h)   d_neg_form 1917        221       0.0660                -0.0054 -0.1237 0.0972   0.9250           False
+D6 (T-24h -> T-6h)   d_coaching 1917         34       0.0655                -0.0492 -0.2051 0.0635   0.4784           False
+D6 (T-24h -> T-6h)   d_bsky_all 1917       1087       0.0688                 0.2439  0.1142 0.3745   0.0003            True
+D6 (T-24h -> T-6h)   d_bsky_inj 1917        226       0.0660                 0.0493 -0.0425 0.1500   0.3008           False
+   DT (T-24h -> T)      d_n_art 1918       1115       0.0614                 0.4089  0.1138 0.6984   0.0062           False
+   DT (T-24h -> T)     d_injury 1918        381       0.0551                 0.0684 -0.1678 0.2792   0.5454           False
+   DT (T-24h -> T) d_withdrawal 1918        186       0.0543                -0.0192 -0.2693 0.2022   0.8683           False
+   DT (T-24h -> T)    d_fatigue 1918        203       0.0526                -0.1937 -0.4468 0.0654   0.1310           False
+   DT (T-24h -> T)   d_pos_form 1918        380       0.0563                 0.1754 -0.0106 0.3474   0.0471           False
+   DT (T-24h -> T)   d_neg_form 1918        221       0.0547                 0.0576 -0.1648 0.3034   0.6103           False
+   DT (T-24h -> T)   d_coaching 1918         34       0.0537                -0.0658 -0.3179 0.1355   0.5631           False
+   DT (T-24h -> T)   d_bsky_all 1918       1087       0.0574                 0.2615  0.0299 0.4919   0.0287           False
+   DT (T-24h -> T)   d_bsky_inj 1918        226       0.0545                 0.1583  0.0035 0.3389   0.0590           False
+
+== (b) outcome residual at T-24h (LR test) ==
+ sample         base       signal    n  n_nonzero  coef_per_sd  lr_stat  p_value  bonferroni_sig
+   all       market      d_n_art 1918       1115      -0.0370   0.3385   0.5607           False
+   all       market     d_injury 1918        381      -0.0572   0.9922   0.3192           False
+   all       market d_withdrawal 1918        186       0.0398   0.4592   0.4980           False
+   all       market    d_fatigue 1918        203      -0.0476   0.7031   0.4018           False
+   all       market   d_pos_form 1918        380      -0.0396   0.3779   0.5387           False
+   all       market   d_neg_form 1918        221      -0.0268   0.2044   0.6512           False
+   all       market   d_coaching 1918         34       0.0583   0.8460   0.3577           False
+   all       market   d_bsky_all 1918       1087      -0.0174   0.0888   0.7657           False
+   all       market   d_bsky_inj 1918        226       0.0349   0.3495   0.5544           False
+   all market+model      d_n_art 1918       1115      -0.0426   0.4438   0.5053           False
+   all market+model     d_injury 1918        381      -0.0599   1.0807   0.2985           False
+   all market+model d_withdrawal 1918        186       0.0356   0.3728   0.5415           False
+   all market+model    d_fatigue 1918        203      -0.0473   0.6886   0.4066           False
+   all market+model   d_pos_form 1918        380      -0.0436   0.4537   0.5006           False
+   all market+model   d_neg_form 1918        221      -0.0299   0.2552   0.6135           False
+   all market+model   d_coaching 1918         34       0.0631   0.9898   0.3198           False
+   all market+model   d_bsky_all 1918       1087      -0.0195   0.1096   0.7406           False
+   all market+model   d_bsky_inj 1918        226       0.0310   0.2693   0.6038           False
+
+== LLM pilot d_score at T-24h (not in the Bonferroni family) ==
+                                    test   n  n_nonzero    coef  p_value
+          residual y~logit(m24)+d_score 153         35 -0.1292   0.4873
+drift D6 ~ (p-m24) + d_score (cents/SD) 153         35 -0.8813   0.1832
+
+== (c) drift betas fit on train (b1 = model slope; beta per train-SD) ==
+       variant     b1  beta_d_n_art  beta_d_injury  beta_d_withdrawal  beta_d_fatigue  beta_d_pos_form  beta_d_neg_form  beta_d_coaching  beta_d_bsky_all  beta_d_bsky_inj
+  model+regex 0.1577        0.0087        -0.0007             -0.001         -0.0067          -0.0001             -0.0           0.0001              NaN              NaN
+model+bluesky 0.1567           NaN            NaN                NaN             NaN              NaN              NaN              NaN           0.0031           0.0009
+
+== (c) early-window MM, TEST period, strategy chosen on train ==
+       variant                        strategy  train_pnl  test_n  test_pnl  ci_lo  ci_hi  diff_vs_model_only  diff_lo  diff_hi  diff_lo_bonf  diff_hi_bonf  bonferroni_sig  share_events_changed
+   model_only mid|h2|sk0.05|inv100|d0.04-pull      0.339    2821     0.347  0.141  0.559               0.000    0.000    0.000         0.000         0.000           False                   0.0
+  model+regex mid|h1|sk0.05|inv100|d0.02-pull      0.494    2821     0.313  0.057  0.572              -0.034   -0.174    0.102        -0.197         0.128           False                   1.0
+model+bluesky mid|h2|sk0.05|inv100|d0.04-pull      0.341    2821     0.327  0.124  0.534              -0.020   -0.062    0.021        -0.066         0.023           False                   1.0
+
+== (c) placebo: test diff vs model-only filter over 10 shuffles ==
+          count   mean    std    min    25%    50%    75%    max
+source                                                         
+bluesky   10.0  0.019  0.022 -0.005  0.004  0.011  0.024  0.059
+regex     10.0 -0.006  0.065 -0.097 -0.052  0.004  0.016  0.108
+model+regex: real diff -0.034; placebo rank: 7 of 10 placebos >= real
+model+bluesky: real diff -0.020; placebo rank: 10 of 10 placebos >= real

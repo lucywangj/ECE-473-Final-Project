@@ -1,0 +1,19 @@
+n = 50 of 50 labelled; usage {"items": 50, "labelled": 50, "request_errors": 0, "input_tokens": 10630, "output_tokens": 3089, "usd": 0.021873000000000004}
+per item: 213 input, 62 output tokens, $0.00044
+
+fitness     agree 0.84  kappa +0.71  (nonzero: hand 19, gpt 18)
+form        agree 0.98  kappa +0.79  (nonzero: hand 2, gpt 3)
+fatigue     agree 0.98  kappa +0.00  (nonzero: hand 0, gpt 1)
+is_new      agree 0.92  kappa +0.83  (nonzero: hand 31, gpt 29)
+practice    agree 0.98  kappa +0.00  (nonzero: hand 0, gpt 1)
+motivation  agree 0.96  kappa +0.48  (nonzero: hand 2, gpt 2)
+mental      agree 0.96  kappa +0.65  (nonzero: hand 3, gpt 3)
+schedule    agree 0.98  kappa +0.00  (nonzero: hand 0, gpt 1)
+offcourt    agree 1.00  kappa +nan  (nonzero: hand 0, gpt 0)
+hype        agree 0.94  kappa -0.03  (nonzero: hand 2, gpt 1)
+conditions  agree 0.96  kappa +0.78  (nonzero: hand 4, gpt 6)
+coaching    agree 1.00  kappa +nan  (nonzero: hand 0, gpt 0)
+bad news (current_problem|withdrawal): agree 0.92 kappa +0.71
+
+earlier Bluesky sample (n=80 of 80): 5-class kappa +0.48, bad-news agree 0.89 kappa +0.72; withdrawal flagged gpt 2, hand 1; usage {"items": 80, "labelled": 80, "request_errors": 0, "input_tokens": 14191, "output_tokens": 4976, "usd": 0.03303525}
+TOTAL re-check cost $0.055

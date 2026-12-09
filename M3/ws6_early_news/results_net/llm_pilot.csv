@@ -1,0 +1,3 @@
+test,n,n_nonzero,coef,p_value
+residual y~logit(m24)+d_score,153,35,-0.1292276336531944,0.48734508042661073
+drift D6 ~ (p-m24) + d_score (cents/SD),153,35,-0.8812551474658725,0.1832410170788501

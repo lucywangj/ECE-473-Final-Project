@@ -1,0 +1,22 @@
+
+NEWS vs Claude pilot labels, effort=none (n=346)
+  injury      agree 0.97  kappa +0.79  (nonzero: gpt 24, ref 25)
+  withdrawal  agree 1.00  kappa +1.00  (nonzero: gpt 2, ref 2)
+  fatigue     agree 0.97  kappa +0.60  (nonzero: gpt 14, ref 15)
+  form        agree 0.84  kappa +0.65  (nonzero: gpt 102, ref 121)
+  coaching    agree 1.00  kappa +1.00  (nonzero: gpt 3, ref 3)
+  travel      agree 1.00  kappa +nan  (nonzero: gpt 0, ref 0)
+  conditions  agree 1.00  kappa +1.00  (nonzero: gpt 3, ref 3)
+  current injury (>=2): agree 0.98 kappa +0.66 (gpt 14, ref 7)
+
+BLUESKY vs hand labels, effort=none (n=120)
+  5-class: accuracy 0.66  kappa +0.54
+  bad news for player (current_problem|withdrawal): agree 0.93  kappa +0.81  (gpt 33, hand 30)
+  confusion (rows hand, cols gpt):
+label_gpt         current_problem  none  other_player  recovered_or_fit  withdrawal
+    label_hand                                                                         
+    current_problem                25     0             2                 1           0
+    none                            2     5             3                 1           2
+    other_player                    0    28            29                 0           0
+    recovered_or_fit                2     0             0                18           0
+    withdrawal                      0     0             0                 0           2

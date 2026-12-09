@@ -1,0 +1,169 @@
+config,group,event,opponent,date,canon,y,kind,p_kalshi,p_ours
+history_inputs,post_prematch,KXWTAMATCH-26JUN24SWINAV,emma navarro,2026-06-24 13:30:00+00:00,bad homburg,0,pre,0.7050000000000001,0.7811031116926577
+history_inputs,post_prematch,KXWTAMATCH-26JUN29TOWSWI,taylor townsend,2026-06-30 12:30:00+00:00,wimbledon,1,pre,0.865,0.9231775636764976
+history_inputs,post_prematch,KXWTAMATCH-26JUL02PLISWI,karolina pliskova,2026-07-02 12:30:00+00:00,wimbledon,1,pre,0.77,0.819160273525913
+history_inputs,post_prematch,KXWTAMATCH-26JUL04EALSWI,alexandra eala,2026-07-04 12:30:00+00:00,wimbledon,0,pre,0.7775000000000001,0.9168918396317616
+history_inputs,post_prematch,KXWTAMATCH-26AUG04BEJSWI,sara bejlek,2026-08-04 16:30:00+00:00,canada,1,pre,0.885,0.9209344947556097
+history_inputs,post_prematch,KXWTAMATCH-26AUG06GOLSWI,viktorija golubic,2026-08-06 16:30:00+00:00,canada,1,pre,0.915,0.9348012472156473
+history_inputs,post_prematch,KXWTAMATCH-26AUG08KOSSWI,marta kostyuk,2026-08-08 16:35:00+00:00,canada,1,pre,0.57,0.6944789301619501
+history_inputs,post_prematch,KXWTAMATCH-26AUG10SHNSWI,diana shnaider,2026-08-10 23:00:00+00:00,canada,1,pre,0.73,0.7334017496582932
+history_inputs,post_prematch,KXWTAMATCH-26AUG12SVISWI,elina svitolina,2026-08-13 00:15:00+00:00,canada,1,pre,0.6625000000000001,0.7366113059569692
+history_inputs,post_prematch,KXWTAMATCH-26AUG13SWIRYB,elena rybakina,2026-08-13 22:10:00+00:00,canada,1,pre,0.5599999999999999,0.5782799028412426
+history_inputs,post_prematch,KXWTAMATCH-26AUG15SWIARA,emiliana arango,2026-08-16 16:45:00+00:00,cincinnati,1,pre,0.96,0.977631559710187
+history_inputs,post_prematch,KXWTAMATCH-26AUG17SWISAK,maria sakkari,2026-08-17 15:00:00+00:00,cincinnati,1,pre,0.87,0.8998296880786802
+history_inputs,post_prematch,KXWTAMATCH-26AUG19SWIPAR,diane parry,2026-08-19 15:00:00+00:00,cincinnati,1,pre,0.945,0.9625415077713536
+history_inputs,post_prematch,KXWTAMATCH-26AUG20SWIRYB,elena rybakina,2026-08-20 23:00:00+00:00,cincinnati,1,pre,0.595,0.6666761736253635
+history_inputs,post_prematch,KXWTAMATCH-26AUG22PEGSWI,jessica pegula,2026-08-22 19:50:00+00:00,cincinnati,0,pre,0.7,0.7236584099796286
+history_inputs,post_prematch,KXWTAMATCH-26AUG30SWIWAN,xiyu wang,2026-08-31 23:05:00+00:00,us open,1,pre,0.925,0.9525871950188232
+history_inputs,post_prematch,KXWTAMATCH-26SEP02SWIPOD,nadia podoroska,2026-09-03 15:05:00+00:00,us open,1,pre,0.975,0.9948720876415806
+history_inputs,post_prematch,KXWTAMATCH-26SEP04SWIBOU,marie bouzkova,2026-09-05 17:55:00+00:00,us open,1,pre,0.835,0.908340301785864
+history_inputs,post_prematch,KXWTAMATCH-26SEP06SWIZHE,qinwen zheng,2026-09-07 15:30:00+00:00,us open,0,pre,0.825,0.8646814203873351
+history_inputs,post_prematch,KXWTAMATCH-26OCT02GAOSWI,xinyu gao,2026-10-03 06:10:00+00:00,beijing,1,pre,0.9624999999999999,0.9883860303319467
+history_inputs,post_prematch,KXWTAMATCH-26OCT03VEKSWI,donna vekic,2026-10-05 03:10:00+00:00,beijing,1,pre,0.885,0.9031722366638582
+history_inputs,post_prematch,KXWTAMATCH-26OCT05JOVSWI,iva jovic,2026-10-07 05:00:00+00:00,beijing,1,pre,0.655,0.8261365031748759
+history_inputs,post_prematch,KXWTAMATCH-26OCT07MERSWI,elise mertens,2026-10-09 11:00:00+00:00,beijing,0,pre,0.81,0.7318308422561681
+history_inputs,post_prematch,KXWTAMATCH-26OCT13FRESWI,magdalena frech,2026-10-14 03:00:00+00:00,wuhan,1,pre,0.915,0.8908408044582852
+history_inputs,post_prematch,KXWTAMATCH-26OCT15KRUSWI,ashlyn krueger,2026-10-15 11:10:00+00:00,wuhan,1,pre,0.9025000000000001,0.8782778727820186
+history_inputs,post_prematch,KXWTAMATCH-26OCT16ANNSWI,ann li,2026-10-16 11:15:00+00:00,wuhan,1,pre,0.785,0.7956455169771997
+history_inputs,post_prematch,KXWTAMATCH-26OCT17SWICHW,maja chwalinska,2026-10-17 11:30:00+00:00,wuhan,0,pre,0.7925,0.9174758871637784
+history_inputs,pre_prematch,KXWTAMATCH-25JUN24AZASWI,victoria azarenka,2025-06-24 14:00:00+00:00,bad homburg,1,pre,0.72,0.5697630012797044
+history_inputs,pre_prematch,KXWTAMATCH-25JUN26ALESWI,ekaterina alexandrova,2025-06-26 09:00:00+00:00,bad homburg,1,pre,0.5800000000000001,0.4524692353773837
+history_inputs,pre_prematch,KXWTAMATCH-25JUN27SWIPAO,jasmine paolini,2025-06-27 09:00:00+00:00,bad homburg,1,pre,0.7175,0.6180477635812734
+history_inputs,pre_prematch,KXWTAMATCH-25JUN28PEGSWI,jessica pegula,2025-06-28 11:30:00+00:00,bad homburg,0,pre,0.685,0.5460363233745801
+history_inputs,pre_prematch,KXWTAMATCH-25JUN30SWIKUD,polina kudermetova,2025-06-30 10:00:00+00:00,wimbledon,1,pre,0.9575,0.9314028667225194
+history_inputs,pre_prematch,KXWTAMATCH-25JUL02SWIMCC,caty mcnally,2025-07-02 10:00:00+00:00,wimbledon,1,pre,0.9175,0.8454987539385569
+history_inputs,pre_prematch,KXWTAMATCH-25JUL05SWICOL,danielle collins,2025-07-05 15:10:00+00:00,wimbledon,1,pre,0.68,0.7289018949341834
+history_inputs,pre_prematch,KXWTAMATCH-25JUL06SWITAU,clara tauson,2025-07-07 18:00:00+00:00,wimbledon,1,pre,0.7675000000000001,0.7386580925915113
+history_inputs,pre_prematch,KXWTAMATCH-25JUL09SWISAM,liudmila samsonova,2025-07-09 12:00:00+00:00,wimbledon,1,pre,0.7675000000000001,0.6379587009682899
+history_inputs,pre_prematch,KXWTAMATCH-25JUL10BENSWI,belinda bencic,2025-07-10 15:50:00+00:00,wimbledon,1,pre,0.7825,0.6900711469448921
+history_inputs,pre_prematch,KXWTAMATCH-25JUL30GUOSWI,hanyu guo,2025-07-30 18:55:00+00:00,canada,1,pre,0.955,0.976276791610154
+history_inputs,pre_prematch,KXWTAMATCH-25AUG01LYSSWI,eva lys,2025-08-01 23:00:00+00:00,canada,1,pre,0.945,0.9200255970870042
+history_inputs,pre_prematch,KXWTAMATCH-25AUG03TAUSWI,clara tauson,2025-08-03 22:00:00+00:00,canada,0,pre,0.865,0.7114221967393675
+history_inputs,pre_prematch,KXWTAMATCH-25AUG09SWIPOT,anastasia potapova,2025-08-09 15:00:00+00:00,cincinnati,1,pre,0.925,0.867237136939425
+history_inputs,pre_prematch,KXWTAMATCH-25AUG13SWICIR,sorana cirstea,2025-08-13 15:00:00+00:00,cincinnati,1,pre,0.9275,0.8799695466489246
+history_inputs,pre_prematch,KXWTAMATCH-25AUG15SWIKAL,anna kalinskaya,2025-08-15 15:00:00+00:00,cincinnati,1,pre,0.8274999999999999,0.8148625622207659
+history_inputs,pre_prematch,KXWTAMATCH-25AUG17RYBSWI,elena rybakina,2025-08-17 17:00:00+00:00,cincinnati,1,pre,0.59,0.541474068151826
+history_inputs,pre_prematch,KXWTAMATCH-25AUG18SWIPAO,jasmine paolini,2025-08-18 22:00:00+00:00,cincinnati,1,pre,0.8574999999999999,0.817733474843418
+history_inputs,pre_prematch,KXWTAMATCH-25AUG25ARASWI,emiliana arango,2025-08-26 15:30:00+00:00,us open,1,pre,0.9724999999999999,0.9721162739261917
+history_inputs,pre_prematch,KXWTAMATCH-25AUG27LAMSWI,suzan lamens,2025-08-28 15:30:00+00:00,us open,1,pre,0.965,0.9692164061216638
+history_inputs,pre_prematch,KXWTAMATCH-25AUG29KALSWI,anna kalinskaya,2025-08-30 23:10:00+00:00,us open,1,pre,0.85,0.8445658013541038
+history_inputs,pre_prematch,KXWTAMATCH-25SEP01ALESWI,ekaterina alexandrova,2025-09-01 17:10:00+00:00,us open,1,pre,0.775,0.7210317739485153
+history_inputs,pre_prematch,KXWTAMATCH-25SEP03ANISWI,amanda anisimova,2025-09-03 20:15:00+00:00,us open,0,pre,0.7975,0.7067583228845666
+history_inputs,pre_prematch,KXWTAMATCH-25SEP18SWICIR,sorana cirstea,2025-09-18 07:15:00+00:00,seoul,1,pre,0.885,0.7713093037901322
+history_inputs,pre_prematch,KXWTAMATCH-25SEP19SWIKRE,barbora krejcikova,2025-09-20 03:00:00+00:00,seoul,1,pre,0.815,0.7742965323173348
+history_inputs,pre_prematch,KXWTAMATCH-25SEP20SWIJOI,maya joint,2025-09-20 08:00:00+00:00,seoul,1,pre,0.8775,0.9005972426588102
+history_inputs,pre_prematch,KXWTAMATCH-25SEP21SWIALE,ekaterina alexandrova,2025-09-21 08:00:00+00:00,seoul,1,pre,0.8725,0.7474897966315023
+history_inputs,pre_prematch,KXWTAMATCH-25SEP27SWIYUA,yue yuan,2025-09-27 04:35:00+00:00,beijing,1,pre,0.95,0.8815441680523408
+history_inputs,pre_prematch,KXWTAMATCH-25SEP29SWIOSO,camila osorio,2025-09-29 06:30:00+00:00,beijing,1,pre,0.955,0.9317952614038123
+history_inputs,pre_prematch,KXWTAMATCH-25SEP29SWINAV,emma navarro,2025-10-01 11:00:00+00:00,beijing,0,pre,0.9125000000000001,0.8094043119510177
+history_inputs,pre_prematch,KXWTAMATCH-25OCT07BOUSWI,marie bouzkova,2025-10-07 11:00:00+00:00,wuhan,1,pre,0.8474999999999999,0.7718265432475933
+history_inputs,pre_prematch,KXWTAMATCH-25OCT09BENSWI,belinda bencic,2025-10-09 11:00:00+00:00,wuhan,1,pre,0.84,0.815784344390777
+history_inputs,pre_prematch,KXWTAMATCH-25OCT10PAOSWI,jasmine paolini,2025-10-10 11:00:00+00:00,wuhan,0,pre,0.83,0.7925942108545743
+history_inputs,pre_prematch,KXWTAMATCH-25NOV03SWIRYB,elena rybakina,2025-11-03 14:00:00+00:00,finals,0,pre,0.59,0.44410712691758847
+history_inputs,pre_prematch,KXWTAMATCH-25NOV05SWIANI,amanda anisimova,2025-11-05 15:40:00+00:00,finals,0,pre,0.68,0.5813229319809166
+history_inputs,pre_prematch,KXWTAMATCH-26JAN17YUASWI,yue yuan,2026-01-19 08:15:00+00:00,australian open,1,pre,0.9724999999999999,0.9246127473587371
+history_inputs,pre_prematch,KXWTAMATCH-26JAN20BOUSWI,marie bouzkova,2026-01-22 06:05:00+00:00,australian open,1,pre,0.905,0.8113032001348468
+history_inputs,pre_prematch,KXWTAMATCH-26JAN23KALSWI,anna kalinskaya,2026-01-24 08:10:00+00:00,australian open,1,pre,0.7949999999999999,0.7874699951926926
+history_inputs,pre_prematch,KXWTAMATCH-26JAN24INGSWI,maddison inglis,2026-01-26 08:10:00+00:00,australian open,1,pre,0.9724999999999999,0.9688896544351405
+history_inputs,pre_prematch,KXWTAMATCH-26JAN26RYBSWI,elena rybakina,2026-01-28 00:30:00+00:00,australian open,0,pre,0.44000000000000006,0.4036710257529604
+history_inputs,pre_prematch,KXWTAMATCH-26FEB10SWITJE,janice tjen,2026-02-10 13:50:00+00:00,doha,1,pre,0.92,0.9043643210072119
+history_inputs,pre_prematch,KXWTAMATCH-26FEB11SWIKAS,daria kasatkina,2026-02-11 14:25:00+00:00,doha,1,pre,0.9424999999999999,0.8531598402164688
+history_inputs,pre_prematch,KXWTAMATCH-26FEB12SWISAK,maria sakkari,2026-02-12 14:00:00+00:00,doha,0,pre,0.86,0.8176943971306041
+history_inputs,pre_prematch,KXWTAMATCH-26MAR06DAYSWI,kayla day,2026-03-07 21:10:00+00:00,indian wells,1,pre,0.96,0.9511686145022866
+history_inputs,pre_prematch,KXWTAMATCH-26MAR08SAKSWI,maria sakkari,2026-03-09 23:30:00+00:00,indian wells,1,pre,0.8049999999999999,0.7621437495953454
+history_inputs,pre_prematch,KXWTAMATCH-26MAR10MUCSWI,karolina muchova,2026-03-11 18:00:00+00:00,indian wells,1,pre,0.6525000000000001,0.49937928747422433
+history_inputs,pre_prematch,KXWTAMATCH-26MAR12SVISWI,elina svitolina,2026-03-12 22:00:00+00:00,indian wells,0,pre,0.745,0.665333386435268
+history_inputs,pre_prematch,KXWTAMATCH-26MAR19LINSWI,magda linette,2026-03-19 22:10:00+00:00,miami,0,pre,0.95,0.9135802632368673
+history_inputs,pre_prematch,KXWTAMATCH-26APR15SWISIE,laura siegemund,2026-04-15 17:40:00+00:00,stuttgart,1,pre,0.945,0.8072198529162062
+history_inputs,pre_prematch,KXWTAMATCH-26APR17SWIAND,mirra andreeva,2026-04-17 15:10:00+00:00,stuttgart,0,pre,0.6575,0.45967622657729945
+history_inputs,pre_prematch,KXWTAMATCH-26APR23SWISNI,daria snigur,2026-04-23 11:50:00+00:00,madrid,1,pre,0.96,0.9491752786744962
+history_inputs,pre_prematch,KXWTAMATCH-26APR25SWIANN,ann li,2026-04-25 12:45:00+00:00,madrid,0,pre,0.91,0.8723614661309378
+history_inputs,pre_prematch,KXWTAMATCH-26MAY08MCCSWI,caty mcnally,2026-05-08 09:00:00+00:00,rome,1,pre,0.88,0.818642438601002
+history_inputs,pre_prematch,KXWTAMATCH-26MAY10COCSWI,elisabetta cocciaretto,2026-05-10 17:10:00+00:00,rome,1,pre,0.8725,0.7932480338088996
+history_inputs,pre_prematch,KXWTAMATCH-26MAY11OSASWI,naomi osaka,2026-05-11 17:50:00+00:00,rome,1,pre,0.74,0.6583990322909965
+history_inputs,pre_prematch,KXWTAMATCH-26MAY13PEGSWI,jessica pegula,2026-05-13 11:00:00+00:00,rome,1,pre,0.7050000000000001,0.6677782967455093
+history_inputs,pre_prematch,KXWTAMATCH-26MAY14SWISVI,elina svitolina,2026-05-14 20:00:00+00:00,rome,0,pre,0.78,0.7781512406217096
+history_all,post_prematch,KXWTAMATCH-26JUN24SWINAV,emma navarro,2026-06-24 13:30:00+00:00,bad homburg,0,pre,0.7050000000000001,0.7736916473071735
+history_all,post_prematch,KXWTAMATCH-26JUN29TOWSWI,taylor townsend,2026-06-30 12:30:00+00:00,wimbledon,1,pre,0.865,0.9300620618723499
+history_all,post_prematch,KXWTAMATCH-26JUL02PLISWI,karolina pliskova,2026-07-02 12:30:00+00:00,wimbledon,1,pre,0.77,0.8165146557341898
+history_all,post_prematch,KXWTAMATCH-26JUL04EALSWI,alexandra eala,2026-07-04 12:30:00+00:00,wimbledon,0,pre,0.7775000000000001,0.9226474490125423
+history_all,post_prematch,KXWTAMATCH-26AUG04BEJSWI,sara bejlek,2026-08-04 16:30:00+00:00,canada,1,pre,0.885,0.9262737042448157
+history_all,post_prematch,KXWTAMATCH-26AUG06GOLSWI,viktorija golubic,2026-08-06 16:30:00+00:00,canada,1,pre,0.915,0.9408957967504517
+history_all,post_prematch,KXWTAMATCH-26AUG08KOSSWI,marta kostyuk,2026-08-08 16:35:00+00:00,canada,1,pre,0.57,0.6756075744814889
+history_all,post_prematch,KXWTAMATCH-26AUG10SHNSWI,diana shnaider,2026-08-10 23:00:00+00:00,canada,1,pre,0.73,0.7195541809745871
+history_all,post_prematch,KXWTAMATCH-26AUG12SVISWI,elina svitolina,2026-08-13 00:15:00+00:00,canada,1,pre,0.6625000000000001,0.7229834914432263
+history_all,post_prematch,KXWTAMATCH-26AUG13SWIRYB,elena rybakina,2026-08-13 22:10:00+00:00,canada,1,pre,0.5599999999999999,0.5447303167786625
+history_all,post_prematch,KXWTAMATCH-26AUG15SWIARA,emiliana arango,2026-08-16 16:45:00+00:00,cincinnati,1,pre,0.96,0.982804095414967
+history_all,post_prematch,KXWTAMATCH-26AUG17SWISAK,maria sakkari,2026-08-17 15:00:00+00:00,cincinnati,1,pre,0.87,0.9049576084870763
+history_all,post_prematch,KXWTAMATCH-26AUG19SWIPAR,diane parry,2026-08-19 15:00:00+00:00,cincinnati,1,pre,0.945,0.9695465189003845
+history_all,post_prematch,KXWTAMATCH-26AUG20SWIRYB,elena rybakina,2026-08-20 23:00:00+00:00,cincinnati,1,pre,0.595,0.6440329413673546
+history_all,post_prematch,KXWTAMATCH-26AUG22PEGSWI,jessica pegula,2026-08-22 19:50:00+00:00,cincinnati,0,pre,0.7,0.7086926559974183
+history_all,post_prematch,KXWTAMATCH-26AUG30SWIWAN,xiyu wang,2026-08-31 23:05:00+00:00,us open,1,pre,0.925,0.9592901508112601
+history_all,post_prematch,KXWTAMATCH-26SEP02SWIPOD,nadia podoroska,2026-09-03 15:05:00+00:00,us open,1,pre,0.975,0.9970344924324478
+history_all,post_prematch,KXWTAMATCH-26SEP04SWIBOU,marie bouzkova,2026-09-05 17:55:00+00:00,us open,1,pre,0.835,0.9135919286934254
+history_all,post_prematch,KXWTAMATCH-26SEP06SWIZHE,qinwen zheng,2026-09-07 15:30:00+00:00,us open,0,pre,0.825,0.8667953343994814
+history_all,post_prematch,KXWTAMATCH-26OCT02GAOSWI,xinyu gao,2026-10-03 06:10:00+00:00,beijing,1,pre,0.9624999999999999,0.9922518919995209
+history_all,post_prematch,KXWTAMATCH-26OCT03VEKSWI,donna vekic,2026-10-05 03:10:00+00:00,beijing,1,pre,0.885,0.9087838972632685
+history_all,post_prematch,KXWTAMATCH-26OCT05JOVSWI,iva jovic,2026-10-07 05:00:00+00:00,beijing,1,pre,0.655,0.8243414627415013
+history_all,post_prematch,KXWTAMATCH-26OCT07MERSWI,elise mertens,2026-10-09 11:00:00+00:00,beijing,0,pre,0.81,0.7180162343453145
+history_all,post_prematch,KXWTAMATCH-26OCT13FRESWI,magdalena frech,2026-10-14 03:00:00+00:00,wuhan,1,pre,0.915,0.8956378547433079
+history_all,post_prematch,KXWTAMATCH-26OCT15KRUSWI,ashlyn krueger,2026-10-15 11:10:00+00:00,wuhan,1,pre,0.9025000000000001,0.8820791230393314
+history_all,post_prematch,KXWTAMATCH-26OCT16ANNSWI,ann li,2026-10-16 11:15:00+00:00,wuhan,1,pre,0.785,0.790238324208525
+history_all,post_prematch,KXWTAMATCH-26OCT17SWICHW,maja chwalinska,2026-10-17 11:30:00+00:00,wuhan,0,pre,0.7925,0.9241295112085924
+history_all,pre_prematch,KXWTAMATCH-25JUN24AZASWI,victoria azarenka,2025-06-24 14:00:00+00:00,bad homburg,1,pre,0.72,0.5348927154379761
+history_all,pre_prematch,KXWTAMATCH-25JUN26ALESWI,ekaterina alexandrova,2025-06-26 09:00:00+00:00,bad homburg,1,pre,0.5800000000000001,0.4049437832764524
+history_all,pre_prematch,KXWTAMATCH-25JUN27SWIPAO,jasmine paolini,2025-06-27 09:00:00+00:00,bad homburg,1,pre,0.7175,0.588945732431778
+history_all,pre_prematch,KXWTAMATCH-25JUN28PEGSWI,jessica pegula,2025-06-28 11:30:00+00:00,bad homburg,0,pre,0.685,0.507489624049434
+history_all,pre_prematch,KXWTAMATCH-25JUN30SWIKUD,polina kudermetova,2025-06-30 10:00:00+00:00,wimbledon,1,pre,0.9575,0.9382564957648736
+history_all,pre_prematch,KXWTAMATCH-25JUL02SWIMCC,caty mcnally,2025-07-02 10:00:00+00:00,wimbledon,1,pre,0.9175,0.8456715798318043
+history_all,pre_prematch,KXWTAMATCH-25JUL05SWICOL,danielle collins,2025-07-05 15:10:00+00:00,wimbledon,1,pre,0.68,0.714327363820784
+history_all,pre_prematch,KXWTAMATCH-25JUL06SWITAU,clara tauson,2025-07-07 18:00:00+00:00,wimbledon,1,pre,0.7675000000000001,0.7253232206488113
+history_all,pre_prematch,KXWTAMATCH-25JUL09SWISAM,liudmila samsonova,2025-07-09 12:00:00+00:00,wimbledon,1,pre,0.7675000000000001,0.610876245750338
+history_all,pre_prematch,KXWTAMATCH-25JUL10BENSWI,belinda bencic,2025-07-10 15:50:00+00:00,wimbledon,1,pre,0.7825,0.6700889412397308
+history_all,pre_prematch,KXWTAMATCH-25JUL30GUOSWI,hanyu guo,2025-07-30 18:55:00+00:00,canada,1,pre,0.955,0.9819390007232127
+history_all,pre_prematch,KXWTAMATCH-25AUG01LYSSWI,eva lys,2025-08-01 23:00:00+00:00,canada,1,pre,0.945,0.9260168158056781
+history_all,pre_prematch,KXWTAMATCH-25AUG03TAUSWI,clara tauson,2025-08-03 22:00:00+00:00,canada,0,pre,0.865,0.6948898951594802
+history_all,pre_prematch,KXWTAMATCH-25AUG09SWIPOT,anastasia potapova,2025-08-09 15:00:00+00:00,cincinnati,1,pre,0.925,0.869480573125962
+history_all,pre_prematch,KXWTAMATCH-25AUG13SWICIR,sorana cirstea,2025-08-13 15:00:00+00:00,cincinnati,1,pre,0.9275,0.8840833539454029
+history_all,pre_prematch,KXWTAMATCH-25AUG15SWIKAL,anna kalinskaya,2025-08-15 15:00:00+00:00,cincinnati,1,pre,0.8274999999999999,0.8118893399088083
+history_all,pre_prematch,KXWTAMATCH-25AUG17RYBSWI,elena rybakina,2025-08-17 17:00:00+00:00,cincinnati,1,pre,0.59,0.5022712309556272
+history_all,pre_prematch,KXWTAMATCH-25AUG18SWIPAO,jasmine paolini,2025-08-18 22:00:00+00:00,cincinnati,1,pre,0.8574999999999999,0.8149153937075113
+history_all,pre_prematch,KXWTAMATCH-25AUG25ARASWI,emiliana arango,2025-08-26 15:30:00+00:00,us open,1,pre,0.9724999999999999,0.9776953517080071
+history_all,pre_prematch,KXWTAMATCH-25AUG27LAMSWI,suzan lamens,2025-08-28 15:30:00+00:00,us open,1,pre,0.965,0.9752189600964094
+history_all,pre_prematch,KXWTAMATCH-25AUG29KALSWI,anna kalinskaya,2025-08-30 23:10:00+00:00,us open,1,pre,0.85,0.8446731677168016
+history_all,pre_prematch,KXWTAMATCH-25SEP01ALESWI,ekaterina alexandrova,2025-09-01 17:10:00+00:00,us open,1,pre,0.775,0.7054638672760645
+history_all,pre_prematch,KXWTAMATCH-25SEP03ANISWI,amanda anisimova,2025-09-03 20:15:00+00:00,us open,0,pre,0.7975,0.6893160379247312
+history_all,pre_prematch,KXWTAMATCH-25SEP18SWICIR,sorana cirstea,2025-09-18 07:15:00+00:00,seoul,1,pre,0.885,0.7627601720644201
+history_all,pre_prematch,KXWTAMATCH-25SEP19SWIKRE,barbora krejcikova,2025-09-20 03:00:00+00:00,seoul,1,pre,0.815,0.7660997758156677
+history_all,pre_prematch,KXWTAMATCH-25SEP20SWIJOI,maya joint,2025-09-20 08:00:00+00:00,seoul,1,pre,0.8775,0.9055352971648538
+history_all,pre_prematch,KXWTAMATCH-25SEP21SWIALE,ekaterina alexandrova,2025-09-21 08:00:00+00:00,seoul,1,pre,0.8725,0.7356688379498533
+history_all,pre_prematch,KXWTAMATCH-25SEP27SWIYUA,yue yuan,2025-09-27 04:35:00+00:00,beijing,1,pre,0.95,0.8852009024157336
+history_all,pre_prematch,KXWTAMATCH-25SEP29SWIOSO,camila osorio,2025-09-29 06:30:00+00:00,beijing,1,pre,0.955,0.93789745888248
+history_all,pre_prematch,KXWTAMATCH-25SEP29SWINAV,emma navarro,2025-10-01 11:00:00+00:00,beijing,0,pre,0.9125000000000001,0.8050316643105627
+history_all,pre_prematch,KXWTAMATCH-25OCT07BOUSWI,marie bouzkova,2025-10-07 11:00:00+00:00,wuhan,1,pre,0.8474999999999999,0.7628576001162692
+history_all,pre_prematch,KXWTAMATCH-25OCT09BENSWI,belinda bencic,2025-10-09 11:00:00+00:00,wuhan,1,pre,0.84,0.8125309634795684
+history_all,pre_prematch,KXWTAMATCH-25OCT10PAOSWI,jasmine paolini,2025-10-10 11:00:00+00:00,wuhan,0,pre,0.83,0.7862768375606827
+history_all,pre_prematch,KXWTAMATCH-25NOV03SWIRYB,elena rybakina,2025-11-03 14:00:00+00:00,finals,0,pre,0.59,0.3963027266576915
+history_all,pre_prematch,KXWTAMATCH-25NOV05SWIANI,amanda anisimova,2025-11-05 15:40:00+00:00,finals,0,pre,0.68,0.5485876657169423
+history_all,pre_prematch,KXWTAMATCH-26JAN17YUASWI,yue yuan,2026-01-19 08:15:00+00:00,australian open,1,pre,0.9724999999999999,0.9310901568515609
+history_all,pre_prematch,KXWTAMATCH-26JAN20BOUSWI,marie bouzkova,2026-01-22 06:05:00+00:00,australian open,1,pre,0.905,0.8069513192277561
+history_all,pre_prematch,KXWTAMATCH-26JAN23KALSWI,anna kalinskaya,2026-01-24 08:10:00+00:00,australian open,1,pre,0.7949999999999999,0.7804472882089096
+history_all,pre_prematch,KXWTAMATCH-26JAN24INGSWI,maddison inglis,2026-01-26 08:10:00+00:00,australian open,1,pre,0.9724999999999999,0.9753376592022422
+history_all,pre_prematch,KXWTAMATCH-26JAN26RYBSWI,elena rybakina,2026-01-28 00:30:00+00:00,australian open,0,pre,0.44000000000000006,0.3523923089863528
+history_all,pre_prematch,KXWTAMATCH-26FEB10SWITJE,janice tjen,2026-02-10 13:50:00+00:00,doha,1,pre,0.92,0.9102446302271263
+history_all,pre_prematch,KXWTAMATCH-26FEB11SWIKAS,daria kasatkina,2026-02-11 14:25:00+00:00,doha,1,pre,0.9424999999999999,0.8529991327363808
+history_all,pre_prematch,KXWTAMATCH-26FEB12SWISAK,maria sakkari,2026-02-12 14:00:00+00:00,doha,0,pre,0.86,0.8147231601006656
+history_all,pre_prematch,KXWTAMATCH-26MAR06DAYSWI,kayla day,2026-03-07 21:10:00+00:00,indian wells,1,pre,0.96,0.9587396874943621
+history_all,pre_prematch,KXWTAMATCH-26MAR08SAKSWI,maria sakkari,2026-03-09 23:30:00+00:00,indian wells,1,pre,0.8049999999999999,0.752108846215794
+history_all,pre_prematch,KXWTAMATCH-26MAR10MUCSWI,karolina muchova,2026-03-11 18:00:00+00:00,indian wells,1,pre,0.6525000000000001,0.45726098733914633
+history_all,pre_prematch,KXWTAMATCH-26MAR12SVISWI,elina svitolina,2026-03-12 22:00:00+00:00,indian wells,0,pre,0.745,0.6427887895178278
+history_all,pre_prematch,KXWTAMATCH-26MAR19LINSWI,magda linette,2026-03-19 22:10:00+00:00,miami,0,pre,0.95,0.9200398688104265
+history_all,pre_prematch,KXWTAMATCH-26APR15SWISIE,laura siegemund,2026-04-15 17:40:00+00:00,stuttgart,1,pre,0.945,0.4224153534642563
+history_all,pre_prematch,KXWTAMATCH-26APR17SWIAND,mirra andreeva,2026-04-17 15:10:00+00:00,stuttgart,0,pre,0.6575,0.10584818168829832
+history_all,pre_prematch,KXWTAMATCH-26APR23SWISNI,daria snigur,2026-04-23 11:50:00+00:00,madrid,1,pre,0.96,0.7409494676527004
+history_all,pre_prematch,KXWTAMATCH-26APR25SWIANN,ann li,2026-04-25 12:45:00+00:00,madrid,0,pre,0.91,0.5394627560910408
+history_all,pre_prematch,KXWTAMATCH-26MAY08MCCSWI,caty mcnally,2026-05-08 09:00:00+00:00,rome,1,pre,0.88,0.42836225901338326
+history_all,pre_prematch,KXWTAMATCH-26MAY10COCSWI,elisabetta cocciaretto,2026-05-10 17:10:00+00:00,rome,1,pre,0.8725,0.38883801315658184
+history_all,pre_prematch,KXWTAMATCH-26MAY11OSASWI,naomi osaka,2026-05-11 17:50:00+00:00,rome,1,pre,0.74,0.2398367247409096
+history_all,pre_prematch,KXWTAMATCH-26MAY13PEGSWI,jessica pegula,2026-05-13 11:00:00+00:00,rome,1,pre,0.7050000000000001,0.2429639265330057
+history_all,pre_prematch,KXWTAMATCH-26MAY14SWISVI,elina svitolina,2026-05-14 20:00:00+00:00,rome,0,pre,0.78,0.3718949255007874

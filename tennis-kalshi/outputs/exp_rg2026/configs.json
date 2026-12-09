@@ -1,0 +1,92 @@
+{
+ "blind": {
+  "net": {
+   "arch": "small",
+   "cutoff": "monthly",
+   "half_life": 365.0,
+   "lam_head": 0.01,
+   "lam_emb": 0.001,
+   "lam_ctx": 0.001,
+   "surface_weight": 1.0,
+   "train_last_layer": false,
+   "steps": null
+  },
+  "beliefs": {
+   "kappa": 1.15,
+   "srv_shift": 0.0,
+   "ret_shift": 0.0,
+   "surface_shift": 0.0,
+   "morning_shift": 0.0,
+   "n0": 70.85,
+   "rho": 0.0,
+   "forget": 1.0,
+   "tour_pressure": 1.0,
+   "her_pressure": 1.0,
+   "lead_boost": 0.0,
+   "trail_boost": 0.0,
+   "set_lead_boost": 0.0,
+   "bp_serve": 0.0,
+   "bp_return": 0.0
+  }
+ },
+ "tuned_inputs": {
+  "net": {
+   "arch": "small",
+   "cutoff": "monthly",
+   "half_life": 365.0,
+   "lam_head": 0.001,
+   "lam_emb": 0.001,
+   "lam_ctx": 0.001,
+   "surface_weight": 4.0,
+   "train_last_layer": true,
+   "steps": 100
+  },
+  "beliefs": {
+   "kappa": 1.6125,
+   "srv_shift": 0.0,
+   "ret_shift": 0.0,
+   "surface_shift": 0.0,
+   "morning_shift": 0.0,
+   "n0": 30.0,
+   "rho": -0.9475,
+   "forget": 1.0,
+   "tour_pressure": -0.125,
+   "her_pressure": -0.375,
+   "lead_boost": 0.0,
+   "trail_boost": 0.0,
+   "set_lead_boost": 0.0,
+   "bp_serve": 0.0,
+   "bp_return": 0.0
+  }
+ },
+ "tuned_all": {
+  "net": {
+   "arch": "small",
+   "cutoff": "monthly",
+   "half_life": 365.0,
+   "lam_head": 0.001,
+   "lam_emb": 0.001,
+   "lam_ctx": 0.001,
+   "surface_weight": 4.0,
+   "train_last_layer": true,
+   "steps": 100
+  },
+  "beliefs": {
+   "kappa": 1.9125,
+   "srv_shift": -0.325,
+   "ret_shift": -0.175,
+   "surface_shift": -0.1,
+   "morning_shift": 0.0,
+   "n0": 257.5,
+   "rho": 0.4375,
+   "forget": 0.6775,
+   "tour_pressure": 0.875,
+   "her_pressure": -0.5625,
+   "lead_boost": -0.0375,
+   "trail_boost": 0.0375,
+   "set_lead_boost": 0.0,
+   "bp_serve": 0.2625,
+   "bp_return": -0.4125
+  }
+ }
+}

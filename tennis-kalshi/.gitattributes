@@ -1,0 +1,6 @@
+# Text files are stored with LF line endings, whatever each person's system uses.
+* text=auto
+*.parquet binary
+*.pkl binary
+*.pt binary
+*.png binary

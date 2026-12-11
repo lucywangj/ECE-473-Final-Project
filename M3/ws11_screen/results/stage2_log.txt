@@ -1,0 +1,29 @@
+stage-2 sample: 13786 events; by sample {'poly_challenger': 5524, 'kalshi_atp': 4499, 'kalshi_wta': 3763}
+active (feature differs between players): {'kalshi_atp': {'played': 946, 'down': 855, 'accl': 0}, 'kalshi_wta': {'played': 801, 'down': 277, 'accl': 0}, 'poly_challenger': {'played': 33, 'down': 763, 'accl': 40}}
+
+== STAGE 2 PRIMARY (Holm, alpha = 0.05 over 3)
+                                              test     n  n_active       c     se   ci_lo  ci_hi      p  holm_pass
+ H1 already played at the event (Kalshi ATP + WTA)  8262      1747  0.0620 0.0493 -0.0355 0.1623 0.2083      False
+                                        H2 letdown 13786      1895  0.0586 0.0509 -0.0395 0.1613 0.2495      False
+H3 acclimatised at altitude (Challenger >= 1000 m)   387        40 -0.2584 0.6783 -1.1828 0.6376 0.7032      False
+
+== TRADING (coefficients fixed from stage 1; profit in cents per contract)
+                                 venue  theta  bets  profit_per_contract_cents   ci_lo  ci_hi
+              Kalshi taker (ATP + WTA)   0.00  1468                     -1.505  -3.745  0.524
+              Kalshi taker (ATP + WTA)   0.01    28                      9.840  -6.656 25.620
+              Kalshi taker (ATP + WTA)   0.02    19                     17.970  -3.623 39.726
+Polymarket Challenger (1c half-spread)   0.00   795                     -3.079  -5.772 -0.336
+Polymarket Challenger (1c half-spread)   0.01   675                     -3.929  -7.198 -0.899
+Polymarket Challenger (1c half-spread)   0.02   196                     -4.211 -11.374  2.441
+
+== SECONDARY (uncorrected)
+                                                  check     n  n_active       c     se   ci_lo  ci_hi      p
+                                    kalshi_atp x_played  4499       946  0.0572 0.0679 -0.0724 0.1889 0.4000
+                                      kalshi_atp x_down  4499       855 -0.0107 0.0824 -0.1644 0.1610 0.8972
+                                    kalshi_wta x_played  3763       801  0.0679 0.0738 -0.0870 0.2110 0.3576
+                                      kalshi_wta x_down  3763       277  0.1905 0.1229 -0.0574 0.4338 0.1211
+                               poly_challenger x_played  5524        33 -0.2647 0.9590 -1.6753 0.8093 0.7826
+                                 poly_challenger x_down  5524       763  0.0872 0.0720 -0.0515 0.2263 0.2258
+                            day before (T-24h) x_played  5136       516  0.0465 0.0910 -0.1418 0.2070 0.6090
+                              day before (T-24h) x_down  5136       739 -0.0049 0.0826 -0.1650 0.1630 0.9524
+stage-1 bookmaker data before 2025-06, < 1000 m: played 55183     13050  0.0973 0.0195  0.0601 0.1355 0.0000

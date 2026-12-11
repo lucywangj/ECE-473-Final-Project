@@ -7,6 +7,9 @@
 >   +0.38 [+0.17, +0.60]; baseline −0.22 [−0.40, −0.05])
 > * late window: mid baseline −0.02 [−0.09, 0.06]; filter +0.09 [−0.07, 0.25], not significant
 > * drift slope T−24h → T−6h on test: 0.36 [0.29, 0.43] (n = 1,638)
+> * **decay (2026-12-09):** the early-window edge shrinks within the test period, from +0.78 (Mar–Jul) to
+>   +0.34 (Aug–Nov), a trend of −$0.90/event per year with p = 0.007. The drift slope does not. See
+>   "Is the edge decaying?" below.
 
 # Workstream 3: market making on Kalshi's real pre-match ATP tape, with the model as a filter
 
@@ -205,6 +208,39 @@ simulator:
 * At T the market has absorbed the model. The T→settlement slope has opposite signs in train
   and test, and the M3 stacking test is not significant. This is why the late-window
   model-centred and filter "gains" that rely on settlement should be treated as noise.
+
+### Is the edge decaying? (`decay_check.py`, `results/decay_check.csv`, added 2026-12-09)
+
+Early window, selected filter minus selected baseline, base fill, no fee. CIs come from a
+tournament-edition cluster bootstrap (4,000 resamples). The drift slope is the no-intercept OLS of
+mid(T−6h) − mid(T−24h) on model − mid(T−24h).
+
+| quarter | period | events | filter − baseline, $/event [95% CI] | drift slope [95% CI] |
+|---|---|---|---|---|
+| 2025 Q4 | train | 364 | +0.80 [+0.41, +1.29] | 0.86 [0.67, 1.06] (n=65) |
+| 2026 Q1 | mixed | 992 | +0.57 [+0.17, +1.10] | 0.50 [0.36, 0.67] |
+| 2026 Q2 | test | 1,040 | +0.92 [+0.52, +1.50] | 0.23 [0.12, 0.42] |
+| 2026 Q3 | test | 950 | +0.51 [+0.18, +0.91] | 0.39 [0.24, 0.56] |
+| 2026 Q4 (Oct–Nov) | test | 489 | +0.21 [−0.08, +0.50] | 0.45 [0.20, 0.72] |
+
+Trend tests use the test period only, because the training months are where the strategies
+were selected and are biased upward:
+
+* **Filter − baseline falls by −$0.90/event per year [−1.80, −0.16]** (one-sided p = 0.007).
+  Mar–Jul 2026: +0.78 [+0.52, +1.14]. Aug–Nov 2026: +0.34 [+0.09, +0.64]. The edge is still positive
+  in the later half, but at less than half the size.
+* **The drift slope has no trend within the test period**: +0.11/year [−0.40, +0.70]. Its fall from 0.86 to
+  about 0.3–0.45 happened between late 2025 and early 2026.
+* So the recent shrinkage is **not** a weaker drift. What changed is how often our slow quotes get filled.
+  The baseline trades 15–20 contracts per event in Feb–Jul 2026 and 3–5 in Sep–Nov 2026, so there are fewer
+  adverse fills for the filter to avoid. Median spreads (1¢) and liquidity did not change. We could
+  not determine whether this is real (fewer trade-throughs of a one-minute-old quote) or comes from the
+  candle data after Kalshi's 2026-09-29 API format change. Oct–Nov is also the end of the season
+  (Paris, the Finals, small indoor events), so seasonality is a further confound.
+
+**Bottom line for the headline.** The out-of-sample result (+$0.60/event on the test period) holds,
+but most of it comes from Mar–Jul 2026. Treat the late-2026 size (+$0.2–0.3/event) as the current
+estimate. `M3/ws13_forward/` has a frozen protocol for confirming the edge on 2027 events.
 
 ### Segments (`results/test_segments.csv`, `results/test_fill_markouts.csv`)
 

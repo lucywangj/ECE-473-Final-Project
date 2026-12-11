@@ -17,7 +17,7 @@ test = mm.copy()
 test["date"] = test.date  # TML estimated match date (feature row)
 # training cut-off must respect the real settlement time too
 blocks = []
-for start in pd.date_range("2025-06-01", "2026-12-01", freq="MS"):  # monthly refits
+for start in pd.date_range("2025-06-01", pd.Timestamp.today().normalize(), freq="MS"):  # monthly refits through this month
     blocks.append((start, start + pd.offsets.MonthBegin(1)))
 t0 = time.time()
 p = walk_forward(feat, test.assign(date=test.settle.dt.normalize()), blocks,

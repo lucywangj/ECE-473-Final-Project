@@ -1,0 +1,52 @@
+markets with a valid quote at T (mid 0.03-0.97): 7803 in 1719 events, 39 series; thin 97%
+
+slope of mid(T+h) - mid(T) on p_model - mid(T)  (tennis, ws3: 0.34 [0.26, 0.42] over 18 h)
+                                  model  horizon_h segment    n  n_events  slope  ci_lo  ci_hi  mean_abs_gap
+      ws9 agents (NWP + MOS + live obs)          1     all 7803      1719  0.046  0.032  0.064         0.038
+      ws9 agents (NWP + MOS + live obs)          1    thin 7562      1615  0.046  0.031  0.064         0.038
+      ws9 agents (NWP + MOS + live obs)          1  liquid  241       104  0.167  0.029  0.296         0.019
+      ws9 agents (NWP + MOS + live obs)          1   highs 1045       270  0.054  0.017  0.102         0.056
+      ws9 agents (NWP + MOS + live obs)          1    lows 6758      1449  0.043  0.028  0.061         0.035
+      ws9 agents (NWP + MOS + live obs)          3     all 7803      1719  0.133  0.096  0.177         0.038
+      ws9 agents (NWP + MOS + live obs)          3    thin 7562      1615  0.133  0.096  0.179         0.038
+      ws9 agents (NWP + MOS + live obs)          3  liquid  241       104  0.158 -0.197  0.551         0.019
+      ws9 agents (NWP + MOS + live obs)          3   highs 1045       270  0.178  0.100  0.280         0.056
+      ws9 agents (NWP + MOS + live obs)          3    lows 6758      1449  0.115  0.076  0.165         0.035
+      ws9 agents (NWP + MOS + live obs)          6     all 7803      1719  0.237  0.180  0.298         0.038
+      ws9 agents (NWP + MOS + live obs)          6    thin 7562      1615  0.238  0.181  0.300         0.038
+      ws9 agents (NWP + MOS + live obs)          6  liquid  241       104  0.073 -0.562  0.790         0.019
+      ws9 agents (NWP + MOS + live obs)          6   highs 1045       270  0.365  0.250  0.483         0.056
+      ws9 agents (NWP + MOS + live obs)          6    lows 6758      1449  0.187  0.131  0.259         0.035
+      ws9 agents (NWP + MOS + live obs)         12     all 7803      1719  0.256  0.183  0.337         0.038
+      ws9 agents (NWP + MOS + live obs)         12    thin 7562      1615  0.268  0.193  0.351         0.038
+      ws9 agents (NWP + MOS + live obs)         12  liquid  241       104 -2.865 -4.267 -1.403         0.019
+      ws9 agents (NWP + MOS + live obs)         12   highs 1045       270  0.398  0.223  0.563         0.056
+      ws9 agents (NWP + MOS + live obs)         12    lows 6758      1449  0.199  0.130  0.285         0.035
+                  ws6 agents (NWP only)          1     all 7803      1719  0.051  0.038  0.066         0.045
+                  ws6 agents (NWP only)          1    thin 7562      1615  0.051  0.036  0.066         0.045
+                  ws6 agents (NWP only)          1  liquid  241       104  0.054 -0.021  0.142         0.034
+                  ws6 agents (NWP only)          1   highs 1045       270  0.049  0.025  0.076         0.095
+                  ws6 agents (NWP only)          1    lows 6758      1449  0.052  0.037  0.070         0.037
+                  ws6 agents (NWP only)          3     all 7803      1719  0.139  0.107  0.178         0.045
+                  ws6 agents (NWP only)          3    thin 7562      1615  0.138  0.105  0.175         0.045
+                  ws6 agents (NWP only)          3  liquid  241       104  0.190 -0.024  0.431         0.034
+                  ws6 agents (NWP only)          3   highs 1045       270  0.137  0.089  0.198         0.095
+                  ws6 agents (NWP only)          3    lows 6758      1449  0.141  0.098  0.195         0.037
+                  ws6 agents (NWP only)          6     all 7803      1719  0.231  0.183  0.280         0.045
+                  ws6 agents (NWP only)          6    thin 7562      1615  0.231  0.185  0.282         0.045
+                  ws6 agents (NWP only)          6  liquid  241       104  0.303 -0.039  0.663         0.034
+                  ws6 agents (NWP only)          6   highs 1045       270  0.277  0.199  0.355         0.095
+                  ws6 agents (NWP only)          6    lows 6758      1449  0.193  0.140  0.254         0.037
+                  ws6 agents (NWP only)         12     all 7803      1719  0.247  0.177  0.311         0.045
+                  ws6 agents (NWP only)         12    thin 7562      1615  0.261  0.188  0.330         0.045
+                  ws6 agents (NWP only)         12  liquid  241       104 -1.370 -2.203 -0.524         0.034
+                  ws6 agents (NWP only)         12   highs 1045       270  0.273  0.153  0.390         0.095
+                  ws6 agents (NWP only)         12    lows 6758      1449  0.225  0.152  0.307         0.037
+placebo: mean mid over the previous 6 h          1     all 7629      1716  0.174  0.132  0.220         0.024
+ws9 agents, controlling for the placebo          1     all 7629      1716  0.029  0.018  0.041           NaN
+placebo: mean mid over the previous 6 h          3     all 7629      1716  0.334  0.258  0.410         0.024
+ws9 agents, controlling for the placebo          3     all 7629      1716  0.116  0.080  0.161           NaN
+placebo: mean mid over the previous 6 h          6     all 7629      1716  0.434  0.340  0.523         0.024
+ws9 agents, controlling for the placebo          6     all 7629      1716  0.215  0.158  0.280           NaN
+placebo: mean mid over the previous 6 h         12     all 7629      1716  0.456  0.298  0.611         0.024
+ws9 agents, controlling for the placebo         12     all 7629      1716  0.239  0.162  0.323           NaN

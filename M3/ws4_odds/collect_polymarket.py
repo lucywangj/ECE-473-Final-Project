@@ -4,7 +4,7 @@ Public, unauthenticated endpoints:
   * gamma-api.polymarket.com/events   (event + market metadata, incl. gameStartTime)
   * clob.polymarket.com/prices-history (per-token price series, fidelity in minutes)
 
-Step 1 (`events`): list every closed tennis event ending 2025-06-01 .. 2026-12-01 and keep
+Step 1 (`events`): list every closed tennis event ending 2025-06-01 .. today and keep
 singles moneyline markets -> data/polymarket/markets.csv.
 Step 2 (`history`): for the markets that join a Kalshi event (see pm.py), fetch the price of
 outcome 0 from 30 h before the scheduled start to market close at 1-minute fidelity ->
@@ -45,7 +45,9 @@ def _get(url, params, tries=5):
     r.raise_for_status()
 
 
-def collect_events(start="2025-06-01", end="2026-12-01", step_days=3, limit=500):
+def collect_events(start="2025-06-01", end=None, step_days=3, limit=500):
+    today = pd.Timestamp.now(tz="UTC").tz_localize(None).normalize()
+    end = end or today
     (OUT / "raw").mkdir(parents=True, exist_ok=True)
     rows = []
     for a in pd.date_range(start, end, freq=f"{step_days}D"):
@@ -64,7 +66,8 @@ def collect_events(start="2025-06-01", end="2026-12-01", step_days=3, limit=500)
                     break
                 off += len(page)
                 time.sleep(0.3)
-            cache.write_text(json.dumps(evs))
+            if b <= today:  # never cache a window that is still open (ws13 forward refreshes)
+                cache.write_text(json.dumps(evs))
             time.sleep(0.3)
         for e in evs:
             title = e.get("title", "")

@@ -1,0 +1,24 @@
+events with candles: 3892 (test 2821)
+
+== share of all contracts traded, by time relative to the match start
+period                       window    contracts  share_of_volume
+   all      > 24 h before the match 1.605440e+07           0.0040
+   all T-24h -> T-6h (maker window) 1.235929e+08           0.0309
+   all         T-6h -> T (last 6 h) 2.542950e+08           0.0636
+   all            in play (after T) 3.603934e+09           0.9015
+  test      > 24 h before the match 1.330279e+07           0.0038
+  test T-24h -> T-6h (maker window) 1.112225e+08           0.0318
+  test         T-6h -> T (last 6 h) 2.046741e+08           0.0585
+  test            in play (after T) 3.169800e+09           0.9059
+
+== taker with our model at each decision time (test period, 1 contract, real bid/ask + fee, held to settlement)
+            decision_time  theta  events_quoted  bets  cents_per_contract  ci_lo  ci_hi  win_rate
+                    T-24h   0.00           1634  1108              -2.148 -4.859  0.553     0.444
+                    T-24h   0.02           1634   754              -0.558 -3.919  2.740     0.455
+                    T-24h   0.04           1634   481              -0.867 -4.904  3.216     0.447
+                     T-6h   0.00           2782  2051              -1.923 -3.873  0.113     0.432
+                     T-6h   0.02           2782  1436              -0.471 -2.711  1.884     0.431
+                     T-6h   0.04           2782   964               2.344 -0.411  5.179     0.454
+T (just before the match)   0.00           2821  2146              -1.206 -3.091  0.683     0.420
+T (just before the match)   0.02           2821  1518              -0.674 -2.957  1.530     0.410
+T (just before the match)   0.04           2821  1046               1.412 -1.340  4.210     0.418

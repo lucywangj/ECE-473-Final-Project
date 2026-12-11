@@ -1,0 +1,68 @@
+sample: 64731 matches, 1657 editions, 2001-01-02 to 2026-11-01
+price slope b: 1.119 | series groups: {'250': 28018, 'M1000': 14194, 'GS': 12283, '500': 9889, 'Finals': 347}
+    1 goal just reached (rank milestone <= 28 d)    n= 54335 active=  2108 c=-0.0197 [-0.1116, +0.0720] p=0.6813
+    2 chasing a Slam entry cutoff                   n= 64731 active=  5204 c=+0.0367 [-0.0239, +0.0951] p=0.2187
+    3 layoff rust (first events back)               n= 64731 active=  1375 c=-0.1278 [-0.2471, -0.0062] p=0.0367
+   4a qualifier                                     n= 64731 active= 11704 c=+0.1021 [+0.0608, +0.1442] p=0.0000
+   4b lucky loser                                   n= 64731 active=  1948 c=+0.0941 [-0.0170, +0.1992] p=0.0859
+   5a matchup residual vs lefties                   n= 64731 active= 14900 c=+0.1142 [-0.6307, +0.9002] p=0.7690
+   5b matchup residual vs big servers               n= 64731 active= 24276 c=+0.2352 [-0.3100, +0.8264] p=0.4239
+    6 compatriots                                   n= 64731 active=  4658 c=+0.0647 [-0.0151, +0.1485] p=0.1266
+    7 letdown after a peak                          n= 64731 active=  5217 c=-0.1247 [-0.1881, -0.0628] p=0.0002
+   8a altitude venue >= 1000 m                      n= 64731 active=   933 c=-0.1272 [-0.2638, +0.0309] p=0.0870
+   8b acclimatised at altitude                      n=   952 active=   233 c=+0.4010 [+0.0811, +0.7323] p=0.0161
+    9 air quality (PM2.5, z)                        n=  9174 active=  8937 c=+0.0023 [-0.0478, +0.0535] p=0.9302
+
+== STAGE 1 (Benjamini-Hochberg, q = 0.10, 12 tests)
+test                                       idea     type expected     n  n_active       c     se   ci_lo   ci_hi      p  bh_pass
+   1 goal just reached (rank milestone <= 28 d) oriented        - 54335      2108 -0.0197 0.0480 -0.1116  0.0720 0.6813    False
+   2                chasing a Slam entry cutoff oriented        + 64731      5204  0.0367 0.0299 -0.0239  0.0951 0.2187    False
+   3            layoff rust (first events back) oriented        - 64731      1375 -0.1278 0.0612 -0.2471 -0.0062 0.0367    False
+  4a                                  qualifier oriented        + 64731     11704  0.1021 0.0215  0.0608  0.1442 0.0000     True
+  4b                                lucky loser oriented        + 64731      1948  0.0941 0.0548 -0.0170  0.1992 0.0859    False
+  5a                matchup residual vs lefties oriented        + 64731     14900  0.1142 0.3888 -0.6307  0.9002 0.7690    False
+  5b            matchup residual vs big servers oriented        + 64731     24276  0.2352 0.2942 -0.3100  0.8264 0.4239    False
+   6                                compatriots   shrink        - 64731      4658  0.0647 0.0424 -0.0151  0.1485 0.1266    False
+   7                       letdown after a peak oriented        - 64731      5217 -0.1247 0.0330 -0.1881 -0.0628 0.0002     True
+  8a                   altitude venue >= 1000 m   shrink      +/- 64731       933 -0.1272 0.0743 -0.2638  0.0309 0.0870    False
+  8b                   acclimatised at altitude oriented        +   952       233  0.4010 0.1666  0.0811  0.7323 0.0161     True
+   9                     air quality (PM2.5, z)   shrink        -  9174      8937  0.0023 0.0257 -0.0478  0.0535 0.9302    False
+
+joint LR test, all 12 features: chi2 = 58.44, df = 12, p = 0.0000 (not cluster-robust)
+
+== OUT OF SAMPLE (rolling by year, 2010+): log-loss gain per match vs recalibrated price
+      model     n  gain_per_match    ci_lo   ci_hi
+     all 12 41207        -0.00009 -0.00045 0.00028
+survivor 4a 41207        -0.00009 -0.00035 0.00016
+ survivor 7 41207         0.00010 -0.00008 0.00028
+survivor 8b 41207         0.00001 -0.00015 0.00015
+
+== BETTING at the quoted odds (1-unit stakes)
+                  model  theta  bets     roi   ci_lo  ci_hi
+                 all 12   0.00  3996 -0.0054 -0.0318 0.0202
+                 all 12   0.02  1384  0.0159 -0.0355 0.0708
+                 all 12   0.05   316  0.1658  0.0113 0.3499
+            survivor 4a   0.00  1514  0.0080 -0.0272 0.0426
+            survivor 4a   0.02   187  0.0498 -0.0417 0.1383
+            survivor 4a   0.05     2 -0.1775 -1.0000 0.6450
+             survivor 7   0.00  1671 -0.0269 -0.0586 0.0049
+             survivor 7   0.02   357 -0.0751 -0.1547 0.0010
+             survivor 7   0.05     3  0.2017 -1.0000 0.9600
+            survivor 8b   0.00   227  0.0792 -0.0972 0.2640
+            survivor 8b   0.02   183  0.0922 -0.1206 0.3264
+            survivor 8b   0.05   157  0.0814 -0.1752 0.3303
+recalibrated price only   0.00    44 -0.0212 -0.1925 0.1685
+recalibrated price only   0.02     5  0.0220 -0.5840 0.4850
+recalibrated price only   0.05     2 -0.1775 -1.0000 0.6450
+
+== ROBUSTNESS
+                                    check     n  n_active       c     se   ci_lo   ci_hi      p
+3 layoff, 2007+ (qualifying data present) 48860      1030 -0.1110 0.0672 -0.2423  0.0170 0.0985
+                      1 per-Series slopes 54335      2108 -0.0190 0.0494 -0.1194  0.0732 0.7007
+                      2 per-Series slopes 64731      5204  0.0313 0.0296 -0.0291  0.0864 0.2915
+                      3 per-Series slopes 64731      1375 -0.1327 0.0590 -0.2560 -0.0268 0.0244
+                     4a per-Series slopes 64731     11704  0.0984 0.0213  0.0572  0.1402 0.0000
+                     4b per-Series slopes 64731      1948  0.0923 0.0550 -0.0116  0.2000 0.0934
+                     5a per-Series slopes 64731     14900  0.1249 0.3896 -0.6824  0.8916 0.7484
+                     5b per-Series slopes 64731     24276  0.2444 0.2903 -0.3369  0.7643 0.3998
+                      7 per-Series slopes 64731      5217 -0.1269 0.0331 -0.1893 -0.0625 0.0001

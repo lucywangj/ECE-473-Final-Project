@@ -107,3 +107,37 @@ def test_slam_weather_fit_and_betting():
     r = pd.DataFrame(A.betting(d, np.array([0.6, 0.6, 0.5]), "t")).set_index("theta")
     # bets: P1 at 2.0 wins (+1), P1 at 2.0 loses (-1), P2 at 3.0 wins (+2), since 0.5*3 - 1 > 0.5*1.5 - 1
     assert r.loc[0.0, "bets"] == 3 and r.loc[0.0, "roi"] == pytest.approx(2 / 3)
+
+
+def test_screen_name_keys_and_bh():
+    import importlib.util
+    root = Path(__file__).resolve().parents[1] / "ws11_screen"
+    sys.path.insert(0, str(root))
+    spec = importlib.util.spec_from_file_location("ws11_build", root / "build.py")
+    Bm = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(Bm)
+    keys = Bm._tml_keys("Roberto Bautista Agut")
+    assert ("bautista", "r") in keys and ("bautistaagut", "r") in keys
+    assert Bm._odds_key("Bautista R.") == ("bautista", "r")
+    assert Bm._odds_key("O Connell C.")[0] in {k for k, _ in Bm._tml_keys("Christopher O'Connell")}
+    spec = importlib.util.spec_from_file_location("ws11_analyze", root / "analyze.py")
+    An = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(An)
+    # BH at q = 0.10 over 4 tests: thresholds .025 .05 .075 .10 -> the two smallest pass
+    assert An.bh([0.01, 0.04, 0.5, 0.9]).tolist() == [True, True, False, False]
+
+
+def test_stage2_holm_and_fee():
+    import importlib.util
+    import numpy as np
+    root = Path(__file__).resolve().parents[1] / "ws11_screen"
+    sys.path.insert(0, str(root))
+    spec = importlib.util.spec_from_file_location("ws11_stage2", root / "stage2.py")
+    S = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(S)
+    # Holm over 3: 0.01 <= 0.05/3 passes, 0.03 > 0.05/2 stops
+    assert S.holm([0.01, 0.03, 0.04]).tolist() == [True, False, False]
+    assert S.fee(0.5) == pytest.approx(0.0175)
+    d = pd.DataFrame({"p": [0.5], "x_played": [1.0], "x_down": [0.0], "x_accl": [0.0], "alt_venue": [False],
+                      "sample": ["kalshi_atp"]})
+    assert S.forecast(d)[0] == pytest.approx(1 / (1 + np.exp(-0.095)))

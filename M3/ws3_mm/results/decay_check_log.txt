@@ -1,0 +1,12 @@
+== per quarter (early window; PnL in $/event, base fill, no fee; 4000 edition-cluster resamples)
+  2025Q4 (train) n= 364  filter-baseline +0.80 [+0.41, +1.29]   drift slope 0.86 [0.67, 1.06] (n=65)
+  2026Q1 (mixed) n= 992  filter-baseline +0.57 [+0.17, +1.10]   drift slope 0.50 [0.36, 0.67] (n=564)
+  2026Q2 (test ) n=1040  filter-baseline +0.92 [+0.52, +1.50]   drift slope 0.23 [0.12, 0.42] (n=623)
+  2026Q3 (test ) n= 950  filter-baseline +0.51 [+0.18, +0.91]   drift slope 0.39 [0.24, 0.56] (n=583)
+  2026Q4 (test ) n= 489  filter-baseline +0.21 [-0.08, +0.50]   drift slope 0.45 [0.20, 0.72] (n=245)
+
+== linear trend per year, TEST period only (settled >= 2026-03-01); p = one-sided P(trend >= 0)
+  filter - baseline: -0.90 $/event per year [-1.80, -0.16], p = 0.007  (n=2782)
+  drift slope:       +0.11 per year [-0.40, +0.70], p = 0.638  (n=1638)
+  Mar-Jul 2026: filter - baseline +0.78 [+0.52, +1.14] (n=1669)
+  Aug-Nov 2026: filter - baseline +0.34 [+0.09, +0.64] (n=1113)

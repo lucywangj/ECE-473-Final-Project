@@ -1,0 +1,5 @@
+                     sample     n  n_active      c     se  ci_lo  ci_hi      p
+altitude venues (= test 8b)   895       218 0.4120 0.1636 0.0888 0.7227 0.0118
+            venues < 1000 m 58768     13831 0.0951 0.0186 0.0600 0.1313 0.0000
+venues < 1000 m, both terms: c_played = 0.0729, c_qualifier = 0.0413
+venues < 1000 m, player who already played vs one who hadn't: n = 13831, mean price 0.373, win rate 0.381

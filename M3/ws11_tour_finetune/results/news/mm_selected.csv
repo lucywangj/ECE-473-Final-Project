@@ -1,0 +1,7 @@
+window,fees,variant,strategy,train_pnl,test_pnl
+early,before,baseline,mid|h3|sk0.05|inv50,-0.24938606847697758,-0.08687088607594938
+early,before,filter_network,mid|h3|sk0.05|inv100|d0.08-pull,0.46421487603305783,0.3223392405063291
+early,before,filter_network+news,mid|h3|sk0.05|inv100|d0.02-pull,0.42815820543093275,0.3295392405063292
+early,after,baseline,mid|h3|sk0.05|inv50,-0.29532543004722556,-0.12473745253164556
+early,after,filter_network,mid|h3|sk0.05|inv100|d0.08-pull,0.4351034814049587,0.3022052220253164
+early,after,filter_network+news,mid|h3|sk0.05|inv100|d0.02-pull,0.4103556124557261,0.31536771392405066

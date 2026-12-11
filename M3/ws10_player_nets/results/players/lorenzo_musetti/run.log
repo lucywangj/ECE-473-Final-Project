@@ -1,0 +1,35 @@
+Lorenzo Musetti {'tune': 17, 'test': 11, 'tune_prematch': 41, 'test_prematch': 36, 'skipped': 0} 71s
+  A: data inputs and network pass 1: Brier 0.13076
+A done in 217s: NetSpec(arch='small', cutoff='pre_event', half_life=730.0, lam_head=0.001, lam_emb=0.001, lam_ctx=0.001, surface_weight=4.0, train_last_layer=True, steps=None)
+  B: learning speed and sharpness pass 1: Brier 0.12869
+  B: learning speed and sharpness pass 2: Brier 0.12858
+  B: learning speed and sharpness pass 3: Brier 0.12855
+  B: learning speed and sharpness pass 1: Brier 0.12845
+  B: learning speed and sharpness pass 2: Brier 0.12843
+speed and sharpness -> NetSpec(arch='small', cutoff='pre_event', half_life=730.0, lam_head=0.001, lam_emb=0.001, lam_ctx=0.001, surface_weight=4.0, train_last_layer=True, steps=None) Beliefs(kappa=np.float64(1.375), srv_shift=0.0, ret_shift=0.0, surface_shift=0.0, morning_shift=0.0, n0=np.float64(145.0), rho=-0.625, forget=1.0, tour_pressure=np.float64(1.75), her_pressure=np.float64(2.25), lead_boost=0.0, trail_boost=0.0, set_lead_boost=0.0, bp_serve=0.0, bp_return=0.0)
+  C: free beliefs pass 1: Brier 0.12489
+  C: free beliefs pass 2: Brier 0.12489
+all beliefs -> NetSpec(arch='small', cutoff='pre_event', half_life=730.0, lam_head=0.001, lam_emb=0.001, lam_ctx=0.001, surface_weight=4.0, train_last_layer=True, steps=None) Beliefs(kappa=np.float64(1.375), srv_shift=0.0, ret_shift=0.0, surface_shift=0.0, morning_shift=0.0, n0=np.float64(145.0), rho=-0.76, forget=1.0, tour_pressure=np.float64(1.75), her_pressure=np.float64(2.25), lead_boost=-0.1, trail_boost=0.1, set_lead_boost=0.0, bp_serve=-0.15, bp_return=0.0)
+evaluated untuned (458s)
+evaluated speed_sharpness (475s)
+evaluated all_beliefs (482s)
+             config            set checkpoints  matches  wins  brier_ours  brier_kalshi  ours_minus_kalshi_diff  ours_minus_kalshi_lo  ours_minus_kalshi_hi
+0           untuned   tune charted         all       17    10      0.1455        0.1379                  0.0076               -0.0085                0.0255
+1           untuned   tune charted     in-play       17    10      0.1430        0.1361                  0.0069               -0.0093                0.0248
+2           untuned   test charted         all       11     5      0.1792        0.1327                  0.0464                0.0114                0.0880
+3           untuned   test charted     in-play       11     5      0.1711        0.1272                  0.0439                0.0092                0.0854
+4           untuned  tune prematch   pre-match       41    26      0.1987        0.1799                  0.0188               -0.0062                0.0461
+5           untuned  test prematch   pre-match       36    23      0.2613        0.2349                  0.0264                0.0004                0.0549
+6   speed_sharpness   tune charted         all       17    10      0.1284        0.1379                 -0.0095               -0.0296                0.0102
+7   speed_sharpness   tune charted     in-play       17    10      0.1264        0.1361                 -0.0097               -0.0294                0.0094
+8   speed_sharpness   test charted         all       11     5      0.2120        0.1327                  0.0792                0.0213                0.1413
+9   speed_sharpness   test charted     in-play       11     5      0.2038        0.1272                  0.0766                0.0197                0.1379
+10  speed_sharpness  tune prematch   pre-match       41    26      0.1847        0.1799                  0.0048               -0.0239                0.0392
+11  speed_sharpness  test prematch   pre-match       36    23      0.2752        0.2349                  0.0404                0.0045                0.0810
+12      all_beliefs   tune charted         all       17    10      0.1249        0.1379                 -0.0130               -0.0320                0.0043
+13      all_beliefs   tune charted     in-play       17    10      0.1227        0.1361                 -0.0133               -0.0320                0.0036
+14      all_beliefs   test charted         all       11     5      0.2070        0.1327                  0.0743                0.0195                0.1340
+15      all_beliefs   test charted     in-play       11     5      0.1990        0.1272                  0.0718                0.0179                0.1310
+16      all_beliefs  tune prematch   pre-match       41    26      0.1850        0.1799                  0.0051               -0.0228                0.0380
+17      all_beliefs  test prematch   pre-match       36    23      0.2739        0.2349                  0.0391                0.0063                0.0765
+Lorenzo Musetti finished in 482s

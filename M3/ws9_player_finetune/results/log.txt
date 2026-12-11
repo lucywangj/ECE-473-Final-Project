@@ -1,0 +1,108 @@
+history: 71947 matches with OOS base; 2249 players
+val level hl=1 lam=  1: Δ +0.00508 [+0.00227, +0.00823]
+val level hl=1 lam=  3: Δ +0.00325 [+0.00106, +0.00571]
+val level hl=1 lam= 10: Δ +0.00124 [-0.00004, +0.00265]
+val level hl=1 lam= 30: Δ +0.00034 [-0.00026, +0.00099]
+val level hl=1 lam=100: Δ +0.00007 [-0.00014, +0.00030]
+val level hl=2 lam=  1: Δ +0.00369 [+0.00110, +0.00643]
+val level hl=2 lam=  3: Δ +0.00254 [+0.00038, +0.00482]
+val level hl=2 lam= 10: Δ +0.00104 [-0.00032, +0.00251]
+val level hl=2 lam= 30: Δ +0.00026 [-0.00044, +0.00101]
+val level hl=2 lam=100: Δ +0.00003 [-0.00023, +0.00031]
+val level hl=4 lam=  1: Δ +0.00321 [+0.00060, +0.00589]
+val level hl=4 lam=  3: Δ +0.00226 [+0.00009, +0.00455]
+val level hl=4 lam= 10: Δ +0.00096 [-0.00051, +0.00253]
+val level hl=4 lam= 30: Δ +0.00020 [-0.00060, +0.00106]
+val level hl=4 lam=100: Δ -0.00001 [-0.00032, +0.00033]
+val level hl=None lam=  1: Δ +0.00296 [+0.00028, +0.00569]
+val level hl=None lam=  3: Δ +0.00216 [-0.00018, +0.00455]
+val level hl=None lam= 10: Δ +0.00095 [-0.00074, +0.00268]
+val level hl=None lam= 30: Δ +0.00017 [-0.00084, +0.00120]
+val level hl=None lam=100: Δ -0.00007 [-0.00050, +0.00037]
+val all   hl=1 lam=  1: Δ +0.02023 [+0.01450, +0.02603]
+val all   hl=1 lam=  3: Δ +0.00848 [+0.00506, +0.01201]
+val all   hl=1 lam= 10: Δ +0.00283 [+0.00101, +0.00475]
+val all   hl=1 lam= 30: Δ +0.00084 [-0.00003, +0.00176]
+val all   hl=1 lam=100: Δ +0.00020 [-0.00012, +0.00053]
+val all   hl=2 lam=  1: Δ +0.02124 [+0.01519, +0.02731]
+val all   hl=2 lam=  3: Δ +0.00911 [+0.00540, +0.01293]
+val all   hl=2 lam= 10: Δ +0.00296 [+0.00093, +0.00505]
+val all   hl=2 lam= 30: Δ +0.00085 [-0.00018, +0.00194]
+val all   hl=2 lam=100: Δ +0.00017 [-0.00023, +0.00059]
+val all   hl=4 lam=  1: Δ +0.02238 [+0.01596, +0.02874]
+val all   hl=4 lam=  3: Δ +0.00990 [+0.00580, +0.01405]
+val all   hl=4 lam= 10: Δ +0.00317 [+0.00096, +0.00547]
+val all   hl=4 lam= 30: Δ +0.00086 [-0.00032, +0.00208]
+val all   hl=4 lam=100: Δ +0.00013 [-0.00036, +0.00063]
+val all   hl=None lam=  1: Δ +0.02447 [+0.01748, +0.03122]
+val all   hl=None lam=  3: Δ +0.01139 [+0.00675, +0.01603]
+val all   hl=None lam= 10: Δ +0.00367 [+0.00103, +0.00642]
+val all   hl=None lam= 30: Δ +0.00093 [-0.00052, +0.00243]
+val all   hl=None lam=100: Δ +0.00007 [-0.00056, +0.00072]
+
+chosen on 2024: features=level, half_life=nan, lam=100, Δ -0.00007 [-0.00050, +0.00037]
+kalshi refit 2025-06: 634 players, 114 events
+kalshi refit 2025-07: 643 players, 334 events
+kalshi refit 2025-08: 649 players, 276 events
+kalshi refit 2025-09: 657 players, 124 events
+kalshi refit 2025-10: 668 players, 294 events
+kalshi refit 2025-11: 674 players, 80 events
+kalshi refit 2025-12: 681 players, 14 events
+kalshi refit 2026-01: 685 players, 367 events
+kalshi refit 2026-02: 689 players, 395 events
+kalshi refit 2026-03: 697 players, 313 events
+kalshi refit 2026-04: 703 players, 333 events
+kalshi refit 2026-05: 709 players, 398 events
+kalshi refit 2026-06: 717 players, 342 events
+kalshi refit 2026-07: 722 players, 332 events
+kalshi refit 2026-08: 732 players, 439 events
+kalshi refit 2026-09: 743 players, 197 events
+kalshi refit 2026-10: 754 players, 389 events
+kalshi refit 2026-11: 758 players, 112 events
+
+== Test 1: fine-tuned vs M3 on all Kalshi events (n = 4853; adjusted 4847) ==
+M3 0.6059, fine-tuned 0.6060
+Δ log-loss +0.00011 [-0.00036, +0.00056] (events); [-0.00047, +0.00065] (players)
+adjustment size: median |adj| 0.024 logit, 90th pct 0.063
+
+== Test 2: does the adjustment add to market + M3? (n = 4816) ==
+Kalshi mid 0.5861, M3 0.6059, fine-tuned 0.6059
+LR test: adjustment coefficient +0.005, LR = 0.00, p = 0.9786 (Bonferroni α = 0.025)
+time-split blend (fit < 2026-03-01, n = 1972; scored after, n = 2844): Δ vs market + M3 +0.00000 [-0.00000, +0.00001]
+
+== notable players (exploratory) ==
+                 player  history_n    one  one_se  kalshi_n  d_vs_m3  ft_minus_kalshi  m3_minus_kalshi
+         Novak Djokovic        394  0.067   0.063        51   -0.001           -0.009           -0.008
+         Carlos Alcaraz        419  0.134   0.061        83   -0.009            0.039            0.048
+          Jannik Sinner        475  0.137   0.061        83   -0.004            0.019            0.023
+        Daniil Medvedev        505  0.016   0.059       106    0.001            0.004            0.003
+            Casper Ruud        476  0.050   0.058        70   -0.001            0.020            0.021
+     Stefanos Tsitsipas        490 -0.032   0.059        63    0.000            0.032            0.031
+         Sebastian Baez        340  0.025   0.061        65    0.001            0.040            0.039
+Tomas Martin Etcheverry        405  0.015   0.059        81   -0.000            0.029            0.030
+    Francisco Cerundolo        393  0.067   0.059        73    0.000            0.007            0.007
+        Luciano Darderi        308  0.024   0.061        89   -0.000            0.039            0.040
+       Alexander Zverev        512  0.001   0.059       112    0.001            0.024            0.022
+            Ben Shelton        261  0.057   0.063        95    0.002           -0.004           -0.006
+            Jack Draper        246  0.050   0.063        20    0.007           -0.070           -0.077
+         Hubert Hurkacz        390  0.010   0.060        43   -0.001           -0.007           -0.007
+          Reilly Opelka        255  0.017   0.062        36   -0.001            0.034            0.035
+           Taylor Fritz        474  0.018   0.059       101    0.001           -0.004           -0.005
+       Adrian Mannarino        416 -0.003   0.059        76    0.006            0.060            0.055
+         Alex de Minaur        454  0.040   0.059        97   -0.002            0.003            0.006
+          Andrey Rublev        517  0.025   0.058        84   -0.002            0.023            0.025
+        Lorenzo Musetti        418  0.044   0.059        78    0.001            0.048            0.047
+       Alexander Bublik        438  0.052   0.058        82    0.001            0.015            0.013
+           Gael Monfils        253  0.028   0.063        20    0.003            0.077            0.074
+
+== stability of each pattern: 2019-22 vs 2023-26 ==
+   feature  n_players   corr  sd_early  sd_late
+       one        161  0.192     0.024    0.024
+      clay        161  0.218     0.017    0.017
+     grass        161  0.107     0.007    0.008
+    indoor        161  0.076     0.010    0.012
+       bo5        161  0.134     0.008    0.009
+ opp_lefty        161 -0.015     0.011    0.012
+  opp_tall        161  0.074     0.013    0.015
+ opp_top20        161  0.214     0.008    0.010
+short_rest        161  0.080     0.018    0.016

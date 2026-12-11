@@ -1,0 +1,250 @@
+config,group,event,opponent,date,canon,y,kind,p_kalshi,p_ours
+untuned,tune_prematch,KXATPMATCH-25JUN19ALCMUN,jaume munar,2025-06-19 11:00:00+00:00,queens,1,pre,0.955,0.887202800757735
+untuned,tune_prematch,KXATPMATCH-25JUN20ALCRIN,arthur rinderknech,2025-06-20 11:00:00+00:00,queens,1,pre,0.925,0.83808915543648
+untuned,tune_prematch,KXATPMATCH-25JUN21ALCBAU,roberto bautista agut,2025-06-21 13:10:00+00:00,queens,1,pre,0.88,0.8408956012874715
+untuned,tune_prematch,KXATPMATCH-25JUN22ALCLEH,jiri lehecka,2025-06-22 13:00:00+00:00,queens,1,pre,0.7949999999999999,0.7100463232282084
+untuned,tune_prematch,KXATPMATCH-25JUN30FOGALC,fabio fognini,2025-06-30 10:00:00+00:00,wimbledon,1,pre,0.97,0.965912893001458
+untuned,tune_prematch,KXATPMATCH-25JUL02TARALC,oliver tarvet,2025-07-02 10:00:00+00:00,wimbledon,1,pre,0.965,0.9411408006853839
+untuned,tune_prematch,KXATPMATCH-25JUL04STRALC,jan lennard struff,2025-07-04 16:10:00+00:00,wimbledon,1,pre,0.9424999999999999,0.8671846544642694
+untuned,tune_prematch,KXATPMATCH-25JUL06RUBALC,andrey rublev,2025-07-06 17:05:00+00:00,wimbledon,1,pre,0.905,0.7765668756512119
+untuned,tune_prematch,KXATPMATCH-25JUL08NORALC,cameron norrie,2025-07-08 16:05:00+00:00,wimbledon,1,pre,0.915,0.8068764097383543
+untuned,tune_prematch,KXATPMATCH-25JUL11FRIALC,taylor fritz,2025-07-11 12:30:00+00:00,wimbledon,1,pre,0.83,0.6074019424313979
+untuned,tune_prematch,KXATPMATCH-25AUG10DZUALC,damir dzumhur,2025-08-10 19:00:00+00:00,cincinnati,1,pre,0.955,0.9593321024551922
+untuned,tune_prematch,KXATPMATCH-25AUG12MEDALC,hamad medjedovic,2025-08-12 19:00:00+00:00,cincinnati,1,pre,0.85,0.8217416468070438
+untuned,tune_prematch,KXATPMATCH-25AUG13NARALC,luca nardi,2025-08-14 00:25:00+00:00,cincinnati,1,pre,0.935,0.9563006979475337
+untuned,tune_prematch,KXATPMATCH-25AUG15RUBALC,andrey rublev,2025-08-15 19:00:00+00:00,cincinnati,1,pre,0.8075,0.7882208715735599
+untuned,tune_prematch,KXATPMATCH-25AUG16ZVEALC,alexander zverev,2025-08-16 22:25:00+00:00,cincinnati,1,pre,0.62,0.6173446130365157
+untuned,tune_prematch,KXATPMATCH-25AUG18SINALC,jannik sinner,2025-08-18 19:00:00+00:00,cincinnati,1,pre,0.355,0.4186931382261113
+untuned,tune_prematch,KXATPMATCH-25AUG25OPEALC,reilly opelka,2025-08-26 01:50:00+00:00,us open,1,pre,0.94,0.9587241718821911
+untuned,tune_prematch,KXATPMATCH-25AUG27BELALC,mattia bellucci,2025-08-27 23:20:00+00:00,us open,1,pre,0.97,0.9846693864638074
+untuned,tune_prematch,KXATPMATCH-25AUG29DARALC,luciano darderi,2025-08-29 15:30:00+00:00,us open,1,pre,0.975,0.9743618496183357
+untuned,tune_prematch,KXATPMATCH-25AUG31RINALC,arthur rinderknech,2025-08-31 17:40:00+00:00,us open,1,pre,0.965,0.9761846628408206
+untuned,tune_prematch,KXATPMATCH-25SEP02LEHALC,jiri lehecka,2025-09-02 17:30:00+00:00,us open,1,pre,0.935,0.94162810707632
+untuned,tune_prematch,KXATPMATCH-25SEP05DJOALC,novak djokovic,2025-09-05 19:15:00+00:00,us open,1,pre,0.7625,0.8246442594447179
+untuned,tune_prematch,KXATPMATCH-25SEP25ALCBAE,sebastian baez,2025-09-25 09:05:00+00:00,tokyo,1,pre,0.975,0.9774489960989231
+untuned,tune_prematch,KXATPMATCH-25SEP27ALCBER,zizou bergs,2025-09-27 08:30:00+00:00,tokyo,1,pre,0.94,0.9040094951385294
+untuned,tune_prematch,KXATPMATCH-25SEP28ALCNAK,brandon nakashima,2025-09-28 08:15:00+00:00,tokyo,1,pre,0.91,0.8919486110275839
+untuned,tune_prematch,KXATPMATCH-25SEP29ALCRUU,casper ruud,2025-09-29 09:00:00+00:00,tokyo,1,pre,0.885,0.916951478631596
+untuned,tune_prematch,KXATPMATCH-25SEP30ALCFRI,taylor fritz,2025-09-30 09:00:00+00:00,tokyo,1,pre,0.7675000000000001,0.8652144752737596
+untuned,tune_prematch,KXATPMATCH-25OCT28ALCNOR,cameron norrie,2025-10-28 18:00:00+00:00,paris,0,pre,0.935,0.9168453301296738
+untuned,tune_prematch,KXATPMATCH-25NOV09ALCDE,alex de minaur,2025-11-09 13:00:00+00:00,finals,1,pre,0.83,0.6470141386511495
+untuned,tune_prematch,KXATPMATCH-25NOV11ALCFRI,taylor fritz,2025-11-11 13:00:00+00:00,finals,1,pre,0.8075,0.7302928349496771
+untuned,tune_prematch,KXATPMATCH-25NOV13ALCMUS,lorenzo musetti,2025-11-13 19:30:00+00:00,finals,1,pre,0.875,0.7917061521645816
+untuned,tune_prematch,KXATPMATCH-25NOV15ALCAUG,felix auger aliassime,2025-11-15 19:30:00+00:00,finals,1,pre,0.82,0.7247209665181347
+untuned,tune_prematch,KXATPMATCH-25NOV16ALCSIN,jannik sinner,2025-11-16 17:00:00+00:00,finals,0,pre,0.37,0.2904636912134354
+untuned,tune_prematch,KXATPMATCH-26JAN17ALCWAL,adam walton,2026-01-18 09:55:00+00:00,australian open,1,pre,0.9775,0.9795957822860892
+untuned,tune_prematch,KXATPMATCH-26JAN20ALCHAN,yannick hanfmann,2026-01-21 00:00:00+00:00,australian open,1,pre,0.98,0.9747859036344457
+untuned,tune_prematch,KXATPMATCH-26JAN22ALCMOU,corentin moutet,2026-01-23 03:05:00+00:00,australian open,1,pre,0.97,0.953454811961866
+untuned,tune_prematch,KXATPMATCH-26JAN24ALCPAU,tommy paul,2026-01-25 02:40:00+00:00,australian open,1,pre,0.895,0.8553508421012472
+untuned,tune_prematch,KXATPMATCH-26JAN26ALCDE,alex de minaur,2026-01-27 09:25:00+00:00,australian open,1,pre,0.845,0.8571609613218663
+untuned,tune_prematch,KXATPMATCH-26JAN29ALCZVE,alexander zverev,2026-01-30 03:45:00+00:00,australian open,1,pre,0.835,0.82323387293102
+untuned,tune_prematch,KXATPMATCH-26FEB16ALCRIN,arthur rinderknech,2026-02-17 16:30:00+00:00,doha,1,pre,0.965,0.9182097153607294
+untuned,tune_prematch,KXATPMATCH-26FEB18ALCROY,valentin royer,2026-02-18 18:15:00+00:00,doha,1,pre,0.96,0.9369778783706768
+untuned,tune_prematch,KXATPMATCH-26FEB19ALCKHA,karen khachanov,2026-02-19 16:30:00+00:00,doha,1,pre,0.915,0.8786832251588927
+untuned,tune_prematch,KXATPMATCH-26FEB20ALCRUB,andrey rublev,2026-02-20 16:30:00+00:00,doha,1,pre,0.855,0.8586532963379172
+untuned,tune_prematch,KXATPMATCH-26FEB21ALCFIL,arthur fils,2026-02-21 18:00:00+00:00,doha,1,pre,0.865,0.8495758336708124
+untuned,test_prematch,KXATPMATCH-26MAR06ALCDIM,grigor dimitrov,2026-03-08 00:10:00+00:00,indian wells,1,pre,0.935,0.9033989371964162
+untuned,test_prematch,KXATPMATCH-26MAR09ALCRIN,arthur rinderknech,2026-03-10 01:45:00+00:00,indian wells,1,pre,0.965,0.9152096809159693
+untuned,test_prematch,KXATPMATCH-26MAR10ALCRUU,casper ruud,2026-03-11 21:45:00+00:00,indian wells,1,pre,0.92,0.8783325287627525
+untuned,test_prematch,KXATPMATCH-26MAR12ALCNOR,cameron norrie,2026-03-13 02:00:00+00:00,indian wells,1,pre,0.935,0.8794100160401398
+untuned,test_prematch,KXATPMATCH-26MAR14ALCMED,daniil medvedev,2026-03-14 22:20:00+00:00,indian wells,0,pre,0.825,0.7240515780693597
+untuned,test_prematch,KXATPMATCH-26MAR20ALCFON,joao fonseca,2026-03-21 00:20:00+00:00,miami,1,pre,0.85,0.7653183803616856
+untuned,test_prematch,KXATPMATCH-26MAR22ALCKOR,sebastian korda,2026-03-22 18:50:00+00:00,miami,0,pre,0.875,0.7559780323804421
+untuned,test_prematch,KXATPMATCH-26APR07ALCBAE,sebastian baez,2026-04-07 11:35:00+00:00,monte carlo,1,pre,0.955,0.9254748736757998
+untuned,test_prematch,KXATPMATCH-26APR09ALCETC,tomas martin etcheverry,2026-04-09 13:30:00+00:00,monte carlo,1,pre,0.955,0.9282448793097109
+untuned,test_prematch,KXATPMATCH-26APR10ALCBUB,alexander bublik,2026-04-10 13:55:00+00:00,monte carlo,1,pre,0.905,0.9039074014751389
+untuned,test_prematch,KXATPMATCH-26APR11ALCVAC,valentin vacherot,2026-04-11 13:30:00+00:00,monte carlo,1,pre,0.9275,0.9265522673202788
+untuned,test_prematch,KXATPMATCH-26APR12ALCSIN,jannik sinner,2026-04-12 13:00:00+00:00,monte carlo,0,pre,0.475,0.42277117162068145
+untuned,test_prematch,KXATPMATCH-26APR13ALCVIR,otto virtanen,2026-04-14 14:00:00+00:00,barcelona,1,pre,0.975,0.9219037773570952
+untuned,test_prematch,KXATPMATCH-26AUG30SAFALC,roman safiullin,2026-08-31 17:30:00+00:00,us open,1,pre,0.815,0.933087846071326
+untuned,test_prematch,KXATPMATCH-26SEP02FARALC,jaime faria,2026-09-03 00:30:00+00:00,us open,1,pre,0.915,0.9460470295992165
+untuned,test_prematch,KXATPMATCH-26SEP04YIBALC,yibing wu,2026-09-04 18:15:00+00:00,us open,1,pre,0.925,0.9077665332427769
+untuned,test_prematch,KXATPMATCH-26SEP06PAUALC,tommy paul,2026-09-06 18:00:00+00:00,us open,1,pre,0.8,0.9037628526104922
+untuned,test_prematch,KXATPMATCH-26SEP08SHEALC,ben shelton,2026-09-09 03:05:00+00:00,us open,0,pre,0.755,0.8790717256922789
+untuned,test_prematch,KXATPMATCH-26SEP28ALCMIC,alex michelsen,2026-10-01 07:40:00+00:00,tokyo,1,pre,0.85,0.8262271114125902
+untuned,test_prematch,KXATPMATCH-26OCT02ALCARN,matteo arnaldi,2026-10-03 04:30:00+00:00,tokyo,1,pre,0.925,0.9458972266963157
+untuned,test_prematch,KXATPMATCH-26OCT03ALCSHA,denis shapovalov,2026-10-04 04:00:00+00:00,tokyo,1,pre,0.885,0.8341324827112204
+untuned,test_prematch,KXATPMATCH-26OCT04ALCMUN,jaume munar,2026-10-05 07:10:00+00:00,tokyo,1,pre,0.875,0.885790433710931
+untuned,test_prematch,KXATPMATCH-26OCT06ALCLEH,jiri lehecka,2026-10-06 09:00:00+00:00,tokyo,1,pre,0.765,0.7473811687685524
+untuned,test_prematch,KXATPMATCH-26OCT10CERALC,juan manuel cerundolo,2026-10-10 11:15:00+00:00,shanghai,1,pre,0.925,0.9095843416244364
+untuned,test_prematch,KXATPMATCH-26OCT10BERALC,zizou bergs,2026-10-12 10:00:00+00:00,shanghai,0,pre,0.925,0.8200000798715597
+untuned,test_prematch,KXATPMATCH-26OCT25KHAALC,karen khachanov,2026-10-27 14:30:00+00:00,vienna,1,pre,0.815,0.777303036671269
+untuned,test_prematch,KXATPMATCH-26OCT29BASALC,nikoloz basilashvili,2026-10-29 15:20:00+00:00,vienna,1,pre,0.895,0.9089865969890871
+untuned,test_prematch,KXATPMATCH-26OCT30PAUALC,tommy paul,2026-10-30 14:35:00+00:00,vienna,1,pre,0.785,0.784671888932452
+untuned,test_prematch,KXATPMATCH-26OCT31MEDALC,daniil medvedev,2026-10-31 14:00:00+00:00,vienna,1,pre,0.69,0.6095060371300056
+untuned,test_prematch,KXATPMATCH-26NOV01DEALC,alex de minaur,2026-11-01 13:00:00+00:00,vienna,1,pre,0.825,0.8059972824988959
+untuned,test_prematch,KXATPMATCH-26NOV04MICALC,alex michelsen,2026-11-04 18:00:00+00:00,paris,1,pre,0.83,0.7454780748234487
+untuned,test_prematch,KXATPMATCH-26NOV06FRIALC,taylor fritz,2026-11-06 18:00:00+00:00,paris,1,pre,0.735,0.7843632105400609
+untuned,test_prematch,KXATPMATCH-26NOV07RUUALC,casper ruud,2026-11-07 16:00:00+00:00,paris,1,pre,0.8325,0.8121615324305156
+untuned,test_prematch,KXATPMATCH-26NOV08SHEALC,ben shelton,2026-11-08 14:00:00+00:00,paris,1,pre,0.765,0.7798916595438776
+untuned,test_prematch,KXATPMATCH-26NOV16ALCTIA,frances tiafoe,2026-11-16 13:00:00+00:00,finals,1,pre,0.885,0.8892072433148286
+untuned,test_prematch,KXATPMATCH-26NOV17ALCMED,daniil medvedev,2026-11-18 13:00:00+00:00,finals,1,pre,0.785,0.7262818572736259
+untuned,test_prematch,KXATPMATCH-26NOV17ALCCOB,flavio cobolli,2026-11-20 13:00:00+00:00,finals,1,pre,0.835,0.9361645170136185
+untuned,test_prematch,KXATPMATCH-26NOV21ALCSHE,ben shelton,2026-11-21 13:30:00+00:00,finals,1,pre,0.785,0.8526626541190476
+untuned,test_prematch,KXATPMATCH-26NOV22ZVEALC,alexander zverev,2026-11-22 17:10:00+00:00,finals,1,pre,0.65,0.7234896213082382
+speed_sharpness,tune_prematch,KXATPMATCH-25JUN19ALCMUN,jaume munar,2025-06-19 11:00:00+00:00,queens,1,pre,0.955,0.9931057580653107
+speed_sharpness,tune_prematch,KXATPMATCH-25JUN20ALCRIN,arthur rinderknech,2025-06-20 11:00:00+00:00,queens,1,pre,0.925,0.9841423286687674
+speed_sharpness,tune_prematch,KXATPMATCH-25JUN21ALCBAU,roberto bautista agut,2025-06-21 13:10:00+00:00,queens,1,pre,0.88,0.9739692161045032
+speed_sharpness,tune_prematch,KXATPMATCH-25JUN22ALCLEH,jiri lehecka,2025-06-22 13:00:00+00:00,queens,1,pre,0.7949999999999999,0.8603654479223175
+speed_sharpness,tune_prematch,KXATPMATCH-25JUN30FOGALC,fabio fognini,2025-06-30 10:00:00+00:00,wimbledon,1,pre,0.97,0.9999890132631025
+speed_sharpness,tune_prematch,KXATPMATCH-25JUL02TARALC,oliver tarvet,2025-07-02 10:00:00+00:00,wimbledon,1,pre,0.965,0.9997336744633544
+speed_sharpness,tune_prematch,KXATPMATCH-25JUL04STRALC,jan lennard struff,2025-07-04 16:10:00+00:00,wimbledon,1,pre,0.9424999999999999,0.9956676741788423
+speed_sharpness,tune_prematch,KXATPMATCH-25JUL06RUBALC,andrey rublev,2025-07-06 17:05:00+00:00,wimbledon,1,pre,0.905,0.9705908278430301
+speed_sharpness,tune_prematch,KXATPMATCH-25JUL08NORALC,cameron norrie,2025-07-08 16:05:00+00:00,wimbledon,1,pre,0.915,0.9841708529316358
+speed_sharpness,tune_prematch,KXATPMATCH-25JUL11FRIALC,taylor fritz,2025-07-11 12:30:00+00:00,wimbledon,1,pre,0.83,0.7155378009112597
+speed_sharpness,tune_prematch,KXATPMATCH-25AUG10DZUALC,damir dzumhur,2025-08-10 19:00:00+00:00,cincinnati,1,pre,0.955,0.9999200009313487
+speed_sharpness,tune_prematch,KXATPMATCH-25AUG12MEDALC,hamad medjedovic,2025-08-12 19:00:00+00:00,cincinnati,1,pre,0.85,0.9614430606333958
+speed_sharpness,tune_prematch,KXATPMATCH-25AUG13NARALC,luca nardi,2025-08-14 00:25:00+00:00,cincinnati,1,pre,0.935,0.9996222925735555
+speed_sharpness,tune_prematch,KXATPMATCH-25AUG15RUBALC,andrey rublev,2025-08-15 19:00:00+00:00,cincinnati,1,pre,0.8075,0.9470285033369804
+speed_sharpness,tune_prematch,KXATPMATCH-25AUG16ZVEALC,alexander zverev,2025-08-16 22:25:00+00:00,cincinnati,1,pre,0.62,0.7203780069159902
+speed_sharpness,tune_prematch,KXATPMATCH-25AUG18SINALC,jannik sinner,2025-08-18 19:00:00+00:00,cincinnati,1,pre,0.355,0.24930847891079602
+speed_sharpness,tune_prematch,KXATPMATCH-25AUG25OPEALC,reilly opelka,2025-08-26 01:50:00+00:00,us open,1,pre,0.94,0.999941958883271
+speed_sharpness,tune_prematch,KXATPMATCH-25AUG27BELALC,mattia bellucci,2025-08-27 23:20:00+00:00,us open,1,pre,0.97,0.9999996178779108
+speed_sharpness,tune_prematch,KXATPMATCH-25AUG29DARALC,luciano darderi,2025-08-29 15:30:00+00:00,us open,1,pre,0.975,0.9999974830139063
+speed_sharpness,tune_prematch,KXATPMATCH-25AUG31RINALC,arthur rinderknech,2025-08-31 17:40:00+00:00,us open,1,pre,0.965,0.9999945220111914
+speed_sharpness,tune_prematch,KXATPMATCH-25SEP02LEHALC,jiri lehecka,2025-09-02 17:30:00+00:00,us open,1,pre,0.935,0.9997613213368716
+speed_sharpness,tune_prematch,KXATPMATCH-25SEP05DJOALC,novak djokovic,2025-09-05 19:15:00+00:00,us open,1,pre,0.7625,0.9800428903708117
+speed_sharpness,tune_prematch,KXATPMATCH-25SEP25ALCBAE,sebastian baez,2025-09-25 09:05:00+00:00,tokyo,1,pre,0.975,0.9999949744531581
+speed_sharpness,tune_prematch,KXATPMATCH-25SEP27ALCBER,zizou bergs,2025-09-27 08:30:00+00:00,tokyo,1,pre,0.94,0.999004591676673
+speed_sharpness,tune_prematch,KXATPMATCH-25SEP28ALCNAK,brandon nakashima,2025-09-28 08:15:00+00:00,tokyo,1,pre,0.91,0.9964424703799102
+speed_sharpness,tune_prematch,KXATPMATCH-25SEP29ALCRUU,casper ruud,2025-09-29 09:00:00+00:00,tokyo,1,pre,0.885,0.9981763403321697
+speed_sharpness,tune_prematch,KXATPMATCH-25SEP30ALCFRI,taylor fritz,2025-09-30 09:00:00+00:00,tokyo,1,pre,0.7675000000000001,0.9846915959904694
+speed_sharpness,tune_prematch,KXATPMATCH-25OCT28ALCNOR,cameron norrie,2025-10-28 18:00:00+00:00,paris,0,pre,0.935,0.9968552760938165
+speed_sharpness,tune_prematch,KXATPMATCH-25NOV09ALCDE,alex de minaur,2025-11-09 13:00:00+00:00,finals,1,pre,0.83,0.8614709791025603
+speed_sharpness,tune_prematch,KXATPMATCH-25NOV11ALCFRI,taylor fritz,2025-11-11 13:00:00+00:00,finals,1,pre,0.8075,0.9085744402019285
+speed_sharpness,tune_prematch,KXATPMATCH-25NOV13ALCMUS,lorenzo musetti,2025-11-13 19:30:00+00:00,finals,1,pre,0.875,0.9742051128188396
+speed_sharpness,tune_prematch,KXATPMATCH-25NOV15ALCAUG,felix auger aliassime,2025-11-15 19:30:00+00:00,finals,1,pre,0.82,0.8973762903246378
+speed_sharpness,tune_prematch,KXATPMATCH-25NOV16ALCSIN,jannik sinner,2025-11-16 17:00:00+00:00,finals,0,pre,0.37,0.10647150184579472
+speed_sharpness,tune_prematch,KXATPMATCH-26JAN17ALCWAL,adam walton,2026-01-18 09:55:00+00:00,australian open,1,pre,0.9775,0.9999951994092794
+speed_sharpness,tune_prematch,KXATPMATCH-26JAN20ALCHAN,yannick hanfmann,2026-01-21 00:00:00+00:00,australian open,1,pre,0.98,0.9999614078374397
+speed_sharpness,tune_prematch,KXATPMATCH-26JAN22ALCMOU,corentin moutet,2026-01-23 03:05:00+00:00,australian open,1,pre,0.97,0.999775780375822
+speed_sharpness,tune_prematch,KXATPMATCH-26JAN24ALCPAU,tommy paul,2026-01-25 02:40:00+00:00,australian open,1,pre,0.895,0.9789458348253789
+speed_sharpness,tune_prematch,KXATPMATCH-26JAN26ALCDE,alex de minaur,2026-01-27 09:25:00+00:00,australian open,1,pre,0.845,0.974215637330264
+speed_sharpness,tune_prematch,KXATPMATCH-26JAN29ALCZVE,alexander zverev,2026-01-30 03:45:00+00:00,australian open,1,pre,0.835,0.9657831225745395
+speed_sharpness,tune_prematch,KXATPMATCH-26FEB16ALCRIN,arthur rinderknech,2026-02-17 16:30:00+00:00,doha,1,pre,0.965,0.9988665662636262
+speed_sharpness,tune_prematch,KXATPMATCH-26FEB18ALCROY,valentin royer,2026-02-18 18:15:00+00:00,doha,1,pre,0.96,0.9996902078099525
+speed_sharpness,tune_prematch,KXATPMATCH-26FEB19ALCKHA,karen khachanov,2026-02-19 16:30:00+00:00,doha,1,pre,0.915,0.9941844048787207
+speed_sharpness,tune_prematch,KXATPMATCH-26FEB20ALCRUB,andrey rublev,2026-02-20 16:30:00+00:00,doha,1,pre,0.855,0.9876217322843502
+speed_sharpness,tune_prematch,KXATPMATCH-26FEB21ALCFIL,arthur fils,2026-02-21 18:00:00+00:00,doha,1,pre,0.865,0.9876553310750433
+speed_sharpness,test_prematch,KXATPMATCH-26MAR06ALCDIM,grigor dimitrov,2026-03-08 00:10:00+00:00,indian wells,1,pre,0.935,0.9970612523681739
+speed_sharpness,test_prematch,KXATPMATCH-26MAR09ALCRIN,arthur rinderknech,2026-03-10 01:45:00+00:00,indian wells,1,pre,0.965,0.998036020332089
+speed_sharpness,test_prematch,KXATPMATCH-26MAR10ALCRUU,casper ruud,2026-03-11 21:45:00+00:00,indian wells,1,pre,0.92,0.9933215160802442
+speed_sharpness,test_prematch,KXATPMATCH-26MAR12ALCNOR,cameron norrie,2026-03-13 02:00:00+00:00,indian wells,1,pre,0.935,0.9938553306356412
+speed_sharpness,test_prematch,KXATPMATCH-26MAR14ALCMED,daniil medvedev,2026-03-14 22:20:00+00:00,indian wells,0,pre,0.825,0.9067544316922673
+speed_sharpness,test_prematch,KXATPMATCH-26MAR20ALCFON,joao fonseca,2026-03-21 00:20:00+00:00,miami,1,pre,0.85,0.9415099035152719
+speed_sharpness,test_prematch,KXATPMATCH-26MAR22ALCKOR,sebastian korda,2026-03-22 18:50:00+00:00,miami,0,pre,0.875,0.9345017429738469
+speed_sharpness,test_prematch,KXATPMATCH-26APR07ALCBAE,sebastian baez,2026-04-07 11:35:00+00:00,monte carlo,1,pre,0.955,0.9991226867005235
+speed_sharpness,test_prematch,KXATPMATCH-26APR09ALCETC,tomas martin etcheverry,2026-04-09 13:30:00+00:00,monte carlo,1,pre,0.955,0.9991641004331435
+speed_sharpness,test_prematch,KXATPMATCH-26APR10ALCBUB,alexander bublik,2026-04-10 13:55:00+00:00,monte carlo,1,pre,0.905,0.9977901858962399
+speed_sharpness,test_prematch,KXATPMATCH-26APR11ALCVAC,valentin vacherot,2026-04-11 13:30:00+00:00,monte carlo,1,pre,0.9275,0.9993429675625349
+speed_sharpness,test_prematch,KXATPMATCH-26APR12ALCSIN,jannik sinner,2026-04-12 13:00:00+00:00,monte carlo,0,pre,0.475,0.40008219170100134
+speed_sharpness,test_prematch,KXATPMATCH-26APR13ALCVIR,otto virtanen,2026-04-14 14:00:00+00:00,barcelona,1,pre,0.975,0.9986731601396788
+speed_sharpness,test_prematch,KXATPMATCH-26AUG30SAFALC,roman safiullin,2026-08-31 17:30:00+00:00,us open,1,pre,0.815,0.9998304824758057
+speed_sharpness,test_prematch,KXATPMATCH-26SEP02FARALC,jaime faria,2026-09-03 00:30:00+00:00,us open,1,pre,0.915,0.9999808221053379
+speed_sharpness,test_prematch,KXATPMATCH-26SEP04YIBALC,yibing wu,2026-09-04 18:15:00+00:00,us open,1,pre,0.925,0.9997840441993042
+speed_sharpness,test_prematch,KXATPMATCH-26SEP06PAUALC,tommy paul,2026-09-06 18:00:00+00:00,us open,1,pre,0.8,0.9977768710524593
+speed_sharpness,test_prematch,KXATPMATCH-26SEP08SHEALC,ben shelton,2026-09-09 03:05:00+00:00,us open,0,pre,0.755,0.9916692733998973
+speed_sharpness,test_prematch,KXATPMATCH-26SEP28ALCMIC,alex michelsen,2026-10-01 07:40:00+00:00,tokyo,1,pre,0.85,0.9807714095787554
+speed_sharpness,test_prematch,KXATPMATCH-26OCT02ALCARN,matteo arnaldi,2026-10-03 04:30:00+00:00,tokyo,1,pre,0.925,0.9996763570582132
+speed_sharpness,test_prematch,KXATPMATCH-26OCT03ALCSHA,denis shapovalov,2026-10-04 04:00:00+00:00,tokyo,1,pre,0.885,0.9815066235479054
+speed_sharpness,test_prematch,KXATPMATCH-26OCT04ALCMUN,jaume munar,2026-10-05 07:10:00+00:00,tokyo,1,pre,0.875,0.9960888391967315
+speed_sharpness,test_prematch,KXATPMATCH-26OCT06ALCLEH,jiri lehecka,2026-10-06 09:00:00+00:00,tokyo,1,pre,0.765,0.9291516869587024
+speed_sharpness,test_prematch,KXATPMATCH-26OCT10CERALC,juan manuel cerundolo,2026-10-10 11:15:00+00:00,shanghai,1,pre,0.925,0.9976076646594944
+speed_sharpness,test_prematch,KXATPMATCH-26OCT10BERALC,zizou bergs,2026-10-12 10:00:00+00:00,shanghai,0,pre,0.925,0.9743656004746024
+speed_sharpness,test_prematch,KXATPMATCH-26OCT25KHAALC,karen khachanov,2026-10-27 14:30:00+00:00,vienna,1,pre,0.815,0.95105133291567
+speed_sharpness,test_prematch,KXATPMATCH-26OCT29BASALC,nikoloz basilashvili,2026-10-29 15:20:00+00:00,vienna,1,pre,0.895,0.997944602591146
+speed_sharpness,test_prematch,KXATPMATCH-26OCT30PAUALC,tommy paul,2026-10-30 14:35:00+00:00,vienna,1,pre,0.785,0.9595680694517795
+speed_sharpness,test_prematch,KXATPMATCH-26OCT31MEDALC,daniil medvedev,2026-10-31 14:00:00+00:00,vienna,1,pre,0.69,0.7413626657512652
+speed_sharpness,test_prematch,KXATPMATCH-26NOV01DEALC,alex de minaur,2026-11-01 13:00:00+00:00,vienna,1,pre,0.825,0.9603463276839488
+speed_sharpness,test_prematch,KXATPMATCH-26NOV04MICALC,alex michelsen,2026-11-04 18:00:00+00:00,paris,1,pre,0.83,0.9288317527018783
+speed_sharpness,test_prematch,KXATPMATCH-26NOV06FRIALC,taylor fritz,2026-11-06 18:00:00+00:00,paris,1,pre,0.735,0.9471671283557785
+speed_sharpness,test_prematch,KXATPMATCH-26NOV07RUUALC,casper ruud,2026-11-07 16:00:00+00:00,paris,1,pre,0.8325,0.9702069625494247
+speed_sharpness,test_prematch,KXATPMATCH-26NOV08SHEALC,ben shelton,2026-11-08 14:00:00+00:00,paris,1,pre,0.765,0.944655939253767
+speed_sharpness,test_prematch,KXATPMATCH-26NOV16ALCTIA,frances tiafoe,2026-11-16 13:00:00+00:00,finals,1,pre,0.885,0.9948337030599235
+speed_sharpness,test_prematch,KXATPMATCH-26NOV17ALCMED,daniil medvedev,2026-11-18 13:00:00+00:00,finals,1,pre,0.785,0.9044919135930334
+speed_sharpness,test_prematch,KXATPMATCH-26NOV17ALCCOB,flavio cobolli,2026-11-20 13:00:00+00:00,finals,1,pre,0.835,0.9991877403714424
+speed_sharpness,test_prematch,KXATPMATCH-26NOV21ALCSHE,ben shelton,2026-11-21 13:30:00+00:00,finals,1,pre,0.785,0.9837892835077993
+speed_sharpness,test_prematch,KXATPMATCH-26NOV22ZVEALC,alexander zverev,2026-11-22 17:10:00+00:00,finals,1,pre,0.65,0.8934349454599407
+all_beliefs,tune_prematch,KXATPMATCH-25JUN19ALCMUN,jaume munar,2025-06-19 11:00:00+00:00,queens,1,pre,0.955,0.9997992804594822
+all_beliefs,tune_prematch,KXATPMATCH-25JUN20ALCRIN,arthur rinderknech,2025-06-20 11:00:00+00:00,queens,1,pre,0.925,0.9992697575152216
+all_beliefs,tune_prematch,KXATPMATCH-25JUN21ALCBAU,roberto bautista agut,2025-06-21 13:10:00+00:00,queens,1,pre,0.88,0.9769714554040476
+all_beliefs,tune_prematch,KXATPMATCH-25JUN22ALCLEH,jiri lehecka,2025-06-22 13:00:00+00:00,queens,1,pre,0.7949999999999999,0.8619635051934207
+all_beliefs,tune_prematch,KXATPMATCH-25JUN30FOGALC,fabio fognini,2025-06-30 10:00:00+00:00,wimbledon,1,pre,0.97,0.9999999781173328
+all_beliefs,tune_prematch,KXATPMATCH-25JUL02TARALC,oliver tarvet,2025-07-02 10:00:00+00:00,wimbledon,1,pre,0.965,0.9999987165265181
+all_beliefs,tune_prematch,KXATPMATCH-25JUL04STRALC,jan lennard struff,2025-07-04 16:10:00+00:00,wimbledon,1,pre,0.9424999999999999,0.9964946066867346
+all_beliefs,tune_prematch,KXATPMATCH-25JUL06RUBALC,andrey rublev,2025-07-06 17:05:00+00:00,wimbledon,1,pre,0.905,0.9729583818015443
+all_beliefs,tune_prematch,KXATPMATCH-25JUL08NORALC,cameron norrie,2025-07-08 16:05:00+00:00,wimbledon,1,pre,0.915,0.9858162882174333
+all_beliefs,tune_prematch,KXATPMATCH-25JUL11FRIALC,taylor fritz,2025-07-11 12:30:00+00:00,wimbledon,1,pre,0.83,0.7054153322382934
+all_beliefs,tune_prematch,KXATPMATCH-25AUG10DZUALC,damir dzumhur,2025-08-10 19:00:00+00:00,cincinnati,1,pre,0.955,0.9999420748408978
+all_beliefs,tune_prematch,KXATPMATCH-25AUG12MEDALC,hamad medjedovic,2025-08-12 19:00:00+00:00,cincinnati,1,pre,0.85,0.9648930209676301
+all_beliefs,tune_prematch,KXATPMATCH-25AUG13NARALC,luca nardi,2025-08-14 00:25:00+00:00,cincinnati,1,pre,0.935,0.9997329110336397
+all_beliefs,tune_prematch,KXATPMATCH-25AUG15RUBALC,andrey rublev,2025-08-15 19:00:00+00:00,cincinnati,1,pre,0.8075,0.9502658847073331
+all_beliefs,tune_prematch,KXATPMATCH-25AUG16ZVEALC,alexander zverev,2025-08-16 22:25:00+00:00,cincinnati,1,pre,0.62,0.7115042830938443
+all_beliefs,tune_prematch,KXATPMATCH-25AUG18SINALC,jannik sinner,2025-08-18 19:00:00+00:00,cincinnati,1,pre,0.355,0.21754252814006414
+all_beliefs,tune_prematch,KXATPMATCH-25AUG25OPEALC,reilly opelka,2025-08-26 01:50:00+00:00,us open,1,pre,0.94,0.9999662050462576
+all_beliefs,tune_prematch,KXATPMATCH-25AUG27BELALC,mattia bellucci,2025-08-27 23:20:00+00:00,us open,1,pre,0.97,0.9999997641058295
+all_beliefs,tune_prematch,KXATPMATCH-25AUG29DARALC,luciano darderi,2025-08-29 15:30:00+00:00,us open,1,pre,0.975,0.9999999964647825
+all_beliefs,tune_prematch,KXATPMATCH-25AUG31RINALC,arthur rinderknech,2025-08-31 17:40:00+00:00,us open,1,pre,0.965,0.9999969536794894
+all_beliefs,tune_prematch,KXATPMATCH-25SEP02LEHALC,jiri lehecka,2025-09-02 17:30:00+00:00,us open,1,pre,0.935,0.9998283759255686
+all_beliefs,tune_prematch,KXATPMATCH-25SEP05DJOALC,novak djokovic,2025-09-05 19:15:00+00:00,us open,1,pre,0.7625,0.9817436710406283
+all_beliefs,tune_prematch,KXATPMATCH-25SEP25ALCBAE,sebastian baez,2025-09-25 09:05:00+00:00,tokyo,1,pre,0.975,0.9999967010073841
+all_beliefs,tune_prematch,KXATPMATCH-25SEP27ALCBER,zizou bergs,2025-09-27 08:30:00+00:00,tokyo,1,pre,0.94,0.9992495228158762
+all_beliefs,tune_prematch,KXATPMATCH-25SEP28ALCNAK,brandon nakashima,2025-09-28 08:15:00+00:00,tokyo,1,pre,0.91,0.9972791411880295
+all_beliefs,tune_prematch,KXATPMATCH-25SEP29ALCRUU,casper ruud,2025-09-29 09:00:00+00:00,tokyo,1,pre,0.885,0.9986505420887197
+all_beliefs,tune_prematch,KXATPMATCH-25SEP30ALCFRI,taylor fritz,2025-09-30 09:00:00+00:00,tokyo,1,pre,0.7675000000000001,0.9870081750953204
+all_beliefs,tune_prematch,KXATPMATCH-25OCT28ALCNOR,cameron norrie,2025-10-28 18:00:00+00:00,paris,0,pre,0.935,0.9976356867221812
+all_beliefs,tune_prematch,KXATPMATCH-25NOV09ALCDE,alex de minaur,2025-11-09 13:00:00+00:00,finals,1,pre,0.83,0.8629793716371733
+all_beliefs,tune_prematch,KXATPMATCH-25NOV11ALCFRI,taylor fritz,2025-11-11 13:00:00+00:00,finals,1,pre,0.8075,0.9124576674513483
+all_beliefs,tune_prematch,KXATPMATCH-25NOV13ALCMUS,lorenzo musetti,2025-11-13 19:30:00+00:00,finals,1,pre,0.875,0.9777646076100142
+all_beliefs,tune_prematch,KXATPMATCH-25NOV15ALCAUG,felix auger aliassime,2025-11-15 19:30:00+00:00,finals,1,pre,0.82,0.9008236401915762
+all_beliefs,tune_prematch,KXATPMATCH-25NOV16ALCSIN,jannik sinner,2025-11-16 17:00:00+00:00,finals,0,pre,0.37,0.08004023880645773
+all_beliefs,tune_prematch,KXATPMATCH-26JAN17ALCWAL,adam walton,2026-01-18 09:55:00+00:00,australian open,1,pre,0.9775,0.999997172141931
+all_beliefs,tune_prematch,KXATPMATCH-26JAN20ALCHAN,yannick hanfmann,2026-01-21 00:00:00+00:00,australian open,1,pre,0.98,0.9999998959553542
+all_beliefs,tune_prematch,KXATPMATCH-26JAN22ALCMOU,corentin moutet,2026-01-23 03:05:00+00:00,australian open,1,pre,0.97,0.999826853892612
+all_beliefs,tune_prematch,KXATPMATCH-26JAN24ALCPAU,tommy paul,2026-01-25 02:40:00+00:00,australian open,1,pre,0.895,0.9805615531321166
+all_beliefs,tune_prematch,KXATPMATCH-26JAN26ALCDE,alex de minaur,2026-01-27 09:25:00+00:00,australian open,1,pre,0.845,0.9757705755252983
+all_beliefs,tune_prematch,KXATPMATCH-26JAN29ALCZVE,alexander zverev,2026-01-30 03:45:00+00:00,australian open,1,pre,0.835,0.9682989243658628
+all_beliefs,tune_prematch,KXATPMATCH-26FEB16ALCRIN,arthur rinderknech,2026-02-17 16:30:00+00:00,doha,1,pre,0.965,0.9992317369009037
+all_beliefs,tune_prematch,KXATPMATCH-26FEB18ALCROY,valentin royer,2026-02-18 18:15:00+00:00,doha,1,pre,0.96,0.9998020014671258
+all_beliefs,tune_prematch,KXATPMATCH-26FEB19ALCKHA,karen khachanov,2026-02-19 16:30:00+00:00,doha,1,pre,0.915,0.99544065714367
+all_beliefs,tune_prematch,KXATPMATCH-26FEB20ALCRUB,andrey rublev,2026-02-20 16:30:00+00:00,doha,1,pre,0.855,0.9896754590750649
+all_beliefs,tune_prematch,KXATPMATCH-26FEB21ALCFIL,arthur fils,2026-02-21 18:00:00+00:00,doha,1,pre,0.865,0.9896356980743454
+all_beliefs,test_prematch,KXATPMATCH-26MAR06ALCDIM,grigor dimitrov,2026-03-08 00:10:00+00:00,indian wells,1,pre,0.935,0.9977411537721256
+all_beliefs,test_prematch,KXATPMATCH-26MAR09ALCRIN,arthur rinderknech,2026-03-10 01:45:00+00:00,indian wells,1,pre,0.965,0.9985808275760998
+all_beliefs,test_prematch,KXATPMATCH-26MAR10ALCRUU,casper ruud,2026-03-11 21:45:00+00:00,indian wells,1,pre,0.92,0.9946425384817359
+all_beliefs,test_prematch,KXATPMATCH-26MAR12ALCNOR,cameron norrie,2026-03-13 02:00:00+00:00,indian wells,1,pre,0.935,0.9949209481315919
+all_beliefs,test_prematch,KXATPMATCH-26MAR14ALCMED,daniil medvedev,2026-03-14 22:20:00+00:00,indian wells,0,pre,0.825,0.9078432423820642
+all_beliefs,test_prematch,KXATPMATCH-26MAR20ALCFON,joao fonseca,2026-03-21 00:20:00+00:00,miami,1,pre,0.85,0.9451631758470036
+all_beliefs,test_prematch,KXATPMATCH-26MAR22ALCKOR,sebastian korda,2026-03-22 18:50:00+00:00,miami,0,pre,0.875,0.9378033491648838
+all_beliefs,test_prematch,KXATPMATCH-26APR07ALCBAE,sebastian baez,2026-04-07 11:35:00+00:00,monte carlo,1,pre,0.955,0.9992395588341475
+all_beliefs,test_prematch,KXATPMATCH-26APR09ALCETC,tomas martin etcheverry,2026-04-09 13:30:00+00:00,monte carlo,1,pre,0.955,0.9993534342366257
+all_beliefs,test_prematch,KXATPMATCH-26APR10ALCBUB,alexander bublik,2026-04-10 13:55:00+00:00,monte carlo,1,pre,0.905,0.9981996272017462
+all_beliefs,test_prematch,KXATPMATCH-26APR11ALCVAC,valentin vacherot,2026-04-11 13:30:00+00:00,monte carlo,1,pre,0.9275,0.9994534062509755
+all_beliefs,test_prematch,KXATPMATCH-26APR12ALCSIN,jannik sinner,2026-04-12 13:00:00+00:00,monte carlo,0,pre,0.475,0.3724560054281283
+all_beliefs,test_prematch,KXATPMATCH-26APR13ALCVIR,otto virtanen,2026-04-14 14:00:00+00:00,barcelona,1,pre,0.975,0.998891065139657
+all_beliefs,test_prematch,KXATPMATCH-26AUG30SAFALC,roman safiullin,2026-08-31 17:30:00+00:00,us open,1,pre,0.815,0.9998747581957703
+all_beliefs,test_prematch,KXATPMATCH-26SEP02FARALC,jaime faria,2026-09-03 00:30:00+00:00,us open,1,pre,0.915,0.9999866568233913
+all_beliefs,test_prematch,KXATPMATCH-26SEP04YIBALC,yibing wu,2026-09-04 18:15:00+00:00,us open,1,pre,0.925,0.9998367674263311
+all_beliefs,test_prematch,KXATPMATCH-26SEP06PAUALC,tommy paul,2026-09-06 18:00:00+00:00,us open,1,pre,0.8,0.9981047269293586
+all_beliefs,test_prematch,KXATPMATCH-26SEP08SHEALC,ben shelton,2026-09-09 03:05:00+00:00,us open,0,pre,0.755,0.9929248228553396
+all_beliefs,test_prematch,KXATPMATCH-26SEP28ALCMIC,alex michelsen,2026-10-01 07:40:00+00:00,tokyo,1,pre,0.85,0.9822753909614507
+all_beliefs,test_prematch,KXATPMATCH-26OCT02ALCARN,matteo arnaldi,2026-10-03 04:30:00+00:00,tokyo,1,pre,0.925,0.9997535148019263
+all_beliefs,test_prematch,KXATPMATCH-26OCT03ALCSHA,denis shapovalov,2026-10-04 04:00:00+00:00,tokyo,1,pre,0.885,0.9834594766457342
+all_beliefs,test_prematch,KXATPMATCH-26OCT04ALCMUN,jaume munar,2026-10-05 07:10:00+00:00,tokyo,1,pre,0.875,0.9965820020834886
+all_beliefs,test_prematch,KXATPMATCH-26OCT06ALCLEH,jiri lehecka,2026-10-06 09:00:00+00:00,tokyo,1,pre,0.765,0.9315790103157728
+all_beliefs,test_prematch,KXATPMATCH-26OCT10CERALC,juan manuel cerundolo,2026-10-10 11:15:00+00:00,shanghai,1,pre,0.925,0.9980857773707246
+all_beliefs,test_prematch,KXATPMATCH-26OCT10BERALC,zizou bergs,2026-10-12 10:00:00+00:00,shanghai,0,pre,0.925,0.9766517247853252
+all_beliefs,test_prematch,KXATPMATCH-26OCT25KHAALC,karen khachanov,2026-10-27 14:30:00+00:00,vienna,1,pre,0.815,0.9549468235214789
+all_beliefs,test_prematch,KXATPMATCH-26OCT29BASALC,nikoloz basilashvili,2026-10-29 15:20:00+00:00,vienna,1,pre,0.895,0.9984420162748514
+all_beliefs,test_prematch,KXATPMATCH-26OCT30PAUALC,tommy paul,2026-10-30 14:35:00+00:00,vienna,1,pre,0.785,0.9620345821196393
+all_beliefs,test_prematch,KXATPMATCH-26OCT31MEDALC,daniil medvedev,2026-10-31 14:00:00+00:00,vienna,1,pre,0.69,0.7337166747186171
+all_beliefs,test_prematch,KXATPMATCH-26NOV01DEALC,alex de minaur,2026-11-01 13:00:00+00:00,vienna,1,pre,0.825,0.9627939551578237
+all_beliefs,test_prematch,KXATPMATCH-26NOV04MICALC,alex michelsen,2026-11-04 18:00:00+00:00,paris,1,pre,0.83,0.9317243101566162
+all_beliefs,test_prematch,KXATPMATCH-26NOV06FRIALC,taylor fritz,2026-11-06 18:00:00+00:00,paris,1,pre,0.735,0.9513494279897772
+all_beliefs,test_prematch,KXATPMATCH-26NOV07RUUALC,casper ruud,2026-11-07 16:00:00+00:00,paris,1,pre,0.8325,0.9737469677530546
+all_beliefs,test_prematch,KXATPMATCH-26NOV08SHEALC,ben shelton,2026-11-08 14:00:00+00:00,paris,1,pre,0.765,0.9491554924621644
+all_beliefs,test_prematch,KXATPMATCH-26NOV16ALCTIA,frances tiafoe,2026-11-16 13:00:00+00:00,finals,1,pre,0.885,0.996056085972896
+all_beliefs,test_prematch,KXATPMATCH-26NOV17ALCMED,daniil medvedev,2026-11-18 13:00:00+00:00,finals,1,pre,0.785,0.9078738278948807
+all_beliefs,test_prematch,KXATPMATCH-26NOV17ALCCOB,flavio cobolli,2026-11-20 13:00:00+00:00,finals,1,pre,0.835,0.9994598236855622
+all_beliefs,test_prematch,KXATPMATCH-26NOV21ALCSHE,ben shelton,2026-11-21 13:30:00+00:00,finals,1,pre,0.785,0.9866866088092489
+all_beliefs,test_prematch,KXATPMATCH-26NOV22ZVEALC,alexander zverev,2026-11-22 17:10:00+00:00,finals,1,pre,0.65,0.8966910843309048

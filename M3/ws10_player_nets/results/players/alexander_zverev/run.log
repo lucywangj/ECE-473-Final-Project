@@ -1,0 +1,34 @@
+Alexander Zverev {'tune': 10, 'test': 30, 'tune_prematch': 40, 'test_prematch': 72, 'skipped': 0} 114s
+  A: data inputs and network pass 1: Brier 0.09285
+A done in 384s: NetSpec(arch='xlarge', cutoff='pre_event', half_life=365.0, lam_head=0.01, lam_emb=0.001, lam_ctx=0.001, surface_weight=2.0, train_last_layer=False, steps=None)
+  B: learning speed and sharpness pass 1: Brier 0.08918
+  B: learning speed and sharpness pass 2: Brier 0.08918
+  B: learning speed and sharpness pass 1: Brier 0.08836
+  B: learning speed and sharpness pass 2: Brier 0.08836
+speed and sharpness -> NetSpec(arch='xlarge', cutoff='pre_event', half_life=365.0, lam_head=0.01, lam_emb=0.001, lam_ctx=0.001, surface_weight=2.0, train_last_layer=False, steps=None) Beliefs(kappa=np.float64(1.375), srv_shift=0.0, ret_shift=0.0, surface_shift=0.0, morning_shift=0.0, n0=100.0, rho=-0.375, forget=1.0, tour_pressure=np.float64(-0.25), her_pressure=np.float64(-0.25), lead_boost=0.0, trail_boost=0.0, set_lead_boost=0.0, bp_serve=0.0, bp_return=0.0)
+  C: free beliefs pass 1: Brier 0.07321
+  C: free beliefs pass 2: Brier 0.06300
+all beliefs -> NetSpec(arch='xlarge', cutoff='pre_event', half_life=365.0, lam_head=0.01, lam_emb=0.001, lam_ctx=0.001, surface_weight=2.0, train_last_layer=False, steps=None) Beliefs(kappa=1.5, srv_shift=-0.3, ret_shift=-0.1, surface_shift=0.0, morning_shift=0.0, n0=250.0, rho=0.25, forget=0.85, tour_pressure=np.float64(-0.25), her_pressure=np.float64(-0.25), lead_boost=0.05, trail_boost=0.1, set_lead_boost=0.2, bp_serve=-0.15, bp_return=0.0)
+evaluated untuned (551s)
+evaluated speed_sharpness (664s)
+evaluated all_beliefs (673s)
+             config            set checkpoints  matches  wins  brier_ours  brier_kalshi  ours_minus_kalshi_diff  ours_minus_kalshi_lo  ours_minus_kalshi_hi
+0           untuned   tune charted         all       10     4      0.0992        0.1038                 -0.0046               -0.0225                0.0178
+1           untuned   tune charted     in-play       10     4      0.0965        0.1012                 -0.0046               -0.0226                0.0177
+2           untuned   test charted         all       30    22      0.0758        0.0712                  0.0045               -0.0086                0.0200
+3           untuned   test charted     in-play       30    22      0.0737        0.0693                  0.0044               -0.0088                0.0199
+4           untuned  tune prematch   pre-match       40    28      0.1475        0.1515                 -0.0040               -0.0184                0.0087
+5           untuned  test prematch   pre-match       72    58      0.1154        0.1130                  0.0023               -0.0063                0.0117
+6   speed_sharpness   tune charted         all       10     4      0.0884        0.1038                 -0.0154               -0.0329                0.0021
+7   speed_sharpness   tune charted     in-play       10     4      0.0860        0.1012                 -0.0152               -0.0322                0.0021
+8   speed_sharpness   test charted         all       30    22      0.0750        0.0712                  0.0038               -0.0050                0.0151
+9   speed_sharpness   test charted     in-play       30    22      0.0732        0.0693                  0.0038               -0.0048                0.0150
+10  speed_sharpness  tune prematch   pre-match       40    28      0.1505        0.1515                 -0.0010               -0.0185                0.0154
+11  speed_sharpness  test prematch   pre-match       72    58      0.1109        0.1130                 -0.0021               -0.0111                0.0067
+12      all_beliefs   tune charted         all       10     4      0.0630        0.1038                 -0.0408               -0.0827                0.0030
+13      all_beliefs   tune charted     in-play       10     4      0.0612        0.1012                 -0.0400               -0.0823                0.0039
+14      all_beliefs   test charted         all       30    22      0.0917        0.0712                  0.0205                0.0091                0.0335
+15      all_beliefs   test charted     in-play       30    22      0.0880        0.0693                  0.0187                0.0075                0.0311
+16      all_beliefs  tune prematch   pre-match       40    28      0.1781        0.1515                  0.0266               -0.0319                0.0852
+17      all_beliefs  test prematch   pre-match       72    58      0.1454        0.1130                  0.0324                0.0029                0.0617
+Alexander Zverev finished in 673s

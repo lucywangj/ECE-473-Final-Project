@@ -1,0 +1,44 @@
+early-window events: 3835 (train 1053, test 2782); placebo available for 54%; Josh's NN for 2788 (train 838, test 1950)
+
+$ per event, early window (T-24h -> T-6h), base fills, no fee; CIs: bootstrap over events
+   subset period                              strategy    n  usd_per_event  ci_lo  ci_hi  vs_baseline  vs_base_lo  vs_base_hi  vs_ensemble  vs_ens_lo  vs_ens_hi  share_minutes_pulled
+      all  train            baseline: mid MM, h3 (ws3) 1053         -0.323 -0.683  0.027        0.000       0.000       0.000       -0.684     -1.025     -0.360                 0.000
+      all  train                 h2 quoting, no filter 1053         -0.380 -0.743 -0.027       -0.057      -0.179       0.062       -0.741     -1.060     -0.422                 0.000
+      all  train     filter: ensemble (our model, ws3) 1053          0.361 -0.011  0.751        0.684       0.357       1.030        0.000      0.000      0.000                 0.535
+      all  train                      filter: Elo only 1053          0.017 -0.431  0.466        0.340      -0.014       0.707       -0.344     -0.697      0.055                 0.766
+      all  train            filter: price-only placebo 1053         -0.280 -0.669  0.112        0.043      -0.187       0.268       -0.641     -0.938     -0.358                 0.096
+      all  train  filter: random direction (mean of 5) 1053         -0.303 -0.677  0.057        0.021      -0.180       0.220       -0.664     -0.937     -0.409                 0.229
+      all   test            baseline: mid MM, h3 (ws3) 2782         -0.220 -0.404 -0.044        0.000       0.000       0.000       -0.615     -0.844     -0.399                 0.000
+      all   test                 h2 quoting, no filter 2782         -0.311 -0.502 -0.133       -0.091      -0.165      -0.015       -0.706     -0.925     -0.485                 0.000
+      all   test     filter: ensemble (our model, ws3) 2782          0.395  0.186  0.612        0.615       0.405       0.852        0.000      0.000      0.000                 0.523
+      all   test                      filter: Elo only 2782          0.131 -0.092  0.369        0.352       0.131       0.586       -0.264     -0.478     -0.043                 0.806
+      all   test            filter: price-only placebo 2782         -0.058 -0.282  0.187        0.163       0.009       0.334       -0.453     -0.625     -0.282                 0.099
+      all   test  filter: random direction (mean of 5) 2782         -0.062 -0.293  0.171        0.158       0.005       0.331       -0.457     -0.632     -0.291                 0.316
+nn_linked  train            baseline: mid MM, h3 (ws3)  838         -0.326 -0.724  0.062        0.000       0.000       0.000       -0.642     -1.021     -0.273                 0.000
+nn_linked  train                 h2 quoting, no filter  838         -0.375 -0.750  0.017       -0.049      -0.189       0.092       -0.691     -1.050     -0.345                 0.000
+nn_linked  train     filter: ensemble (our model, ws3)  838          0.316 -0.117  0.785        0.642       0.279       1.027        0.000      0.000      0.000                 0.543
+nn_linked  train                      filter: Elo only  838         -0.040 -0.552  0.508        0.286      -0.118       0.707       -0.356     -0.792      0.122                 0.775
+nn_linked  train            filter: price-only placebo  838         -0.310 -0.749  0.149        0.016      -0.237       0.263       -0.626     -0.973     -0.301                 0.104
+nn_linked  train  filter: random direction (mean of 5)  838         -0.314 -0.743  0.110        0.012      -0.222       0.224       -0.630     -0.945     -0.334                 0.263
+nn_linked  train  filter: Josh's serve NN (pretrained)  838          0.344 -0.108  0.852        0.670       0.275       1.085        0.027     -0.302      0.353                 0.661
+nn_linked  train  filter: Josh's serve NN (fine-tuned)  838          0.383 -0.077  0.887        0.709       0.329       1.108        0.067     -0.274      0.403                 0.661
+nn_linked  train ws11 config (h3, 8c): Josh's serve NN  838          0.469  0.075  0.905        0.795       0.486       1.129        0.153     -0.165      0.487                 0.415
+nn_linked  train        ws11 config (h3, 8c): ensemble  838          0.145 -0.252  0.552        0.471       0.200       0.751       -0.171     -0.389      0.019                 0.223
+nn_linked   test            baseline: mid MM, h3 (ws3) 1950         -0.088 -0.286  0.108        0.000       0.000       0.000       -0.606     -0.879     -0.347                 0.000
+nn_linked   test                 h2 quoting, no filter 1950         -0.113 -0.316  0.093       -0.025      -0.107       0.058       -0.630     -0.919     -0.359                 0.000
+nn_linked   test     filter: ensemble (our model, ws3) 1950          0.518  0.265  0.789        0.606       0.335       0.881        0.000      0.000      0.000                 0.508
+nn_linked   test                      filter: Elo only 1950          0.407  0.138  0.685        0.494       0.238       0.759       -0.111     -0.371      0.156                 0.803
+nn_linked   test            filter: price-only placebo 1950          0.184 -0.084  0.464        0.272       0.065       0.497       -0.333     -0.528     -0.140                 0.102
+nn_linked   test  filter: random direction (mean of 5) 1950          0.155 -0.108  0.421        0.243       0.042       0.452       -0.363     -0.569     -0.181                 0.378
+nn_linked   test  filter: Josh's serve NN (pretrained) 1950          0.423  0.172  0.698        0.511       0.239       0.804       -0.094     -0.289      0.109                 0.676
+nn_linked   test  filter: Josh's serve NN (fine-tuned) 1950          0.429  0.165  0.705        0.516       0.238       0.803       -0.089     -0.288      0.104                 0.666
+nn_linked   test ws11 config (h3, 8c): Josh's serve NN 1950          0.326  0.121  0.555        0.414       0.185       0.652       -0.191     -0.361     -0.016                 0.439
+nn_linked   test        ws11 config (h3, 8c): ensemble 1950          0.378  0.162  0.598        0.466       0.248       0.702       -0.139     -0.245     -0.033                 0.207
+
+Brier on NN-linked test events (all with a Kalshi mid at T-24h); minus Kalshi with 95% CI
+                    forecast    n  brier  minus_kalshi   ci_lo  ci_hi
+         Kalshi mid at T-24h 1419 0.2058        0.0000  0.0000 0.0000
+                    ensemble 1419 0.2088        0.0029 -0.0005 0.0062
+                         Elo 1419 0.2862        0.0804  0.0669 0.0935
+Josh's serve NN (pretrained) 1419 0.2148        0.0089  0.0034 0.0145
+Josh's serve NN (fine-tuned) 1419 0.2149        0.0091  0.0037 0.0147

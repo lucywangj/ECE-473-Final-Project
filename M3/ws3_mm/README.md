@@ -240,7 +240,7 @@ were selected and are biased upward:
 
 **Bottom line for the headline.** The out-of-sample result (+$0.60/event on the test period) holds,
 but most of it comes from Mar–Jul 2026. Treat the late-2026 size (+$0.2–0.3/event) as the current
-estimate. `M3/ws13_forward/` has a frozen protocol for confirming the edge on 2027 events.
+estimate. `M3/ws21_forward/` has a frozen protocol for confirming the edge on 2027 events.
 
 ### Segments (`results/test_segments.csv`, `results/test_fill_markouts.csv`)
 

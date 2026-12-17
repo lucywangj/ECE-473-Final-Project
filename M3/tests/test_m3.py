@@ -36,7 +36,7 @@ def test_mm_fills_only_on_real_trades_and_settles():
 
 
 def test_odds_name_parsing_and_join():
-    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "ws4_odds"))
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "ws12_odds"))
     from odds import _td_name, join_odds
     assert _td_name("De Minaur A.") == ("de minaur", "a")
     assert _td_name("Struff J.L.") == ("struff", "j")
@@ -58,7 +58,7 @@ def test_odds_name_parsing_and_join():
 
 
 def test_edges_recovery_hours_and_surface_openers():
-    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "ws8_edges"))
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "ws16_edges"))
     import numpy as np
     from build import recovery_hours, surface_openers
     from venues import canon, local_hour
@@ -77,7 +77,7 @@ def test_edges_recovery_hours_and_surface_openers():
 
 
 def test_late_finish_rule_and_polymarket_end():
-    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "ws8_edges"))
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "ws16_edges"))
     import numpy as np
     from confirm import late_finish
     from pm_end import detect_end
@@ -94,8 +94,8 @@ def test_late_finish_rule_and_polymarket_end():
 def test_slam_weather_fit_and_betting():
     import importlib.util
     import numpy as np
-    f = Path(__file__).resolve().parents[1] / "ws10_slam_weather/analyze.py"
-    spec = importlib.util.spec_from_file_location("ws10_analyze", f)  # other ws also have analyze.py
+    f = Path(__file__).resolve().parents[1] / "ws18_slam_weather/analyze.py"
+    spec = importlib.util.spec_from_file_location("ws18_analyze", f)  # other ws also have analyze.py
     A = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(A)
     rng = np.random.default_rng(1)
@@ -111,16 +111,16 @@ def test_slam_weather_fit_and_betting():
 
 def test_screen_name_keys_and_bh():
     import importlib.util
-    root = Path(__file__).resolve().parents[1] / "ws11_screen"
+    root = Path(__file__).resolve().parents[1] / "ws19_screen"
     sys.path.insert(0, str(root))
-    spec = importlib.util.spec_from_file_location("ws11_build", root / "build.py")
+    spec = importlib.util.spec_from_file_location("ws19_build", root / "build.py")
     Bm = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(Bm)
     keys = Bm._tml_keys("Roberto Bautista Agut")
     assert ("bautista", "r") in keys and ("bautistaagut", "r") in keys
     assert Bm._odds_key("Bautista R.") == ("bautista", "r")
     assert Bm._odds_key("O Connell C.")[0] in {k for k, _ in Bm._tml_keys("Christopher O'Connell")}
-    spec = importlib.util.spec_from_file_location("ws11_analyze", root / "analyze.py")
+    spec = importlib.util.spec_from_file_location("ws19_analyze", root / "analyze.py")
     An = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(An)
     # BH at q = 0.10 over 4 tests: thresholds .025 .05 .075 .10 -> the two smallest pass
@@ -130,9 +130,9 @@ def test_screen_name_keys_and_bh():
 def test_stage2_holm_and_fee():
     import importlib.util
     import numpy as np
-    root = Path(__file__).resolve().parents[1] / "ws11_screen"
+    root = Path(__file__).resolve().parents[1] / "ws19_screen"
     sys.path.insert(0, str(root))
-    spec = importlib.util.spec_from_file_location("ws11_stage2", root / "stage2.py")
+    spec = importlib.util.spec_from_file_location("ws19_stage2", root / "stage2.py")
     S = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(S)
     # Holm over 3: 0.01 <= 0.05/3 passes, 0.03 > 0.05/2 stops

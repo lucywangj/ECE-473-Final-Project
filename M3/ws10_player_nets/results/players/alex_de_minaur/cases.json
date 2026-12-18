@@ -1,0 +1,15 @@
+{
+ "counts": {
+  "tune": 20,
+  "test": 10,
+  "tune_prematch": 47,
+  "test_prematch": 50,
+  "skipped": 1
+ },
+ "skipped": [
+  [
+   "KXATPMATCH-26JAN20MEDDE",
+   "no feasible alignment"
+  ]
+ ]
+}

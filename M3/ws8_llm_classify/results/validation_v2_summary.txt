@@ -1,0 +1,16 @@
+n = 46 of 50 labelled; usage {"items": 50, "labelled": 46, "request_errors": 0, "input_tokens": 10189, "output_tokens": 2836, "usd": 0.02040375}
+per item: 204 input, 57 output tokens, $0.00041
+
+fitness     agree 0.76  kappa +0.56  (nonzero: hand 16, gpt 16)
+form        agree 0.98  kappa +0.79  (nonzero: hand 2, gpt 3)
+fatigue     agree 1.00  kappa +nan  (nonzero: hand 0, gpt 0)
+is_new      agree 0.96  kappa +0.91  (nonzero: hand 27, gpt 27)
+practice    agree 0.98  kappa +0.00  (nonzero: hand 0, gpt 1)
+motivation  agree 0.98  kappa +0.66  (nonzero: hand 2, gpt 1)
+mental      agree 0.98  kappa +0.79  (nonzero: hand 2, gpt 3)
+schedule    agree 1.00  kappa +nan  (nonzero: hand 0, gpt 0)
+offcourt    agree 1.00  kappa +nan  (nonzero: hand 0, gpt 0)
+hype        agree 0.96  kappa +0.00  (nonzero: hand 2, gpt 0)
+conditions  agree 0.96  kappa +0.73  (nonzero: hand 3, gpt 5)
+coaching    agree 1.00  kappa +nan  (nonzero: hand 0, gpt 0)
+bad news (current_problem|withdrawal): agree 0.91 kappa +0.67

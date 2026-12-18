@@ -1,0 +1,33 @@
+{
+  "step": 8000,
+  "train_loss": 0.7729545748233795,
+  "tokens": 87720624,
+  "minutes": 27.06952033440272,
+  "final": true,
+  "tml_ll": 0.6254099143202569,
+  "tml_ll_all": 0.6584301354233676,
+  "n_tml": 4189,
+  "args": {
+    "name": "exp1_tml_noctx",
+    "preset": "s",
+    "steps": 8000,
+    "lr": 0.003,
+    "wd": 0.1,
+    "dropout": 0.0,
+    "warmup": 200,
+    "w_ctx": 0.0,
+    "w_aux": 0.05,
+    "p_mcp": 0.0,
+    "tml_batch": 64,
+    "mcp_batch": 6,
+    "window": 2048,
+    "eval_every": 500,
+    "eval_mcp_matches": 300,
+    "seed": 0,
+    "corpus": "/Users/lucyj/ECE-473-Final-Project/M3/cache/ws5_corpus",
+    "no_eval": false,
+    "device": "mps"
+  },
+  "non_embedding_params": 1180928,
+  "total_params": 1505536
+}

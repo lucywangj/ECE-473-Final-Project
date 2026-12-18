@@ -1,0 +1,35 @@
+Taylor Fritz {'tune': 17, 'test': 10, 'tune_prematch': 50, 'test_prematch': 50, 'skipped': 0} 115s
+  A: data inputs and network pass 1: Brier 0.07765
+A done in 274s: NetSpec(arch='small', cutoff='pre_event', half_life=365.0, lam_head=0.01, lam_emb=0.001, lam_ctx=0.001, surface_weight=1.0, train_last_layer=False, steps=100)
+  B: learning speed and sharpness pass 1: Brier 0.06644
+  B: learning speed and sharpness pass 2: Brier 0.06623
+  B: learning speed and sharpness pass 3: Brier 0.06623
+  B: learning speed and sharpness pass 1: Brier 0.06558
+  B: learning speed and sharpness pass 2: Brier 0.06558
+speed and sharpness -> NetSpec(arch='small', cutoff='pre_event', half_life=365.0, lam_head=0.01, lam_emb=0.001, lam_ctx=0.001, surface_weight=1.0, train_last_layer=False, steps=100) Beliefs(kappa=np.float64(1.875), srv_shift=0.0, ret_shift=0.0, surface_shift=0.0, morning_shift=0.0, n0=np.float64(145.0), rho=0.0, forget=1.0, tour_pressure=np.float64(-0.25), her_pressure=1.0, lead_boost=0.0, trail_boost=0.0, set_lead_boost=0.0, bp_serve=0.0, bp_return=0.0)
+  C: free beliefs pass 1: Brier 0.06088
+  C: free beliefs pass 2: Brier 0.05807
+all beliefs -> NetSpec(arch='small', cutoff='pre_event', half_life=365.0, lam_head=0.01, lam_emb=0.001, lam_ctx=0.001, surface_weight=1.0, train_last_layer=False, steps=100) Beliefs(kappa=np.float64(1.875), srv_shift=-0.1, ret_shift=0.0, surface_shift=0.0, morning_shift=0.1, n0=250.0, rho=0.25, forget=1.0, tour_pressure=0.5, her_pressure=0.0, lead_boost=0.05, trail_boost=-0.05, set_lead_boost=0.2, bp_serve=0.0, bp_return=-0.15)
+evaluated untuned (586s)
+evaluated speed_sharpness (600s)
+evaluated all_beliefs (609s)
+             config            set checkpoints  matches  wins  brier_ours  brier_kalshi  ours_minus_kalshi_diff  ours_minus_kalshi_lo  ours_minus_kalshi_hi
+0           untuned   tune charted         all       17    11      0.0778        0.0748                  0.0030               -0.0245                0.0274
+1           untuned   tune charted     in-play       17    11      0.0746        0.0718                  0.0028               -0.0233                0.0260
+2           untuned   test charted         all       10     7      0.1326        0.1136                  0.0190               -0.0183                0.0605
+3           untuned   test charted     in-play       10     7      0.1304        0.1117                  0.0187               -0.0185                0.0609
+4           untuned  tune prematch   pre-match       50    36      0.1628        0.1376                  0.0251               -0.0027                0.0517
+5           untuned  test prematch   pre-match       50    37      0.1916        0.1879                  0.0037               -0.0225                0.0287
+6   speed_sharpness   tune charted         all       17    11      0.0656        0.0748                 -0.0092               -0.0307                0.0112
+7   speed_sharpness   tune charted     in-play       17    11      0.0627        0.0718                 -0.0091               -0.0292                0.0101
+8   speed_sharpness   test charted         all       10     7      0.1314        0.1136                  0.0178               -0.0232                0.0756
+9   speed_sharpness   test charted     in-play       10     7      0.1295        0.1117                  0.0178               -0.0226                0.0754
+10  speed_sharpness  tune prematch   pre-match       50    36      0.1462        0.1376                  0.0086               -0.0200                0.0384
+11  speed_sharpness  test prematch   pre-match       50    37      0.1926        0.1879                  0.0047               -0.0230                0.0347
+12      all_beliefs   tune charted         all       17    11      0.0581        0.0748                 -0.0168               -0.0415                0.0067
+13      all_beliefs   tune charted     in-play       17    11      0.0546        0.0718                 -0.0172               -0.0405                0.0050
+14      all_beliefs   test charted         all       10     7      0.1206        0.1136                  0.0070               -0.0501                0.0847
+15      all_beliefs   test charted     in-play       10     7      0.1183        0.1117                  0.0066               -0.0500                0.0845
+16      all_beliefs  tune prematch   pre-match       50    36      0.1434        0.1376                  0.0058               -0.0251                0.0368
+17      all_beliefs  test prematch   pre-match       50    37      0.2058        0.1879                  0.0179               -0.0140                0.0529
+Taylor Fritz finished in 609s

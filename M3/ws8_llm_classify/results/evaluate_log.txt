@@ -1,0 +1,84 @@
+== 1. coverage (events with a valid book at H) ==
+horizon split  events  valid_mid  any_unit  any_bad_new  any_recovered  any_mental_neg  nonzero_d_bad_new
+    H24   fit    1380        555       384           52             25              25                 52
+    H24   val    1389        752       421           40             20              24                 40
+    H24  test    1123        611       409           56             28              19                 56
+    H24   all    3892       1918      1214          148             73              68                148
+      T   fit    1380       1380       870          117             68              63                115
+      T   val    1389       1389       727           74             38              41                 74
+      T  test    1123       1123       677           99             51              43                 98
+      T   all    3892       3892      2274          290            157             147                287
+
+== 2. primary tests (Bonferroni alpha = 0.0083, applies to base = market) ==
+horizon         base       signal    n  n_nonzero  coef_per_sd   ci_lo  ci_hi  lr_stat  p_value  bonferroni_sig
+    H24       market    d_bad_new 1918        148       0.1033 -0.0753 0.2819   1.4917   0.2220           False
+    H24       market  d_recovered 1918         73       0.0019 -0.1306 0.1344   0.0009   0.9763           False
+    H24       market d_mental_neg 1918         68       0.0003 -0.1096 0.1102   0.0000   0.9948           False
+    H24 market+model    d_bad_new 1918        148       0.0933 -0.0851 0.2717   1.2112   0.2711           False
+    H24 market+model  d_recovered 1918         73      -0.0017 -0.1359 0.1324   0.0008   0.9780           False
+    H24 market+model d_mental_neg 1918         68      -0.0010 -0.1108 0.1087   0.0004   0.9838           False
+      T       market    d_bad_new 3892        287       0.1320  0.0015 0.2624   5.0569   0.0245           False
+      T       market  d_recovered 3892        155      -0.0014 -0.0821 0.0793   0.0016   0.9678           False
+      T       market d_mental_neg 3892        143       0.0470 -0.0308 0.1249   1.4206   0.2333           False
+      T market+model    d_bad_new 3892        287       0.1264 -0.0036 0.2564   4.6517   0.0310           False
+      T market+model  d_recovered 3892        155      -0.0053 -0.0869 0.0762   0.0168   0.8969           False
+      T market+model d_mental_neg 3892        143       0.0467 -0.0314 0.1248   1.3880   0.2387           False
+
+== 3. ablations: validation (Apr-Jul 2026) delta log-loss vs market+model ==
+horizon         config  n_fit  n_val  val_ll  val_delta_vs_base   ci_lo   ci_hi
+    H24           base    555    752  0.5840             0.0000  0.0000  0.0000
+    H24       +fitness    555    752  0.5851             0.0011 -0.0044  0.0062
+    H24          +form    555    752  0.5863             0.0023 -0.0027  0.0070
+    H24        +mental    555    752  0.5872             0.0032 -0.0010  0.0084
+    H24    +motivation    555    752  0.5848             0.0008 -0.0021  0.0039
+    H24    +conditions    555    752  0.5836            -0.0004 -0.0009 -0.0001
+    H24     +attention    555    752  0.5843             0.0003 -0.0014  0.0019
+    H24            all    555    752  0.5923             0.0082  0.0009  0.0158
+    H24    all-fitness    555    752  0.5910             0.0070  0.0003  0.0139
+    H24       all-form    555    752  0.5928             0.0087  0.0014  0.0167
+    H24     all-mental    555    752  0.5901             0.0061 -0.0011  0.0134
+    H24 all-motivation    555    752  0.5907             0.0067 -0.0009  0.0139
+    H24 all-conditions    555    752  0.5895             0.0054 -0.0022  0.0128
+    H24  all-attention    555    752  0.5923             0.0083  0.0006  0.0163
+      T           base   1380   1389  0.6020             0.0000  0.0000  0.0000
+      T       +fitness   1380   1389  0.6018            -0.0002 -0.0006  0.0002
+      T          +form   1380   1389  0.6022             0.0003 -0.0005  0.0010
+      T        +mental   1380   1389  0.6031             0.0012 -0.0008  0.0036
+      T    +motivation   1380   1389  0.6021             0.0002 -0.0012  0.0016
+      T    +conditions   1380   1389  0.6021             0.0001 -0.0000  0.0003
+      T     +attention   1380   1389  0.6027             0.0007 -0.0011  0.0026
+      T            all   1380   1389  0.6056             0.0037  0.0004  0.0072
+      T    all-fitness   1380   1389  0.6054             0.0035  0.0006  0.0067
+      T       all-form   1380   1389  0.6042             0.0023 -0.0008  0.0057
+      T     all-mental   1380   1389  0.6048             0.0028 -0.0001  0.0059
+      T all-motivation   1380   1389  0.6053             0.0034  0.0005  0.0066
+      T all-conditions   1380   1389  0.6056             0.0036  0.0003  0.0072
+      T  all-attention   1380   1389  0.6040             0.0020 -0.0004  0.0049
+H24: winner +conditions -> TEST (Aug-Nov, n=611) delta vs market+model -0.0000 [-0.0002, +0.0001]; vs market +0.0013 [-0.0058, +0.0086]
+T: winner +fitness -> TEST (Aug-Nov, n=1123) delta vs market+model -0.0002 [-0.0008, +0.0004]; vs market +0.0002 [-0.0012, +0.0016]
+
+== 4. MM early window, test period (plan: T-24h winner = +conditions) ==
+          variant                        strategy  val_pnl  test_n                            test              diff_vs_model_only  share_test_events_changed
+       model_only mid|h1|sk0.05|inv100|d0.04-pull 0.955053     611  (0.062062, -0.385982, 0.51748)                 (0.0, 0.0, 0.0)                        0.0
+model++conditions mid|h1|sk0.05|inv100|d0.04-pull 0.955186     611 (0.061408, -0.386396, 0.516203)     (-0.000655, -0.001964, 0.0)                        1.0
+        placebo_0 mid|h1|sk0.05|inv100|d0.04-pull 0.951077     611 (0.067463, -0.380367, 0.526639)       (0.005401, 0.0, 0.016203)                        1.0
+        placebo_1 mid|h1|sk0.05|inv100|d0.04-pull 0.955053     611  (0.062062, -0.385982, 0.51748)                 (0.0, 0.0, 0.0)                        1.0
+        placebo_2 mid|h1|sk0.05|inv100|d0.04-pull 0.953604     611 (0.062062, -0.391715, 0.516285)      (0.0, -0.016203, 0.016203)                        1.0
+        placebo_3 mid|h1|sk0.05|inv100|d0.02-pull 0.967886     611 (0.071964, -0.374351, 0.541478) (0.009902, -0.066662, 0.119987)                        1.0
+        placebo_4 mid|h1|sk0.05|inv100|d0.04-pull 0.959854     611 (0.079738, -0.366884, 0.537528)       (0.017676, 0.0, 0.040262)                        1.0
+        placebo_5 mid|h1|sk0.05|inv100|d0.04-pull 0.955053     611  (0.062062, -0.385982, 0.51748)                 (0.0, 0.0, 0.0)                        1.0
+        placebo_6 mid|h1|sk0.05|inv100|d0.04-pull 0.955053     611  (0.062062, -0.385982, 0.51748)                 (0.0, 0.0, 0.0)                        1.0
+        placebo_7 mid|h1|sk0.05|inv100|d0.04-pull 0.934056     611 (0.062062, -0.391715, 0.516285)      (0.0, -0.016203, 0.016203)                        1.0
+        placebo_8 mid|h1|sk0.05|inv100|d0.04-pull 0.953378     611 (0.053388, -0.392085, 0.511155)     (-0.008674, -0.026023, 0.0)                        1.0
+        placebo_9 mid|h1|sk0.05|inv100|d0.04-pull 0.952793     611 (0.065581, -0.381775, 0.520312)  (0.003519, -0.001964, 0.01252)                        1.0
+
+== rare fields (descriptive) ==
+horizon        field  events_any_side  events_nonzero_diff
+    H24 practice_any               48                   48
+    H24     schedule               85                   85
+    H24     offcourt               41                   41
+    H24     coaching              100                   97
+      T practice_any               56                   55
+      T     schedule              105                  103
+      T     offcourt               48                   48
+      T     coaching              112                  107

@@ -1,0 +1,31 @@
+{
+ "counts": {
+  "tune": 21,
+  "test": 22,
+  "tune_prematch": 46,
+  "test_prematch": 59,
+  "skipped": 5
+ },
+ "skipped": [
+  [
+   "KXATPMATCH-25JUN18HALMED",
+   "no feasible alignment"
+  ],
+  [
+   "KXATPMATCH-25JUL23MEDOPE",
+   "no feasible alignment"
+  ],
+  [
+   "KXATPMATCH-26JAN24MEDTIE",
+   "no feasible alignment"
+  ],
+  [
+   "KXATPMATCH-26MAY15SINMED",
+   "no feasible alignment"
+  ],
+  [
+   "KXATPMATCH-26JUN11MEDBOO",
+   "no feasible alignment"
+  ]
+ ]
+}

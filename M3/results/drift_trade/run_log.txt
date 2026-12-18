@@ -1,0 +1,85 @@
+events with a book at T-24h and T-6h: 1934 (train 503, test 1431); median spread at T-24h 1c
+
+== Threshold chosen on train; TEST period, cents per contract (95% CI) ==
+  threshold period           exit  n_trades  pnl_cents  ci_lo  ci_hi
+      0.02   test         exit_T       905      -4.03  -4.43  -3.61
+      0.04   test      exit_T-6h       599      -3.76  -4.02  -3.50
+      0.08   test hold_to_settle       225       2.83  -3.23   8.92
+
+== Frictionless (mid-to-mid, no fees), test period: the signal before costs ==
+  threshold period                  exit  n_trades  pnl_cents  ci_lo  ci_hi
+      0.00   test frictionless_mid_T-6h      1261       0.12  -0.11   0.33
+      0.00   test    frictionless_mid_T      1261       0.14  -0.24   0.49
+      0.02   test frictionless_mid_T-6h       905       0.16  -0.11   0.39
+      0.02   test    frictionless_mid_T       905       0.20  -0.21   0.61
+      0.04   test frictionless_mid_T-6h       599       0.47   0.20   0.73
+      0.04   test    frictionless_mid_T       599       0.45  -0.07   0.98
+      0.06   test frictionless_mid_T-6h       364       0.44   0.09   0.79
+      0.06   test    frictionless_mid_T       364       0.35  -0.29   1.02
+      0.08   test frictionless_mid_T-6h       225       0.51   0.04   0.99
+      0.08   test    frictionless_mid_T       225       0.29  -0.62   1.22
+      0.10   test frictionless_mid_T-6h       137       0.46  -0.26   1.11
+      0.10   test    frictionless_mid_T       137       0.53  -0.64   1.72
+
+== Full grid ==
+  threshold period                  exit  n_trades  pnl_cents  ci_lo  ci_hi
+      0.00  train             exit_T-6h       446      -3.71  -4.06  -3.34
+      0.00  train                exit_T       446      -4.28  -4.91  -3.67
+      0.00  train        hold_to_settle       446      -2.32  -6.30   1.61
+      0.00  train frictionless_mid_T-6h       446       0.53   0.17   0.90
+      0.00  train    frictionless_mid_T       446       0.10  -0.52   0.73
+      0.00   test             exit_T-6h      1261      -4.03  -4.28  -3.83
+      0.00   test                exit_T      1261      -4.06  -4.44  -3.71
+      0.00   test        hold_to_settle      1261      -1.78  -4.20   0.63
+      0.00   test frictionless_mid_T-6h      1261       0.12  -0.11   0.33
+      0.00   test    frictionless_mid_T      1261       0.14  -0.24   0.49
+      0.02  train             exit_T-6h       310      -3.49  -3.91  -3.04
+      0.02  train                exit_T       310      -4.14  -4.91  -3.40
+      0.02  train        hold_to_settle       310      -2.29  -7.27   2.40
+      0.02  train frictionless_mid_T-6h       310       0.78   0.36   1.25
+      0.02  train    frictionless_mid_T       310       0.29  -0.46   1.04
+      0.02   test             exit_T-6h       905      -4.01  -4.27  -3.79
+      0.02   test                exit_T       905      -4.03  -4.43  -3.61
+      0.02   test        hold_to_settle       905      -1.28  -4.20   1.76
+      0.02   test frictionless_mid_T-6h       905       0.16  -0.11   0.39
+      0.02   test    frictionless_mid_T       905       0.20  -0.21   0.61
+      0.04  train             exit_T-6h       215      -3.13  -3.70  -2.49
+      0.04  train                exit_T       215      -4.24  -5.16  -3.34
+      0.04  train        hold_to_settle       215      -0.43  -6.48   5.17
+      0.04  train frictionless_mid_T-6h       215       1.17   0.58   1.83
+      0.04  train    frictionless_mid_T       215       0.25  -0.65   1.16
+      0.04   test             exit_T-6h       599      -3.76  -4.02  -3.50
+      0.04   test                exit_T       599      -3.82  -4.34  -3.29
+      0.04   test        hold_to_settle       599      -0.16  -3.96   3.66
+      0.04   test frictionless_mid_T-6h       599       0.47   0.20   0.73
+      0.04   test    frictionless_mid_T       599       0.45  -0.07   0.98
+      0.06  train             exit_T-6h       138      -3.32  -3.98  -2.64
+      0.06  train                exit_T       138      -4.51  -5.70  -3.45
+      0.06  train        hold_to_settle       138      -0.17  -7.37   7.19
+      0.06  train frictionless_mid_T-6h       138       1.10   0.41   1.83
+      0.06  train    frictionless_mid_T       138       0.09  -1.12   1.21
+      0.06   test             exit_T-6h       364      -3.80  -4.14  -3.45
+      0.06   test                exit_T       364      -3.93  -4.55  -3.27
+      0.06   test        hold_to_settle       364       0.14  -4.60   4.85
+      0.06   test frictionless_mid_T-6h       364       0.44   0.09   0.79
+      0.06   test    frictionless_mid_T       364       0.35  -0.29   1.02
+      0.08  train             exit_T-6h        86      -3.31  -4.11  -2.33
+      0.08  train                exit_T        86      -4.72  -6.19  -3.31
+      0.08  train        hold_to_settle        86       1.22  -7.98  10.54
+      0.08  train frictionless_mid_T-6h        86       1.22   0.38   2.23
+      0.08  train    frictionless_mid_T        86       0.02  -1.45   1.53
+      0.08   test             exit_T-6h       225      -3.76  -4.22  -3.28
+      0.08   test                exit_T       225      -4.03  -4.95  -3.08
+      0.08   test        hold_to_settle       225       2.83  -3.23   8.92
+      0.08   test frictionless_mid_T-6h       225       0.51   0.04   0.99
+      0.08   test    frictionless_mid_T       225       0.29  -0.62   1.22
+      0.10  train             exit_T-6h        55      -3.15  -4.26  -1.66
+      0.10  train                exit_T        55      -4.79  -6.62  -2.92
+      0.10  train        hold_to_settle        55      -4.18 -15.00   6.59
+      0.10  train frictionless_mid_T-6h        55       1.36   0.21   2.97
+      0.10  train    frictionless_mid_T        55      -0.09  -1.98   1.88
+      0.10   test             exit_T-6h       137      -3.82  -4.53  -3.16
+      0.10   test                exit_T       137      -3.86  -5.05  -2.65
+      0.10   test        hold_to_settle       137      -0.03  -7.28   7.73
+      0.10   test frictionless_mid_T-6h       137       0.46  -0.26   1.11
+      0.10   test    frictionless_mid_T       137       0.53  -0.64   1.72

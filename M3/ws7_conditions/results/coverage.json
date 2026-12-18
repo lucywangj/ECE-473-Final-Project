@@ -1,0 +1,13 @@
+{
+  "events": 4538,
+  "outdoor": 3826,
+  "with_forecast": 3826,
+  "hot_daily": 1469,
+  "hot_start": 998,
+  "night": 1174,
+  "with_mid24": 2364,
+  "prev_within_96h_T": 2972,
+  "prev_within_96h_T24": 2637,
+  "d_late_nonzero_T": 411,
+  "d_consec_nonzero_T": 743
+}

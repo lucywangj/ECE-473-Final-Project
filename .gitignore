@@ -5,10 +5,8 @@ __pycache__/
 .pytest_cache/
 data/tennismylife/
 M2/site/index.html
-data/kalshi/
-M3/cache/
-data/news/
 M3/ws3_mm/cache/
+<<<<<<< HEAD
 data/odds/
 M3/ws12_odds/cache_joined.pkl
 data/polymarket/
@@ -22,3 +20,9 @@ M3/ws18_slam_weather/cache/
 M3/ws19_screen/cache/
 M3/ws20_mm_general/cache/
 report/
+=======
+.env
+data/bluesky/
+data/weather/
+data/llm_cache/
+>>>>>>> origin/lucy/modifications

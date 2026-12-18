@@ -1,0 +1,121 @@
+/Users/lucyj/ECE-473-Final-Project/M3/ws4_bluesky/analyze.py:181: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  last = np.where(k > 0, times[np.maximum(k - 1, 0)], np.datetime64("NaT"))
+events 4538; posts 80255 on 3433 events; injury-keyword posts 2326 on 667 events
+
+== Coverage ==
+    events  any_post  any_injury_post  median_posts
+0    4538      3433              667           4.0
+
+== Does a Bluesky signal explain the market's error at T? (in-sample) ==
+     signal  coef_per_sd  lr_stat  p_value  bonferroni_sig
+0  d_all48       0.0294   0.6149   0.4330           False
+1   d_all6       0.0209   0.3039   0.5814           False
+2  d_inj48       0.0418   1.2487   0.2638           False
+3   d_inj6       0.0159   0.1736   0.6769           False
+
+== Market + Bluesky signals, walk-forward (Δ log-loss vs market) ==
+       n  dlogloss_vs_market   ci_lo   ci_hi
+0  3892              0.0016  0.0004  0.0029
+
+== After the first injury-keyword post: Kalshi mid move against the flagged player ==
+   horizon       at    n  mean_move_against_flagged   ci_lo   ci_hi
+0     30m     post  316                    -0.0012 -0.0071  0.0042
+1     30m  placebo  467                    -0.0012 -0.0035  0.0006
+2      2h     post  328                    -0.0042 -0.0129  0.0044
+3      2h  placebo  478                    -0.0023 -0.0059  0.0012
+4     toT     post  335                    -0.0149 -0.0271 -0.0030
+5     toT  placebo  484                    -0.0052 -0.0116  0.0007
+
+== Market making: news-pull variants, all (gain in $/event vs same strategy without news) ==
+window           base period              variant    n  gain_vs_no_news  ci_lo  ci_hi  share_events_changed
+ early a_baseline_mid   test         burst10_pull 2780            0.003 -0.019  0.024                 0.008
+ early a_baseline_mid   test burst10_pull_placebo 2780            0.000  0.000  0.000                 0.000
+ early a_baseline_mid   test          burst3_pull 2780            0.027 -0.008  0.063                 0.024
+ early a_baseline_mid   test  burst3_pull_placebo 2780            0.000 -0.017  0.016                 0.007
+ early a_baseline_mid   test           inj_pull15 2780           -0.004 -0.017  0.004                 0.003
+ early a_baseline_mid   test   inj_pull15_placebo 2780           -0.001 -0.002  0.001                 0.002
+ early a_baseline_mid   test          inj_pull180 2780            0.013 -0.018  0.043                 0.013
+ early a_baseline_mid   test  inj_pull180_placebo 2780            0.002 -0.028  0.029                 0.008
+ early a_baseline_mid   test           inj_pull60 2780           -0.008 -0.032  0.011                 0.005
+ early a_baseline_mid   test   inj_pull60_placebo 2780           -0.005 -0.024  0.011                 0.005
+ early a_baseline_mid  train         burst10_pull 1026            0.002 -0.018  0.023                 0.007
+ early a_baseline_mid  train burst10_pull_placebo 1026            0.000  0.000  0.000                 0.000
+ early a_baseline_mid  train          burst3_pull 1026            0.036 -0.017  0.088                 0.030
+ early a_baseline_mid  train  burst3_pull_placebo 1026           -0.020 -0.069  0.023                 0.010
+ early a_baseline_mid  train           inj_pull15 1026            0.009  0.000  0.025                 0.002
+ early a_baseline_mid  train   inj_pull15_placebo 1026            0.000  0.000  0.000                 0.000
+ early a_baseline_mid  train          inj_pull180 1026            0.098  0.015  0.201                 0.019
+ early a_baseline_mid  train  inj_pull180_placebo 1026            0.033  0.007  0.066                 0.006
+ early a_baseline_mid  train           inj_pull60 1026           -0.000 -0.039  0.032                 0.009
+ early a_baseline_mid  train   inj_pull60_placebo 1026           -0.001 -0.003  0.000                 0.001
+ early b_model_filter   test         burst10_pull 2780            0.003 -0.012  0.019                 0.005
+ early b_model_filter   test burst10_pull_placebo 2780            0.000  0.000  0.000                 0.000
+ early b_model_filter   test          burst3_pull 2780           -0.001 -0.032  0.028                 0.021
+ early b_model_filter   test  burst3_pull_placebo 2780            0.002 -0.011  0.013                 0.005
+ early b_model_filter   test           inj_pull15 2780           -0.000 -0.004  0.003                 0.001
+ early b_model_filter   test   inj_pull15_placebo 2780           -0.002 -0.006  0.000                 0.001
+ early b_model_filter   test          inj_pull180 2780           -0.015 -0.059  0.017                 0.011
+ early b_model_filter   test  inj_pull180_placebo 2780           -0.004 -0.027  0.012                 0.007
+ early b_model_filter   test           inj_pull60 2780           -0.007 -0.020  0.003                 0.004
+ early b_model_filter   test   inj_pull60_placebo 2780           -0.007 -0.023  0.003                 0.003
+ early b_model_filter  train         burst10_pull 1026            0.004 -0.008  0.017                 0.005
+ early b_model_filter  train burst10_pull_placebo 1026            0.000  0.000  0.000                 0.000
+ early b_model_filter  train          burst3_pull 1026           -0.036 -0.104  0.010                 0.020
+ early b_model_filter  train  burst3_pull_placebo 1026           -0.002 -0.014  0.007                 0.004
+ early b_model_filter  train           inj_pull15 1026            0.000  0.000  0.000                 0.000
+ early b_model_filter  train   inj_pull15_placebo 1026            0.000  0.000  0.000                 0.000
+ early b_model_filter  train          inj_pull180 1026            0.020 -0.005  0.052                 0.010
+ early b_model_filter  train  inj_pull180_placebo 1026            0.006  0.000  0.016                 0.002
+ early b_model_filter  train           inj_pull60 1026           -0.001 -0.016  0.012                 0.005
+ early b_model_filter  train   inj_pull60_placebo 1026            0.002  0.000  0.006                 0.001
+  late a_baseline_mid   test         burst10_pull 2821            0.000  0.000  0.000                 0.000
+  late a_baseline_mid   test burst10_pull_placebo 2821            0.000  0.000  0.000                 0.000
+  late a_baseline_mid   test          burst3_pull 2821            0.001  0.000  0.002                 0.000
+  late a_baseline_mid   test  burst3_pull_placebo 2821            0.000  0.000  0.000                 0.000
+  late a_baseline_mid   test           inj_pull15 2821            0.001  0.000  0.003                 0.000
+  late a_baseline_mid   test   inj_pull15_placebo 2821            0.000  0.000  0.000                 0.000
+  late a_baseline_mid   test          inj_pull180 2821            0.001 -0.004  0.007                 0.001
+  late a_baseline_mid   test  inj_pull180_placebo 2821           -0.003 -0.011  0.003                 0.001
+  late a_baseline_mid   test           inj_pull60 2821            0.002  0.000  0.005                 0.001
+  late a_baseline_mid   test   inj_pull60_placebo 2821            0.000  0.000  0.000                 0.000
+  late a_baseline_mid  train         burst10_pull 1070            0.000  0.000  0.000                 0.000
+  late a_baseline_mid  train burst10_pull_placebo 1070            0.000  0.000  0.000                 0.000
+  late a_baseline_mid  train          burst3_pull 1070            0.002 -0.002  0.008                 0.002
+  late a_baseline_mid  train  burst3_pull_placebo 1070           -0.006 -0.017  0.001                 0.002
+  late a_baseline_mid  train           inj_pull15 1070            0.000  0.000  0.000                 0.000
+  late a_baseline_mid  train   inj_pull15_placebo 1070            0.000  0.000  0.000                 0.000
+  late a_baseline_mid  train          inj_pull180 1070           -0.005 -0.014  0.000                 0.002
+  late a_baseline_mid  train  inj_pull180_placebo 1070            0.015 -0.013  0.061                 0.006
+  late a_baseline_mid  train           inj_pull60 1070            0.000  0.000  0.000                 0.000
+  late a_baseline_mid  train   inj_pull60_placebo 1070            0.000  0.000  0.000                 0.000
+  late b_model_filter   test         burst10_pull 2821            0.000  0.000  0.000                 0.000
+  late b_model_filter   test burst10_pull_placebo 2821            0.000  0.000  0.000                 0.000
+  late b_model_filter   test          burst3_pull 2821            0.003  0.000  0.010                 0.000
+  late b_model_filter   test  burst3_pull_placebo 2821            0.000  0.000  0.000                 0.000
+  late b_model_filter   test           inj_pull15 2821            0.001  0.000  0.002                 0.000
+  late b_model_filter   test   inj_pull15_placebo 2821            0.000  0.000  0.000                 0.000
+  late b_model_filter   test          inj_pull180 2821            0.001 -0.001  0.004                 0.001
+  late b_model_filter   test  inj_pull180_placebo 2821            0.006  0.000  0.018                 0.001
+  late b_model_filter   test           inj_pull60 2821           -0.000 -0.001  0.000                 0.001
+  late b_model_filter   test   inj_pull60_placebo 2821            0.000  0.000  0.000                 0.000
+  late b_model_filter  train         burst10_pull 1070            0.000  0.000  0.000                 0.000
+  late b_model_filter  train burst10_pull_placebo 1070            0.000  0.000  0.000                 0.000
+  late b_model_filter  train          burst3_pull 1070            0.000  0.000  0.001                 0.002
+  late b_model_filter  train  burst3_pull_placebo 1070            0.000 -0.000  0.001                 0.002
+  late b_model_filter  train           inj_pull15 1070            0.000  0.000  0.000                 0.000
+  late b_model_filter  train   inj_pull15_placebo 1070            0.000  0.000  0.000                 0.000
+  late b_model_filter  train          inj_pull180 1070            0.003  0.000  0.009                 0.002
+  late b_model_filter  train  inj_pull180_placebo 1070           -0.012 -0.056  0.024                 0.004
+  late b_model_filter  train           inj_pull60 1070            0.000  0.000  0.000                 0.000
+  late b_model_filter  train   inj_pull60_placebo 1070            0.000  0.000  0.000                 0.000
+
+== Headline: variant chosen on train, test period, with placebo ==
+ window           base period             variant    n  gain_vs_no_news  ci_lo  ci_hi  share_events_changed
+  late a_baseline_mid   test         burst3_pull 2821            0.001  0.000  0.002                 0.000
+  late a_baseline_mid   test burst3_pull_placebo 2821            0.000  0.000  0.000                 0.000
+  late b_model_filter   test         inj_pull180 2821            0.001 -0.001  0.004                 0.001
+  late b_model_filter   test inj_pull180_placebo 2821            0.006  0.000  0.018                 0.001
+ early b_model_filter   test         inj_pull180 2780           -0.015 -0.059  0.017                 0.011
+ early b_model_filter   test inj_pull180_placebo 2780           -0.004 -0.027  0.012                 0.007
+ early a_baseline_mid   test         inj_pull180 2780            0.013 -0.018  0.043                 0.013
+ early a_baseline_mid   test inj_pull180_placebo 2780            0.002 -0.028  0.029                 0.008

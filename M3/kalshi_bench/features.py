@@ -38,6 +38,10 @@ LEVEL_MAP = {"G": "G", "M": "M", "500": "500", "250": "250", "A": "250", "F": "F
              "D": "D", "C": "C", "O": "250"}
 SURFACES = ["Hard", "Clay", "Grass", "Carpet"]
 MU_SERVE = 0.62
+# Rating hyperparameters. Defaults = the original hand-set values (M3 results); tuned values
+# come from M3/scripts/tune_2024.py (validation on 2024, before any Kalshi data).
+DEFAULT_PARAMS = dict(k_scale=250.0, k_exp=0.4, surf_blend=15.0, sr_blend=30.0, mu_serve=0.62,
+                      eta=0.12, eta_pts=70.0, surf_eta=0.5, form_w=0.15)
 
 
 def _day_offset(rnd: str, draw: float, is_quali: bool) -> int:
@@ -115,16 +119,18 @@ class _Player:
         self.event_matches = 0
 
 
-def _k(n, level):
+def _k(n, level, P=DEFAULT_PARAMS):
     mult = {"G": 1.1, "F": 1.05, "Q": 0.85, "C": 0.9}.get(level, 1.0)
-    return 250.0 / (n + 5) ** 0.4 * mult
+    return P["k_scale"] / (n + 5) ** P["k_exp"] * mult
 
 
 def _nsets(score):
     return sum(1 for s in score.split() if re.match(r"^\d+-\d+", s))
 
 
-def build_features(d: pd.DataFrame, seed: int = 473) -> pd.DataFrame:
+def build_features(d: pd.DataFrame, seed: int = 473, params: dict | None = None) -> pd.DataFrame:
+    HP = {**DEFAULT_PARAMS, **(params or {})}
+    MU = HP["mu_serve"]
     rng = np.random.default_rng(seed)
     P: dict[str, _Player] = defaultdict(_Player)
     h2h: dict[tuple, int] = defaultdict(int)
@@ -171,16 +177,16 @@ def build_features(d: pd.DataFrame, seed: int = 473) -> pd.DataFrame:
         i1, i2 = info["1"], info["2"]
         # blended surface Elo (weight on surface Elo grows with surface experience)
         def blend(i):
-            w_ = i["sn"] / (i["sn"] + 15.0)
+            w_ = i["sn"] / (i["sn"] + HP["surf_blend"])
             return (1 - w_) * i["elo"] + w_ * i["selo"]
         e1, e2 = blend(i1), blend(i2)
         feats["p_elo"] = 1 / (1 + 10 ** ((e2 - e1) / 400))
         def sr(i, which):
-            w_ = i["sn"] / (i["sn"] + 30.0)
+            w_ = i["sn"] / (i["sn"] + HP["sr_blend"])
             return (1 - w_) * i[which] + w_ * (i[which] + i["s" + which])
         s1, r1, s2, r2 = sr(i1, "srv"), sr(i1, "ret"), sr(i2, "srv"), sr(i2, "ret")
-        pA = float(np.clip(MU_SERVE + s1 - r2, 0.4, 0.85))
-        pB = float(np.clip(MU_SERVE + s2 - r1, 0.4, 0.85))
+        pA = float(np.clip(MU + s1 - r2, 0.4, 0.85))
+        pB = float(np.clip(MU + s2 - r1, 0.4, 0.85))
         fmt = fmt5 if r.best_of == 5 else fmt3
         feats["p_markov"] = match_win_prob(round(pA, 3), round(pB, 3), fmt)
         feats["pA_serve"], feats["pB_serve"] = pA, pB
@@ -193,22 +199,22 @@ def build_features(d: pd.DataFrame, seed: int = 473) -> pd.DataFrame:
         # ---------------- update state with the result ----------------
         W, L = P[w], P[l]
         pw = 1 / (1 + 10 ** ((L.elo - W.elo) / 400))
-        W.elo, L.elo = W.elo + _k(W.n, lvl) * (1 - pw), L.elo - _k(L.n, lvl) * (1 - pw)
+        W.elo, L.elo = W.elo + _k(W.n, lvl, HP) * (1 - pw), L.elo - _k(L.n, lvl, HP) * (1 - pw)
         psw = 1 / (1 + 10 ** ((L.selo[surf] - W.selo[surf]) / 400))
         ws, ls_ = W.selo[surf], L.selo[surf]
-        W.selo[surf] = ws + _k(W.sn[surf], lvl) * (1 - psw)
-        L.selo[surf] = ls_ - _k(L.sn[surf], lvl) * (1 - psw)
+        W.selo[surf] = ws + _k(W.sn[surf], lvl, HP) * (1 - psw)
+        L.selo[surf] = ls_ - _k(L.sn[surf], lvl, HP) * (1 - psw)
         # serve / return: SPW_x = mu + srv_x - ret_y; one SGD step per side
         for X, Y, sv, w1, w2 in ((W, L, r.w_svpt, r.w_1stWon, r.w_2ndWon), (L, W, r.l_svpt, r.l_1stWon, r.l_2ndWon)):
             if pd.notna(sv) and sv and sv > 10 and pd.notna(w1) and pd.notna(w2):
                 obs = (w1 + w2) / sv
-                eta = 0.12 * min(1.0, sv / 70.0)
-                err = obs - (MU_SERVE + X.srv - Y.ret)
+                eta = HP["eta"] * min(1.0, sv / HP["eta_pts"])
+                err = obs - (MU + X.srv - Y.ret)
                 X.srv += eta * err
                 Y.ret -= eta * err
-                serr = obs - (MU_SERVE + X.srv + X.ssrv[surf] - Y.ret - Y.sret[surf])
-                X.ssrv[surf] += 0.5 * eta * serr
-                Y.sret[surf] -= 0.5 * eta * serr
+                serr = obs - (MU + X.srv + X.ssrv[surf] - Y.ret - Y.sret[surf])
+                X.ssrv[surf] += HP["surf_eta"] * eta * serr
+                Y.sret[surf] -= HP["surf_eta"] * eta * serr
         mins = r.minutes if pd.notna(r.minutes) else np.nan
         nset = _nsets(r.score)
         for X, won, nm in ((W, 1, w), (L, 0, l)):
@@ -216,7 +222,7 @@ def build_features(d: pd.DataFrame, seed: int = 473) -> pd.DataFrame:
             X.sn[surf] += 1
             X.hist.append((date, mins))
             X.last_date = date
-            X.form = 0.85 * X.form + 0.15 * won
+            X.form = (1 - HP["form_w"]) * X.form + HP["form_w"] * won
             X.elo_hist.append((date, X.elo))
             X.event_matches = (X.event_matches + 1) if X.last_event == ev else 1
             X.last_event = ev

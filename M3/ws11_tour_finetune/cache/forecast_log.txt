@@ -1,0 +1,19 @@
+events 3892, linked 2822
+players 293
+1/293 rafael jodar (68 events, 15s) elapsed 17s
+21/293 alexander bublik (59 events, 19s) elapsed 69s
+41/293 mariano navone (50 events, 14s) elapsed 112s
+61/293 kamil majchrzak (38 events, 13s) elapsed 143s
+81/293 arthur fery (31 events, 8s) elapsed 169s
+101/293 stan wawrinka (25 events, 14s) elapsed 191s
+121/293 pedro martinez (15 events, 8s) elapsed 211s
+141/293 cristian garin (10 events, 7s) elapsed 223s
+161/293 filip misolic (5 events, 4s) elapsed 233s
+181/293 alexis galarneau (3 events, 2s) elapsed 241s
+201/293 max schoenhaus (3 events, 3s) elapsed 249s
+221/293 thijs boogaard (2 events, 2s) elapsed 255s
+241/293 jack kennedy (1 events, 2s) elapsed 261s
+261/293 dylan dietrich (1 events, 2s) elapsed 268s
+281/293 chun hsin tseng (1 events, 3s) elapsed 274s
+293/293 fajing sun (1 events, 1s) elapsed 276s
+done in 276s

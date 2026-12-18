@@ -294,3 +294,25 @@ estimate. `M3/ws21_forward/` has a frozen protocol for confirming the edge on 20
 * `drift_check.py`: simulator-free regression of the drift toward the model.
 
 Reproduce: `python M3/ws3_mm/run_grid.py && python M3/ws3_mm/analyze.py && python M3/ws3_mm/drift_check.py`.
+
+## Robustness: finer time windows (2026-12-06, `run_windows.py`)
+
+The 24–6 h / 6–0 h split was a round-number choice. As a check, both early-window strategies
+are fixed in advance and run, with no re-tuning, over five finer windows: plain mid quoting
+(`mid|h3|sk0.05|inv100`) and the model filter (`mid|h2|sk0.05|inv100|d0.04-pull`). Base fill
+model, no maker fee, inventory held to settlement. Test period = settled 2026-03-01 onward.
+
+| window (hours before T) | test events | filter − baseline, $ per event [95% CI] | drift of Kalshi's mid toward the model (slope) |
+|---|---|---|---|
+| 48 → 24 | 1,638 | **+0.40 [+0.22, +0.58]** | **0.48 [0.37, 0.56]** |
+| 24 → 12 | 2,765 | **+0.65 [+0.43, +0.88]** | **0.35 [0.27, 0.42]** |
+| 12 → 6 | 2,782 | −0.00 [−0.05, +0.06] | 0.16 [0.11, 0.21] |
+| 6 → 2 | 2,808 | +0.01 [−0.05, +0.06] | 0.01 [−0.00, 0.02] |
+| 2 → 0 | 2,821 | +0.13 [−0.02, +0.29] | 0.09 [0.02, 0.17] |
+
+How much the price drifts toward the model falls smoothly as the match approaches, and the
+market-making gain follows it: significant from 48 to 12 hours out, gone from 12 hours on. The
+earlier "24–6 h" result came almost entirely from its first half (24–12 h). The pattern does
+not depend on where the window lines are drawn: Kalshi's price is least complete a day or more
+before the match and has absorbed what our model knows by about 12 hours out. Caveat: fewer
+markets are open 48–24 h ahead (1,638 test events vs about 2,800 later).

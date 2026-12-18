@@ -1,0 +1,35 @@
+Jannik Sinner {'tune': 36, 'test': 20, 'tune_prematch': 49, 'test_prematch': 34, 'skipped': 1} 0s
+  A: data inputs and network pass 1: Brier 0.05229
+A done in 490s: NetSpec(arch='small', cutoff='pre_match', half_life=365.0, lam_head=0.001, lam_emb=0.001, lam_ctx=0.001, surface_weight=4.0, train_last_layer=False, steps=None)
+  B: learning speed and sharpness pass 1: Brier 0.04807
+  B: learning speed and sharpness pass 2: Brier 0.04729
+  B: learning speed and sharpness pass 3: Brier 0.04729
+  B: learning speed and sharpness pass 1: Brier 0.04693
+  B: learning speed and sharpness pass 2: Brier 0.04693
+speed and sharpness -> NetSpec(arch='small', cutoff='pre_match', half_life=365.0, lam_head=0.001, lam_emb=0.001, lam_ctx=0.001, surface_weight=4.0, train_last_layer=False, steps=None) Beliefs(kappa=np.float64(0.725), srv_shift=0.0, ret_shift=0.0, surface_shift=0.0, morning_shift=0.0, n0=np.float64(255.0), rho=0.375, forget=np.float64(0.915), tour_pressure=np.float64(0.25), her_pressure=np.float64(-0.25), lead_boost=0.0, trail_boost=0.0, set_lead_boost=0.0, bp_serve=0.0, bp_return=0.0)
+  C: free beliefs pass 1: Brier 0.04569
+  C: free beliefs pass 2: Brier 0.04564
+all beliefs -> NetSpec(arch='small', cutoff='pre_match', half_life=365.0, lam_head=0.001, lam_emb=0.001, lam_ctx=0.001, surface_weight=4.0, train_last_layer=False, steps=None) Beliefs(kappa=0.8, srv_shift=-0.1, ret_shift=0.0, surface_shift=0.0, morning_shift=0.2, n0=np.float64(255.0), rho=0.375, forget=0.93, tour_pressure=0.0, her_pressure=np.float64(-0.25), lead_boost=0.0, trail_boost=0.05, set_lead_boost=0.0, bp_serve=-0.15, bp_return=0.0)
+evaluated untuned (1203s)
+evaluated speed_sharpness (1233s)
+evaluated all_beliefs (1243s)
+             config            set checkpoints  matches  wins  brier_ours  brier_kalshi  ours_minus_kalshi_diff  ours_minus_kalshi_lo  ours_minus_kalshi_hi
+0           untuned   tune charted         all       36    33      0.0552        0.0622                 -0.0070               -0.0142               -0.0011
+1           untuned   tune charted     in-play       36    33      0.0546        0.0615                 -0.0068               -0.0139               -0.0010
+2           untuned   test charted         all       20    19      0.0542        0.0534                  0.0008               -0.0121                0.0113
+3           untuned   test charted     in-play       20    19      0.0537        0.0527                  0.0010               -0.0117                0.0116
+4           untuned  tune prematch   pre-match       49    44      0.0805        0.0866                 -0.0061               -0.0209                0.0065
+5           untuned  test prematch   pre-match       34    33      0.0395        0.0427                 -0.0032               -0.0132                0.0035
+6   speed_sharpness   tune charted         all       36    33      0.0469        0.0622                 -0.0153               -0.0362                0.0009
+7   speed_sharpness   tune charted     in-play       36    33      0.0461        0.0615                 -0.0153               -0.0361                0.0006
+8   speed_sharpness   test charted         all       20    19      0.0596        0.0534                  0.0062               -0.0067                0.0177
+9   speed_sharpness   test charted     in-play       20    19      0.0588        0.0527                  0.0061               -0.0066                0.0177
+10  speed_sharpness  tune prematch   pre-match       49    44      0.0772        0.0866                 -0.0094               -0.0324                0.0092
+11  speed_sharpness  test prematch   pre-match       34    33      0.0465        0.0427                  0.0038               -0.0060                0.0116
+12      all_beliefs   tune charted         all       36    33      0.0456        0.0622                 -0.0166               -0.0432                0.0039
+13      all_beliefs   tune charted     in-play       36    33      0.0447        0.0615                 -0.0168               -0.0429                0.0033
+14      all_beliefs   test charted         all       20    19      0.0684        0.0534                  0.0149                0.0018                0.0315
+15      all_beliefs   test charted     in-play       20    19      0.0674        0.0527                  0.0146                0.0016                0.0313
+16      all_beliefs  tune prematch   pre-match       49    44      0.0772        0.0866                 -0.0093               -0.0383                0.0156
+17      all_beliefs  test prematch   pre-match       34    33      0.0545        0.0427                  0.0118                0.0022                0.0221
+Jannik Sinner finished in 1243s

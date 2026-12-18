@@ -1,0 +1,249 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="freeform">
+<link rel="stylesheet" href="rgx.css">
+<div class="rgx" id="rgx">
+  <header class="rgx-head" id="top">
+    <h1>Swiatek's own model vs Kalshi, game by game</h1>
+    <p class="rgx-sub">Our forecast is a serve network fine-tuned on Iga Swiatek, plus our beliefs about her, updated after every game. Kalshi's is the price of her match market at the same moment. Scores are Brier scores: the squared error of the chance she wins, averaged over each match's checkpoints (before the first point and after every game), then over matches. Lower is better.</p>
+    <div class="rgx-lede" id="lede">
+      <p>Tuned on the <span data-draw="num" data-source="scores" data-field="matches" data-where="key=blind|rg|all" data-fmt="int" class="dash-skeleton">—</span> Roland Garros 2026 matches themselves, our model scored <b data-draw="num" data-source="scores" data-field="brier_ours" data-where="key=tuned_inputs|rg|all" class="dash-skeleton">—</b> there with only its learning speed and sharpness tuned, and <b data-draw="num" data-source="scores" data-field="brier_ours" data-where="key=tuned_all|rg|all" class="dash-skeleton">—</b> with every belief free: <span data-draw="verdict" data-source="scores" data-ours="tuned_inputs|rg|all,tuned_all|rg|all" data-ref="blind|rg|all">—</span> Kalshi's <b data-draw="num" data-source="scores" data-field="brier_kalshi" data-where="key=blind|rg|all" class="dash-skeleton">—</b>.</p>
+      <p>On the <span data-draw="num" data-source="scores" data-field="matches" data-where="key=blind|post|all" data-fmt="int" class="dash-skeleton">—</span> charted matches after Roland Garros, which that tuning never saw, the same two settings scored <b data-draw="num" data-source="scores" data-field="brier_ours" data-where="key=tuned_inputs|post|all" class="dash-skeleton">—</b> and <b data-draw="num" data-source="scores" data-field="brier_ours" data-where="key=tuned_all|post|all" class="dash-skeleton">—</b>: <span data-draw="verdict" data-source="scores" data-ours="tuned_inputs|post|all,tuned_all|post|all" data-ref="blind|post|all">—</span> Kalshi's <b data-draw="num" data-source="scores" data-field="brier_kalshi" data-where="key=blind|post|all" class="dash-skeleton">—</b>.</p>
+      <p>Tuned instead on her <span data-draw="num" data-source="scores" data-field="matches" data-where="key=blind|pre|all" data-fmt="int" class="dash-skeleton">—</span> charted matches from June 2025 up to Roland Garros, so that Roland Garros was a real test, it scored <b data-draw="num" data-source="scores" data-field="brier_ours" data-where="key=history_inputs|rg|all" class="dash-skeleton">—</b> and <b data-draw="num" data-source="scores" data-field="brier_ours" data-where="key=history_all|rg|all" class="dash-skeleton">—</b> there: <span data-draw="verdict" data-source="scores" data-ours="history_inputs|rg|all,history_all|rg|all" data-ref="blind|rg|all">—</span> Kalshi's <b data-draw="num" data-source="scores" data-field="brier_kalshi" data-where="key=blind|rg|all" class="dash-skeleton">—</b>. On the matches after it they scored <b data-draw="num" data-source="scores" data-field="brier_ours" data-where="key=history_inputs|post|all" class="dash-skeleton">—</b> and <b data-draw="num" data-source="scores" data-field="brier_ours" data-where="key=history_all|post|all" class="dash-skeleton">—</b>: <span data-draw="verdict" data-source="scores" data-ours="history_inputs|post|all,history_all|post|all" data-ref="blind|post|all">—</span> Kalshi's <b data-draw="num" data-source="scores" data-field="brier_kalshi" data-where="key=blind|post|all" class="dash-skeleton">—</b>.</p>
+      <p>That <b data-draw="num" data-source="scores" data-field="brier_ours" data-where="key=history_all|rg|all" class="dash-skeleton">—</b> at Roland Garros rests on one belief: a clay penalty of <b data-draw="num" data-source="settings" data-field="history_all" data-where="knob=surface_shift" data-fmt="signed" class="dash-skeleton">—</b>, which the search took from the only two clay matches among those <span data-draw="num" data-source="scores" data-field="matches" data-where="key=blind|pre|all" data-fmt="int" class="dash-skeleton">—</span>. Set to zero, the same setting scores <b data-draw="num" data-source="ablation" data-field="brier_rg" data-where="variant=clay_0" class="dash-skeleton">—</b> there; set to the <b data-draw="num" data-source="settings" data-field="data_estimate" data-where="knob=surface_shift" data-fmt="signed" class="dash-skeleton">—</b> her wider record gives, <b data-draw="num" data-source="ablation" data-field="brier_rg" data-where="variant=clay_record" class="dash-skeleton">—</b> (see <a href="#rests-on">what it rests on</a>).</p>
+      <p>Left untuned, with the main pipeline's settings, it scored <b data-draw="num" data-source="scores" data-field="brier_ours" data-where="key=blind|rg|all" class="dash-skeleton">—</b> at Roland Garros (ours minus Kalshi <span data-draw="num" data-source="scores" data-field="diff" data-where="key=blind|rg|all" data-fmt="signed" class="dash-skeleton">—</span>, 95% interval <span data-draw="num" data-source="scores" data-field="diff_lo" data-where="key=blind|rg|all" data-fmt="signed" class="dash-skeleton">—</span> to <span data-draw="num" data-source="scores" data-field="diff_hi" data-where="key=blind|rg|all" data-fmt="signed" class="dash-skeleton">—</span>) and <b data-draw="num" data-source="scores" data-field="brier_ours" data-where="key=blind|post|all" class="dash-skeleton">—</b> on the matches after it, against Kalshi's <b data-draw="num" data-source="scores" data-field="brier_kalshi" data-where="key=blind|post|all" class="dash-skeleton">—</b>.</p>
+    </div>
+    <div class="rgx-controls" id="controls">
+      <label>Our setting
+        <select class="dash-select" data-rgx="setting" aria-label="Our setting">
+          <option value="history_all" data-short="Earlier: all beliefs" selected>Tuned on earlier matches: all beliefs</option>
+          <option value="history_inputs" data-short="Earlier: speed, sharpness">Tuned on earlier matches: speed and sharpness</option>
+          <option value="tuned_inputs" data-short="RG: speed, sharpness">Tuned at Roland Garros: speed and sharpness</option>
+          <option value="tuned_all" data-short="RG: all beliefs">Tuned at Roland Garros: all beliefs</option>
+          <option value="blind" data-short="Untuned">Untuned (main pipeline settings)</option>
+        </select>
+      </label>
+      <span class="rgx-note">The setting you pick is drawn in the charts below and highlighted in the table of settings.</span>
+    </div>
+  </header>
+
+  <section id="scores" class="rgx-section">
+    <h2>Ours minus Kalshi, on every set of matches</h2>
+    <p class="rgx-note">Each row is one setting of our model: its Brier score minus Kalshi's on the same checkpoints, with a 95% interval from resampling matches. Left of the line, ours was better. A hollow dot means the setting was tuned on those matches (or some of them), so its score there flatters it. Values past the edge are printed beside the arrow.</p>
+    <div class="rgx-legend" aria-hidden="true">
+      <span><i class="rgx-dot ours"></i>The setting you picked</span>
+      <span><i class="rgx-dot alt"></i>Untuned</span>
+      <span><i class="rgx-dot muted"></i>Other settings</span>
+      <span><i class="rgx-dot hollow"></i>Tuned on these matches</span>
+    </div>
+    <div class="rgx-panels rgx-panels-forest">
+      <div class="rgx-panel">
+        <h3>Roland Garros 2026, charted, every checkpoint <span class="rgx-count">(<span data-draw="num" data-source="scores" data-field="matches" data-where="key=blind|rg|all" data-fmt="int" class="dash-skeleton">—</span> matches, <span data-draw="num" data-source="scores" data-field="wins" data-where="key=blind|rg|all" data-fmt="int" class="dash-skeleton">—</span> won)</span></h3>
+        <div class="rgx-chart rgx-forest dash-skeleton" data-draw="forest" data-source="scores" data-set="rg" data-cp="all"></div>
+      </div>
+      <div class="rgx-panel">
+        <h3>After Roland Garros, charted, every checkpoint <span class="rgx-count">(<span data-draw="num" data-source="scores" data-field="matches" data-where="key=blind|post|all" data-fmt="int" class="dash-skeleton">—</span> matches, <span data-draw="num" data-source="scores" data-field="wins" data-where="key=blind|post|all" data-fmt="int" class="dash-skeleton">—</span> won)</span></h3>
+        <div class="rgx-chart rgx-forest dash-skeleton" data-draw="forest" data-source="scores" data-set="post" data-cp="all"></div>
+      </div>
+      <div class="rgx-panel">
+        <h3>June 2025 to Roland Garros, charted, every checkpoint <span class="rgx-count">(<span data-draw="num" data-source="scores" data-field="matches" data-where="key=blind|pre|all" data-fmt="int" class="dash-skeleton">—</span> matches, <span data-draw="num" data-source="scores" data-field="wins" data-where="key=blind|pre|all" data-fmt="int" class="dash-skeleton">—</span> won)</span></h3>
+        <div class="rgx-chart rgx-forest dash-skeleton" data-draw="forest" data-source="scores" data-set="pre" data-cp="all"></div>
+      </div>
+      <div class="rgx-panel">
+        <h3>After Roland Garros, every Kalshi match, before the first point <span class="rgx-count">(<span data-draw="num" data-source="scores" data-field="matches" data-where="key=blind|post_all|pre-match" data-fmt="int" class="dash-skeleton">—</span> matches, <span data-draw="num" data-source="scores" data-field="wins" data-where="key=blind|post_all|pre-match" data-fmt="int" class="dash-skeleton">—</span> won)</span></h3>
+        <div class="rgx-chart rgx-forest dash-skeleton" data-draw="forest" data-source="scores" data-set="post_all" data-cp="pre-match"></div>
+      </div>
+      <div class="rgx-panel">
+        <h3>June 2025 to Roland Garros, every Kalshi match, before the first point <span class="rgx-count">(<span data-draw="num" data-source="scores" data-field="matches" data-where="key=blind|pre_all|pre-match" data-fmt="int" class="dash-skeleton">—</span> matches, <span data-draw="num" data-source="scores" data-field="wins" data-where="key=blind|pre_all|pre-match" data-fmt="int" class="dash-skeleton">—</span> won)</span></h3>
+        <div class="rgx-chart rgx-forest dash-skeleton" data-draw="forest" data-source="scores" data-set="pre_all" data-cp="pre-match"></div>
+      </div>
+    </div>
+    <details class="rgx-details">
+      <summary>All scores as a table, with log loss and the in-play and pre-match parts</summary>
+      <div class="rgx-scroll">
+        <table data-source="scores" data-row-key="key" id="scores-table">
+          <thead><tr>
+            <th data-field="setting">Setting</th><th data-field="matches_label">Matches</th><th data-field="checkpoints">Checkpoints</th>
+            <th data-field="matches" class="num">Matches</th><th data-field="wins" class="num">Won</th>
+            <th data-field="brier_ours" class="num">Brier, ours</th><th data-field="brier_kalshi" class="num">Brier, Kalshi</th>
+            <th data-field="diff" class="num">Ours − Kalshi</th><th data-field="diff_lo" class="num">95% from</th><th data-field="diff_hi" class="num">95% to</th>
+            <th data-field="logloss_ours" class="num">Log loss, ours</th><th data-field="logloss_kalshi" class="num">Log loss, Kalshi</th>
+            <th data-field="tuned_on_these">Tuned on these</th>
+          </tr></thead>
+          <tbody data-draw="scores-table"></tbody>
+        </table>
+      </div>
+    </details>
+  </section>
+
+  <section id="match" class="rgx-section">
+    <h2>One match, game by game</h2>
+    <p class="rgx-note">The chance she wins the match, from Kalshi and from our model, before the first point and after every game. Scores are hers first. Pick any of her charted matches; the Roland Garros ones come first.</p>
+    <div class="rgx-controls">
+      <label>Match <select class="dash-select" data-draw="match-pick" data-source="games" aria-label="Match"></select></label>
+    </div>
+    <p class="rgx-matchline" data-draw="match-line" data-source="match_scores games"></p>
+    <div class="rgx-legend" aria-hidden="true">
+      <span><i class="rgx-key kalshi"></i>Kalshi</span>
+      <span><i class="rgx-key ours"></i>Ours, the setting you picked</span>
+      <span><i class="rgx-key alt"></i>Ours, untuned</span>
+    </div>
+    <div class="rgx-chart rgx-tall dash-skeleton" id="match-games" data-draw="match-games" data-source="games"></div>
+    <h3 class="rgx-h3">The same match against the clock</h3>
+    <p class="rgx-note">Kalshi's price between games too (trades and quotes, half a minute at a time), and our forecast after every point. Point times are estimated by lining up the charted points with Kalshi's trades, so they can be off by a point or two; vertical lines mark the end of each set.</p>
+    <div class="rgx-chart rgx-tall dash-skeleton" id="match-minutes" data-draw="match-minutes" data-source="points kalshi_path games"></div>
+    <details class="rgx-details">
+      <summary>This match as a table</summary>
+      <div class="rgx-scroll">
+        <table data-source="games" data-row-key="event,idx" id="match-table">
+          <thead><tr>
+            <th data-field="game_no" class="num">Game</th><th data-field="score">Score after it</th>
+            <th data-field="p_kalshi" class="num">Kalshi</th><th data-field="p_blind" class="num">Untuned</th>
+            <th data-field="p_tuned_inputs" class="num">RG: speed, sharpness</th><th data-field="p_tuned_all" class="num">RG: all beliefs</th>
+            <th data-field="p_history_inputs" class="num">Earlier: speed, sharpness</th><th data-field="p_history_all" class="num">Earlier: all beliefs</th>
+          </tr></thead>
+          <tbody data-draw="match-table"></tbody>
+        </table>
+      </div>
+    </details>
+  </section>
+
+  <section id="stages" class="rgx-section">
+    <h2>How far off each forecast is as the match goes on</h2>
+    <p class="rgx-note">Brier score at the checkpoints in each part of the match: per match, then averaged over the matches that reached that part. Fewer matches reach a third set, so its points move more.</p>
+    <div class="rgx-legend" aria-hidden="true">
+      <span><i class="rgx-key kalshi"></i>Kalshi</span>
+      <span><i class="rgx-key ours"></i>Ours, the setting you picked</span>
+      <span><i class="rgx-key alt"></i>Ours, untuned</span>
+    </div>
+    <div class="rgx-panels">
+      <div class="rgx-panel"><h3>Roland Garros 2026</h3><div class="rgx-chart dash-skeleton" data-draw="stages" data-source="stages" data-group="rg"></div></div>
+      <div class="rgx-panel"><h3>After Roland Garros</h3><div class="rgx-chart dash-skeleton" data-draw="stages" data-source="stages" data-group="post"></div></div>
+      <div class="rgx-panel"><h3>June 2025 to Roland Garros</h3><div class="rgx-chart dash-skeleton" data-draw="stages" data-source="stages" data-group="pre"></div></div>
+    </div>
+    <details class="rgx-details">
+      <summary>These scores as a table</summary>
+      <div class="rgx-scroll">
+        <table data-source="stages" data-row-key="key" id="stages-table">
+          <thead><tr><th data-field="group_label">Matches</th><th data-field="stage">Part of the match</th><th data-field="forecaster_label">Forecast</th><th data-field="brier" class="num">Brier</th><th data-field="matches" class="num">Matches</th></tr></thead>
+          <tbody data-draw="stages-table"></tbody>
+        </table>
+      </div>
+    </details>
+  </section>
+
+  <section id="search" class="rgx-section">
+    <h2>Every setting the search tried</h2>
+    <p class="rgx-note">The search changed one knob at a time and kept any change that lowered the Brier score on the matches it was tuning on: first the data inputs and network (A: which of her matches, how recent, how much clay counts, how hard to fine-tune, network size up to 4 layers of 512), then how fast the model learns in a match and how sharp its pre-match view is (B), then free beliefs about her level, momentum and temperament (C). The vertical scale is logarithmic.</p>
+    <div class="rgx-legend" aria-hidden="true">
+      <span><i class="rgx-dot muted"></i>One setting tried</span>
+      <span><i class="rgx-key ours"></i>Best so far</span>
+      <span><i class="rgx-key kalshi"></i>Kalshi on the same matches</span>
+    </div>
+    <div class="rgx-panels">
+      <div class="rgx-panel"><h3>Tuned at Roland Garros 2026</h3><div class="rgx-chart dash-skeleton" data-draw="search" data-source="tuning" data-run="Roland Garros 2026"></div></div>
+      <div class="rgx-panel"><h3>Tuned on earlier matches</h3><div class="rgx-chart dash-skeleton" data-draw="search" data-source="tuning" data-run="earlier matches"></div></div>
+    </div>
+    <details class="rgx-details">
+      <summary>Each change that lowered the score, in order</summary>
+      <div class="rgx-scroll">
+        <table data-source="tuning" data-row-key="run,i" id="search-table">
+          <thead><tr><th data-field="run">Tuned on</th><th data-field="i" class="num">Try</th><th data-field="stage_label">Stage</th><th data-field="changed">Change kept</th><th data-field="brier_ours" class="num">Brier, ours</th><th data-field="brier_kalshi" class="num">Brier, Kalshi</th></tr></thead>
+          <tbody data-draw="search-table"></tbody>
+        </table>
+      </div>
+    </details>
+  </section>
+
+  <section id="settings" class="rgx-section">
+    <h2>What each setting believes, and what her history says</h2>
+    <p class="rgx-note">Every knob the search could turn. The last two columns are what her own record says about the beliefs we could measure: momentum and break points from 27,000 of her charted points before Roland Garros (after removing what leading or trailing implies even when every point is independent), and her serve, return, clay and morning play from her Kalshi matches since June 2025, against the fine-tuned network. Log-odds of 0.1 is about 2.5 points of serve percentage.</p>
+    <div class="rgx-scroll">
+      <table data-source="settings" data-row-key="knob" id="settings-table">
+        <thead><tr>
+          <th data-field="meaning">Knob</th>
+          <th data-field="blind" class="num" data-col="blind">Untuned</th>
+          <th data-field="tuned_inputs" class="num" data-col="tuned_inputs">RG: speed, sharpness</th>
+          <th data-field="tuned_all" class="num" data-col="tuned_all">RG: all beliefs</th>
+          <th data-field="history_inputs" class="num" data-col="history_inputs">Earlier: speed, sharpness</th>
+          <th data-field="history_all" class="num" data-col="history_all">Earlier: all beliefs</th>
+          <th data-field="data_estimate" class="num">Her history says</th>
+          <th data-field="data_se" class="num">±</th>
+          <th data-field="unit">Notes</th>
+        </tr></thead>
+        <tbody data-draw="settings-table"></tbody>
+      </table>
+    </div>
+    <h3 class="rgx-h3" id="rests-on">What “Earlier: all beliefs” rests on at Roland Garros</h3>
+    <p class="rgx-note">The same setting, rescored with one belief changed. Its <span data-draw="num" data-source="scores" data-field="matches" data-where="key=blind|pre|all" data-fmt="int" class="dash-skeleton">—</span> charted matches before Roland Garros include only two on clay: she beat Laura Siegemund and lost to Mirra Andreeva, both at Stuttgart in April 2026. The search's clay penalty comes from those two. Her wider record, all <span data-draw="num" data-source="ablation" data-field="record_matches" data-row="0" data-fmt="int" class="dash-skeleton">—</span> of her Kalshi matches from June 2025 to Roland Garros, points the other way. At Roland Garros everything turns on the one match she lost, to Marta Kostyuk; the matches after Roland Garros were not on clay, so only the serve and momentum beliefs move them.</p>
+    <div class="rgx-scroll">
+      <table data-source="ablation" data-row-key="variant" id="ablation-table">
+        <thead><tr>
+          <th data-field="label">Belief changed</th>
+          <th data-field="clay" class="num">Clay</th>
+          <th data-field="serve" class="num">Her serve</th>
+          <th data-field="brier_rg" class="num">Brier at Roland Garros</th>
+          <th data-field="diff_rg" class="num">Ours minus Kalshi</th>
+          <th data-field="lo_rg" class="num">95% interval</th>
+          <th data-field="p_loss" class="num">Her chance before the Kostyuk match</th>
+          <th data-field="brier_post" class="num">Brier after Roland Garros</th>
+          <th data-field="diff_post" class="num">Ours minus Kalshi</th>
+        </tr></thead>
+        <tbody data-draw="ablation-table"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="time-of-day" class="rgx-section">
+    <h2>Her serve and return by start time</h2>
+    <p class="rgx-note">Each dot is one of her Kalshi matches from June 2025 to Roland Garros: the log-odds of the points she won, minus what the fine-tuned network expected, against the local hour (the venue's clock) the match was scheduled to start. Above the line, she played better than the network expected. All four Roland Garros 2026 matches started before 1 pm, so there a belief about time of day works as one shift for the whole tournament.</p>
+    <p class="rgx-matchline">Before 1 pm her serve ran <b data-draw="num" data-source="tod_summary" data-field="resid" data-where="key=serve|before 13:00" data-fmt="signed" class="dash-skeleton">—</b> and her return <b data-draw="num" data-source="tod_summary" data-field="resid" data-where="key=return|before 13:00" data-fmt="signed" class="dash-skeleton">—</b> against the network (<span data-draw="num" data-source="tod_summary" data-field="matches" data-where="key=serve|before 13:00" data-fmt="int" class="dash-skeleton">—</span> matches); from 1 to 5 pm, <b data-draw="num" data-source="tod_summary" data-field="resid" data-where="key=serve|13:00-17:00" data-fmt="signed" class="dash-skeleton">—</b> and <b data-draw="num" data-source="tod_summary" data-field="resid" data-where="key=return|13:00-17:00" data-fmt="signed" class="dash-skeleton">—</b> (<span data-draw="num" data-source="tod_summary" data-field="matches" data-where="key=serve|13:00-17:00" data-fmt="int" class="dash-skeleton">—</span>); from 5 pm, <b data-draw="num" data-source="tod_summary" data-field="resid" data-where="key=serve|from 17:00" data-fmt="signed" class="dash-skeleton">—</b> and <b data-draw="num" data-source="tod_summary" data-field="resid" data-where="key=return|from 17:00" data-fmt="signed" class="dash-skeleton">—</b> (<span data-draw="num" data-source="tod_summary" data-field="matches" data-where="key=serve|from 17:00" data-fmt="int" class="dash-skeleton">—</span>). Each of those is uncertain by 0.1 to 0.17 either way. Serve and return together, her matches before 5 pm ran <b data-draw="num" data-source="tod_summary" data-field="resid" data-where="key=gap|before 17:00 vs from 17:00" data-fmt="signed" class="dash-skeleton">—</b> against her evening ones (± <span data-draw="num" data-source="tod_summary" data-field="ci" data-where="key=gap|before 17:00 vs from 17:00" class="dash-skeleton">—</span>, two standard errors); the morning knob's own split, before 1 pm against later, is <b data-draw="num" data-source="tod_summary" data-field="resid" data-where="key=gap|before 13:00 vs from 13:00" data-fmt="signed" class="dash-skeleton">—</b> (± <span data-draw="num" data-source="tod_summary" data-field="ci" data-where="key=gap|before 13:00 vs from 13:00" class="dash-skeleton">—</span>). We looked at several splits, so a gap beyond its ± is a lead to follow, not yet a finding.</p>
+    <div class="rgx-panels">
+      <div class="rgx-panel"><h3>Her serve</h3><div class="rgx-chart dash-skeleton" data-draw="tod" data-source="time_of_day" data-side="serve"></div></div>
+      <div class="rgx-panel"><h3>Her return</h3><div class="rgx-chart dash-skeleton" data-draw="tod" data-source="time_of_day" data-side="return"></div></div>
+    </div>
+    <details class="rgx-details">
+      <summary>These matches as a table</summary>
+      <div class="rgx-scroll">
+        <table data-source="time_of_day" data-row-key="event" id="tod-table">
+          <thead><tr><th data-field="date">Date</th><th data-field="tournament">Tournament</th><th data-field="surface">Surface</th><th data-field="local_hour" class="num">Local start</th><th data-field="serve_resid" class="num">Serve</th><th data-field="serve_points" class="num">Serve points</th><th data-field="return_resid" class="num">Return</th><th data-field="return_points" class="num">Return points</th></tr></thead>
+          <tbody data-draw="tod-table"></tbody>
+        </table>
+      </div>
+    </details>
+  </section>
+
+  <section id="set-lag" class="rgx-section">
+    <h2>Kalshi's set markets close minutes after the set ends</h2>
+    <p class="rgx-note">Found while lining up the points with Kalshi's trades. Each dot is one set of a charted match: the time between the set's last point and the close of Kalshi's market on that set (on the last set, the match market).</p>
+    <p class="rgx-matchline">Across <span data-draw="num" data-source="lag_summary" data-field="n_set_ends" data-row="0" data-fmt="int" class="dash-skeleton">—</span> set ends the close came a median <b data-draw="num" data-source="lag_summary" data-field="median_lag_min" data-row="0" data-fmt="min" class="dash-skeleton">—</b> minutes after the set's last point (half of them between <span data-draw="num" data-source="lag_summary" data-field="q1_lag_min" data-row="0" data-fmt="min" class="dash-skeleton">—</span> and <span data-draw="num" data-source="lag_summary" data-field="q3_lag_min" data-row="0" data-fmt="min" class="dash-skeleton">—</span>). Lining the points up without using the close times at all gives a median of <span data-draw="num" data-source="lag_summary" data-field="median_lag_no_anchor_min" data-row="0" data-fmt="min" class="dash-skeleton">—</span> minutes. The main pipeline compared forecasts at set breaks a minute after that close, and by then <b data-draw="num" data-source="lag_summary" data-field="cp_seen_game" data-row="0" data-fmt="int" class="dash-skeleton">—</b> of <span data-draw="num" data-source="lag_summary" data-field="n_cp" data-row="0" data-fmt="int" class="dash-skeleton">—</span> of those checkpoints had already seen at least one game of the next set, which Kalshi's price knew and our set-score forecast did not. Kalshi's Brier score was <b data-draw="num" data-source="lag_summary" data-field="brier_kalshi_checkpoint" data-row="0" class="dash-skeleton">—</b> there, against <b data-draw="num" data-source="lag_summary" data-field="brier_kalshi_set_end" data-row="0" class="dash-skeleton">—</b> right after the set's last game.</p>
+    <div class="rgx-legend" aria-hidden="true">
+      <span><i class="rgx-dot muted"></i>One set end</span>
+      <span><i class="rgx-tick"></i>Median</span>
+    </div>
+    <div class="rgx-chart rgx-short dash-skeleton" data-draw="lag" data-source="set_lag"></div>
+    <details class="rgx-details">
+      <summary>Every set end as a table</summary>
+      <div class="rgx-scroll">
+        <table data-source="set_lag" data-row-key="event,set" id="lag-table">
+          <thead><tr><th data-field="date">Date</th><th data-field="opponent">Opponent</th><th data-field="set" class="num">Set</th><th data-field="lag_min" class="num">Close after last point, min</th><th data-field="lag_min_no_anchor" class="num">Same, without close times</th><th data-field="next_set_games_seen" class="num">Next-set games seen</th><th data-field="p_kalshi_set_end" class="num">Kalshi after the set</th><th data-field="p_kalshi_checkpoint" class="num">Kalshi at the checkpoint</th></tr></thead>
+          <tbody data-draw="lag-table"></tbody>
+        </table>
+      </div>
+    </details>
+  </section>
+
+  <details class="rgx-details rgx-notes" id="notes">
+    <summary>How this was done, and what to keep in mind</summary>
+    <div class="rgx-notes-body">
+      <p><b>Our model.</b> A small neural network, pretrained on every WTA match from 2010 to 2024, predicts each player's serve-point win rate from their recent results, ranking, surface and conditions. For each match it is fine-tuned on Swiatek's own earlier matches (by default those before the month of the match), with a penalty for moving far from the pretrained weights. Those two rates set a prior over both players' serve rates for the match; after every game the prior is updated with the points actually played (the exact count of serve points won, from the Match Charting Project), and a Markov chain of the scoring, with pressure effects at big points, turns the rates into the chance she wins.</p>
+      <p><b>Kalshi.</b> After each game, the median price of trades in her match market from 5 to 35 seconds after the game's last point; with no trades, the quote mid at the next minute. The charted points carry no clock, so their times come from lining them up with Kalshi's trades: a dynamic program that places each point so the market's jumps match the score's swings, softly anchored to the set and match market close times. That alignment is how we found the late closes in the last section.</p>
+      <p><b>Tuning.</b> Two searches, each changing one knob at a time and keeping any change that lowered the Brier score on the matches being tuned: one on the four Roland Garros 2026 matches themselves, as asked, and one on her 32 charted Kalshi matches from 18 June 2025 (the end of the network's pretraining data) to Roland Garros, so that Roland Garros and the matches after it are a fair test. "Speed and sharpness" tunes the data inputs and network and how fast the forecast learns in a match; "all beliefs" also frees our beliefs about her serve and return level, clay, morning matches, momentum and break points.</p>
+      <p><b>Keep in mind.</b> Four matches, one of them a loss, are very little to tune on: with two dozen knobs the search can fit them almost exactly, as the Roland Garros "all beliefs" setting does by deciding, against her own record, that she serves and returns worse than the network thinks, which lets it call the Kostyuk loss before the first point. Intervals are wide everywhere, and the charted matches after Roland Garros are all wins, which flatters any forecast more confident in her than Kalshi. Kalshi's price can include fees and the spread, and a thin market's price after a game can lag the game itself.</p>
+      <p><b>Two data fixes found along the way.</b> First, two of her matches (Linette at Roland Garros, and Ann Li at Wuhan in October) were missing from the results we train on. A duplicate check matched Kalshi results to Jeff Sackmann's by the pair of players alone, so any pair that met in the last weeks of his data lost every later Kalshi meeting: 65 real matches across the tour. That is fixed and the tables rebuilt; the main pipeline's earlier 2026 numbers were computed without those matches.</p>
+      <p>Second, the local start hours behind the morning knob and the time-of-day section were wrong for most matches: the code found a time zone only for results recorded from Kalshi itself (and then without daylight saving), and left the rest in UTC. 39 of the 127 matches here were on the wrong side of 1 pm; Australian Open evening matches, for one, counted as mornings. Hours now come from each venue's own time zone. The Roland Garros search kept the morning knob at zero and none of its four matches changed side, so its results are unchanged. The search on earlier matches was re-run from the stage that frees that knob. Before the fix it split her level between clay (a penalty) and mornings (a bonus), which cancel at Roland Garros, and it scored just above Kalshi there; now the clay penalty stands alone and the setting scores well below Kalshi. The time-of-day section is redrawn.</p>
+    </div>
+  </details>
+</div>
+<script src="rgx-core.js"></script>
+<script src="rgx-charts.js"></script>
+<script src="rgx-more.js"></script>

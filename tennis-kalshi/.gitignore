@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+
+# Kalshi downloads (scripts/pull_kalshi.py)
+data/raw/
+
+# Operating systems
+.DS_Store
+Thumbs.db

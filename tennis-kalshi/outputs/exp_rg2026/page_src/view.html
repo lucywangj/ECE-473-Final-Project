@@ -1,0 +1,51 @@
+<!doctype html>
+<!-- Local viewer for the results page. index.html, rgx-*.js and rgx.css were written for a
+     dashboard host that supplies window.dash and the page data; this file supplies a minimal stand-in.
+     Serve the repository folder (python -m http.server 8000) and open
+     http://localhost:8000/outputs/exp_rg2026/page_src/view.html. d3 loads from the jsDelivr CDN. -->
+<html lang="en"><head><meta charset="utf-8">
+<title>Swiatek's own model vs Kalshi at Roland Garros 2026</title>
+<style>
+:root { --color-fg:#191919; --color-fg-muted:#666; --color-bg:#fff; --color-panel:#fafafa; --color-border-line:#e5e5e5;
+ --color-ok:#0aac23; --color-warn:#fbb315; --color-bad:#dc3c3d; --font-anthropic-sans: system-ui, sans-serif; --font-anthropic-serif: Georgia, serif;
+ --cds-font-size-caption:12px; --cds-font-size-body:15px; --cds-font-size-heading:19px; --cds-font-size-title:28px; --cds-font-weight-medium:550;
+ --cds-gap-xs:4px; --cds-gap-sm:8px; --cds-gap-md:12px; --cds-gap-lg:20px; --cds-gap-xl:32px; --cds-pad-sm:6px; --cds-pad-md:10px; --cds-pad-lg:16px; --cds-radius:8px;
+ --cds-chart-muted:#a3a3a3; --cds-chart-grid:#ececec; --cds-chart-axis:#c2c2c2; --cds-chart-reference:#9a9a9a; --cds-text-secondary:#666;
+ --cds-surface-popover:#fff; --cds-border:#ddd; --cds-shadow-popover:0 4px 16px rgba(0,0,0,.12); }
+body { margin: 24px; font-family: system-ui, sans-serif; color: var(--color-fg); background: var(--color-bg); }
+.dash-skeleton { background: #eee; color: transparent !important; }
+#errors { white-space: pre-wrap; color: #b00; font: 12px monospace; }
+</style>
+<script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+</head><body><pre id="errors"></pre><div id="dash-root"></div>
+<script>
+const errs = [];
+window.addEventListener('error', (e) => { errs.push('ERR ' + e.message + ' @' + (e.filename||'').split('/').pop() + ':' + e.lineno); document.getElementById('errors').textContent = errs.join('\n'); });
+const files = ['scores','games','points','kalshi_path','tuning','settings','time_of_day','set_lag','ablation'];
+const store = {}; const calcs = {}; const draws = {}; const ondata = [];
+window.dash = {
+  data(id) {
+    if (calcs[id]) { const c = calcs[id]; if (!c.cache) { const ins = c.inputs.map((i) => dash.data(i)); if (ins.some((x) => x.status !== 'ok')) return {status:'loading', data: []}; c.cache = c.fn(...ins.map((x) => x.data)); } return {status:'ok', data: c.cache}; }
+    return store[id] ? {status:'ok', data: store[id]} : {status:'missing', data: []};
+  },
+  calc(id, spec) { calcs[id] = {...spec}; },
+  loader() {},
+  draw(name, fn) {
+    if (fn) { draws[name] = fn; return; }
+    for (const el of document.querySelectorAll(`[data-draw="${name}"]`)) { try { draws[name](el); } catch (e) { errs.push('DRAW ' + name + ': ' + e.stack); document.getElementById('errors').textContent = errs.join('\n'); } }
+  },
+  onData(fn) { ondata.push(fn); },
+  params() { return {}; }, setParams() {}, colors: [],
+};
+(async () => {
+  for (const f of files) store[f] = (await (await fetch('../page/' + f + '.json', {cache: 'no-store'})).json()).rows;
+  let html = await (await fetch('index.html', {cache: 'no-store'})).text();
+  const scripts = [...html.matchAll(/<script src="([^"]+)"><\/script>/g)].map((m) => m[1]);
+  html = html.replace(/<script src="[^"]+"><\/script>/g, '').replace(/<link rel="stylesheet" href="([^"]+)">/, '<link rel="stylesheet" href="$1">');
+  document.getElementById('dash-root').innerHTML = html;
+  for (const s of scripts) { await new Promise((res) => { const t = document.createElement('script'); t.src = s; t.onload = res; t.onerror = () => { errs.push('load fail ' + s); res(); }; document.body.append(t); }); }
+  for (const name of Object.keys(draws)) dash.draw(name);
+  window.addEventListener('resize', () => { for (const name of Object.keys(draws)) dash.draw(name); });
+  document.getElementById('errors').textContent = errs.join('\n');
+})();
+</script></body></html>

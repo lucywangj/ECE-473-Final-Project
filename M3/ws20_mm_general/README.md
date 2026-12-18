@@ -12,7 +12,7 @@ the forecast's gap from the mid at T.
 **Short answer: yes, the mechanism isn't tennis-specific.** Weather bucket prices drift toward the
 agents' forecasts at about the same rate as tennis prices drift toward the tennis model. The forecast
 keeps most of that power after controlling for the price's own mean reversion. **Step 2** (below) shows
-that in tennis the quality of the forecast matters for the dollars: our ensemble earns +$0.40 per
+that in tennis the quality of the forecast matters for the dollars: our ensemble earns +$0.39 per
 event, plain Elo +$0.13, a random-direction filter −$0.06.
 
 ## Data
@@ -63,7 +63,7 @@ Test period (2026-03 on), 2,782 events, $ per event, CIs from a bootstrap over e
 | random direction, same gap sizes (mean of 5 seeds) | −0.06 [−0.29, +0.17] | +0.16 [+0.01, +0.33] | −0.46 | 32 % |
 | price-only placebo (mean mid T−30h → T−24h) | −0.06 [−0.28, +0.19] | +0.16 [+0.01, +0.33] | −0.45 | 10 % |
 | plain Elo | +0.13 [−0.09, +0.37] | +0.35 [+0.13, +0.59] | **−0.26 [−0.48, −0.04]** | 81 % |
-| **our ensemble (ws3)** | **+0.40 [+0.19, +0.61]** | **+0.62 [+0.41, +0.85]** | — | 52 % |
+| **our ensemble (ws3)** | **+0.39 [+0.19, +0.61]** | **+0.62 [+0.41, +0.85]** | — | 52 % |
 
 Elo with its own threshold chosen on train (d = 0.02 … 0.15) does no better: at best +0.16 on test, and the
 train-selected d = 0.02 gives +0.13 [−0.13, +0.37], still −0.27 [−0.49, −0.04] vs the ensemble
@@ -86,7 +86,7 @@ the weather result (ws14 and ws17 agents drift alike), which was about drift, no
 ## Step 2b: Josh's serve network in the same filter (added 2026-12-17)
 
 Forecasts: Josh's serve NN + Markov chain, pretrained and fine-tuned per player, from Lucy's
-`ws11_tour_finetune` (`lucy/modifications` 57e10d0), copied to `data/josh_nn_forecasts.csv`. The network
+`ws11_tour_finetune` (commit 57e10d0), copied to `data/josh_nn_forecasts.csv`. The network
 covers main-draw matches only, so all strategies are re-scored on the 1,950 test events it covers
 (`subset = nn_linked` in `results/model_swap.csv`). Same filter, fills and no fee as above.
 
@@ -137,6 +137,8 @@ No time and no threshold up to 4¢ gives a CI above zero.
 
 Fetch 1-minute candles for the weather markets for (T, T+12h] and run ws3's simulator on them, to see
 whether the dollar result, and not just the drift, carries over outside tennis.
+
+## Reproduce
 
 ```bash
 python M3/ws20_mm_general/drift_weather.py    # ~3 min

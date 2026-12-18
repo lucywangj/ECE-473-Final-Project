@@ -1,6 +1,6 @@
 # ws10: Josh's per-player fine-tuned network, replicated for 8 ATP men
 
-Josh's experiment (`origin/josh-attempts`, `tennis-kalshi/`): a serve network pretrained on the whole tour and
+Josh's experiment (`tennis-kalshi/` at the repo root): a serve network pretrained on the whole tour and
 fine-tuned on one player (Swiatek, L2-SP), plus beliefs about her, a Markov chain with pressure effects and
 Bayesian in-match updating, scored against Kalshi's price after every game of her charted matches, and before
 the first point of all her Kalshi matches. This folder runs the same code, ported to ATP, once per player:
@@ -68,8 +68,8 @@ After all 8:
     .venv/bin/python -I M3/ws10_player_nets/scripts/set_close_lag.py   # results/set_close_lag.csv
 
 **Per-player runs must not touch:** `cache/` (interim tables, networks, pressure models, inmatch_config.json),
-`src/`, `data/kalshi_atp_events/`, `data/mcp_refresh/`, other players' folders, or Josh's worktree
-(`/Users/lucyj/josh-attempts-wt`). No commits; the main repo's git staging is the user's.
+`src/`, `data/kalshi_atp_events/`, `data/mcp_refresh/`, other players' folders, or Josh's
+`tennis-kalshi/`. No commits; the main repo's git staging is the user's.
 
 ## Results (2026-12-09): all 8 players, pooled (`scripts/pool.py`)
 

@@ -1,4 +1,4 @@
-# Workstream 13: forward test of the ws3 maker filter
+# WS21: forward test of the ws3 maker filter
 
 **Question.** Does ws3's model filter still beat plain mid-quoting on Kalshi ATP pre-match markets
 (T−24h → T−6h) on events that settle after the test was frozen? The protocol, including the

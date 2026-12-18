@@ -1,6 +1,6 @@
 # ws9: per-player fine-tuning on top of M3 (ATP)
 
-Extends Josh's Swiatek experiment (`origin/josh-attempts`, `tennis-kalshi/`) from one player to many. His result:
+Extends Josh's Swiatek experiment (`tennis-kalshi/` at the repo root) from one player to many. His result:
 tuned on her earlier matches, the model's Roland Garros gain rested on one belief learned from two matches,
 and on all 27 pre-match prices after Roland Garros Kalshi beat every setting. A single player can't say
 whether per-player fine-tuning helps; this tests it pooled over every ATP player with enough history.

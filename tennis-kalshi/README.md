@@ -10,6 +10,10 @@ It is the Roland Garros part of a larger project; the rest of that project (the 
 blend with Kalshi's price, market makers) isn't included. "Main pipeline" in the write-up means that project's
 model, whose settings are this run's starting point.
 
+In this repository, the ATP port of this code (8 men) is in
+[`M3/ws10_player_nets/`](../M3/ws10_player_nets/README.md), and the tour-wide version (293 players, plus a
+market-maker test) in [`M3/ws11_tour_finetune/`](../M3/ws11_tour_finetune/README.md).
+
 | What | Where |
 |---|---|
 | The write-up | [`outputs/exp_rg2026/RESULTS.md`](outputs/exp_rg2026/RESULTS.md) |

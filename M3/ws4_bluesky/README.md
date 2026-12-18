@@ -3,7 +3,8 @@
 **Short answer: not with keyword signals.** 96k pre-match posts about the players in 4,538
 Kalshi ATP matches add nothing to Kalshi's price, don't come before Kalshi's moves, and don't
 help a market maker. A sample shows the injury-keyword posts are mostly not about the player's
-current fitness, so an LLM relevance classifier is the obvious next step (not yet run).
+current fitness, so an LLM relevance classifier is the obvious next step (run in
+[ws8_llm_classify](../ws8_llm_classify/README.md): still no edge).
 
 ## Data (`bsky.py`, `collect.py`)
 * Bluesky search API (`app.bsky.feed.searchPosts`), logged in with an app password from the
@@ -54,7 +55,7 @@ A random sample of injury-keyword posts:
 That explains the "moves in the player's favour" pattern: many flagged posts are good news
 for the flagged player.
 
-## Next step (not run; needs an API sign-in and approval to spend)
+## Next step (done in [ws8_llm_classify](../ws8_llm_classify/README.md), with gpt-5.4-mini; still no edge)
 An LLM classifier (e.g. Claude Haiku 5.5) over the ~2,300 injury-keyword posts, labelling each
 post: is it about this player, is it new, and is it a current fitness problem, a withdrawal,
 or a recovery? The cost should be well under $1. Re-run sections 1–3 with only the posts

@@ -13,4 +13,4 @@ Changes: normalized metadata, deduplicated modeled records, validated score
 progression, classified special point codes, reconciled charted serve counts
 with aggregate totals, and exported project-specific tables. The source does
 not endorse these changes. See quality_report.json, audit.csv and
-M1/DATA_PIPELINE_README.md for processing details.
+M1/scripts/prepare_data.py for processing details.

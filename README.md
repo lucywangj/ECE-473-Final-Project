@@ -1,74 +1,111 @@
-# ECE-473 Final Project
+# Domain-Specialized Market Making for Live Tennis
 
-Men's tennis forecasting and evaluation, with Josh's historical data pipeline
-integrated into Emma's model and Lucy's baselines.
+ECE 473 final project — Joshua Cheng, Emma Hsieh, Lucy Wang.
 
-From this directory:
+**Question.** Can tennis knowledge built into a model from public data give an edge over Kalshi's
+ATP match markets, as a forecaster or as a market maker?
+
+**Answer.**
+1. **As forecasters, our models lose to Kalshi.** At match start the serve network's Brier score is 0.216
+   against Kalshi's 0.206 (2,822 matches). Taking Kalshi's quotes with our models loses money at every
+   time window we tried, before or during the match.
+2. **A day before the match, the model knows something the price doesn't yet.** Kalshi's early price
+   drifts about a third of the way toward our forecast.
+3. **A market maker can use that, but only early.** Pulling the quote the model expects to be picked off
+   between T−24h and T−6h turns a losing mid-quoting maker (−$0.22 per event) into a winning one
+   (+$0.38) on 2,782 held-out events. In the last six hours before the match the edge is gone.
+
+Domain knowledge did not make our forecasts better than the market's, but it made them *earlier*.
+
+## Where each result in the report comes from
+
+| Report claim | Folder |
+|---|---|
+| Data: 5,097 Kalshi ATP markets, 108k TennisMyLife matches, the pre-match time T | [`M3/`](M3/README.md) (`kalshi_bench/`, `scripts/`), [`M2/scripts/collect_kalshi.py`](M2/scripts/collect_kalshi.py) |
+| The ensemble (logistic + GBM + MLP) and its accuracy vs Kalshi | [`M3/`](M3/README.md) |
+| The serve network + Markov chain (Josh's model) | [`tennis-kalshi/`](tennis-kalshi/README.md) (WTA, Swiatek), ported to ATP in [`M3/ws10_player_nets/`](M3/ws10_player_nets/README.md) |
+| Tuning to eight players (overfits) | [`M3/ws10_player_nets/`](M3/ws10_player_nets/README.md) |
+| Tuning to all 293 players (no effect; 0.216 vs 0.206) | [`M3/ws11_tour_finetune/`](M3/ws11_tour_finetune/README.md) |
+| Early drift and the quote-pulling market maker (−$0.22 → +$0.38) | [`M3/ws3_mm/`](M3/ws3_mm/README.md) |
+| The same filter with each forecaster swapped in (ensemble, serve NN, Elo, random) | [`M3/ws20_mm_general/`](M3/ws20_mm_general/README.md) (`model_swap.py`) |
+| Forward test of the filter on events after the freeze | [`M3/ws21_forward/`](M3/ws21_forward/README.md) |
+| What else didn't work (news, Bluesky, LLMs, weather, Polymarket, the nine brainstormed ideas, ...) | the rest of [`M3/`](#m3-the-final-project), below |
+
+The report itself is not in this repository.
+
+## Repository layout
+
+| Folder | What it is |
+|---|---|
+| [`M1/`](M1/) | Milestone 1: the first forecasting model (Elo + serve/return ratings + Markov chain), baselines and metrics, and the historical data pipeline. |
+| [`M2/`](M2/) | Milestone 2: Kalshi data collection, a simulated market maker, backtests, and a local results dashboard. See [`M2/MARKET_MAKING_README.md`](M2/MARKET_MAKING_README.md) and [`M2/TML_README.md`](M2/TML_README.md). |
+| [`M3/`](M3/README.md) | Milestone 3 / the final project: everything benchmarked against real Kalshi prices. One folder per experiment (`wsN_*`), described below. |
+| [`tennis-kalshi/`](tennis-kalshi/README.md) | **Josh's code.** The serve neural network, Markov chain and in-match updating, tested on Iga Swiatek vs Kalshi at Roland Garros 2026. A self-contained package (`src/tennis_kalshi/`). |
+| `data/` | Raw and processed data. Large or licence-restricted sources (TennisMyLife, Kalshi candles, news, Bluesky, odds) are git-ignored; each workstream README says how to rebuild them. |
+
+## M3: the final project
+
+`M3/README.md` describes the shared base: the Kalshi ↔ TennisMyLife join, the leakage-checked feature
+pipeline (`kalshi_bench/`), the ensemble, and the first benchmarks (accuracy, stacking, horizon, taker and
+market-maker backtests, in-play efficiency). `M3/scripts/` runs them; `M3/results/` holds the tables.
+
+Each `wsN_*` folder is one experiment with its own README (question, pre-registered plan, results).
+Workstreams 1–3 are shared; 4–11 are Lucy's; 12–21 are Emma's.
+
+### Shared base (ws1–ws3)
+
+| Folder | Question | Answer |
+|---|---|---|
+| [`ws1_news`](M3/ws1_news/README.md) | Do LLM-extracted news signals (injury, withdrawal, fatigue, form) beat Kalshi pre-match? | No. The market had already priced the news. |
+| [`ws2_inplay`](M3/ws2_inplay/README.md) | Can points be timed against Kalshi's tape, and does the in-play model beat Kalshi? | Timing yes (≈1 min error); model no. |
+| [`ws3_mm`](M3/ws3_mm/README.md) | Does the model help a market maker on the real trade tape? | **Yes, early only:** pulling mispriced quotes T−24h → T−6h beats mid-quoting by +$0.60/event. Contains the market-making simulator `mmsim.py` used by later workstreams. |
+
+### Lucy (ws4–ws11)
+
+| Folder | Question | Answer |
+|---|---|---|
+| [`ws4_bluesky`](M3/ws4_bluesky/README.md) | Does Bluesky chatter (96k pre-match posts) carry information Kalshi hasn't priced? | No, not with keyword signals. |
+| [`ws5_pretrain`](M3/ws5_pretrain/PLAN.md) | Does a transformer pretrained on tennis match sequences beat the ensemble? | No: worse than the ensemble and than Elo; blending adds nothing. |
+| [`ws6_early_news`](M3/ws6_early_news/README.md) | Do news and Bluesky signals help at T−24h, where the edge is? | No usable edge; they don't improve ws3's filter. |
+| [`ws7_conditions`](M3/ws7_conditions/README.md) | Do heat and schedule-based fatigue explain Kalshi's errors? | No (every p > 0.23). |
+| [`ws8_llm_classify`](M3/ws8_llm_classify/README.md) | Do LLM labels (gpt-5.4-mini) of news and posts beat the keyword signals? | Validated labels; still no edge over Kalshi. |
+| [`ws9_player_finetune`](M3/ws9_player_finetune/README.md) | Does per-player fine-tuning on top of the ensemble help? | No: player patterns aren't stable over time. |
+| [`ws10_player_nets`](M3/ws10_player_nets/README.md) | Josh's serve network ported to ATP, fine-tuned and belief-tuned for 8 men. | Tuning overfits: beats Kalshi on tuning matches, not on test. Holds the ATP port of `tennis_kalshi` and the pretrained network. |
+| [`ws11_tour_finetune`](M3/ws11_tour_finetune/README.md) | The serve network across all 293 players, with and without fine-tuning. | Fine-tuning has no effect; both lose to Kalshi (0.216 vs 0.206); as a market-maker filter +$0.43/event over the baseline. |
+
+### Emma (ws12–ws21)
+
+| Folder | Question | Answer |
+|---|---|---|
+| [`ws12_odds`](M3/ws12_odds/README.md) | Is Kalshi as good as Polymarket on the same matches? Can the gap be traded? | Equal, and no. |
+| [`ws13_thin`](M3/ws13_thin/README.md) | Are thinner markets (Challenger on Polymarket) easier? | No at match start; briefly yes a day out. |
+| [`ws14_agent`](M3/ws14_agent/README.md) | Can AI agents auto-build models that beat thin Kalshi markets? (Pilot on daily-temperature markets.) | They tie, they don't win. |
+| [`ws15_weather`](M3/ws15_weather/README.md) | Does the market price Melbourne weather at the 2026 Australian Open? | No detectable effect. |
+| [`ws16_edges`](M3/ws16_edges/README.md) | Do tennis knowledge and crowd biases (late finishes, travel, surface changes, stars) explain Kalshi's errors? | No: 24 pre-registered tests, none significant; leads didn't replicate. |
+| [`ws17_fresh`](M3/ws17_fresh/README.md) | Do professional weather inputs let the ws14 agents beat thin markets? | No. |
+| [`ws18_slam_weather`](M3/ws18_slam_weather/README.md) | Do bookmaker odds price weather at all four Slams, 2003–2026? | No. |
+| [`ws19_screen`](M3/ws19_screen/README.md) | Two-stage screen of 9 brainstormed ideas (milestones, layoffs, qualifiers, letdown, altitude, ...) | Three bookmaker biases found; none carries over to Kalshi. |
+| [`ws20_mm_general`](M3/ws20_mm_general/README.md) | Is ws3's market-making edge tennis-specific, and does it need our model? | Mechanism is general; the forecaster matters (ensemble ≈ serve NN > Elo > random). |
+| [`ws21_forward`](M3/ws21_forward/README.md) | Does ws3's filter keep working on events after the test was frozen? | Pending: protocol frozen 2026-12-09, first look 2027-04-01. |
+
+## Setup and tests
+
+From the repository root:
 
 ```bash
 python -m pip install -r requirements.txt
-python -m pytest -q
-python M1/scripts/check_data_integration.py
-python M2/scripts/check_handoff.py --dataset historical
-python M2/scripts/check_handoff.py --dataset paris
+python -m pytest -q                                   # M1 and M2 tests
+(cd M3 && python -m pytest -q --ignore=ws10_player_nets)
+(cd tennis-kalshi && PYTHONPATH=src python -m pytest -q)
+(cd M3/ws10_player_nets && PYTHONPATH=src python -m pytest -q)
 ```
 
-### Optional: TennisMyLife supplement for the domain model
+Several M3 READMEs write `.venv/bin/python` (a macOS/Linux virtual environment); on Windows use
+`python` or `.venv\Scripts\python`.
 
-[TennisMyLife](https://stats.tennismylife.org/tennis-match-database) per-match serve
-totals (ATP tour, Challenger, qualifying, 2018 onward) fill the months the Match
-Charting Project has not charted yet. Its terms allow personal/educational use but
-forbid redistributing the raw CSVs, so `data/tennismylife/` is git-ignored; rebuild it:
+Josh's package can also be installed once with `pip install -e tennis-kalshi`, after which plain `pytest`
+works in both `tennis-kalshi/` and `M3/ws10_player_nets/`. `tennis-kalshi/` has its own
+`requirements.txt` (it needs PyTorch).
 
-```bash
-python M1/scripts/prepare_tml.py --download
-python M2/scripts/run_backtests.py --dataset paris --tml data/tennismylife/processed
-```
-
-TML serve totals feed the domain model's serve/return ratings; TML match results feed
-the Elo rating inside every Elo-based baseline (elo, point_share, logistic), so all
-models get the same extra history (`--tml-domain-only` is the ablation without the
-baseline half). Rows are dated at tournament start + a conservative tournament length,
-kept strictly before each cutoff, and dropped when the MCP training set already has
-the match. `--refit daily` refits every model before each test day on all earlier
-results (for Paris, earlier rounds join the history); the default refits monthly.
-
-Results with TML for all models, in `M2/results/tml_monthly/` and `M2/results/tml_daily/`
-(`validation_2024` = policy-tuning bundle for `mm_historical`; `historical` tunes
-`mm_paris`). Domain minus baseline, market-making PnL per match, 95% bootstrap CI:
-
-| Refit   | vs Elo, holdout      | vs Logistic, holdout | vs Elo, Paris         | vs Logistic, Paris   |
-|---------|----------------------|----------------------|-----------------------|----------------------|
-| monthly | +11.16 [8.83, 13.57] | +0.79 [-0.74, 2.42]  | +10.23 [3.28, 16.97]  | +0.52 [-4.79, 6.21]  |
-| daily   | +11.45 [9.15, 13.86] | +1.22 [-0.26, 2.80]  | +9.82 [2.72, 16.84]   | +0.32 [-5.16, 6.04]  |
-
-In-play Brier, domain vs logistic: holdout 0.1259 vs 0.1304 (monthly), 0.1245 vs
-0.1301 (daily, difference -0.0056 [-0.0100, -0.0011]); Paris 0.1695 vs 0.1698 (daily).
-Reproduce, e.g. for daily:
-
-```bash
-python M2/scripts/run_backtests.py --refit daily --start 2024-01-01 --end 2025-01-01 --tml data/tennismylife/processed --out M2/results/tml_daily/validation_2024
-python M2/scripts/run_backtests.py --refit daily --tml data/tennismylife/processed --out M2/results/tml_daily/historical
-python M2/scripts/run_backtests.py --dataset paris --refit daily --tml data/tennismylife/processed --out M2/results/tml_daily/paris
-cd M2
-python scripts/run_milestone2.py --preds results/tml_daily/historical --val-preds results/tml_daily/validation_2024 --out results/tml_daily/mm_historical
-python scripts/run_milestone2.py --preds results/tml_daily/paris --val-preds results/tml_daily/historical --out results/tml_daily/mm_paris
-```
-
-The monthly bundles were produced before a speed-up of the Elo loop, so their
-recorded code hashes differ from the current code; the speed-up leaves
-predictions unchanged (checked on the daily Paris bundle). The bundles contain
-predictions only, never raw TML rows.
-
-Local results dashboard (one self-contained HTML file, no network needed):
-
-```bash
-python M2/site/build.py           # builds M2/site/index.html and opens it
-python M2/site/build.py --serve   # or serve it at http://127.0.0.1:8473
-```
-
-See [the forecasting guide](M1/FORECASTING_README.md) for the model,
-[the historical pipeline guide](M1/DATA_PIPELINE_README.md) for cleaning,
-and [Josh's completed milestone report](M2/MILESTONE_REPORT.md) for coverage,
-results, and limitations. The new results are in `M2/results/`; the original
-M1 results are retained as historical reference.
+Most M3 experiments need the TennisMyLife data first (`python M1/scripts/prepare_tml.py --download`) and
+the Kalshi data (`python M2/scripts/collect_kalshi.py`); the reproduce commands are in each README.
